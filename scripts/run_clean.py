@@ -2,13 +2,14 @@
 from kfc_absa.cleaning import flatten_reviews
 from kfc_absa.config import PROCESSED_PATH
 from kfc_absa.data_io import load_raw_reviews, save_reviews
+from kfc_absa.language import add_language
 
 
 def main():
     raw = load_raw_reviews()
     print(f"Loaded {len(raw)} raw reviews")
 
-    df = flatten_reviews(raw)
+    df = add_language(flatten_reviews(raw))
     print(f"DataFrame shape: {df.shape}")
     print("\nNon-null counts per column:")
     print(df.count())

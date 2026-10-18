@@ -15,7 +15,7 @@ SerpApi  ->  data/raw/raw_reviews.json  ->  data/processed/reviews.csv  ->  anal
  scrape        (not in the repo)             flatten + normalize text
 ```
 1. **Scrape** (`scripts/run_scrape.py`): follows the API's page tokens until the last page and saves the raw answer. Uses SerpApi credits, so it is run once.
-2. **Clean** (`scripts/run_clean.py`): flattens each nested review into one row and adds `clean_text` (line breaks, extra spaces and curly quotes normalized). The original `text` is kept next to it. Case, punctuation and emoji are left alone because they can carry sentiment.
+2. **Clean** (`scripts/run_clean.py`): flattens each nested review into one row and adds `clean_text` (line breaks, extra spaces and curly quotes normalized) and the detected `language` with a confidence and a `language_reliable` flag. The original `text` is kept next to it. Case, punctuation and emoji are left alone because they can carry sentiment.
 
 Decisions and problems found along the way are written up in [`notebooks/01_exploration.ipynb`](notebooks/01_exploration.ipynb).
 
@@ -24,6 +24,7 @@ Decisions and problems found along the way are written up in [`notebooks/01_expl
 src/kfc_absa/
     scraping.py     fetch_reviews(client, data_id)
     cleaning.py     flatten_reviews(raw), normalize_text(text)
+    language.py     detect_languages(texts), add_language(df)
     profile.py      profile_texts(texts): counts only, never shows review text
     data_io.py      load/save the raw JSON and the CSV
     config.py       paths
@@ -57,6 +58,9 @@ pytest
 
 ## Roadmap
 - [x] Keep emoji intact in `normalize_text`
-- [ ] Language detection
+- [x] Language detection
 - [x] Tests for the cleaning functions
-- [ ] Aspect-based sentiment analysis, compared against the star ratings
+- [ ] Aspect-based sentiment analysis with an LLM, compared against the star ratings and the food/service/atmosphere scores
+  - [ ] Discover the aspect list from the data (LLM proposes, a person approves), saved as configuration
+  - [ ] Extract sentiment per aspect for each review with a fixed output schema, batched and validated
+  - [ ] Build a table: one row per review, one column per aspect

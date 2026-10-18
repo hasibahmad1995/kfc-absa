@@ -1,6 +1,7 @@
 pandas
 python-dotenv
 serpapi
+lingua-language-detector
 jupyterlab
 -e .
 pytest
