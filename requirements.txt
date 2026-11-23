@@ -2,6 +2,9 @@ pandas
 python-dotenv
 serpapi
 lingua-language-detector
+groq
+sentence-transformers
+scikit-learn
 jupyterlab
 -e .
 pytest

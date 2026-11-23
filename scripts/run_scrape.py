@@ -1,6 +1,6 @@
 """Download all reviews of one place and save them as raw JSON.
 
-Uses SerpApi credits. Needs API_KEY in the .env file.
+Uses SerpApi credits. Needs SERP_API_KEY in the .env file.
 """
 import argparse
 import os
@@ -23,9 +23,9 @@ def main():
     args = parser.parse_args()
 
     load_dotenv(dotenv_path=ENV_PATH)
-    api_key = os.getenv("API_KEY")
+    api_key = os.getenv("SERP_API_KEY")
     if not api_key:
-        sys.exit(f"API_KEY is empty. Add it to {ENV_PATH} (see .env.example).")
+        sys.exit(f"SERP_API_KEY is empty. Add it to {ENV_PATH} (see .env.example).")
 
     reviews = fetch_reviews(serpapi.Client(api_key=api_key), args.data_id)
     print(f"\nTotal reviews collected: {len(reviews)}")
