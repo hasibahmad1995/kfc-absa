@@ -1,0 +1,61 @@
+# References
+
+Papers and documentation that shaped design decisions in this project. Each entry says what was taken from it.
+"Read" says how closely it was checked: *full* means the paper was read, *docs* means official documentation, *not read* means only a search summary was seen.
+Local copies of the papers are kept in `papers/` (git-ignored, not redistributed).
+
+## Aspect discovery
+
+**TopicGPT: A Prompt-based Topic Modeling Framework**
+Chau Minh Pham, Alexander Hoyle, Simeng Sun, Philip Resnik, Mohit Iyyer. NAACL 2024. [arXiv:2311.01449](https://arxiv.org/abs/2311.01449) · [code](https://github.com/chtmp223/topicGPT) · Read: full (main paper, not appendices)
+- Generation (§3.1): the LLM sees one document and the current topic list, and either reuses a topic or adds a new one. The list starts with 2 human-written example topics that only show the format; they need not be data-specific. Adding 5 example topics instead of 2 gave the worst result (§5.2), so keep it to 2-3.
+- Each topic is a short label plus a one-sentence description (§3.1). The generation prompt (Appendix) says: if a duplicate or relevant topic already exists, return it; add a new topic only otherwise. This is the reuse-first rule used in this project.
+- Run generation on a sample and stop when no new topics appear for a while (they suggest e.g. 200 documents on large corpora; §4.3).
+- Refinement (§3.1): find topic pairs with embedding cosine similarity ≥ 0.5, ask the LLM to merge near-duplicates, then drop topics generated less often than a threshold (try several thresholds so rare but important topics survive).
+- Assignment (§3.2): give the final list to the LLM, assign one or more topics per document with a supporting quote; a parser catches invalid answers and the LLM is asked again (self-correction). Multi-label assignment is recommended (§5.1).
+- Self-correction (§3.2): a parser flags invalid or hallucinated answers; the LLM gets the document plus the error type and answers again.
+- Evaluation: alignment with human labels (purity, ARI, NMI), three annotators mapping each generated topic to a ground-truth class or a "misaligned" type, and stability across prompt and sample changes. Two runs with identical settings still differed slightly (API non-determinism).
+- Temperature 0 (§4.4). Shuffling the document order or using another sample changed results little (Table 2).
+- Warning (§5.4): weaker models failed at generation. Mistral-7B produced 1,418 topics and GPT-3.5 produced 151, mostly overly specific; only GPT-4 worked well. Assignment worked with the weaker models. Our model must be checked for this.
+
+## Aspect-based sentiment with LLMs
+
+**Large Language Models for Aspect-Based Sentiment Analysis**
+Paul F. Simmering, Paavo Huoviala. 2023 preprint. [arXiv:2310.18025](https://arxiv.org/abs/2310.18025) · Read: full
+- SemEval-2014 restaurant and laptop reviews, GPT-3.5 and GPT-4.
+- Detailed task descriptions beat a one-sentence prompt (GPT-3.5 zero-shot F1 64.4 vs 46.6, Table 2).
+- Examples: small gain for GPT-3.5 (64.4 to 65.7 with 6 examples); 6 examples beat 10, the extra "hard" examples did not help. GPT-4 gained a lot (57.6 zero-shot to 71.3).
+- Where examples go (§2.2.3): for GPT-3.5, examples in the system message helped (64.3 to 65.7), examples as user/assistant turns hurt (64.3 to 60.0). GPT-4 benefited from both.
+- Temperature 0; output format enforced with a JSON schema.
+- SemEval-2014 has a fourth polarity label, *conflict*, for an aspect with both positive and negative opinions in the same text; the authors removed those examples. Basis for our "mixed" value when one review has both signs for one aspect.
+- Error analysis (§3.3) splits wrong predictions into: aspect not in the human labels, wrong polarity, wrong aspect boundaries, and made-up terms not found in the text. Used as the error categories for our 25-review comparison.
+- Errors: all models under-predict *neutral*. Non-fine-tuned models often extract sensible terms that break benchmark rules (e.g. abstract terms like "speed" from "It is extremely fast"), which the authors note can be useful in real applications.
+
+**A Comprehensive Evaluation of Large Language Models on Aspect-Based Sentiment Analysis**
+Changzhi Zhou, Dandan Song, et al. 2024 preprint. [arXiv:2412.02279](https://arxiv.org/abs/2412.02279) · Read: full (main text)
+- 13 SemEval-based datasets, 8 subtasks, 6 LLMs.
+- Zero-shot LLMs are already strong. Randomly chosen examples help little and sometimes hurt; examples chosen to be similar to the input (BM25 keyword or SimCSE embedding similarity) help more, and combining both helps most.
+- More examples can make some models (LLaMA3) worse.
+
+**Aspect–Sentiment Quad Prediction with Distilled Large Language Models**
+Filippos Ventirozos, Peter Appleby, Matthew Shardlow. RANLP 2025, pp. 1309–1319. Read: full (main text)
+- GPT-4o, Gemini 2.0 Flash, Qwen3-30B-A3B on restaurant, hotel, food, laptop and shoe reviews.
+- Examples as chat turns (multi-turn) beat examples in one prompt: about +21% F1 for Qwen, +14% for Gemini, no real difference for GPT-4o (§3.2). This is the opposite of Simmering & Huoviala's GPT-3.5 result, so the best placement depends on the model.
+- Scores rise with more examples and level off after about 20.
+- Plain examples beat chain-of-thought prompting.
+- Temperature 0.
+
+Caveat for all three ABSA papers: they score against fixed benchmark labels with exact matching. This project discovers its own aspects, which they do not measure, so their numbers transfer only partly.
+
+**Not read yet:** *Do we still need Human Annotators? Prompting Large Language Models for Aspect Sentiment Quad Prediction* (2025, [arXiv:2502.13044](https://arxiv.org/abs/2502.13044)). Seen only as a search summary; not used as evidence.
+
+## Prompting and structured output
+
+**OpenAI: Prompt engineering guide.** [developers.openai.com](https://developers.openai.com/api/docs/guides/prompt-engineering) · Read: docs (search summary)
+- Instructions in the system message, exact output format, examples as input/output pairs.
+
+**OpenAI Help: Best practices for prompt engineering.** [help.openai.com](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api) · Read: docs (search summary)
+- Order: zero-shot, then few-shot, then fine-tuning only if neither works.
+
+**Groq: Structured outputs.** [console.groq.com](https://console.groq.com/docs/structured-outputs) · Read: docs (search summary)
+- `json_object` mode is used now; `json_schema` with `strict: true` is listed for `openai/gpt-oss-120b`. Community reports of it being ignored or failing ([thread](https://community.groq.com/t/structured-outputs-ignored-by-openai-gpt-oss-120b/687)) are why outputs are still validated in code.

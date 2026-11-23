@@ -1,0 +1,75 @@
+id,aspect,sentiment,evidence,note
+6,overall,negative,very bad experience,
+6,food quality,negative,chiken was raw,
+6,food quality,negative,nugets in burger instead of breasts/ fillet,you wrote nuggets
+6,food quality,negative,Nugets were tiny and strange looking,you wrote nuggets
+6,product availability,negative,No 7up,you wrote drink availability
+6,product availability,negative,no garlic mayo,you were unsure
+6,payment,negative,"Order was rejected, yet machine withdraw the money","same quote, two aspects"
+6,ordering machine,negative,"Order was rejected, yet machine withdraw the money","same quote, two aspects"
+13,food quality,positive,The chicken is good,
+13,waiting time,negative,the line was really long,you were unsure
+13,facilities,negative,This restaurant should be bigger or hopefully customers can queue indoor,you wrote space
+35,overall,negative,KFC in Finland seriously needs an overhaul,
+35,ordering machine,negative,machines don't work,you were unsure (management or machine)
+35,order accuracy,negative,orders get mixed up,
+35,ordering machine,negative,receipts don't print properly,you were unsure
+35,staff attitude,positive,"helpful Nepali staff, who go above and beyond despite the mess",
+43,food quality,negative,Recieved cold burger,
+43,food quality,negative,even cheese had not melted,
+43,waiting time,negative,Took very long to get food with only 1 person before me,
+47,overall,negative,"Bad, even think twice to visit again",
+47,facilities,negative,There is literally no place to wash your hand,
+57,overall,negative,We were frustrated and disappointed.,
+57,waiting time,negative,queued for 3 hours,
+57,waiting time,negative,0.5 hour in the shop for picking up the food,you wrote pick up time
+57,ordering machine,negative,English menu error,you left it unlabelled
+57,order accuracy,negative,the ticket showed the wrong item too,
+57,management,negative,the rush of newly opening are not handled well in this shop,
+57,management,negative,"at a peaceful pace, not fast enough to handle the load of customer",
+57,management,negative,the staff and the management is not prepared yet,
+66,food quality,negative,the chicken was tasteless,
+66,food quality,negative,skin was soaking in oil,
+66,food quality,negative,The fries were so thick that the inside was raw potato mush,
+66,drinks,positive,the coca cola I had was good,
+100,service,negative,VERY VERY BAD CUSTOMER SERVICE,
+100,staff attitude,negative,THE STAFF HAVE A VERY VERY VERY BAD ATTITUDE,
+100,staff attitude,negative,They talk to customers rudely,
+100,overall,negative,The worst place i ever visited in helsinki,
+116,overall,negative,Really disappointed.,
+116,food quality,negative,Not crispy at all,
+116,food quality,negative,Looks like the chicken made at least 7 days ago,
+120,service,negative,Scam service. 0 customer service.,you wrote customer service; promo-code row dropped as you labelled the review once
+130,food quality,positive,burgers/wraps are good,
+130,price,positive,affordable,
+130,price,negative,the fried chicken itself is too expensive,
+132,overall,negative,My experience was so bad,
+132,waiting time,negative,I have to wait outside in queue before I can make order even if it's take away,
+132,management,negative,Please manage your service well,
+134,payment,negative,the machine only allows you to pay for the order you made with a card,
+144,waiting time,negative,"Ridiculous queueing time, queue didn't moved for 1h",
+144,food quality,positive,Food was nice tho.,
+145,food quality,positive,Thank you for the ice cream,literal reading; rating ignored
+165,food quality,negative,I always die from toxins and chemicals from food.,needs inspection
+168,service,positive,It's a very good and excellent service,
+168,staff attitude,positive,All the staff were very helpful,
+169,waiting time,negative,It took 45min for my order of 15 chicken strips and 2 sodas,
+169,service,negative,Not even an apology or acknowledgment of poor service,was customer service
+176,staff attitude,positive,Oona did some wonderfull service!,
+177,overall,negative,horrible,
+177,food quality,negative,cold burgers,
+177,food quality,negative,majonese quality very bad,
+177,food quality,negative,a shower of ketchup,
+177,food quality,negative,the cheese was not melted,
+181,waiting time,negative,Waited for 2 hours,
+181,overall,positive,it was worth it,
+181,food quality,positive,The burbur was juicy,
+181,food quality,positive,the chimken was nice,
+195,food quality,negative,The quality of the food he's quite bad,
+195,overall,negative,I have been in many different KFC around the world and this is the worst,
+195,waiting time,negative,20 minutes waiting for a takeout,you wrote takeout time
+213,food quality,positive,Excellent food,
+213,service,positive,Excellent food and service,
+214,atmosphere,positive,Exciting place,
+214,waiting time,negative,had delay in collecting order due to high demand,
+220,cleanliness,neutral,Tables have a bit of crums but it still was okay.,

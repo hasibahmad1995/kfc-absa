@@ -1,0 +1,89 @@
+id,aspect,sentiment,evidence,final_aspect
+6,overall,negative,very bad experience,overall
+6,chicken quality,negative,chiken was raw,chicken quality
+6,burger meat,negative,nugets in burger instead of breasts/ fillet,burger meat
+6,nuggets quality,negative,Nugets were tiny and strange looking,nuggets quality
+6,beverage availability,negative,No 7up,beverage availability
+6,condiment availability,negative,no garlic mayo,condiment availability
+6,order handling,negative,Order was rejected,order handling
+6,payment issue,negative,machine withdraw the money,payment issue
+13,chicken quality,positive,The chicken is good,chicken quality
+13,waiting time,negative,the line was really long,waiting time
+13,overall,negative,the weather is cold,overall
+13,restaurant size,negative,should be bigger,restaurant size
+13,restaurant size,negative,customers can queue indoor,restaurant size
+35,overall,negative,KFC in Finland seriously needs an overhaul.,overall
+35,order handling,negative,orders get mixed up,order handling
+35,payment issue,negative,receipts don't print properly,payment issue
+35,overall,negative,average 2.9 stars or less,overall
+35,overall,positive,"helpful Nepali staff, who go above and beyond",overall
+43,burger meat,negative,Recieved cold burger,burger meat
+43,chicken quality,negative,they only warmed chicken for minute,chicken quality
+43,food temperature,negative,everything else came from fridge,food temperature
+43,waiting time,negative,Took very long to get food with only 1 person before me,waiting time
+43,overall,negative,Go to kotburger across them!,overall
+47,overall,negative,"Bad, even think twice to visit again.",overall
+47,hand washing facilities,negative,Finger must be licking good when you did not wash your hand or can not wash your hand after you eat.,hand washing facilities
+47,hand washing facilities,negative,There is literally no place to wash your hand and Finland has plenty of water.,hand washing facilities
+57,order handling,negative,English menu error,order handling
+57,waiting time,negative,queued for 3 hours,waiting time
+57,order handling,negative,got wrong product,order handling
+57,overall,negative,cold wind in the open air,overall
+57,order handling,negative,machine messes up all,order handling
+57,order handling,negative,machine warned us that it will cancel the order if we don't act quickly,order handling
+57,overall,negative,price varied 5 euros,overall
+57,order handling,negative,not fast enough to handle the load,order handling
+57,order handling,negative,"online menu, but there are no ""Hot and Spicy Wings""",order handling
+57,overall,negative,We were frustrated and disappointed,overall
+57,overall,negative,We will not go back,overall
+57,overall,negative,newly opening ... is a mess,overall
+57,order handling,negative,staff and the management is not prepared yet,order handling
+66,chicken quality,negative,the chicken was tasteless,chicken quality
+66,fries quality,negative,The fries were so thick that the inside was raw potato mush,fries quality
+66,beverage quality,positive,the coca cola I had was good,beverage quality
+66,overall,negative,don't go for the food,overall
+100,customer service,negative,VERY VERY BAD CUSTOMER SERVICE!!!!,customer service
+100,overall,negative,The worst place i ever visited in helsinki.,overall
+116,overall,negative,Really disappointed,overall
+116,chicken quality,negative,Not crispy at all,chicken quality
+116,chicken quality,negative,Looks like the chicken made at least 7 days ago,chicken quality
+120,payment issue,negative,they wouldn't take it as they claimed it was already used,payment issue
+120,customer service,negative,Scam service.,customer service
+120,customer service,negative,0 customer service.,customer service
+130,burger meat,positive,burgers/wraps are good,burger meat
+130,price,positive,affordable,price
+130,price,negative,too expensive,price
+132,overall,negative,My experience was so bad,overall
+132,restaurant size,neutral,It's not alot of orders going on inside,restaurant size
+132,waiting time,negative,I have to wait outside in queue before I can make order even if it's take away,waiting time
+132,order handling,negative,Please manage your service well,order handling
+134,payment issue,negative,couldn't do it because the machine only allows you to pay for the order you made with a card,payment issue
+134,order handling,negative,I came to order food and couldn't do it,order handling
+144,waiting time,negative,Ridiculous queueing time,waiting time
+144,overall,positive,Food was nice tho,overall
+145,ice cream,positive,Thank you for the ice cream,ice cream
+165,food safety,negative,I always die from toxins and chemicals from food,food safety
+168,customer service,positive,very good and excellent service,customer service
+168,customer service,positive,All the staff were very helpful,customer service
+169,waiting time,negative,It took 45min for my order of 15 chicken strips and 2 sodas,waiting time
+169,customer service,negative,Not even an apology or acknowledgment of poor service,customer service
+176,customer service,positive,Oona did some wonderfull service!,customer service
+176,overall,positive,I hope this will be noticed,overall
+177,overall,negative,horrible,overall
+177,overall,negative,-3 experience,overall
+177,food temperature,negative,cold burgers,food temperature
+177,food temperature,negative,cheese was not melted,food temperature
+177,condiment quality,negative,majonese quality very bad,condiment quality
+177,condiment quality,negative,a shower of ketchup,condiment quality
+181,waiting time,negative,Waited for 2 hours,waiting time
+181,overall,positive,it was worth it,overall
+181,burger meat,positive,burbur was juicy,burger meat
+181,chicken quality,positive,chimken was nice,chicken quality
+195,chicken quality,negative,The quality of the food he's quite bad,chicken quality
+195,waiting time,negative,20 minutes waiting for a takeout,waiting time
+213,food quality,positive,Excellent food,food quality
+213,customer service,positive,service,customer service
+214,overall,positive,Exciting place,overall
+214,waiting time,negative,had delay in collecting order due to high demand,waiting time
+220,cleanliness,negative,Tables have a bit of crums,cleanliness
+220,overall,positive,it still was okay,overall

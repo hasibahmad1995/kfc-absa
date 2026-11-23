@@ -1,0 +1,183 @@
+a,b,cosine,same,merged_name,reason
+ambience,drinks,0.32,False,,"Ambience refers to the overall atmosphere, while drinks refer to the beverages served, which are distinct topics"
+ambience,freshness,0.31,False,,"Ambience concerns atmosphere, while freshness concerns food quality, so they are distinct aspects"
+burbur,burger,0.37,True,burger,"Both quotes refer to the burger dish, one praising its juiciness and the other commenting on its composition"
+burger,chicken,0.54,False,,"Burger concerns focus on the burger item, while chicken concerns address the chicken dish itself, so they are distinct aspects."
+burger,chicken skin,0.4,False,,"The quotes address different topics: one critiques the burger's contents, the other comments on the texture of chicken skin."
+burger,chimken,0.42,False,,"One quote discusses a burger's contents while the other praises chicken, indicating different food items."
+burger,condiment quality,0.35,False,,"One concerns the burger's composition, the other the quality of a condiment, which are distinct topics"
+burger,condiment quantity,0.36,False,,"One quote critiques the burger's ingredients, the other comments on the amount of ketchup, which are distinct topics."
+burger,condiments,0.45,False,,"One concerns the burger's meat content while the other concerns missing condiments, which are distinct topics"
+burger,crispiness,0.3,False,,"The first quote concerns the burger's ingredients, while the second concerns texture crispiness, which are distinct aspects."
+burger,customer service,0.35,False,,Burger quality and composition differ from customer service issues
+burger,food,0.52,False,,"Burger refers to a specific menu item, while food is a broader category covering overall cuisine quality, so they are distinct aspects."
+burger,food preparation,0.35,False,,"The first comment concerns the burger's ingredients, while the second addresses overall food preparation quality, which are distinct topics."
+burger,food quality,0.33,False,,Burger is a specific menu item while food quality is a broader overall assessment
+burger,food safety,0.34,False,,"One concerns burger ingredient composition while the other concerns overall food safety and contaminants, which are distinct topics"
+burger,fries,0.61,False,,"Burger and fries refer to distinct menu items, so they are different aspects."
+burger,ice cream,0.37,False,,"The quotes refer to distinct menu items (burger vs ice cream), so they represent different aspects."
+burger,nuggets,0.37,False,,"One quote concerns the burger's composition, the other concerns the nuggets themselves, so they are distinct menu-item aspects."
+burger,service,0.35,False,,"Burger quality concerns differ from service experiences, so they are distinct aspects"
+busy level,freshness,0.31,False,,Busy level (order volume) and freshness (food age) address different customer concerns
+busy level,indoor queue,0.31,True,crowd level,"both quotes address how many people/orders are present, i.e., the restaurant's overall crowding"
+busy level,service,0.32,False,,"Busy level concerns order volume, while service concerns staff performance, so they are different aspects."
+busy level,staff,0.35,False,,"Busy level concerns order volume, while staff concerns employee behavior, so they are distinct aspects."
+busy level,waiting environment,0.42,False,,"Busy level concerns order volume inside, while waiting environment describes the physical conditions while waiting, so they are distinct aspects."
+busy level,waiting time,0.38,False,,"Busy level describes overall order volume, while waiting time describes how long a customer waits, which are distinct concerns"
+cheese quality,condiment quality,0.55,False,,"Cheese quality and condiment quality refer to different food components, so they are distinct aspects."
+cheese quality,condiment quantity,0.36,False,,Cheese quality and condiment quantity address different food attributes.
+cheese quality,condiments,0.31,False,,"Cheese quality concerns the cheese itself, while condiments refer to sauces or toppings, so they are distinct aspects."
+cheese quality,crispiness,0.36,False,,"Cheese quality concerns melt and flavor, while crispiness addresses texture, so they are distinct aspects."
+cheese quality,food,0.37,False,,"Cheese quality is a specific sub‑aspect of the dish, while the food aspect refers to overall food quality, so they would be counted separately."
+cheese quality,food preparation,0.36,False,,"One comment concerns cheese melt/quality while the other concerns undercooked chicken, addressing different preparation issues."
+cheese quality,food quality,0.65,False,,"Cheese quality is a specific sub‑aspect of the broader food quality, so they would be counted separately."
+cheese quality,freshness,0.34,False,,"Cheese quality concerns melting, while freshness concerns the age of the chicken, which are distinct aspects."
+cheese quality,rating,0.31,False,,"Cheese quality concerns the food's cheese, while rating refers to overall star scores, so they are different aspects."
+chicken,chicken skin,0.75,False,,"One concerns the chicken meat quality, the other the chicken skin texture, which are distinct aspects."
+chicken,chimken,0.41,True,chicken,Both aspects refer to the chicken dish despite spelling differences
+chicken,condiments,0.36,False,,Chicken quality and condiments are distinct topics in the reviews
+chicken,crispiness,0.32,False,,Chicken quality and crispiness refer to different food attributes
+chicken,drinks,0.33,False,,Chicken and drinks refer to distinct categories (food vs beverages) and are not the same aspect.
+chicken,equipment,0.31,False,,Chicken quality and equipment functionality are distinct topics
+chicken,food,0.62,False,,"Chicken refers to a specific menu item, while food is a broader category, so they would be counted as separate topics."
+chicken,food preparation,0.37,True,food preparation,Both sets of quotes complain about how the chicken was prepared (raw/under‑cooked).
+chicken,food quality,0.37,False,,"Chicken focuses on a specific item’s preparation, while food quality covers overall dishes and multiple items"
+chicken,food safety,0.33,False,,Chicken quality issues and food safety concerns address different topics
+chicken,fries,0.53,False,,"One aspect concerns chicken quality while the other concerns fries, which are distinct menu items"
+chicken,ice cream,0.43,False,,"Chicken and ice cream refer to distinct menu items, so they are different aspects."
+chicken,nuggets,0.41,False,,"Chicken quality complaints differ from nugget size/appearance issues, so they are distinct aspects"
+chicken,service,0.34,False,,Chicken quality and service are distinct topics in the reviews
+chicken,space,0.3,False,,The quotes address different topics: chicken quality versus restaurant space size.
+chicken skin,chimken,0.35,False,,"One quote praises the chicken skin texture while the other comments on the chicken overall, so they refer to different aspects."
+chicken skin,condiments,0.31,False,,"Chicken skin concerns texture and oil, while condiments refer to sauces, so they are distinct aspects."
+chicken skin,food,0.38,False,,"Chicken skin concerns texture and oiliness, while food comments address overall dish quality, so they are different aspects."
+chicken skin,food preparation,0.31,False,,"One concerns the texture and oiliness of the chicken skin, while the other concerns the overall preparation temperature of the chicken."
+chicken skin,food safety,0.3,False,,"One concerns the texture and oiliness of chicken skin, the other concerns potential toxins and overall food safety, which are distinct topics."
+chicken skin,fries,0.38,False,,"Chicken skin and fries refer to distinct food items and issues, so they are different aspects."
+chicken skin,ice cream,0.35,False,,"Chicken skin and ice cream refer to distinct food items, so they are different aspects."
+chicken skin,nuggets,0.32,False,,"Chicken skin concerns texture and oiliness, while nuggets refer to size and appearance, so they are distinct aspects."
+chimken,food,0.3,False,,"Chicken is a specific dish while food is a broader category, so they are distinct aspects"
+chimken,ice cream,0.31,False,,"One refers to chicken, the other to ice cream, which are distinct topics"
+cleanliness,condiment quality,0.36,False,,"One concerns overall cleanliness (tables with crumbs) while the other concerns the quality of condiments (mayonnaise), which are distinct topics."
+cleanliness,condiments,0.3,False,,"Cleanliness concerns tables being dirty, while condiments concern sauce availability, which are distinct aspects"
+cleanliness,crispiness,0.39,False,,Cleanliness concerns table crumbs differ from food texture complaints about crispiness
+cleanliness,food,0.32,False,,Cleanliness concerns about tables differ from food quality comments
+cleanliness,food quality,0.4,False,,"Cleanliness concerns tables' condition, while food quality comments address taste and preparation, which are distinct aspects."
+cleanliness,food safety,0.31,False,,"Cleanliness concerns table tidiness while food safety concerns harmful substances in the food, which are distinct topics"
+cleanliness,freshness,0.55,False,,Cleanliness (tables with crumbs) and freshness (old chicken) address different concerns.
+cleanliness,hand washing facilities,0.49,False,,"One concerns overall table cleanliness, the other concerns the availability of hand-washing facilities, which are distinct hygiene topics."
+cleanliness,hygiene,0.82,False,,"Cleanliness refers to the state of the tables and environment, while hygiene concerns hand‑washing practices, so they are distinct aspects."
+cleanliness,service,0.31,False,,Cleanliness concerns about table crumbs differ from varied comments about service quality.
+condiment quality,condiment quantity,0.81,False,,"One concerns how good the condiment is, the other how much is used, which are distinct aspects."
+condiment quality,condiments,0.8,True,condiments,"Both quotes concern issues with the restaurant's condiments, whether quality or availability, so they fall under the same general topic."
+condiment quality,crispiness,0.41,False,,"Condiment quality (e.g., mayonnaise) and crispiness refer to different aspects of the food, so they are not the same topic."
+condiment quality,food,0.4,False,,"Condiment quality concerns mayonnaise, while food covers the overall dishes, so they are distinct aspects"
+condiment quality,food preparation,0.5,False,,"Condiment quality and food preparation address different concerns, so they are distinct aspects."
+condiment quality,food quality,0.64,False,,"Condiment quality is a specific sub‑aspect of sauces, while food quality covers the overall dishes, so they would be counted as separate topics."
+condiment quality,food safety,0.36,False,,"Condiment quality concerns mayonnaise specifically, while food safety addresses overall toxins and chemicals, making them distinct aspects."
+condiment quality,freshness,0.38,False,,Condiment quality and food freshness address distinct concerns
+condiment quality,fries,0.32,False,,"Condiment quality concerns mayonnaise, while the fries aspect concerns the texture of the potatoes, which are distinct topics"
+condiment quality,ice cream,0.31,False,,"Condiment quality and ice cream refer to distinct topics, so they are not the same aspect."
+condiment quantity,condiments,0.79,False,,"One comment complains about too much ketchup (quantity) while the other notes a missing garlic mayo (type/availability), so they address different condiment issues."
+condiment quantity,food,0.45,False,,"Condiment quantity concerns ketchup amount, while food covers overall dish quality, so they are different aspects."
+condiment quantity,food preparation,0.45,False,,"Condiment quantity concerns ketchup amount, while food preparation concerns how the chicken is cooked, which are distinct aspects."
+condiment quantity,food quality,0.43,False,,"Condiment quantity concerns sauce amount, while food quality covers overall taste and preparation, so they are distinct aspects."
+condiment quantity,food safety,0.31,False,,"Condiment quantity concerns ketchup amount, while food safety concerns toxins, so they are different aspects."
+condiment quantity,fries,0.36,False,,Condiment quantity and fries quality address different topics in the reviews
+condiment quantity,ice cream,0.38,False,,Condiment quantity and ice cream are unrelated topics
+condiments,crispiness,0.31,False,,"Condiments refer to sauces or toppings, while crispiness describes texture, so they are distinct aspects."
+condiments,drinks,0.38,False,,Condiments and drinks refer to distinct topics (sauces vs beverages).
+condiments,food,0.52,False,,"Condiments refer to specific sauces or toppings, while the food quotes discuss overall dish quality, so they are distinct aspects."
+condiments,food preparation,0.53,False,,"Condiments concern missing or undesired sauces, while food preparation concerns how the dish is cooked, which are distinct aspects."
+condiments,food quality,0.39,False,,"Condiments refer to sauces or toppings, while food quality covers the overall taste and preparation of the dishes, so they are distinct aspects."
+condiments,food safety,0.37,False,,"Condiments concern missing garlic mayo, while food safety concerns toxins, addressing different topics"
+condiments,freshness,0.31,False,,"Condiments concern missing sauces while freshness concerns the age of the food, which are distinct aspects"
+condiments,fries,0.48,False,,"Condiments refer to sauces or toppings, while fries describe the potato side dish, which are distinct aspects."
+condiments,hygiene,0.35,False,,"Condiments concern missing or undesired sauces, while hygiene concerns hand cleanliness, which are distinct aspects."
+condiments,ice cream,0.44,False,,The quotes refer to different topics: one about a missing condiment and the other about receiving ice cream.
+condiments,nuggets,0.32,False,,"Condiments concern sauces, while nuggets address the size and appearance of the chicken pieces, which are distinct topics"
+crispiness,food,0.39,False,,"Crispiness refers to texture, while food covers overall quality and taste, so they are distinct aspects."
+crispiness,food preparation,0.43,False,,"Crispiness concerns texture, while food preparation concerns cooking method, so they are distinct aspects."
+crispiness,food quality,0.45,False,,"Crispiness is a specific texture attribute, while food quality covers overall taste and condition, so they are distinct aspects."
+crispiness,freshness,0.5,False,,"Crispiness concerns texture, while freshness concerns how recently the food was prepared, so they are distinct aspects."
+crispiness,fries,0.33,False,,"Crispiness is a texture attribute while fries refers to the specific dish, so they are distinct aspects."
+customer service,equipment,0.39,False,,"Customer service concerns staff behavior while equipment concerns machine functionality, which are distinct aspects."
+customer service,ice cream,0.3,False,,Customer service and ice cream refer to distinct topics in the reviews
+customer service,indoor queue,0.35,False,,"Customer service concerns staff behavior, while indoor queue concerns waiting line location, which are distinct aspects."
+customer service,order handling,0.35,False,,"Customer service concerns staff interaction, while order handling concerns the processing of orders, which are distinct topics."
+customer service,ordering,0.3,False,,"Customer service concerns staff interaction, while ordering concerns the payment process, so they are different aspects."
+customer service,payment,0.45,False,,Customer service concerns and payment method issues address distinct topics.
+customer service,price,0.35,False,,"Customer service and price address distinct concerns, so they are different aspects"
+customer service,promo code,0.33,False,,Customer service concerns and promo code issues address distinct topics
+customer service,receipt printing,0.32,False,,Customer service concerns and receipt printing issues address distinct topics.
+customer service,service,0.78,True,service,"Both aspects refer to the overall quality of service provided to customers, covering praise and complaints about how the restaurant serves its patrons."
+customer service,service speed,0.45,False,,"Customer service concerns staff behavior, while service speed concerns order timing, so they are distinct aspects"
+customer service,staff,0.5,True,service,"Both sets of quotes evaluate how staff interact with customers, i.e., the overall service quality."
+customer service,waiting environment,0.31,False,,"Customer service concerns staff behavior, while waiting environment concerns physical conditions during wait, so they are different aspects."
+customer service,waiting time,0.33,False,,"Customer service concerns the staff's behavior, while waiting time concerns how long customers wait, so they are distinct aspects."
+drink availability,drinks,0.72,False,,"Aspect A concerns drink availability, while Aspect B addresses overall drink quality and recommendation, making them distinct topics."
+drinks,food,0.56,False,,"Drinks and food refer to distinct categories of items, so they are separate aspects."
+drinks,freshness,0.34,False,,"The quotes discuss beverage quality versus food freshness, which are distinct aspects."
+drinks,fries,0.39,False,,"Drinks and fries refer to distinct menu categories, so they are separate aspects."
+drinks,ice cream,0.45,False,,"Drinks and ice cream refer to distinct categories of items, so they are separate aspects."
+equipment,food,0.45,False,,"Equipment concerns machines, while food concerns refer to the dishes, so they are distinct aspects."
+equipment,price,0.3,False,,"One concerns malfunctioning equipment, the other concerns cost, which are distinct aspects"
+equipment,service,0.49,False,,Equipment issues about broken machines differ from service quality comments
+equipment,staff,0.45,False,,Equipment concerns about machines differ from staff behavior and attitude
+food,food preparation,0.61,False,,"One concerns overall food quality while the other focuses on how the food is prepared, which are distinct topics."
+food,food quality,0.61,True,food,"Both aspects discuss the overall food experience and its quality, which would be counted as a single food-related topic"
+food,food safety,0.53,False,,Food quality and taste differ from concerns about food safety and contaminants
+food,freshness,0.42,False,,"Food quality and freshness address different customer concerns, so they are distinct aspects"
+food,fries,0.6,False,,"Fries are a specific food item, while ""food"" is a broader category, so they are distinct aspects."
+food,hygiene,0.33,False,,"Food and hygiene address distinct concerns, one about the dishes themselves and the other about cleanliness"
+food,ice cream,0.57,False,,"Ice cream is a specific dessert item, while food refers to the overall menu, so they would be counted as separate topics."
+food,nuggets,0.37,False,,"The quotes address overall food quality versus a specific menu item (nuggets), which would be counted as separate topics."
+food,ordering,0.31,False,,"Food concerns quality of dishes, while ordering concerns the payment/ordering process, which are distinct aspects"
+food,payment,0.31,False,,"Food and payment address distinct topics, one about dish quality and the other about transaction methods"
+food,service,0.39,False,,Food and service refer to distinct aspects of a restaurant experience
+food,space,0.39,False,,"Food concerns the quality of dishes, while space refers to the restaurant's size, so they are distinct aspects."
+food preparation,food quality,0.54,False,,"Food preparation focuses on how the dish is cooked, while food quality covers overall taste, freshness, and value, making them distinct aspects."
+food preparation,food safety,0.58,False,,"The quotes address different concerns: one critiques cooking execution, the other warns about contamination, so they are distinct aspects."
+food preparation,fries,0.42,True,food preparation,"Both quotes criticize how the food was cooked, focusing on preparation quality"
+food preparation,ice cream,0.38,False,,"Food preparation concerns cooking quality, while ice cream is a separate dessert item"
+food quality,food safety,0.52,False,,"Food quality concerns taste and overall quality, while food safety addresses health hazards, making them distinct aspects"
+food quality,freshness,0.41,False,,"Food quality covers taste and preparation, while freshness specifically concerns how recently the food was made, so they are distinct aspects."
+food quality,fries,0.33,False,,"Food quality covers overall dishes while fries refer specifically to a side item, so they are distinct aspects."
+food safety,fries,0.34,False,,"Food safety concerns toxins while fries focus on texture, so they are distinct aspects"
+food safety,hygiene,0.3,False,,"Food safety concerns contaminants like toxins, while hygiene refers to cleanliness practices such as hand washing, so they address different topics."
+freshness,hygiene,0.37,False,,"Freshness concerns the age or quality of food, while hygiene refers to cleanliness practices, so they are distinct aspects."
+freshness,service,0.3,False,,"Freshness concerns the food's age, while service relates to staff behavior, so they are distinct aspects."
+fries,ice cream,0.44,False,,"Fries and ice cream refer to distinct menu items, so they are different aspects."
+fries,nuggets,0.42,False,,"Fries and nuggets are distinct menu items, so they represent different aspects of the dining experience."
+fries,service,0.31,False,,"Fries refer to the food item, while service refers to staff performance, which are distinct aspects"
+hand washing facilities,hygiene,0.57,True,hand washing,"Both quotes complain about the inability to wash hands, which is a hygiene issue focused on hand washing facilities"
+hand washing facilities,staff,0.32,False,,"Hand washing facilities concern hygiene infrastructure, while staff concerns relate to employee behavior, so they are distinct aspects."
+hygiene,service,0.32,False,,"Hygiene concerns hand washing, while service comments address staff behavior, so they are distinct aspects."
+hygiene,staff,0.32,False,,"Hygiene concerns hand washing, while staff concerns relate to employee behavior, so they are distinct aspects."
+ice cream,service,0.37,False,,"Ice cream refers to a menu item, while service refers to staff performance, which are distinct aspects."
+indoor queue,service,0.31,False,,"Indoor queue concerns waiting line location, while service concerns staff behavior, so they are distinct aspects."
+indoor queue,service speed,0.32,False,,"Indoor queue describes where customers wait, while service speed describes how quickly orders are fulfilled, so they are distinct aspects."
+indoor queue,waiting environment,0.48,False,,"Indoor queue concerns queue location, while waiting environment describes the conditions of waiting outdoors, so they are different aspects."
+menu accuracy,order accuracy,0.54,False,,"Menu accuracy concerns the menu content, while order accuracy concerns the fulfillment of orders, which are distinct aspects."
+order accuracy,order handling,0.59,False,,"One concerns receiving the correct items, the other concerns the order being accepted or rejected, which are distinct topics."
+order accuracy,ordering,0.66,False,,"Order accuracy concerns wrong items, while ordering concerns the ability to place/pay for an order."
+order handling,ordering,0.74,True,ordering,"Both quotes concern difficulties in placing or completing an order, i.e., the ordering process."
+order handling,payment,0.31,False,,"Order handling concerns order acceptance/rejection, while payment concerns transaction processing, which are distinct aspects."
+order handling,receipt printing,0.31,False,,"Order handling concerns order processing, while receipt printing concerns printing receipts, which are distinct aspects."
+order handling,staff,0.31,False,,"Order handling concerns order processing, while staff comments address employee behavior, which are distinct topics"
+ordering,payment,0.31,True,payment,"Both sets of quotes focus on the machine's payment handling and restrictions, making them the same aspect of payment"
+ordering,staff,0.33,False,,"Ordering concerns payment process, while staff concerns relate to employee behavior"
+payment,price,0.45,False,,"Payment concerns transaction methods, while price concerns the cost of menu items, so they are distinct aspects."
+payment,promo code,0.4,False,,Payment issues and promo code redemption are distinct topics in the reviews
+payment,receipt printing,0.3,False,,Payment issues and receipt printing problems address distinct functions of the ordering system
+payment,service,0.41,False,,"Payment concerns transaction mechanics, while service concerns staff behavior and assistance, so they are distinct aspects."
+price,promo code,0.31,False,,"Price concerns overall cost while promo code concerns discount code usage, which are distinct topics."
+price,rating,0.4,False,,"Price concerns affordability while rating concerns star scores, which are distinct aspects"
+price,service,0.33,False,,Price concerns and service quality are distinct topics in the reviews
+promo code,receipt printing,0.3,False,,Promo code problems and receipt printing issues are distinct topics
+service,service speed,0.57,False,,"Service speed concerns timeliness, while service covers overall interaction quality, so they are distinct aspects."
+service,space,0.35,False,,"Service concerns staff behavior while space concerns restaurant size, which are distinct aspects"
+service,staff,0.5,False,,"Service quotes discuss overall service quality, while staff quotes focus on employee behavior, so they are distinct aspects"
+service,waiting environment,0.34,False,,"Service concerns staff performance, while waiting environment describes the physical conditions of waiting, so they are distinct aspects."
+service,waiting time,0.34,False,,"Service concerns staff behavior and assistance, while waiting time concerns the duration of queues, so they are distinct aspects."
+waiting environment,waiting time,0.63,False,,"Waiting environment describes conditions like cold wind while waiting, whereas waiting time covers how long the queue lasts; they address different customer concerns."

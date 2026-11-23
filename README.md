@@ -30,10 +30,15 @@ src/kfc_absa/
     config.py       paths
 scripts/            run_scrape.py, run_clean.py
 notebooks/          01_exploration.ipynb
-docs/               write-ups of decisions, with screenshots in docs/img/
+                    02-05: aspect extraction experiments (work in progress, practice reviews only)
+docs/               write-ups of decisions, with screenshots in docs/img/; references.md lists sources
 experiments/        one-off tests kept as evidence (not part of the pipeline)
-data/               raw/ (git-ignored), processed/reviews.csv
+data/               raw/ (git-ignored), processed/reviews.csv,
+                    labels/test_set_25.csv (25 held-out test reviews, labelled by hand),
+                    interim/ (saved LLM answers, so notebooks re-run without new API calls)
 ```
+
+**Test labels.** The labels in `data/labels/test_set_25.csv` were first drafted with AI help, then reviewed and corrected by the author, who also set the labelling rules. These 25 reviews are never used to tune prompts.
 
 ## Design rule
 Cleaning rules come from standards (Unicode categories) and from parameters, never from reading the data. Optional review fields are discovered from the data. `profile_texts` summarises a text column with counts only, so data you may not read can still be checked.
