@@ -17,7 +17,7 @@ SerpApi  ->  data/raw/raw_reviews.json  ->  data/processed/reviews.csv  ->  anal
 1. **Scrape** (`scripts/run_scrape.py`): follows the API's page tokens until the last page and saves the raw answer. Uses SerpApi credits, so it is run once.
 2. **Clean** (`scripts/run_clean.py`): flattens each nested review into one row and adds `clean_text` (line breaks, extra spaces and curly quotes normalized) and the detected `language` with a confidence and a `language_reliable` flag. The original `text` is kept next to it. Case, punctuation and emoji are left alone because they can carry sentiment.
 
-Decisions and problems found along the way are written up in [`notebooks/01_exploration.ipynb`](notebooks/01_exploration.ipynb).
+Decisions and problems found along the way are written up in [`notebooks/01_exploration.ipynb`](notebooks/01_exploration.ipynb). Why the data comes from SerpApi and not from a free browser scraper: [`docs/scraping-with-playwright.md`](docs/scraping-with-playwright.md) (Google shows a signed-out browser only 5 of 1,439 reviews, then asks to sign in).
 
 ## Project layout
 ```
@@ -30,6 +30,8 @@ src/kfc_absa/
     config.py       paths
 scripts/            run_scrape.py, run_clean.py
 notebooks/          01_exploration.ipynb
+docs/               write-ups of decisions, with screenshots in docs/img/
+experiments/        one-off tests kept as evidence (not part of the pipeline)
 data/               raw/ (git-ignored), processed/reviews.csv
 ```
 
