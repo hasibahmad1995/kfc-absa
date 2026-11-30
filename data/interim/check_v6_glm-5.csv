@@ -1,0 +1,53 @@
+id,opinion,evidence,sentiment,aspect
+10,There were too many people waiting at the restaurant even a month after the grand opening.,"[""We went there nearly a month after the grand opening and yet there were too many people waiting at the place.""]",negative,crowd
+10,It took 2 hours to receive takeaway orders.,"[""It took us 2 hours to receive our takeaway orders.""]",negative,waiting time
+10,The staff should have been better trained and prepared for overcrowding.,"[""The staff should have been better trained and prepared for situations of overflooding diners.""]",negative,staff training
+10,The restaurant deliberately let everyone inside and closed the gate despite COVID-19 concerns.,"[""they decided to lure everyone inside and close the gate, despite covid-19 is still tensed these days.""]",negative,safety
+10,The staff seemed annoyed and tired.,"[""They also seemed rather annoyed and tired.""]",negative,staff attitude
+10,"There were no seats, so the customer had to stand for 2 hours.","[""There were no seats, so we had to stand throughout those 2 hours.""]",negative,seating
+10,Requesting a takeaway order was fast.,"[""Requesting a takeaway order was fast""]",positive,waiting time
+10,Waiting to receive a takeaway order takes ages.,"[""waiting to receive one takes ages.""]",negative,waiting time
+10,The progress screen and ordering system had problems because some order numbers were still shown although they were taken already.,"[""The progress screen and perhaps the ordering system also had problems because some order numbers were still shown although they were taken already.""]",negative,ordering system
+10,The food was quite good.,"[""the food was quite good.""]",positive,food quality
+10,They don't offer complimentary ketchup or any dippings.,"[""They don't offer complimentary ketchup or any dippings here""]",negative,condiments
+10,The customer recommends waiting a few more months before trying the food because the long wait is not worth it.,"[""I'd recommend that you wait a few more months to try out the food, because honestly I don't think spending hours waiting isn't worth it that much here.""]",negative,waiting time
+10,The customer recommends waiting a few more months before trying the food because the long wait is not worth it.,"[""I'd recommend that you wait a few more months to try out the food, because honestly I don't think spending hours waiting isn't worth it that much here.""]",negative,overall
+208,The customer will never come back.,"[""Never come again""]",negative,overall
+208,This restaurant is not like KFC in other countries.,"[""not like the other country.""]",negative,brand consistency
+208,The place is not clean and not good for sitting.,"[""The place not clean ...and good for sit""]",negative,cleanliness
+131,The chicken is okay.,"[""Chicken is okay""]",neutral,food quality
+131,The spicy and non-spicy chicken taste exactly the same.,"[""Spicy and non spicy taste exactly same..""]",negative,food quality
+131,The family bucket the customer ordered was missing fries.,"[""Family bucket that we ordered was missing fries.""]",negative,order accuracy
+131,The customer waited 45 minutes and did not get the right order.,"[""waited 45min and didnt even get right order?""]",negative,order accuracy
+3,The light was blinking.,"[""The light was blinking""]",negative,lighting
+3,It was a hustle to find a good place to sit down.,"[""it was a hustle to find a good place to sit down.""]",negative,seating
+3,The manager resolved all issues neatly.,"[""the manager resolved all issues neatly.""]",positive,management
+3,The manager on the evening shift of 06.06.26 went above and beyond.,"[""He went above and beyond (evening shift, 06.06.26)""]",positive,management
+9,The customer finally got into the restaurant after 3 attempts.,"[""After 3 attempts we finally got in!!""]",neutral,access
+9,"The customer was extremely satisfied with the chicken, having had KFC in Denmark, Thailand, Poland, and the United States.","[""Having had KFC in Denmark, Thailand and most recently Poland(also, grew up in the states).. I gotta say, we were extremely satisfied with our Chicken 😋""]",positive,food quality
+9,"The customer was extremely satisfied with the chicken, having had KFC in Denmark, Thailand, Poland, and the United States.","[""Having had KFC in Denmark, Thailand and most recently Poland(also, grew up in the states).. I gotta say, we were extremely satisfied with our Chicken 😋""]",positive,brand consistency
+9,"The Original and Spicy Strips, Hot Wings, and Coleslaw were all great.","[""We tried the Original and Spicy Strips, Hot Wings and Coleslaw. All were great!""]",positive,food quality
+9,The staff and security are doing an amazing job considering the high demand.,"[""I have to say the staff and security are doing an amazing job given the demand is so high!""]",positive,staff attitude
+12,The taste is not the same as what the customer has eaten at KFC abroad.,"[""The taste is not same that I have eaten abroad.""]",negative,brand consistency
+12,The quality is very poor.,"[""The quality is very poor.""]",negative,food quality
+12,The customer waited 15 minutes to order and 1 hour to get the food.,"[""Waited 15 min to order and 1 hour to get them.""]",negative,waiting time
+12,The original XL had crust but it was not crispy at all and the chicken was not juicy.,"[""I ordered original XL which had crust but it was not crispy at all and chicken no juicy.""]",negative,food quality
+12,The chicken appears to not be fried the same way as at KFC abroad.,"[""Don't know how they fried those chicken but it appears not same way as abroad.""]",negative,brand consistency
+12,"The fries were very small, the smallest bag size the customer has ever seen.","[""Also very small fries."", ""Smallest fries bag size I ever seen.""]",negative,portion size
+12,The spicy wings were very dry.,"[""The spicy wings were very dried.""]",negative,food quality
+12,"The customer is disappointed and will not eat at KFC in Finland anymore, instead going somewhere else that makes better fried chicken with good crust.","[""with poor quality I skip it next and eat somewhere else where they know how make better fried chicken with good crust."", ""I am so disappointed that no more KFC in Finland!""]",negative,food quality
+12,"The customer is disappointed and will not eat at KFC in Finland anymore, instead going somewhere else that makes better fried chicken with good crust.","[""with poor quality I skip it next and eat somewhere else where they know how make better fried chicken with good crust."", ""I am so disappointed that no more KFC in Finland!""]",negative,overall
+74,"The customer arrived at 21:35 and was told the restaurant was closed, despite the website and door stating they are open until 22:00.","[""I got in at 21:35 and was told they were closed"", ""While the website and the door says they are open until 22:00.""]",negative,opening hours
+74,"The workers were lazy, standing in the corner and talking.","[""two lazy workers standing in corner and talking""]",negative,staff attitude
+74,The company needs to correct the closing time on both the door and website.,"[""Either the company needs to change the time to correct time when they close, on both door and website""]",negative,opening hours
+74,The company should not hire people who want to go home early.,"[""maybe not hire people who want to go home early""]",negative,management
+79,The customer waited over 2 hours for a takeaway order.,"[""2+ hours spent waiting for a take away..""]",negative,waiting time
+79,The customer got a parking ticket because staff would not let them back into the restaurant.,"[""Got a parking ticket because couldn't get out of the restaurant because they wouldn't let me back in.""]",negative,parking
+79,The customer recommends staying away for the next few months until the restaurant sorts out its basic customer service operations.,"[""Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations.""]",negative,management
+79,The customer recommends staying away for the next few months until the restaurant sorts out its basic customer service operations.,"[""Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations.""]",negative,overall
+79,Staff do not prioritize customers properly and select easy orders first over others.,"[""You guys just don't know how to prioritize your customers, instead I see staff selecting easy orders first over others.""]",negative,staff training
+79,The customer believes Colonel Sanders would be ashamed of this KFC.,"[""Colonel would be ashamed.""]",negative,brand consistency
+81,"Too many people are crowded into one row so there is no clear queue, especially near the entrance.","[""Too many people crowded into one row so that there is no clear queue, especially near the entrance.""]",negative,crowd
+81,"The messy queuing order makes customers closely surrounded by crowds, which is very uncomfortable, especially at this special period.","[""The messy queuing order makes individual customer are closely surrounded by crowds, which is very uncomfortable, especially at this special period.""]",negative,queuing
+81,There are no managers to maintain the queuing order.,"[""And there are no managers to maintain the queuing order.""]",negative,management
+81,The customer will never go again.,"[""Will never go again.""]",negative,overall

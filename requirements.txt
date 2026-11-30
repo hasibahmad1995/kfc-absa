@@ -3,6 +3,7 @@ python-dotenv
 serpapi
 lingua-language-detector
 groq
+openai
 sentence-transformers
 scikit-learn
 jupyterlab

@@ -1,0 +1,33 @@
+id,opinion,evidence,sentiment,aspect
+10,There were too many people waiting at the restaurant nearly a month after the grand opening.,"[""We went there nearly a month after the grand opening and yet there were too many people waiting at the place.""]",negative,crowd
+10,It took 2 hours to receive takeaway orders.,"[""It took us 2 hours to receive our takeaway orders."", ""waiting to receive one takes ages""]",negative,waiting time
+10,Requesting a takeaway order was fast.,"[""Requesting a takeaway order was fast""]",positive,waiting time
+10,The staff should have been better trained and prepared for crowded situations.,"[""The staff should have been better trained and prepared for situations of overflooding diners.""]",negative,staff training
+10,The restaurant lured everyone inside and closed the gate despite COVID-19 concerns.,"[""they decided to lure everyone inside and close the gate, despite covid-19 is still tensed these days""]",negative,safety
+10,The staff seemed annoyed and tired.,"[""They also seemed rather annoyed and tired.""]",negative,staff attitude
+10,"There were no seats, so the customer had to stand throughout the 2-hour wait.","[""There were no seats, so we had to stand throughout those 2 hours.""]",negative,seating
+10,"The progress screen and ordering system had problems, showing order numbers that were already taken.","[""The progress screen and perhaps the ordering system also had problems because some order numbers were still shown although they were taken already.""]",negative,ordering system
+10,The food was quite good.,"[""the food was quite good""]",positive,food quality
+10,The restaurant does not offer complimentary ketchup or any dippings.,"[""They don't offer complimentary ketchup or any dippings here""]",negative,condiments
+10,The customer recommends waiting a few more months before trying the food because spending hours waiting is not worth it.,"[""I'd recommend that you wait a few more months to try out the food, because honestly I don't think spending hours waiting isn't worth it that much here.""]",negative,waiting time
+10,The customer recommends waiting a few more months before trying the food because spending hours waiting is not worth it.,"[""I'd recommend that you wait a few more months to try out the food, because honestly I don't think spending hours waiting isn't worth it that much here.""]",negative,overall
+208,The customer will never come again.,"[""Never come again""]",negative,overall
+208,This restaurant is not like the ones in other countries.,"[""not like the other country.""]",negative,branch comparison
+208,The place is not clean.,"[""The place not clean""]",negative,cleanliness
+208,The place is good for sitting.,"[""good for sit""]",positive,seating
+131,The chicken is okay.,"[""Chicken is okay""]",neutral,food quality
+131,The spicy and non-spicy chicken taste exactly the same.,"[""Spicy and non spicy taste exactly same..""]",negative,food quality
+131,The customer waited 45 minutes for the food.,"[""waited 45min""]",negative,waiting time
+131,"The customer did not receive the correct order, as the family bucket was missing fries.","[""Family bucket that we ordered was missing fries."", ""didnt even get right order""]",negative,order accuracy
+9,The customer finally got into the restaurant after 3 attempts.,"[""After 3 attempts we finally got in!!""]",positive,access
+9,"The customer was extremely satisfied with the chicken, having had KFC in Denmark, Thailand, Poland and the United States.","[""Having had KFC in Denmark, Thailand and most recently Poland(also, grew up in the states).. I gotta say, we were extremely satisfied with our Chicken""]",positive,food quality
+9,"The Original and Spicy Strips, Hot Wings and Coleslaw were all great.","[""We tried the Original and Spicy Strips, Hot Wings and Coleslaw. All were great!""]",positive,food quality
+9,The staff and security are doing an amazing job given the high demand.,"[""the staff and security are doing an amazing job given the demand is so high!""]",positive,staff performance
+74,"The customer arrived at 21:35 after a 1-hour commute and was told the restaurant was closed, even though the website and door say they are open until 22:00.","[""I took 1 hour long commute to try KFC"", ""I got in at 21:35 and was told they were closed"", ""While the website and the door says they are open until 22:00.""]",negative,opening hours
+74,"The two workers who told the customer they were closed were lazy, standing in the corner talking.","[""two lazy workers standing in corner and talking""]",negative,staff attitude
+74,The company should either correct the closing time on the door and website or not hire people who want to go home early.,"[""Either the company needs to change the time to correct time when they close, on both door and website or maybe not hire people who want to go home early""]",negative,opening hours
+79,The customer waited over 2 hours for a takeaway order.,"[""2+ hours spent waiting for a take away""]",negative,waiting time
+79,The customer got a parking ticket because the staff would not let them back into the restaurant.,"[""Got a parking ticket because couldn't get out of the restaurant because they wouldn't let me back in""]",negative,parking
+79,The customer recommends not coming for the next few months until the restaurant sorts out its basic customer service operations.,"[""Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations""]",negative,service quality
+79,The customer recommends not coming for the next few months until the restaurant sorts out its basic customer service operations.,"[""Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations""]",negative,overall
+79,"The staff do not prioritize customers properly, selecting easy orders first over others.","[""You guys just don't know how to prioritize your customers, instead I see staff selecting easy orders first over others""]",negative,staff performance

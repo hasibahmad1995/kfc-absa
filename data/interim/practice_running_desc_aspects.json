@@ -1,0 +1,58 @@
+[
+ {
+  "name": "crowding",
+  "description": "The number of people waiting or present, indicating how crowded the venue is."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long customers wait for service, orders, or seating."
+ },
+ {
+  "name": "staff training",
+  "description": "The level of staff preparation and training for handling situations."
+ },
+ {
+  "name": "health safety",
+  "description": "Measures and decisions related to public health concerns such as COVID-19."
+ },
+ {
+  "name": "staff attitude",
+  "description": "The demeanor and emotional state of staff toward customers."
+ },
+ {
+  "name": "seating",
+  "description": "Availability of seats for customers."
+ },
+ {
+  "name": "ordering speed",
+  "description": "How quickly an order can be placed or requested."
+ },
+ {
+  "name": "ordering system",
+  "description": "Reliability and functionality of the ordering interface and progress display."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, temperature, freshness, and overall quality of the food."
+ },
+ {
+  "name": "condiments availability",
+  "description": "Provision of complimentary sauces, ketchup, or other side condiments."
+ },
+ {
+  "name": "refund handling",
+  "description": "How requests for refunds or compensation are dealt with by the restaurant."
+ },
+ {
+  "name": "menu accuracy",
+  "description": "How correctly the menu represents the actual dishes, including descriptions and pictures."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order arrived complete and correct, including missing or wrong items."
+ },
+ {
+  "name": "lighting",
+  "description": "Issues related to lighting such as flickering, brightness, or malfunction."
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "name": "crowd",
+  "description": "How busy and crowded the restaurant is."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long the customer waited, to order or to get the food."
+ },
+ {
+  "name": "staff training",
+  "description": "How well trained and prepared the staff are."
+ },
+ {
+  "name": "safety",
+  "description": "Health and safety measures and concerns."
+ },
+ {
+  "name": "staff attitude",
+  "description": "How the staff behave and treat customers."
+ },
+ {
+  "name": "seating",
+  "description": "Availability and comfort of seats."
+ },
+ {
+  "name": "ordering system",
+  "description": "The technology and process for taking and tracking orders."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Sauces, ketchup and dips, and whether they are available."
+ },
+ {
+  "name": "consistency",
+  "description": "How the restaurant compares to other branches or expected brand standards."
+ },
+ {
+  "name": "cleanliness",
+  "description": "How clean and tidy the restaurant and its facilities are."
+ },
+ {
+  "name": "atmosphere",
+  "description": "The emotional feel and ambiance of the restaurant visit."
+ },
+ {
+  "name": "refund",
+  "description": "Whether the customer asked for or received a refund."
+ },
+ {
+  "name": "menu",
+  "description": "The menu items, their presentation and how they match advertised pictures or descriptions."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order was complete and correct."
+ },
+ {
+  "name": "facilities",
+  "description": "The physical condition, fixtures and equipment of the restaurant."
+ },
+ {
+  "name": "portion size",
+  "description": "The amount or size of the food served."
+ },
+ {
+  "name": "opening hours",
+  "description": "The restaurant's opening and closing times and whether they are accurate or respected."
+ },
+ {
+  "name": "access",
+  "description": "How easily customers can enter the restaurant or park."
+ },
+ {
+  "name": "management",
+  "description": "How the restaurant is run: setup, staffing and organisation."
+ }
+]

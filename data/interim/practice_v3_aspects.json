@@ -1,0 +1,50 @@
+[
+ {
+  "name": "crowding",
+  "description": "The level of customer crowd and waiting lines."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long it takes to get the order or a table."
+ },
+ {
+  "name": "staff attitude",
+  "description": "How staff behave toward customers."
+ },
+ {
+  "name": "health safety",
+  "description": "COVID-19 related safety measures and protocols."
+ },
+ {
+  "name": "seating",
+  "description": "Availability of seats for customers."
+ },
+ {
+  "name": "order processing",
+  "description": "Speed of taking and preparing orders."
+ },
+ {
+  "name": "ordering system",
+  "description": "Functionality and reliability of the order tracking system."
+ },
+ {
+  "name": "condiments availability",
+  "description": "Provision of complimentary sauces or condiments."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, temperature, freshness or texture of any dish, side or sauce."
+ },
+ {
+  "name": "cleanliness",
+  "description": "How clean the tables, floors, restrooms and overall environment are."
+ },
+ {
+  "name": "menu accuracy",
+  "description": "How well the menu reflects the actual dishes, descriptions, and any pictures shown."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order came complete and correct: missing or wrong items."
+ }
+]

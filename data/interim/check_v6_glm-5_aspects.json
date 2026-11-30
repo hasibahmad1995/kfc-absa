@@ -1,0 +1,78 @@
+[
+ {
+  "name": "crowd",
+  "description": "The number of people at the restaurant and how crowded it is."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long the customer waited, to order or to get the food."
+ },
+ {
+  "name": "staff training",
+  "description": "How well trained and prepared the staff are."
+ },
+ {
+  "name": "safety",
+  "description": "Safety measures and health protocols at the restaurant."
+ },
+ {
+  "name": "staff attitude",
+  "description": "The mood, behavior and attitude of the staff."
+ },
+ {
+  "name": "seating",
+  "description": "The availability of seats and seating arrangements."
+ },
+ {
+  "name": "ordering system",
+  "description": "The functionality and accuracy of the ordering system or screens."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Sauces, ketchup and dips, and whether they are available."
+ },
+ {
+  "name": "brand consistency",
+  "description": "How the restaurant compares to the brand's standard in other locations or countries."
+ },
+ {
+  "name": "cleanliness",
+  "description": "How clean the restaurant is."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order was complete and correct."
+ },
+ {
+  "name": "lighting",
+  "description": "The lighting in the restaurant."
+ },
+ {
+  "name": "management",
+  "description": "How the restaurant is run: setup, staffing and organisation."
+ },
+ {
+  "name": "access",
+  "description": "How easy it is to enter the restaurant."
+ },
+ {
+  "name": "portion size",
+  "description": "The amount or size of the food portions served."
+ },
+ {
+  "name": "opening hours",
+  "description": "The restaurant's opening hours and whether they match what is advertised."
+ },
+ {
+  "name": "parking",
+  "description": "Parking at or near the restaurant, including availability, restrictions and costs."
+ },
+ {
+  "name": "queuing",
+  "description": "The organization and order of queues at the restaurant."
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "name": "consistency",
+  "description": "How the restaurant compares to other branches of the same chain."
+ },
+ {
+  "name": "cleanliness",
+  "description": "How clean and tidy the restaurant is."
+ },
+ {
+  "name": "seating",
+  "description": "The seating area and comfort of sitting."
+ },
+ {
+  "name": "facilities",
+  "description": "The physical condition of the restaurant, including lighting, fixtures and equipment."
+ },
+ {
+  "name": "management",
+  "description": "How the managers and staff handle issues and run the restaurant."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and quality of the food."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long the customer waited, to order or to get the food."
+ },
+ {
+  "name": "portion size",
+  "description": "The amount of food served."
+ }
+]

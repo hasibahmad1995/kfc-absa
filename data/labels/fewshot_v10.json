@@ -1,0 +1,1237 @@
+{
+ "note": "Draft few-shot examples for prompt v10: real reviews decomposed by the author (smallest opinions, a reason for each opinion, every left-out part listed with a reason). 'aspects' is given only for the author's first 9 reviews.",
+ "examples": [
+  {
+   "id": 146,
+   "stars": 5,
+   "opinions": [
+    {
+     "why": "The whole review carries one meaning, so it is one opinion. \"Suomi\" is Finland.",
+     "evidence": [
+      "Juciest chicken after many days in Suomi"
+     ],
+     "opinion": "The chicken at this KFC was the juiciest the customer has had in many days in Finland.",
+     "sentiment": "positive",
+     "aspects": [
+      "food quality"
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "WoW",
+     "why": "An exclamation that only repeats the praise."
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "The whole review carries one meaning, so it is one opinion. In a restaurant review the picture is of the food, so the opinion says so to be clear on its own; the 1 star agrees it is a complaint.",
+     "evidence": [
+      "What you see in picture is not what you get."
+     ],
+     "opinion": "The food does not look like the pictures of it.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 206,
+   "stars": 2,
+   "opinions": [
+    {
+     "why": "The whole review carries one meaning, so it is one opinion.",
+     "evidence": [
+      "The quality of chickens isn't suitable at all."
+     ],
+     "opinion": "The quality of the chicken is not suitable at all.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 221,
+   "stars": 5,
+   "opinions": [
+    {
+     "why": "This is all the review says. It does not name one thing, so it is an opinion on the whole restaurant, and the 5 stars confirm it.",
+     "evidence": [
+      "Just amazing"
+     ],
+     "opinion": "The customer found this KFC simply amazing.",
+     "sentiment": "positive"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "I have nothing else to say",
+     "why": "Says there is nothing more to add; no opinion of its own."
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "stars": 4,
+   "opinions": [
+    {
+     "why": "The sentence judges two different things, the food and the location, so it is broken into two opinions.",
+     "evidence": [
+      "good food"
+     ],
+     "opinion": "The food is good.",
+     "sentiment": "positive",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "Being close to the metro is a plus for the customer, so it is positive.",
+     "evidence": [
+      "near to metro station"
+     ],
+     "opinion": "The restaurant is near the metro station.",
+     "sentiment": "positive",
+     "aspects": [
+      "location"
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Nice",
+     "why": "A short vague word that does not say what it is about. The opinions after it say what the customer means, so it adds nothing."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "stars": 5,
+   "opinions": [
+    {
+     "why": "The sentence judges two different things, the food and the customer service, so it is broken into two opinions.",
+     "evidence": [
+      "Food was very good"
+     ],
+     "opinion": "The food was very good.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "\"too\" carries \"very good\" over to the service, so that quote belongs to this opinion as well.",
+     "evidence": [
+      "very good",
+      "also the coustumer service too"
+     ],
+     "opinion": "The customer service was very good too.",
+     "sentiment": "positive"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 184,
+   "stars": 2,
+   "opinions": [
+    {
+     "why": "The review judges three different things (strips, price, fries), so three opinions.",
+     "evidence": [
+      "Chicken stripces is just rock"
+     ],
+     "opinion": "The chicken strips were as hard as rock.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "\"insane\" about a price, in a complaint, means far too high.",
+     "evidence": [
+      "price is insane"
+     ],
+     "opinion": "The price is far too high.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "\"But\" turns to something good about a different item.",
+     "evidence": [
+      "french fries is good"
+     ],
+     "opinion": "The french fries are good.",
+     "sentiment": "positive"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 212,
+   "stars": 5,
+   "opinions": [
+    {
+     "why": "It says what it is about (everything), so it is an opinion on the whole restaurant, not a vague word.",
+     "evidence": [
+      "Everything was good"
+     ],
+     "opinion": "Everything at this KFC was good.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "\"especially\" picks out the food and the workers for extra praise: two more things, so two more opinions.",
+     "evidence": [
+      "was good",
+      "especially the food"
+     ],
+     "opinion": "The food was especially good.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "The second thing picked out.",
+     "evidence": [
+      "was good",
+      "the workers as well"
+     ],
+     "opinion": "The workers were especially good.",
+     "sentiment": "positive"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 210,
+   "stars": 4,
+   "opinions": [
+    {
+     "why": "One judgment (average, not impressive) about two things, the food and the atmosphere, so two opinions. \"Average\" is like \"ok\", so neutral; the 4 stars show the customer was not unhappy.",
+     "evidence": [
+      "Average quality of food",
+      "not impressive"
+     ],
+     "opinion": "The quality of the food is average and not impressive.",
+     "sentiment": "neutral"
+    },
+    {
+     "why": "The second thing from the same sentence.",
+     "evidence": [
+      "Average quality of",
+      "atmosphere",
+      "not impressive"
+     ],
+     "opinion": "The atmosphere is average and not impressive.",
+     "sentiment": "neutral"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 64,
+   "stars": 3,
+   "opinions": [
+    {
+     "why": "The whole review is a wish. Hoping they take care of the cleanliness shows the tables and the floor were not clean. Two things, so two opinions; the 3 stars agree something was wrong.",
+     "evidence": [
+      "I hope they take care of the cleanliness of the tables"
+     ],
+     "opinion": "The tables were not clean.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The second thing from the same wish.",
+     "evidence": [
+      "I hope they take care of the cleanliness of",
+      "the floor"
+     ],
+     "opinion": "The floor was not clean.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 50,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "\"Slow\" and \"inefficient\" judge the service in two different ways (speed, and how well the work is done), so they are two opinions about the same aspect.",
+     "evidence": [
+      "The service is extremely slow"
+     ],
+     "opinion": "The service is extremely slow.",
+     "sentiment": "negative",
+     "aspects": [
+      "service quality"
+     ]
+    },
+    {
+     "why": "The second judgment from the same sentence; the quotes take only the words of this opinion.",
+     "evidence": [
+      "The service is",
+      "inefficient"
+     ],
+     "opinion": "The service is inefficient.",
+     "sentiment": "negative",
+     "aspects": [
+      "service quality"
+     ]
+    },
+    {
+     "why": "It adds new facts (every takeaway order, always over 10-15 minutes), so it is its own opinion, not only proof of \"slow\".",
+     "evidence": [
+      "Every time I buy takeaway. The order always take more than 10 - 15 minutes."
+     ],
+     "opinion": "Every time the customer orders takeaway, it takes more than 10-15 minutes.",
+     "sentiment": "negative",
+     "aspects": [
+      "waiting time"
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "If you call this is a fast food. I definitely laugh my ass off.",
+     "why": "A mocking reaction that only repeats that the service is slow."
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "One sentence judges the same food in three ways (fast, cold, not tasty), so it is broken into three opinions. \"It\" is the food.",
+     "evidence": [
+      "It came really fast like with in 10 min"
+     ],
+     "opinion": "The food came really fast, within about 10 minutes.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "The second judgment, after \"but\".",
+     "evidence": [
+      "was cold"
+     ],
+     "opinion": "The food was cold.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The third judgment.",
+     "evidence": [
+      "not tasty at all"
+     ],
+     "opinion": "The food was not tasty at all.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The disappointment is the reason for the verdict, so they are one opinion. A verdict is never left out.",
+     "evidence": [
+      "Really dispointed not going back again ever."
+     ],
+     "opinion": "The customer was really disappointed and will never come back.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Was so excited to try kfc in Finland.",
+     "why": "About the customer's hopes before the visit, not about this restaurant."
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "One judgment of the taste; \"a shame for kfc\" says how bad it was for a KFC.",
+     "evidence": [
+      "The taste was really bad a shame for kfc"
+     ],
+     "opinion": "The taste of the food was really bad, a shame for the KFC name.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The same order had two different problems (the wait and the missing items), so two opinions.",
+     "evidence": [
+      "It took ages"
+     ],
+     "opinion": "The order took ages.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The second problem.",
+     "evidence": [
+      "the order was incomplete!"
+     ],
+     "opinion": "The order was incomplete.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "A verdict on the whole restaurant, so it is never left out.",
+     "evidence": [
+      "Never again!"
+     ],
+     "opinion": "The customer will never come again.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 139,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "The sentence holds two different problems (the wait and the burger), so two opinions. The words alone are a plain fact, but \"and they even\" shows it is a complaint, and the stars are 1.",
+     "evidence": [
+      "It took 20 minutes to prepare my order"
+     ],
+     "opinion": "It took 20 minutes to prepare the customer's order.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "Written as the customer says it; a fact stays a fact.",
+     "evidence": [
+      "they even stole my burger"
+     ],
+     "opinion": "The restaurant even stole the customer's burger.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "A verdict, never left out.",
+     "evidence": [
+      "Avoid this place at all costs!"
+     ],
+     "opinion": "The customer says to avoid this place at all costs.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Order #18294",
+     "why": "An order number given as proof; no opinion."
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "stars": 2,
+   "opinions": [
+    {
+     "why": "Hot wings that are not spicy fall short of their name; \"child-friendly\" is the customer's remark on the same fact. The words point both ways and the stars are 2, so negative.",
+     "evidence": [
+      "Hot wings aren't really spicy which is child-friendly."
+     ],
+     "opinion": "The hot wings are not really spicy, which makes them child-friendly.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "Overcooked is a different judgment from dry, so it is its own opinion.",
+     "evidence": [
+      "In general, my order was overcooked."
+     ],
+     "opinion": "The customer's order was overcooked.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "One judgment covers two things (wings and strips), so two opinions; they go under the same aspect later.",
+     "evidence": [
+      "Both wings",
+      "were super dry!"
+     ],
+     "opinion": "The wings were super dry.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The second thing from the same sentence.",
+     "evidence": [
+      "strips were super dry!"
+     ],
+     "opinion": "The strips were super dry.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "A verdict and its reason are one opinion; the hours and minutes carry meaning, so they are kept.",
+     "evidence": [
+      "Don't recommend to visit during rush hours (16 - 18), it takes around 50-60 minutes to get food."
+     ],
+     "opinion": "The customer does not recommend visiting during rush hours (16-18), because it takes around 50-60 minutes to get food.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Felt like chewing wood",
+     "why": "A mocking image that only repeats that the wings and strips were dry."
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "stars": 4,
+   "opinions": [
+    {
+     "why": "One judgment covers two things (chicken and burgers), so two opinions.",
+     "evidence": [
+      "Tasty KFC chicken"
+     ],
+     "opinion": "The chicken is tasty.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "The second thing; the quotes take only its words.",
+     "evidence": [
+      "Tasty",
+      "burgers"
+     ],
+     "opinion": "The burgers are tasty.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "Two different things happen (crowding and slow orders), so two opinions. The customer's belief about the cause belongs to both and is kept.",
+     "evidence": [
+      "Due to so few locations in Finland",
+      "the restaurant gets quite crowded"
+     ],
+     "opinion": "The restaurant gets quite crowded, which the customer believes is because there are so few KFC locations in Finland.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The second thing. \"take a while\" is a mild complaint, so negative even with 4 stars.",
+     "evidence": [
+      "Due to so few locations in Finland",
+      "orders take a while to complete"
+     ],
+     "opinion": "Orders take a while to complete, which the customer believes is because there are so few KFC locations in Finland.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "A verdict; the condition carries meaning, so it is kept.",
+     "evidence": [
+      "If you have time to wait, I recommend visiting."
+     ],
+     "opinion": "The customer recommends visiting if one has time to wait.",
+     "sentiment": "positive"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 125,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "\"however\" turns from the food to the serving: two different things, so two opinions.",
+     "evidence": [
+      "Food is fairly good"
+     ],
+     "opinion": "The food is fairly good.",
+     "sentiment": "positive",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "One thing, one judgment.",
+     "evidence": [
+      "serving is extremely slow"
+     ],
+     "opinion": "The serving is extremely slow.",
+     "sentiment": "negative",
+     "aspects": [
+      "service quality"
+     ]
+    },
+    {
+     "why": "A second judgment of the serving, so its own opinion.",
+     "evidence": [
+      "low efficient"
+     ],
+     "opinion": "The serving is inefficient.",
+     "sentiment": "negative",
+     "aspects": [
+      "service quality"
+     ]
+    },
+    {
+     "why": "The customer's own verdict on the serving, a third judgment.",
+     "evidence": [
+      "entirely unacceptable"
+     ],
+     "opinion": "The customer finds the serving entirely unacceptable.",
+     "sentiment": "negative",
+     "aspects": [
+      "service quality"
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "E.g Only capable to serve around 10 meals per hour",
+     "why": "An example given as proof that the serving is slow; it adds no new opinion."
+    },
+    {
+     "quote": "counted by only 10 numbers removed from their screen",
+     "why": "Shows how the customer counted the proof above; no opinion."
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "stars": 2,
+   "opinions": [
+    {
+     "why": "The comparison with KFC in other countries is rewritten as what it says about this KFC.",
+     "evidence": [
+      "they dont have the original KFC taste I have eaten 7 nation KFC"
+     ],
+     "opinion": "This KFC does not have the original KFC taste that the customer knows from KFC in 7 countries.",
+     "sentiment": "negative",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "Price is a different thing from taste, so it is its own opinion.",
+     "evidence": [
+      "Also too expensive"
+     ],
+     "opinion": "The food is too expensive.",
+     "sentiment": "negative",
+     "aspects": [
+      "price"
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "its my favourite but why they dont have that taste???",
+     "why": "Says KFC is the customer's favourite and asks the same question again; it repeats the taste opinion and adds nothing about this restaurant."
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "stars": 3,
+   "opinions": [
+    {
+     "why": "The comparison is rewritten about this KFC. Expecting the service to improve shows it is not good enough yet, which is the same point, so both places go into one opinion; the customer's belief about what will help is kept. The words are mild and the stars are 3, so neutral.",
+     "evidence": [
+      "Branches in other countries offer a more distinguished service",
+      "I think with time and the increase in branches in Finland, the service will improve"
+     ],
+     "opinion": "The service at this KFC is less distinguished than at KFC branches in other countries, and the customer expects it to improve with time and more branches in Finland.",
+     "sentiment": "neutral",
+     "aspects": [
+      "service quality"
+     ]
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 205,
+   "stars": 3,
+   "opinions": [
+    {
+     "why": "The comparison is rewritten about this KFC. It judges two things, service and food, so two opinions. The words say this KFC is worse, so negative, although the stars are 3.",
+     "evidence": [
+      "Sello and isomena have better service"
+     ],
+     "opinion": "The service at this KFC is worse than at the KFCs in Sello and Isomena.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The second thing from the same sentence.",
+     "evidence": [
+      "Sello and isomena have better",
+      "food"
+     ],
+     "opinion": "The food at this KFC is worse than at the KFCs in Sello and Isomena.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 90,
+   "stars": 4,
+   "opinions": [
+    {
+     "why": "The comparison is rewritten about this KFC.",
+     "evidence": [
+      "The quality is little better in here than Sello."
+     ],
+     "opinion": "The quality is a little better at this KFC than at the KFC in Sello.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "\"both places\" includes this KFC, so the opinion is written about this KFC.",
+     "evidence": [
+      "both places felt little unhygienic"
+     ],
+     "opinion": "This KFC felt a little unhygienic.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The funeral image says how gloomy it feels, so it is part of the same judgment.",
+     "evidence": [
+      "both KFC's in here and Sello feels gloomy as if people went for funeral food"
+     ],
+     "opinion": "This KFC feels gloomy, as if people came there for funeral food.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "I like KFC, so, there will always be a bit bias.",
+     "why": "About the customer's liking for KFC in general, not about this restaurant."
+    },
+    {
+     "quote": "In general ITIS mall itself feels dirty compared to Finnish standards.",
+     "why": "About the mall, not this restaurant."
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "stars": 4,
+   "opinions": [
+    {
+     "why": "The words show no clear direction, so the stars (4) decide: positive.",
+     "evidence": [
+      "This is KFC so you know what you get."
+     ],
+     "opinion": "This KFC gives what you expect from KFC.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "\"ok\" is neutral; the words are clear, so the 4 stars do not change it.",
+     "evidence": [
+      "Food was ok"
+     ],
+     "opinion": "The food was ok.",
+     "sentiment": "neutral"
+    },
+    {
+     "why": "A different thing from the food in the same sentence, so its own opinion.",
+     "evidence": [
+      "there often some offers"
+     ],
+     "opinion": "The restaurant often has offers.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "A feeling and its reason are one opinion.",
+     "evidence": [
+      "I like use order automats so good that here is 5 of them."
+     ],
+     "opinion": "The restaurant has 5 ordering machines, which the customer likes using.",
+     "sentiment": "positive"
+    }
+   ],
+   "skipped": []
+  },
+  {
+   "id": 1,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "The review makes the same point three times: the fact, the feeling about it, and a wish that shows the staff were not careful. So it is one opinion with all three quotes.",
+     "evidence": [
+      "I ordered takeout",
+      "my cheeseburger was missing from the order",
+      "it was disappointing to have an item missing after getting home",
+      "I hope the staff can be more careful with orders in the future."
+     ],
+     "opinion": "The staff were not careful with the customer's takeout order: the cheeseburger was missing, which disappointed the customer when they got home.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "\"okay\" is neutral.",
+     "evidence": [
+      "The rest of the food was okay"
+     ],
+     "opinion": "The rest of the food was okay.",
+     "sentiment": "neutral"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Unfortunately, I didn't check the bag at the store before leaving.",
+     "why": "About what the customer did, not about the restaurant."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "The manager's explanation and why the customer does not believe it belong to the pink chicken, so they are one opinion; the customer's belief about the cause is kept.",
+     "evidence": [
+      "chicken was pink",
+      "told the manager they said it was the marinate but marinate cannot go that deep into the chicken"
+     ],
+     "opinion": "The chicken was pink; the manager said it was the marinade, but the customer believes marinade cannot go that deep into the chicken.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "It adds that the problem happened before, so it is its own opinion.",
+     "evidence": [
+      "This was not the first time me getting pink chicken"
+     ],
+     "opinion": "The customer has got pink chicken here more than once.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "NOT GOOD!!!",
+     "why": "An angry exclamation that repeats the complaint."
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "The comparison is rewritten about this KFC.",
+     "evidence": [
+      "I've had KFC in a couple of places and never had it this bad."
+     ],
+     "opinion": "This KFC is worse than any KFC the customer has had in a couple of other places.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The same point appears twice, so it is one opinion with both quotes.",
+     "evidence": [
+      "The chicken was slimy",
+      "Still cant get over the slimyness."
+     ],
+     "opinion": "The chicken was slimy, which the customer still cannot get over.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "A second judgment of the chicken (taste), so its own opinion.",
+     "evidence": [
+      "not great tasting at all"
+     ],
+     "opinion": "The chicken did not taste great at all.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "Two items with two different judgments (dry, disappointing), so two opinions.",
+     "evidence": [
+      "The chicken strips were so dry"
+     ],
+     "opinion": "The chicken strips were very dry.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The second item.",
+     "evidence": [
+      "the wings was a major disappointed"
+     ],
+     "opinion": "The wings were a major disappointment.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "The 20 minutes are the reason the communication was bad, so one opinion; the Wolt pickup is context needed to understand it.",
+     "evidence": [
+      "I ordered via Wolt for pickup",
+      "the communication was so bad",
+      "it showed to collect Soon for like 20min"
+     ],
+     "opinion": "The communication about the customer's Wolt pickup order was very bad: the order showed \"collect soon\" for about 20 minutes.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "A verdict, never left out.",
+     "evidence": [
+      "I would never order KFC in Finland again"
+     ],
+     "opinion": "The customer would never order KFC in Finland again.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "A comparison with other restaurants, rewritten about this KFC.",
+     "evidence": [
+      "there are other alternatives like Chitir thats way better"
+     ],
+     "opinion": "Other places, such as Chitir, are much better than this KFC.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "This was like trashcan chicken.",
+     "why": "A mocking image that repeats that the chicken was bad."
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "The staff and order numbers are context from the same sentence that show why the wait is too long. The rebrand suggestion makes the same point (not quick enough for fast food), so it is quoted here instead of written twice.",
+     "evidence": [
+      "They call it fast food",
+      "with 5 people working and 6 orders to make,it can't take 45 min to receive the food",
+      "Rebrand the restaurant if not able to keep quick,like the name fast food suggests."
+     ],
+     "opinion": "It took 45 minutes to receive the food, too long for a fast food restaurant with 5 people working and 6 orders to make.",
+     "sentiment": "negative"
+    },
+    {
+     "why": "A suggestion shows what was missing: the staff need more training.",
+     "evidence": [
+      "I suggest retraining the staff"
+     ],
+     "opinion": "The staff are not trained well enough, so the customer suggests retraining them.",
+     "sentiment": "negative"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Visited the 7/11 at 14:30,received the food at 15:15",
+     "why": "Times given as proof of the 45-minute wait."
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "stars": 5,
+   "opinions": [
+    {
+     "why": "A feeling about the whole restaurant.",
+     "evidence": [
+      "I love it"
+     ],
+     "opinion": "The customer loves this KFC.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "The service and the people are two things, so two opinions.",
+     "evidence": [
+      "Service is 5* restaurant"
+     ],
+     "opinion": "The service is as good as at a 5-star restaurant.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "The second thing from the same sentence.",
+     "evidence": [
+      "people are extraordinary nice"
+     ],
+     "opinion": "The people working there are extraordinarily nice.",
+     "sentiment": "positive"
+    },
+    {
+     "why": "A judgment of the whole visit.",
+     "evidence": [
+      "It's was a unique experience."
+     ],
+     "opinion": "The visit was a unique experience.",
+     "sentiment": "positive"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Omg amazinggggg.",
+     "why": "A vague exclamation; \"I love it\" right after says the same feeling, and the review says more. If it were the whole review, it would be an opinion on the whole restaurant (see review 221)."
+    },
+    {
+     "quote": "Thank you.",
+     "why": "Thanks with no object; no opinion of its own."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "The customer's belief is kept as their own view; it judges the food.",
+     "evidence": [
+      "I believe if I try, I can make good one."
+     ],
+     "opinion": "The food tasted bad; the customer believes they could make better food themselves.",
+     "sentiment": "negative",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "The second sentence only stresses the same point, so both are one opinion.",
+     "evidence": [
+      "Too much salt. I don't know how they put salt in item"
+     ],
+     "opinion": "The food had too much salt.",
+     "sentiment": "negative",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "A verdict, never left out.",
+     "evidence": [
+      "I would recommend not to eat any KFC in Finland"
+     ],
+     "opinion": "The customer recommends not eating at any KFC in Finland.",
+     "sentiment": "negative",
+     "aspects": [
+      "overall"
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Totally waste of money and worthless.",
+     "why": "An angry reaction that only repeats how bad the food was."
+    },
+    {
+     "quote": "in this picture you can see the salt layer",
+     "why": "Points to a photo as proof of the salt opinion; no new opinion."
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "One thing, one judgment; \"lower than expected\" belongs to the same judgment.",
+     "evidence": [
+      "Chicken was very low quality (lower than expected)."
+     ],
+     "opinion": "The chicken was very low quality, lower than the customer expected.",
+     "sentiment": "negative",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "Price is a different thing, so its own opinion.",
+     "evidence": [
+      "Very expensive"
+     ],
+     "opinion": "The food is very expensive.",
+     "sentiment": "negative",
+     "aspects": [
+      "price"
+     ]
+    },
+    {
+     "why": "A different item with its own judgment.",
+     "evidence": [
+      "drumsticks tasted like old fish"
+     ],
+     "opinion": "The drumsticks tasted like old fish.",
+     "sentiment": "negative",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "The strips and the crust are two things judged in two ways (dry, hard), so two opinions.",
+     "evidence": [
+      "strips were dry"
+     ],
+     "opinion": "The strips were dry.",
+     "sentiment": "negative",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "Context from the same sentence: the crust is the strips' crust.",
+     "evidence": [
+      "the crust was hard"
+     ],
+     "opinion": "The crust of the strips was hard.",
+     "sentiment": "negative",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "The note in brackets compares this KFC with other Finnish fast food places, so it is kept as what it says about this KFC.",
+     "evidence": [
+      "They did not have a ketchup dispenser",
+      "standard in almost all finnish fast food restaurants"
+     ],
+     "opinion": "This KFC has no ketchup dispenser, although almost all Finnish fast food restaurants have one.",
+     "sentiment": "negative",
+     "aspects": [
+      "condiments"
+     ]
+    },
+    {
+     "why": "A verdict, never left out.",
+     "evidence": [
+      "Overall, would not recommend"
+     ],
+     "opinion": "Overall, the customer would not recommend this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "overall"
+     ]
+    },
+    {
+     "why": "A comparison with another KFC, rewritten about this KFC.",
+     "evidence": [
+      "Spanish KFC got it way better."
+     ],
+     "opinion": "KFC in Spain is much better than this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "overall"
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "Horrible!",
+     "why": "A short exclamation; the opinions after it say what was horrible."
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "stars": 1,
+   "opinions": [
+    {
+     "why": "A judgment of the whole visit.",
+     "evidence": [
+      "Horrendous all around experience"
+     ],
+     "opinion": "The overall experience was horrendous.",
+     "sentiment": "negative",
+     "aspects": [
+      "overall"
+     ]
+    },
+    {
+     "why": "The unused machines are kept, because they show why the wait made no sense.",
+     "evidence": [
+      "Waited 30 mins to order despite it all being automated machines that no one was using."
+     ],
+     "opinion": "The customer waited 30 minutes to order, even though ordering was on automated machines that no one was using.",
+     "sentiment": "negative",
+     "aspects": [
+      "waiting time"
+     ]
+    },
+    {
+     "why": "A second wait, for the food, so its own opinion.",
+     "evidence": [
+      "once ordered waited 45 mins for our food"
+     ],
+     "opinion": "After ordering, the customer waited 45 minutes for the food.",
+     "sentiment": "negative",
+     "aspects": [
+      "waiting time"
+     ]
+    },
+    {
+     "why": "A different problem: the order was not complete.",
+     "evidence": [
+      "once i opened it up at home it was missing a burger!"
+     ],
+     "opinion": "A burger was missing when the customer opened the order at home.",
+     "sentiment": "negative",
+     "aspects": [
+      "order accuracy"
+     ]
+    },
+    {
+     "why": "\"incompetent\" and \"amateurish\" mean nearly the same here, so they are one judgment.",
+     "evidence": [
+      "Has to be the most incompetent amateurish setup of a kfc I have ever experienced."
+     ],
+     "opinion": "This KFC had the most incompetent and amateurish setup the customer has seen at a KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "management",
+      "overall"
+     ]
+    },
+    {
+     "why": "The customer's view that meal times would be worse; the time carries meaning, so it is kept.",
+     "evidence": [
+      "This was at 3.30pm too so i can't imagine how much worse it could be at an actual eating time."
+     ],
+     "opinion": "The wait could be even longer at a normal meal time, because this was at 3.30pm.",
+     "sentiment": "negative",
+     "aspects": [
+      "waiting time"
+     ]
+    },
+    {
+     "why": "A verdict and its reason are one opinion; never left out.",
+     "evidence": [
+      "Do not go unless you have an entire day to waste"
+     ],
+     "opinion": "The customer advises not to go unless one has an entire day to waste, because of the long waits.",
+     "sentiment": "negative",
+     "aspects": [
+      "waiting time",
+      "overall"
+     ]
+    },
+    {
+     "why": "\"ok\" is neutral.",
+     "evidence": [
+      "The food was ok."
+     ],
+     "opinion": "The food was ok.",
+     "sentiment": "neutral",
+     "aspects": [
+      "food quality"
+     ]
+    },
+    {
+     "why": "A verdict.",
+     "evidence": [
+      "Will never go back."
+     ],
+     "opinion": "The customer will never go back.",
+     "sentiment": "negative",
+     "aspects": [
+      "overall"
+     ]
+    },
+    {
+     "why": "A second judgment of the whole visit (the worst ever), kept apart from \"horrendous\" as in your labels.",
+     "evidence": [
+      "Worst experience i have ever had."
+     ],
+     "opinion": "It was the worst experience the customer has ever had.",
+     "sentiment": "negative",
+     "aspects": [
+      "overall"
+     ]
+    },
+    {
+     "why": "The same belief appears twice, so it is one opinion with both quotes; it is kept as the customer's belief about the cause.",
+     "evidence": [
+      "Ie deliberate forced queuing to make it appear busy to the public to generate interest.",
+      "My observation is that its all deliberate too. Low staffing levels, queues. All to generate interest and appear like the food is rare and hard to get."
+     ],
+     "opinion": "The customer believes the long queues are deliberate: staffing is kept low so the place looks busy and the food looks rare and hard to get, to draw interest.",
+     "sentiment": "negative",
+     "aspects": [
+      "management"
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "and you want to test how high your blood pressure can go through stress.",
+     "why": "A mocking add-on that repeats how long and stressful the wait is."
+    }
+   ]
+  }
+ ]
+}

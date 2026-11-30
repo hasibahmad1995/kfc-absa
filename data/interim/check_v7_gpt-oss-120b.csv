@@ -1,0 +1,33 @@
+id,opinion,evidence,sentiment,aspect
+10,The restaurant was crowded with too many people waiting.,"[""too many people waiting at the place""]",negative,crowding
+10,It took the customer two hours to receive their takeaway order.,"[""It took us 2 hours to receive our takeaway orders""]",negative,waiting time
+10,The staff were not well trained or prepared for situations of overflooding diners.,"[""The staff should have been better trained and prepared for situations of overflooding diners""]",negative,staff competence
+10,The staff closed the gate and lured everyone inside despite COVID-19 concerns.,"[""they decided to lure everyone inside and close the gate, despite covid-19 is still tensed these days""]",negative,health safety
+10,The staff appeared annoyed and tired.,"[""They also seemed rather annoyed and tired""]",negative,staff attitude
+10,"There were no seats, forcing customers to stand for two hours.","[""There were no seats, so we had to stand throughout those 2 hours""]",negative,seating availability
+10,"Requesting a takeaway order was fast, but receiving it took ages.","[""Requesting a takeaway order was fast, but waiting to receive one takes ages""]",negative,waiting time
+10,"The progress screen displayed order numbers that had already been taken, indicating a system glitch.","[""some order numbers were still shown although they were taken already""]",negative,order system reliability
+10,The food was quite good.,"[""the food was quite good""]",positive,food quality
+10,The restaurant does not offer complimentary ketchup or any dipping sauces.,"[""They don't offer complimentary ketchup or any dippings here""]",neutral,condiments
+10,The customer recommends waiting a few more months before trying the food because the long wait is not worth it.,"[""I'd recommend that you wait a few more months to try out the food, because honestly I don't think spending hours waiting isn't worth it that much here""]",negative,overall
+10,The customer recommends waiting a few more months before trying the food because the long wait is not worth it.,"[""I'd recommend that you wait a few more months to try out the food, because honestly I don't think spending hours waiting isn't worth it that much here""]",negative,waiting time
+208,The customer will never come again.,"[""Never come again""]",negative,overall
+208,This restaurant is not like the ones in other countries.,"[""not like the other country""]",negative,authenticity
+208,The place is not clean.,"[""The place not clean""]",negative,health safety
+208,The place is good for sitting.,"[""good for sit""]",positive,seating availability
+131,The chicken is okay.,"[""Chicken is okay""]",neutral,food quality
+131,"The spicy and non‑spicy chicken taste exactly the same, which the customer finds disappointing.","[""Spicy and non spicy taste exactly same""]",negative,food quality
+131,The family bucket the customer ordered was missing fries.,"[""Family bucket that we ordered was missing fries""]",negative,order accuracy
+131,The customer waited 45 minutes and did not receive the correct order.,"[""waited 45min and didnt even get right order""]",negative,order accuracy
+9,"It was difficult to get into the restaurant, requiring three attempts.","[""After 3 attempts we finally got in!!""]",negative,crowding
+9,The chicken was extremely satisfying to the customer.,"[""we were extremely satisfied with our Chicken""]",positive,food quality
+9,"The Original and Spicy Strips, Hot Wings, and Coleslaw were great.","[""All were great!""]",positive,food quality
+9,The staff and security are doing an amazing job despite high demand.,"[""the staff and security are doing an amazing job given the demand is so high!""]",positive,staff competence
+74,The restaurant closed at 21:30 even though the website and the door say it is open until 22:00.,"[""We close at 21:30."", ""While the website and the door says they are open until 22:00""]",negative,operating hours
+74,The staff who closed the restaurant were lazy.,"[""two lazy workers standing in corner and talking""]",negative,staff attitude
+79,The customer waited more than two hours for a takeaway order.,"[""2+ hours spent waiting for a take away.."", ""Yes, 2 hours is more than enough to observe how you work.""]",negative,waiting time
+79,The customer received a parking ticket because they could not leave the restaurant as they were not let back in.,"[""Got a parking ticket because couldn't get out of the restaurant because they wouldn't let me back in.""]",negative,parking
+79,The customer advises not to visit the restaurant for the next few months until it improves basic customer service operations.,"[""Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations.""]",negative,service quality
+79,The customer advises not to visit the restaurant for the next few months until it improves basic customer service operations.,"[""Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations.""]",negative,overall
+79,The staff do not know how to prioritize customers and select easy orders first over others.,"[""You guys just don't know how to prioritize your customers, instead I see staff selecting easy orders first over others.""]",negative,staff competence
+79,The customer believes the restaurant would shame the Colonel.,"[""Colonel would be ashamed.""]",negative,brand perception

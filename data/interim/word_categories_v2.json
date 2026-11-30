@@ -1,0 +1,1418 @@
+{
+ "Cleanliness|target": {
+  "restaurant": [
+   "restaurant",
+   "Overall cleanliness and hygiene of the restaurant as a whole."
+  ],
+  "hygiene": [
+   "restaurant",
+   "Overall cleanliness and hygiene of the restaurant as a whole."
+  ],
+  "tables": [
+   "tables",
+   "Cleanliness of the dining tables and seats."
+  ],
+  "table": [
+   "tables",
+   "Cleanliness of the dining tables and seats."
+  ],
+  "tables and seats": [
+   "tables",
+   "Cleanliness of the dining tables and seats."
+  ],
+  "floor": [
+   "floor",
+   "Cleanliness of the floors."
+  ],
+  "floors": [
+   "floor",
+   "Cleanliness of the floors."
+  ],
+  "staff": [
+   "staff",
+   "Cleanliness behavior of the staff, such as how they clean and wear masks."
+  ],
+  "employees": [
+   "staff",
+   "Cleanliness behavior of the staff, such as how they clean and wear masks."
+  ],
+  "cleaning": [
+   "staff",
+   "Cleanliness behavior of the staff, such as how they clean and wear masks."
+  ],
+  "trash cans": [
+   "trash cans",
+   "State of the trash cans."
+  ]
+ },
+ "Cleanliness|quality": {
+  "cleanliness": [
+   "cleanliness",
+   "How dirty or clean the restaurant's tables, floors, and overall space are."
+  ],
+  "hygiene": [
+   "cleanliness",
+   "How dirty or clean the restaurant's tables, floors, and overall space are."
+  ],
+  "handwashing facilities": [
+   "handwashing",
+   "Whether customers have a place to wash their hands."
+  ]
+ },
+ "Delivery & takeout|target": {
+  "delivery": [
+   "delivery time",
+   "How quickly the delivery from this KFC arrives."
+  ],
+  "communication": [
+   "communication",
+   "How well this KFC keeps the customer informed about order status."
+  ],
+  "food": [
+   "food condition",
+   "The state of the food when it arrives, such as temperature."
+  ]
+ },
+ "Delivery & takeout|quality": {
+  "speed": [
+   "speed",
+   "How fast the delivery arrived."
+  ],
+  "accuracy": [
+   "order accuracy",
+   "Whether the order and its status updates were correct and communicated properly."
+  ],
+  "temperature": [
+   "temperature",
+   "How hot or cold the food was on arrival."
+  ]
+ },
+ "Extras|target": {
+  "ketchup": [
+   "sauces",
+   "Availability, portioning and containers of ketchup and other sauces given with orders."
+  ],
+  "sauces": [
+   "sauces",
+   "Availability, portioning and containers of ketchup and other sauces given with orders."
+  ],
+  "ketchup dispenser": [
+   "sauces",
+   "Availability, portioning and containers of ketchup and other sauces given with orders."
+  ],
+  "sauce cup": [
+   "sauces",
+   "Availability, portioning and containers of ketchup and other sauces given with orders."
+  ],
+  "cutlery": [
+   "cutlery",
+   "Utensils provided with the food."
+  ],
+  "ice cream": [
+   "ice cream",
+   "Ice cream given at the restaurant."
+  ]
+ },
+ "Extras|quality": {
+  "availability": [
+   "availability",
+   "Whether sauces or other complimentary extras come with the order at all."
+  ],
+  "portion size": [
+   "portion size",
+   "How large or small the sauce containers given with the order are."
+  ],
+  "size": [
+   "portion size",
+   "How large or small the sauce containers given with the order are."
+  ],
+  "overall": [
+   "overall",
+   "A general judgement about the extras as a whole, such as thanking the restaurant for a free item."
+  ]
+ },
+ "Food|target": {
+  "food": [
+   "food",
+   "The food at this KFC in general, including the whole order."
+  ],
+  "order": [
+   "food",
+   "The food at this KFC in general, including the whole order."
+  ],
+  "chicken": [
+   "chicken",
+   "The chicken itself, including fried chicken and its meat."
+  ],
+  "fried chicken": [
+   "chicken",
+   "The chicken itself, including fried chicken and its meat."
+  ],
+  "meat": [
+   "chicken",
+   "The chicken itself, including fried chicken and its meat."
+  ],
+  "wings": [
+   "wings",
+   "Chicken wings of any kind."
+  ],
+  "chicken wings": [
+   "wings",
+   "Chicken wings of any kind."
+  ],
+  "drumsticks": [
+   "drumsticks",
+   "Drumsticks and drum pieces of chicken."
+  ],
+  "chicken drumsticks": [
+   "drumsticks",
+   "Drumsticks and drum pieces of chicken."
+  ],
+  "drums": [
+   "drumsticks",
+   "Drumsticks and drum pieces of chicken."
+  ],
+  "chicken strips": [
+   "strips",
+   "Chicken strips, tenders, and their flavored variants."
+  ],
+  "strips": [
+   "strips",
+   "Chicken strips, tenders, and their flavored variants."
+  ],
+  "tenders": [
+   "strips",
+   "Chicken strips, tenders, and their flavored variants."
+  ],
+  "spicy strips": [
+   "strips",
+   "Chicken strips, tenders, and their flavored variants."
+  ],
+  "crispy strips": [
+   "strips",
+   "Chicken strips, tenders, and their flavored variants."
+  ],
+  "burger": [
+   "burgers",
+   "Burgers of all kinds, such as Zinger or Crunch burgers."
+  ],
+  "burgers": [
+   "burgers",
+   "Burgers of all kinds, such as Zinger or Crunch burgers."
+  ],
+  "crunch burger": [
+   "burgers",
+   "Burgers of all kinds, such as Zinger or Crunch burgers."
+  ],
+  "chicken burger": [
+   "burgers",
+   "Burgers of all kinds, such as Zinger or Crunch burgers."
+  ],
+  "zinger burger": [
+   "burgers",
+   "Burgers of all kinds, such as Zinger or Crunch burgers."
+  ],
+  "fries": [
+   "fries",
+   "The french fries."
+  ],
+  "popcorn chicken": [
+   "popcorn chicken",
+   "Bite-sized popcorn chicken."
+  ],
+  "nuggets": [
+   "nuggets",
+   "Chicken nuggets."
+  ],
+  "chicken fries": [
+   "chicken fries",
+   "Chicken fries, the fry-shaped chicken product."
+  ],
+  "fillets": [
+   "fillets",
+   "Chicken fillet pieces."
+  ],
+  "chicken skin": [
+   "chicken skin",
+   "The skin of the fried chicken."
+  ],
+  "batter": [
+   "batter",
+   "The fried coating on the chicken, such as batter or crust."
+  ],
+  "crust": [
+   "batter",
+   "The fried coating on the chicken, such as batter or crust."
+  ],
+  "vegetarian chicken": [
+   "vegetarian chicken",
+   "Meat-free vegetarian chicken items."
+  ],
+  "wraps": [
+   "wraps",
+   "Wraps and their tortilla shells."
+  ],
+  "tortillas": [
+   "wraps",
+   "Wraps and their tortilla shells."
+  ],
+  "cheese": [
+   "cheese",
+   "The cheese used on the food."
+  ],
+  "mayonnaise": [
+   "sauces",
+   "Sauces such as mayonnaise and dips."
+  ],
+  "dip": [
+   "sauces",
+   "Sauces such as mayonnaise and dips."
+  ],
+  "coleslaw": [
+   "coleslaw",
+   "The coleslaw side."
+  ],
+  "apple pie": [
+   "apple pie",
+   "The apple pie dessert."
+  ],
+  "meal": [
+   "meals",
+   "Combo meals, including child and drumstick meals."
+  ],
+  "child meal": [
+   "meals",
+   "Combo meals, including child and drumstick meals."
+  ],
+  "drumstick meal": [
+   "meals",
+   "Combo meals, including child and drumstick meals."
+  ],
+  "street food": [
+   "street food",
+   "Street-food-style menu items."
+  ],
+  "food handling": [
+   "food handling",
+   "How staff handle the food and its cleanliness."
+  ],
+  "drinks": [
+   "drinks",
+   "Beverages such as Coca-Cola, Pepsi, Jaffa, and kiwi lemonade."
+  ],
+  "coca cola": [
+   "drinks",
+   "Beverages such as Coca-Cola, Pepsi, Jaffa, and kiwi lemonade."
+  ],
+  "pepsi": [
+   "drinks",
+   "Beverages such as Coca-Cola, Pepsi, Jaffa, and kiwi lemonade."
+  ],
+  "jaffa soft drink": [
+   "drinks",
+   "Beverages such as Coca-Cola, Pepsi, Jaffa, and kiwi lemonade."
+  ],
+  "kiwi lemonade": [
+   "drinks",
+   "Beverages such as Coca-Cola, Pepsi, Jaffa, and kiwi lemonade."
+  ]
+ },
+ "Food|quality": {
+  "taste": [
+   "taste",
+   "How the food tastes, its flavour."
+  ],
+  "flavour": [
+   "taste",
+   "How the food tastes, its flavour."
+  ],
+  "overall": [
+   "overall quality",
+   "General judgments of how good the food is."
+  ],
+  "quality": [
+   "overall quality",
+   "General judgments of how good the food is."
+  ],
+  "temperature": [
+   "temperature",
+   "Whether the food is hot or cold."
+  ],
+  "texture": [
+   "texture",
+   "The feel of the food, especially crispiness of the crust."
+  ],
+  "crispiness": [
+   "texture",
+   "The feel of the food, especially crispiness of the crust."
+  ],
+  "moisture": [
+   "moisture",
+   "Whether the chicken is juicy or dry."
+  ],
+  "cooking": [
+   "cooking",
+   "Whether the food is fully cooked, raw or undercooked."
+  ],
+  "doneness": [
+   "cooking",
+   "Whether the food is fully cooked, raw or undercooked."
+  ],
+  "freshness": [
+   "freshness",
+   "Whether the food is fresh."
+  ],
+  "appearance": [
+   "appearance",
+   "How the food looks."
+  ],
+  "saltiness": [
+   "saltiness",
+   "How salty the food is."
+  ],
+  "salt level": [
+   "saltiness",
+   "How salty the food is."
+  ],
+  "preparation": [
+   "preparation",
+   "How the food was assembled or put together."
+  ],
+  "hygiene": [
+   "hygiene",
+   "Cleanliness of the food and those handling it."
+  ],
+  "spiciness": [
+   "spiciness",
+   "How spicy the food is."
+  ],
+  "dietary compliance": [
+   "dietary compliance",
+   "Meeting dietary requirements such as halal."
+  ],
+  "consistency": [
+   "consistency",
+   "Whether the food is the same on every visit."
+  ],
+  "oiliness": [
+   "oiliness",
+   "How greasy or oily the food is."
+  ],
+  "smell": [
+   "smell",
+   "How the food smells."
+  ],
+  "fizziness": [
+   "fizziness",
+   "Whether the drinks are still fizzy."
+  ]
+ },
+ "Food safety|target": {
+  "chicken": [
+   "chicken",
+   "The chicken itself, judged on being raw or undercooked."
+  ],
+  "chickens": [
+   "chicken",
+   "The chicken itself, judged on being raw or undercooked."
+  ],
+  "fried chicken": [
+   "chicken",
+   "The chicken itself, judged on being raw or undercooked."
+  ],
+  "wings": [
+   "wings",
+   "Chicken wings that customers believe made them sick."
+  ],
+  "chicken strips": [
+   "chicken strips",
+   "Chicken strips judged on being undercooked."
+  ],
+  "drumsticks": [
+   "drumsticks",
+   "Drumsticks judged on how well they are cooked."
+  ],
+  "food": [
+   "food",
+   "Food in general, judged on poisoning and contamination risks."
+  ],
+  "food safety": [
+   "food safety",
+   "The restaurant's hygiene and safety practices."
+  ],
+  "food hygiene": [
+   "food safety",
+   "The restaurant's hygiene and safety practices."
+  ],
+  "kitchen worker": [
+   "kitchen worker",
+   "Kitchen staff judged on hygiene behavior such as glove use."
+  ]
+ },
+ "Food safety|quality": {
+  "safety": [
+   "safety",
+   "Whether eating the food made customers sick or felt unsafe."
+  ],
+  "doneness": [
+   "doneness",
+   "Whether the chicken was raw or not cooked through."
+  ],
+  "cooking": [
+   "doneness",
+   "Whether the chicken was raw or not cooked through."
+  ],
+  "hygiene": [
+   "hygiene",
+   "Cleanliness of staff handling and food safety practices."
+  ],
+  "freshness": [
+   "freshness",
+   "Whether food was stale, kept too long, or fried in old oil."
+  ]
+ },
+ "Location|target": {
+  "location": [
+   "location",
+   ""
+  ]
+ },
+ "Location|quality": {
+  "accessibility": [
+   "accessibility",
+   ""
+  ]
+ },
+ "Management|target": {
+  "manager": [
+   "management",
+   "The managers and management of the restaurant and how professionally they lead it."
+  ],
+  "managers": [
+   "management",
+   "The managers and management of the restaurant and how professionally they lead it."
+  ],
+  "management": [
+   "management",
+   "The managers and management of the restaurant and how professionally they lead it."
+  ],
+  "restaurant": [
+   "operations",
+   "How efficiently and smoothly the restaurant and its systems run day to day."
+  ],
+  "system": [
+   "operations",
+   "How efficiently and smoothly the restaurant and its systems run day to day."
+  ],
+  "staff": [
+   "staff",
+   "Staff training, preparedness, and staffing levels."
+  ],
+  "staffing": [
+   "staff",
+   "Staff training, preparedness, and staffing levels."
+  ],
+  "service": [
+   "service",
+   "How customers are served, including fairness between in-person and delivery orders."
+  ],
+  "in-person customers": [
+   "service",
+   "How customers are served, including fairness between in-person and delivery orders."
+  ],
+  "crowd control": [
+   "crowd control",
+   "Handling of crowds and entry into the restaurant."
+  ],
+  "equipment": [
+   "equipment",
+   "The working condition of machines and equipment used to prepare orders."
+  ],
+  "chicken": [
+   "chicken",
+   "Disputes over the chicken itself, such as pink chicken, raised with management."
+  ]
+ },
+ "Management|quality": {
+  "management": [
+   "management",
+   "General judgments of how well the restaurant and its managers are run."
+  ],
+  "overall": [
+   "management",
+   "General judgments of how well the restaurant and its managers are run."
+  ],
+  "staffing": [
+   "staffing",
+   "Whether the restaurant has enough staff to handle demand."
+  ],
+  "training": [
+   "competence",
+   "The skill, qualification, and training level of the staff."
+  ],
+  "competence": [
+   "competence",
+   "The skill, qualification, and training level of the staff."
+  ],
+  "speed": [
+   "efficiency",
+   "How fast and productively the staff get work done."
+  ],
+  "efficiency": [
+   "efficiency",
+   "How fast and productively the staff get work done."
+  ],
+  "work ethic": [
+   "efficiency",
+   "How fast and productively the staff get work done."
+  ],
+  "manner": [
+   "professionalism",
+   "The conduct and demeanor of the staff and manager."
+  ],
+  "professionalism": [
+   "professionalism",
+   "The conduct and demeanor of the staff and manager."
+  ],
+  "service": [
+   "service",
+   "How well staff handle and resolve customer issues."
+  ],
+  "organisation": [
+   "organisation",
+   "How orderly the restaurant's systems and processes are."
+  ],
+  "opening hours": [
+   "opening hours",
+   "Whether the restaurant keeps to its posted opening and closing times."
+  ],
+  "condition": [
+   "equipment condition",
+   "The working state of the restaurant's machines and equipment."
+  ],
+  "doneness": [
+   "doneness",
+   "Whether the chicken is fully cooked through."
+  ],
+  "safety": [
+   "safety",
+   "Health and safety precautions such as covid measures."
+  ],
+  "language skills": [
+   "language skills",
+   "The staff's ability to speak the local language."
+  ]
+ },
+ "Menu & portions|target": {
+  "menu": [
+   "menu variety",
+   "The range and variety of items the menu offers."
+  ],
+  "selection": [
+   "menu variety",
+   "The range and variety of items the menu offers."
+  ],
+  "mash potato": [
+   "menu variety",
+   "The range and variety of items the menu offers."
+  ],
+  "vegetarian menu": [
+   "dietary options",
+   "Offerings for customers with special dietary needs, such as vegetarian or gluten-free."
+  ],
+  "gluten-free options": [
+   "dietary options",
+   "Offerings for customers with special dietary needs, such as vegetarian or gluten-free."
+  ],
+  "gravy": [
+   "missing items",
+   "Menu items customers expected that the restaurant does not offer or does not have."
+  ],
+  "popcorn chicken": [
+   "missing items",
+   "Menu items customers expected that the restaurant does not offer or does not have."
+  ],
+  "cookies": [
+   "missing items",
+   "Menu items customers expected that the restaurant does not offer or does not have."
+  ],
+  "drinks": [
+   "drinks",
+   "Beverages and drink service, including fill level, ice, and refills."
+  ],
+  "cola": [
+   "drinks",
+   "Beverages and drink service, including fill level, ice, and refills."
+  ],
+  "kiwi juice": [
+   "drinks",
+   "Beverages and drink service, including fill level, ice, and refills."
+  ],
+  "refill machine": [
+   "drinks",
+   "Beverages and drink service, including fill level, ice, and refills."
+  ],
+  "fries": [
+   "fries",
+   "The fries, their portion size and whether they are available."
+  ],
+  "burger": [
+   "burgers",
+   "The burgers and how large they are."
+  ],
+  "burgers": [
+   "burgers",
+   "The burgers and how large they are."
+  ],
+  "nuggets": [
+   "nuggets",
+   "The nuggets and how much you get."
+  ],
+  "food": [
+   "food",
+   "The food or meal received and how it compares to what was advertised."
+  ],
+  "meal": [
+   "food",
+   "The food or meal received and how it compares to what was advertised."
+  ],
+  "toppings": [
+   "toppings",
+   "The amount of toppings on the food."
+  ],
+  "bucket": [
+   "bucket",
+   "The bucket and how much it holds."
+  ],
+  "kids portions": [
+   "kids portions",
+   "Portions for children and how they are sold."
+  ]
+ },
+ "Menu & portions|quality": {
+  "size": [
+   "portion size",
+   "How much food or drink the customer actually gets, including item size and what comes with the meal."
+  ],
+  "portion size": [
+   "portion size",
+   "How much food or drink the customer actually gets, including item size and what comes with the meal."
+  ],
+  "portion": [
+   "portion size",
+   "How much food or drink the customer actually gets, including item size and what comes with the meal."
+  ],
+  "portions": [
+   "portion size",
+   "How much food or drink the customer actually gets, including item size and what comes with the meal."
+  ],
+  "amount": [
+   "portion size",
+   "How much food or drink the customer actually gets, including item size and what comes with the meal."
+  ],
+  "inclusion": [
+   "portion size",
+   "How much food or drink the customer actually gets, including item size and what comes with the meal."
+  ],
+  "variety": [
+   "variety",
+   "The range of items and options the menu offers."
+  ],
+  "menu variety": [
+   "variety",
+   "The range of items and options the menu offers."
+  ],
+  "selection": [
+   "variety",
+   "The range of items and options the menu offers."
+  ],
+  "menu offerings": [
+   "variety",
+   "The range of items and options the menu offers."
+  ],
+  "availability": [
+   "availability",
+   "Whether menu items are actually in stock or obtainable at the restaurant."
+  ],
+  "clarity": [
+   "clarity",
+   "How clearly the menu describes items so customers know what they are ordering."
+  ],
+  "presentation": [
+   "presentation",
+   "Whether the served food looks like the pictures shown on the menu."
+  ],
+  "dietary compliance": [
+   "dietary compliance",
+   "Whether the food meets dietary requirements such as being halal."
+  ],
+  "overall": [
+   "overall",
+   "A general overall judgment of the menu's quality."
+  ]
+ },
+ "Order accuracy|target": {
+  "order": [
+   "order",
+   "The customer's overall order being incomplete, mixed up, or different from what was ordered."
+  ],
+  "orders": [
+   "order",
+   "The customer's overall order being incomplete, mixed up, or different from what was ordered."
+  ],
+  "takeaway orders": [
+   "order",
+   "The customer's overall order being incomplete, mixed up, or different from what was ordered."
+  ],
+  "product": [
+   "order",
+   "The customer's overall order being incomplete, mixed up, or different from what was ordered."
+  ],
+  "burger": [
+   "burger",
+   "Burgers that were missing or made with the wrong ingredients or patty."
+  ],
+  "cheeseburger": [
+   "burger",
+   "Burgers that were missing or made with the wrong ingredients or patty."
+  ],
+  "fries": [
+   "fries",
+   "Potato fries or chips that were missing from the order."
+  ],
+  "french fries": [
+   "fries",
+   "Potato fries or chips that were missing from the order."
+  ],
+  "chips": [
+   "fries",
+   "Potato fries or chips that were missing from the order."
+  ],
+  "bucket": [
+   "bucket",
+   "Buckets that did not match the description or were the wrong variety."
+  ],
+  "chicken": [
+   "chicken",
+   "Chicken items that were missing or the wrong type."
+  ],
+  "drink": [
+   "drink",
+   "Drinks that were missing, substituted, or the wrong variety."
+  ],
+  "pepsi": [
+   "drink",
+   "Drinks that were missing, substituted, or the wrong variety."
+  ],
+  "dips": [
+   "dips",
+   "Dips that were wrong or not as ordered."
+  ],
+  "staff": [
+   "staff",
+   "Staff carelessness as the cause of order mistakes."
+  ]
+ },
+ "Order accuracy|quality": {
+  "accuracy": [
+   "order accuracy",
+   "Whether the customer received exactly what they ordered, with no missing or wrong items."
+  ],
+  "completeness": [
+   "order accuracy",
+   "Whether the customer received exactly what they ordered, with no missing or wrong items."
+  ],
+  "order accuracy": [
+   "order accuracy",
+   "Whether the customer received exactly what they ordered, with no missing or wrong items."
+  ]
+ },
+ "Ordering system|target": {
+  "ordering machine": [
+   "ordering kiosks",
+   "The self-service machines customers use to place and pay for their orders."
+  ],
+  "ordering machines": [
+   "ordering kiosks",
+   "The self-service machines customers use to place and pay for their orders."
+  ],
+  "kiosk": [
+   "ordering kiosks",
+   "The self-service machines customers use to place and pay for their orders."
+  ],
+  "kiosks": [
+   "ordering kiosks",
+   "The self-service machines customers use to place and pay for their orders."
+  ],
+  "ordering kiosk": [
+   "ordering kiosks",
+   "The self-service machines customers use to place and pay for their orders."
+  ],
+  "ordering kiosks": [
+   "ordering kiosks",
+   "The self-service machines customers use to place and pay for their orders."
+  ],
+  "ordering system": [
+   "ordering system",
+   "How the overall ordering and payment process works, including its speed and reliability."
+  ],
+  "ordering": [
+   "ordering system",
+   "How the overall ordering and payment process works, including its speed and reliability."
+  ],
+  "receipt": [
+   "receipts",
+   "The printed receipts given to customers after paying."
+  ],
+  "receipts": [
+   "receipts",
+   "The printed receipts given to customers after paying."
+  ],
+  "order progress screen": [
+   "order display screens",
+   "The screens that show customers which orders are ready or being prepared."
+  ],
+  "order display screen": [
+   "order display screens",
+   "The screens that show customers which orders are ready or being prepared."
+  ],
+  "order display": [
+   "order display screens",
+   "The screens that show customers which orders are ready or being prepared."
+  ],
+  "menu": [
+   "menu",
+   "The availability and presentation of the menu for customers to browse."
+  ]
+ },
+ "Ordering system|quality": {
+  "speed": [
+   "speed",
+   "How fast placing an order and being served is."
+  ],
+  "accuracy": [
+   "accuracy",
+   "Whether the screens show correct item names and order information."
+  ],
+  "usability": [
+   "ease of use",
+   "How simple and handy the ordering machines are to use."
+  ],
+  "ease of use": [
+   "ease of use",
+   "How simple and handy the ordering machines are to use."
+  ],
+  "functionality": [
+   "functionality",
+   "Whether the ordering machines and displays work properly and dependably."
+  ],
+  "reliability": [
+   "functionality",
+   "Whether the ordering machines and displays work properly and dependably."
+  ],
+  "overall": [
+   "receipts",
+   "The quality and printing of the receipts given to customers."
+  ],
+  "printing": [
+   "receipts",
+   "The quality and printing of the receipts given to customers."
+  ],
+  "availability": [
+   "availability",
+   "Whether needed features like menu access and order number displays exist."
+  ],
+  "order notifications": [
+   "availability",
+   "Whether needed features like menu access and order number displays exist."
+  ],
+  "time pressure": [
+   "time pressure",
+   "The ordering machine rushing customers with cancellation warnings."
+  ],
+  "stock information": [
+   "stock information",
+   "Whether the kiosk shows when items are out of stock."
+  ],
+  "payment options": [
+   "payment options",
+   "Which payment methods the ordering kiosks accept."
+  ]
+ },
+ "Overall|target": {
+  "restaurant": [
+   "restaurant",
+   "Judgments of the KFC location, the visit, or the overall experience as a whole."
+  ],
+  "kfc": [
+   "restaurant",
+   "Judgments of the KFC location, the visit, or the overall experience as a whole."
+  ],
+  "visit": [
+   "restaurant",
+   "Judgments of the KFC location, the visit, or the overall experience as a whole."
+  ],
+  "experience": [
+   "restaurant",
+   "Judgments of the KFC location, the visit, or the overall experience as a whole."
+  ],
+  "food": [
+   "food",
+   "Judgments of the food itself rather than the place or visit."
+  ]
+ },
+ "Overall|quality": {
+  "overall": [
+   "overall",
+   "A general verdict on the whole restaurant or visit, such as star ratings."
+  ],
+  "management": [
+   "management",
+   "How well the restaurant is run and the conduct of its staff."
+  ],
+  "professionalism": [
+   "management",
+   "How well the restaurant is run and the conduct of its staff."
+  ],
+  "speed": [
+   "speed",
+   "How long customers have to wait for their visit or order."
+  ],
+  "cleanliness": [
+   "cleanliness",
+   "How clean the restaurant and its food are."
+  ],
+  "taste": [
+   "taste",
+   "How the food tastes."
+  ],
+  "suitability": [
+   "suitability",
+   "Whether the place fits particular kinds of visits, such as coming with kids."
+  ]
+ },
+ "Place|target": {
+  "restaurant": [
+   "space",
+   "The size of the restaurant and how crowded or packed it feels."
+  ],
+  "place": [
+   "space",
+   "The size of the restaurant and how crowded or packed it feels."
+  ],
+  "seating": [
+   "seating",
+   "Availability and sufficiency of places to sit down."
+  ],
+  "seats": [
+   "seating",
+   "Availability and sufficiency of places to sit down."
+  ],
+  "chairs": [
+   "seating",
+   "Availability and sufficiency of places to sit down."
+  ],
+  "atmosphere": [
+   "atmosphere",
+   "The overall feel and energy of the place."
+  ],
+  "ambience": [
+   "atmosphere",
+   "The overall feel and energy of the place."
+  ],
+  "lighting": [
+   "lighting",
+   "The light fixtures inside the restaurant."
+  ],
+  "toilet": [
+   "toilet",
+   "Availability and accessibility of restrooms."
+  ],
+  "door": [
+   "door",
+   "The entrance door and how it behaves."
+  ]
+ },
+ "Place|quality": {
+  "atmosphere": [
+   "atmosphere",
+   "The general feel, mood, and energy of the restaurant."
+  ],
+  "ambience": [
+   "atmosphere",
+   "The general feel, mood, and energy of the restaurant."
+  ],
+  "vibe": [
+   "atmosphere",
+   "The general feel, mood, and energy of the restaurant."
+  ],
+  "overall": [
+   "atmosphere",
+   "The general feel, mood, and energy of the restaurant."
+  ],
+  "crowdedness": [
+   "crowdedness",
+   "How busy, packed, or cramped the space feels for customers."
+  ],
+  "space": [
+   "crowdedness",
+   "How busy, packed, or cramped the space feels for customers."
+  ],
+  "spaciousness": [
+   "crowdedness",
+   "How busy, packed, or cramped the space feels for customers."
+  ],
+  "capacity": [
+   "crowdedness",
+   "How busy, packed, or cramped the space feels for customers."
+  ],
+  "size": [
+   "size",
+   "The physical dimensions of the restaurant and whether it is big enough."
+  ],
+  "availability": [
+   "seating",
+   "Availability of chairs and places for customers to sit."
+  ],
+  "quantity": [
+   "seating",
+   "Availability of chairs and places for customers to sit."
+  ],
+  "noise level": [
+   "noise level",
+   "How loud or quiet the restaurant is during a visit."
+  ],
+  "facilities": [
+   "facilities",
+   "Amenities such as toilets and bathrooms available to customers."
+  ],
+  "cleanliness": [
+   "cleanliness",
+   "How clean the place is kept."
+  ],
+  "condition": [
+   "condition",
+   "The working order and upkeep of fixtures like lights and doors."
+  ],
+  "closing": [
+   "condition",
+   "The working order and upkeep of fixtures like lights and doors."
+  ]
+ },
+ "Price & value|target": {
+  "restaurant": [
+   "restaurant",
+   "The overall cost and value of the restaurant itself."
+  ],
+  "food": [
+   "food",
+   "The general cost and value of the food and meals served."
+  ],
+  "meal": [
+   "food",
+   "The general cost and value of the food and meals served."
+  ],
+  "prices": [
+   "prices",
+   "Pricing at the restaurant in general."
+  ],
+  "burger": [
+   "burgers",
+   "The price and value of burgers."
+  ],
+  "burgers": [
+   "burgers",
+   "The price and value of burgers."
+  ],
+  "wraps": [
+   "wraps",
+   "The price and affordability of wraps."
+  ],
+  "fried chicken": [
+   "fried chicken",
+   "The price of the fried chicken."
+  ],
+  "bucket": [
+   "bucket",
+   "The cost and value of the bucket deal."
+  ],
+  "wings": [
+   "wings",
+   "The pricing of the different wings."
+  ],
+  "sauce": [
+   "sauce",
+   "The price charged for sauce."
+  ],
+  "adult portions": [
+   "portions",
+   "The pricing of adult portions and child meal options."
+  ],
+  "child meal": [
+   "portions",
+   "The pricing of adult portions and child meal options."
+  ],
+  "offers": [
+   "offers",
+   "Deals and promotions the restaurant runs."
+  ]
+ },
+ "Price & value|quality": {
+  "price": [
+   "price",
+   "How expensive things are at this KFC."
+  ],
+  "cost": [
+   "price",
+   "How expensive things are at this KFC."
+  ],
+  "value": [
+   "value",
+   "Whether the meal is worth the money compared to what else one could get."
+  ],
+  "value for money": [
+   "value",
+   "Whether the meal is worth the money compared to what else one could get."
+  ],
+  "overall": [
+   "value",
+   "Whether the meal is worth the money compared to what else one could get."
+  ],
+  "appearance": [
+   "appearance",
+   "How the food looks, such as a sad-looking burger."
+  ],
+  "availability": [
+   "availability",
+   "How often offers or deals are available."
+  ]
+ },
+ "Service|target": {
+  "staff": [
+   "staff",
+   "The people working at the restaurant and how they behave towards customers."
+  ],
+  "workers": [
+   "staff",
+   "The people working at the restaurant and how they behave towards customers."
+  ],
+  "cashier": [
+   "staff",
+   "The people working at the restaurant and how they behave towards customers."
+  ],
+  "security staff": [
+   "staff",
+   "The people working at the restaurant and how they behave towards customers."
+  ],
+  "kitchen staff": [
+   "staff",
+   "The people working at the restaurant and how they behave towards customers."
+  ],
+  "service": [
+   "service",
+   "The quality and manner of the customer service provided."
+  ],
+  "customer service": [
+   "service",
+   "The quality and manner of the customer service provided."
+  ],
+  "social media service": [
+   "service",
+   "The quality and manner of the customer service provided."
+  ],
+  "wait": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "queue": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "queues": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "waiting time": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "waiting times": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "wait times": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "order": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "orders": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "ordering": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "order collection": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "food": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "meal": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "restaurant": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "takeaway": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "takeaway orders": [
+   "waiting time",
+   "How long customers have to wait to order and receive their food."
+  ],
+  "packing": [
+   "packing",
+   "How the food is packed and presented in its packaging."
+  ]
+ },
+ "Service|quality": {
+  "speed": [
+   "waiting time",
+   "How long customers stand in line or wait for their food."
+  ],
+  "length": [
+   "waiting time",
+   "How long customers stand in line or wait for their food."
+  ],
+  "waiting time": [
+   "waiting time",
+   "How long customers stand in line or wait for their food."
+  ],
+  "staffing": [
+   "waiting time",
+   "How long customers stand in line or wait for their food."
+  ],
+  "overall": [
+   "overall",
+   "The general impression of how well the staff handle the demand."
+  ],
+  "manner": [
+   "manner",
+   "The staff's attitude, friendliness and willingness to help customers."
+  ],
+  "helpfulness": [
+   "manner",
+   "The staff's attitude, friendliness and willingness to help customers."
+  ],
+  "competence": [
+   "competence",
+   "Whether the staff know how to do their job and work efficiently."
+  ],
+  "efficiency": [
+   "competence",
+   "Whether the staff know how to do their job and work efficiently."
+  ],
+  "honesty": [
+   "honesty",
+   "Whether staff are honest and keep promises such as refunds."
+  ],
+  "trustworthiness": [
+   "honesty",
+   "Whether staff are honest and keep promises such as refunds."
+  ],
+  "language": [
+   "language",
+   "Whether staff can serve customers in the customer's own language."
+  ],
+  "language skills": [
+   "language",
+   "Whether staff can serve customers in the customer's own language."
+  ],
+  "professionalism": [
+   "language",
+   "Whether staff can serve customers in the customer's own language."
+  ],
+  "attentiveness": [
+   "attentiveness",
+   "Whether staff actively notice and respond to waiting customers."
+  ],
+  "attention": [
+   "attentiveness",
+   "Whether staff actively notice and respond to waiting customers."
+  ],
+  "responsiveness": [
+   "attentiveness",
+   "Whether staff actively notice and respond to waiting customers."
+  ],
+  "problem handling": [
+   "problem handling",
+   "How staff handle complaints, coupons and campaign codes."
+  ],
+  "coupon handling": [
+   "problem handling",
+   "How staff handle complaints, coupons and campaign codes."
+  ],
+  "service": [
+   "work ethic",
+   "How hard the staff actually work instead of standing around."
+  ],
+  "effort": [
+   "work ethic",
+   "How hard the staff actually work instead of standing around."
+  ],
+  "work ethic": [
+   "work ethic",
+   "How hard the staff actually work instead of standing around."
+  ],
+  "communication": [
+   "communication",
+   "How clearly staff inform customers about orders and waits."
+  ],
+  "clarity": [
+   "communication",
+   "How clearly staff inform customers about orders and waits."
+  ],
+  "order handling": [
+   "order handling",
+   "Whether orders are fulfilled correctly, completely and in the right order."
+  ],
+  "order fulfilment": [
+   "order handling",
+   "Whether orders are fulfilled correctly, completely and in the right order."
+  ],
+  "accuracy": [
+   "order handling",
+   "Whether orders are fulfilled correctly, completely and in the right order."
+  ],
+  "fairness": [
+   "order handling",
+   "Whether orders are fulfilled correctly, completely and in the right order."
+  ],
+  "packing": [
+   "packing",
+   "How carefully the food is packed in the box."
+  ]
+ },
+ "Unsure|target": {
+  "restaurant": [
+   "restaurant",
+   ""
+  ]
+ },
+ "Unsure|quality": {
+  "overall": [
+   "overall",
+   ""
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+id,step,prompt_tokens,completion_tokens,route
+10,decompose,3070,1674,groq
+10,file,1947,1301,groq
+208,decompose,2878,478,groq
+208,file,2042,483,groq
+131,decompose,2891,709,groq
+131,file,2089,458,groq
+9,decompose,2961,814,groq
+9,file,2119,631,groq
+74,decompose,2981,756,groq
+74,file,2096,487,groq
+79,decompose,2963,952,groq
+79,file,2175,782,groq

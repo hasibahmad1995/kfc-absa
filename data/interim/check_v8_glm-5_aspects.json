@@ -1,0 +1,74 @@
+[
+ {
+  "name": "crowd",
+  "description": "How crowded the restaurant is and the number of people present."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long the customer waited, to order or to get the food."
+ },
+ {
+  "name": "staff",
+  "description": "Staff behavior, attitude, training, and preparedness."
+ },
+ {
+  "name": "safety",
+  "description": "Safety measures, health protocols, and concerns such as COVID-19."
+ },
+ {
+  "name": "seating",
+  "description": "Availability of seats and seating capacity."
+ },
+ {
+  "name": "ordering system",
+  "description": "The technology and system used for ordering, including screens and progress displays."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Sauces, ketchup and dips, and whether they are available."
+ },
+ {
+  "name": "atmosphere",
+  "description": "The mood, emotional feel, and ambiance of the visit."
+ },
+ {
+  "name": "refund",
+  "description": "Whether the customer asked for or received a refund."
+ },
+ {
+  "name": "menu accuracy",
+  "description": "How accurately the menu pictures and descriptions match the food received."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order was complete and correct."
+ },
+ {
+  "name": "access",
+  "description": "Ease of entering the restaurant."
+ },
+ {
+  "name": "portion size",
+  "description": "The amount or size of food portions served."
+ },
+ {
+  "name": "opening hours",
+  "description": "The restaurant's operating hours and whether they match what is advertised."
+ },
+ {
+  "name": "parking",
+  "description": "Parking availability, restrictions, and issues at or near the restaurant."
+ },
+ {
+  "name": "service quality",
+  "description": "How well the restaurant serves customers, including service operations, systems, and customer care."
+ },
+ {
+  "name": "queue management",
+  "description": "How queues are organized and maintained, including staff or manager presence to keep order."
+ }
+]

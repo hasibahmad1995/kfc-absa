@@ -1,0 +1,889 @@
+id,opinion,evidence,aspect,sentiment
+10,There were too many people waiting at the place.,there were too many people waiting at the place,crowding,negative
+10,It took us 2 hours to receive our takeaway orders.,It took us 2 hours to receive our takeaway orders,waiting time,negative
+10,The staff should have been better trained and prepared for situations of overflooding diners.,The staff should have been better trained and prepared for situations of overflooding diners,staff training,negative
+10,They decided to lure everyone inside and close the gate despite covid-19 is still tensed these days.,"they decided to lure everyone inside and close the gate, despite covid-19 is still tensed these days",health safety,negative
+10,The staff seemed rather annoyed and tired.,They also seemed rather annoyed and tired,staff attitude,negative
+10,"There were no seats, so we had to stand throughout those 2 hours.","There were no seats, so we had to stand throughout those 2 hours",seating,negative
+10,Requesting a takeaway order was fast.,Requesting a takeaway order was fast,ordering speed,positive
+10,Waiting to receive a takeaway order takes ages.,waiting to receive one takes ages,waiting time,negative
+10,The progress screen and ordering system had problems because some order numbers were still shown although they were taken already.,The progress screen and perhaps the ordering system also had problems because some order numbers were still shown although they were taken already,ordering system,negative
+10,The food was quite good.,the food was quite good,food quality,positive
+10,They don't offer complimentary ketchup or any dippings.,They don't offer complimentary ketchup or any dippings here,condiments availability,negative
+10,Spending hours waiting isn't worth it here.,I don't think spending hours waiting isn't worth it that much here,overall,negative
+185,The food tastes much better than Bangladesh KFC.,The food tastes much better than Bangladesh KFC,food quality,positive
+121,The KFC was the worst they ever had.,Worst KFC I ever had.,food quality,negative
+121,They consider it the worst KFC they ever had.,Worst KFC I ever had.,overall,negative
+208,They will never come again.,Never come again,overall,negative
+208,It is not like the other country.,not like the other country,overall,negative
+208,The place was not clean.,The place not clean,health safety,negative
+208,It is good for sitting.,good for sit,seating,positive
+149,Childhood memories were relived.,Childhood memories RELIVED,overall,positive
+222,The order was quick.,Quick order,ordering speed,positive
+222,The food was delicious.,delicious food,food quality,positive
+136,It took 30 minutes to get the food.,30 minutes waiting for my food,waiting time,negative
+136,I asked for my money back.,I asked my money back,refund handling,negative
+136,I will never eat at KFC again.,never again I will eat in kfc,overall,negative
+28,The menu was a joke.,this menu was a joke,menu accuracy,negative
+28,The menu has nothing to do with the picture.,has nothing to do with the picture,menu accuracy,negative
+131,The chicken was okay.,Chicken is okay,food quality,neutral
+131,The spicy and non-spicy versions tasted exactly the same.,Spicy and non spicy taste exactly same,food quality,negative
+131,The family bucket was missing fries.,Family bucket that we ordered was missing fries,order accuracy,negative
+131,They waited 45 minutes and still did not receive the correct order.,waited 45min and didnt even get right order,waiting time,negative
+3,The light was blinking.,The light was blinking,lighting,negative
+3,It was a hustle to find a good place to sit down.,it was a hustle to find a good place to sit down,seating,negative
+3,The manager resolved all issues neatly.,the manager resolved all issues neatly,staff attitude,positive
+3,He went above and beyond.,He went above and beyond,staff attitude,positive
+1,The cheeseburger was missing from the order.,my cheeseburger was missing from the order,order accuracy,negative
+1,The reviewer did not check the bag before leaving.,I didn't check the bag at the store before leaving,overall,negative
+1,The rest of the food was okay.,The rest of the food was okay,food quality,neutral
+1,It was disappointing to have an item missing after getting home.,it was disappointing to have an item missing after getting home,overall,negative
+1,The staff should be more careful with orders in the future.,I hope the staff can be more careful with orders in the future,staff training,neutral
+2,The takeaway orders were not complete.,Takeaway orders were not complete,order accuracy,negative
+2,Customers have to check the items before leaving.,customers has to check the items first before leaving,order accuracy,negative
+2,They ordered takeaway for convenience and were in a hurry to get home.,Thats why we ordered takeaway for convenience and also were in hurry to come home,overall,neutral
+2,The receipt was unsatisfactory.,what kind of receipt is this?!,ordering system,negative
+2,This branch is the worst KFC in Finland.,This branch is the worst of all kfc in Finland!,overall,negative
+4,The food tastes just like KFC.,Food tastes just like KFC,food quality,positive
+4,The chicken was not raw.,our chicken wasnt raw,food quality,positive
+4,The restaurant earned a 5-star rating.,5 stars,overall,positive
+5,Chicken in general was tasty.,Chicken in general was tasty,food quality,positive
+5,The stripes were a bit dry.,the stripes were a bit dry,food quality,negative
+5,No sauces come with the order so you'll have to order them separately.,no sauces come with the order so you'll have to order them separately,condiments availability,negative
+5,The ordering machines were simple.,The ordering machines were simple,ordering system,positive
+5,The waits weren't too bad once in the restaurant.,the waits weren't too bad once in the restaurant,waiting time,positive
+5,The lines in a week after opening was two and a half hours.,The lines in a week after opening was two and a half hours,waiting time,negative
+6,The chicken was raw.,chiken was raw,food quality,negative
+6,The burger contained nuggets instead of chicken breast or fillet.,nugets in burger instead of breasts/ fillet,order accuracy,negative
+6,The nuggets were tiny and strange looking.,Nugets were tiny and strange looking,food quality,negative
+6,There was no 7up.,No 7up,beverage availability,negative
+6,There was no garlic mayo.,no garlic mayo,condiments availability,negative
+6,The order was rejected but the machine withdrew the money.,"Order was rejected, yet machine withdraw the money",refund handling,negative
+6,The overall experience was very bad.,very bad experience,overall,negative
+7,The chicken was pink.,chicken was pink,food quality,negative
+7,"The manager claimed the pink color was due to the marinate, which cannot penetrate that deep.",they said it was the marinate but marinate cannot go that deep into the chicken,staff training,negative
+7,"This was not the first time getting pink chicken, which is not good.",This was not the first time me getting pink chicken NOT GOOD!!!,overall,negative
+8,The vegetarian chicken wing was very realistic.,"never tried a more realistic Vegetarian ""chicken wing"" in my life",food quality,positive
+8,The taste and texture of the vegetarian strips were close to the original chicken wings.,how close the taste & texture of the vegetarian strips to the original ones,food quality,positive
+9,It took three attempts to get in.,After 3 attempts we finally got in!!,crowding,positive
+9,We were extremely satisfied with our Chicken.,we were extremely satisfied with our Chicken,food quality,positive
+9,All were great.,All were great!,food quality,positive
+9,They wish the restaurant would bring mashed potatoes and gravy.,I only wish that you bring the Mashed Potatoes and GRAVY... Please!,menu variety,neutral
+9,The staff and security are doing an amazing job.,the staff and security are doing an amazing job,staff attitude,positive
+11,The food was very good.,Food was very good,food quality,positive
+11,The customer service was good.,coustumer service too,staff attitude,positive
+12,The taste is not the same as what I have eaten abroad.,The taste is not same that I have eaten abroad.,food quality,negative
+12,The quality is very poor.,The quality is very poor.,food quality,negative
+12,I waited to eat for the first time in Finland.,Waited to eat 1st time in Finland,waiting time,negative
+12,I waited 15 minutes to order and one hour to receive the food.,Waited 15 min to order and 1 hour to get them,waiting time,negative
+12,The original XL chicken's crust was not crispy and the chicken was not juicy.,it was not crispy at all and chicken no juicy,food quality,negative
+12,The chicken was fried differently than abroad.,it appears not same way as abroad,food quality,negative
+12,The fries were very small.,very small fries,portion size,negative
+12,The fries bag size was the smallest I have ever seen.,Smallest fries bag size I ever seen,portion size,negative
+12,The spicy wings were very dried.,The spicy wings were very dried,food quality,negative
+12,I am so disappointed that there is no more KFC in Finland.,I am so disappointed that no more KFC in Finland!,overall,negative
+13,The chicken is good.,The chicken is good,food quality,positive
+13,The line was really long.,the line was really long,crowding,negative
+13,The line was really long.,the line was really long,waiting time,negative
+13,The weather was cold.,the weather is cold,overall,negative
+13,The restaurant is too small.,This restaurant should be bigger,seating,negative
+13,Customers should be able to queue indoors.,hopefully customers can queue indoor,seating,neutral
+14,They waited an hour for the food.,We vaited an huour for The food,waiting time,negative
+14,They received coupons as an apology for waiting.,We got cupongs,refund handling,positive
+14,The taste of the food was good.,The taste of The food was good,food quality,positive
+14,The texture of the food was not as crispy as expected.,The texture was not as crispy as I expexted,food quality,negative
+14,The restaurant should be a little bit bigger.,Should be a little bit bigger,seating,negative
+15,The branch in Helsinki is the worst.,Worst branch in helsinki!,overall,negative
+15,They provided 2 nuggets in a bun and called it Crunch burger.,they provided 2 nuggets in a bun and called it Crunch burger,order accuracy,negative
+15,"The Crunch burger was low quality, just nuggets in a bun.","The crunch burger I've had in Tripla mall had some fillet in it, they provided 2 nuggets in a bun and called it Crunch burger",food quality,negative
+15,The fries are awful.,The fries are awful,food quality,negative
+15,The drinks have more ice than actual drinks.,the drinks have more ice than actual drinks,drink quality,negative
+15,Not recommended at all.,Not recommended at all!,overall,negative
+16,The food was super salty.,"Super salty, like they killed the salt dealer",food quality,negative
+16,They didn't give me my French fries that were supposed to be in the bucket.,they didn't give me my French fries which supposed to be in the bucket,order accuracy,negative
+16,I got food poisoning in the evening and had to use the toilet six times.,"I got food poisoning in the evening, had to go to toilet for six time",health safety,negative
+16,I will not go back.,Really really wont go back any more,overall,negative
+17,The meal was a waste of money and worthless.,Totally waste of money and worthless,overall,negative
+17,The food had too much salt.,Too much salt,food quality,negative
+17,I could make a good one if I tried.,"I believe if I try, I can make good one",overall,negative
+17,I would recommend not to eat any KFC in Finland.,I would recommend not to eat any KFC in Finland,overall,negative
+18,"The food was not hot, only warm at best.","Food was not hot, warm at it best",food quality,negative
+18,The chicken drumsticks were soft and the batter was no longer crunchy.,"Chicken drumsticks was soft, batter are no longer crunchy",food quality,negative
+18,The big cola served was less than the marked 0.5 L volume.,"I ordered big cola and I got visually less than the mark of 0,5L",drink quality,negative
+18,The restaurant does not have a drink refill machine.,not even having refill machine,beverage availability,negative
+18,The French fries were soggy and lacked flavor.,"French fries are terrible, soggy and doesn't have any flavor",food quality,negative
+18,"The tables and floor were dirty, and clean tables were hard to find.","Table and floor are dirty, we're hardly found a table that clean",cleanliness,negative
+18,There was no number screen for order pickup.,No number screen,ordering system,negative
+18,"The staff screamed the order numbers, making it difficult to hear.",staff screaming number which is really difficult to hear,staff attitude,negative
+19,KFC Itakeskus has a halal certificate.,KFC Itakeskus already got halal certificate,halal certification,positive
+19,The restaurant offers halal chicken.,"If you eat halal Chicken, So here",halal certification,positive
+20,The reviewer has never had KFC this bad.,never had it this bad,overall,negative
+20,The chicken was slimy and not great tasting.,The chicken was slimy and not great tasting at all,food quality,negative
+20,The chicken strips were so dry.,The chicken strips were so dry,food quality,negative
+20,The wings were a major disappointment.,the wings was a major disappointed,food quality,negative
+20,The chicken was like trashcan chicken.,like trashcan chicken,food quality,negative
+20,The reviewer still can't get over the sliminess.,Still cant get over the slimyness,food quality,negative
+20,The ordering communication was so bad and showed a 20‑minute wait.,"the communication was so bad, it showed to collect Soon for like 20min",ordering system,negative
+20,The reviewer will never order KFC in Finland again.,I would never order KFC in Finland again,overall,negative
+21,"The food was fresh, even the veggie twister.","Fresh food, even veggie twister",food quality,positive
+21,The service was friendly.,Friendly service,staff attitude,positive
+21,The Kiwi lemonade was very clean and is my favorite.,very clean Kiwi lemonade is my favorite,drink quality,positive
+22,It shouldn't take 45 minutes to receive the food.,it can't take 45 min to receive the food,waiting time,negative
+22,The restaurant should be rebranded if it cannot stay quick.,Rebrand the restaurant if not able to keep quick,overall,negative
+22,The staff need retraining.,I suggest retraining the staff,staff training,negative
+23,The environment was very friendly.,Very friendly environment,overall,positive
+23,Abiral gave great service.,Thank you so much Abiral for the great service,staff attitude,positive
+23,The reviewer will be back again.,For sure i will be back again,overall,positive
+24,The food was good.,The food was good,food quality,positive
+24,The table was dirty.,the table was dirt,cleanliness,negative
+24,I had to clean the table myself.,I cleaned by my self,cleanliness,negative
+24,The restaurant does not have a toilet.,don't have a toilet,restroom availability,negative
+24,"The restroom is far away, making it unsuitable for families with kids.",it's so far so it's not good place if you have kids with you,restroom availability,negative
+25,The staff cannot speak Finnish.,"There is no customer service in Finnish, when I asked for the manager I was told he cannot speak Finnish either",staff training,negative
+25,The manager cannot speak Finnish.,when I asked for the manager I was told he cannot speak Finnish either,staff training,negative
+25,The service is super slow.,service is super slow,waiting time,negative
+25,The staff is not qualified for the job.,staff is not qualified for the job,staff training,negative
+25,I do not recommend this place at all.,I really don't recommend this place at all,overall,negative
+26,The food was very good.,The food was very good,food quality,positive
+26,The service was also very good and respectful.,the Service was also very good and respectful,staff attitude,positive
+27,The order would take 12-20 minutes.,it would take us 12-20 min,waiting time,neutral
+27,The service was amazing and the staff member was super polite and apologetic.,"amazing service by this young Asian woman who served us, she was super polite and said many times sorry",staff attitude,positive
+27,They loved their burgers.,we loved our burgers,food quality,positive
+27,The wait was worth it.,the wait was worth it,overall,positive
+27,The worker was lovely and super sweet.,"thumbs up to that lovely worker, she was super sweet",staff attitude,positive
+29,The chicken fries were one of the worst they ever had.,One of the worst chicken fries I ever had,food quality,negative
+29,The chicken fries seem like a knockoff version of KFC.,Seems like knockoff version of KFC,food quality,negative
+29,The chicken fries had no flavour or taste.,No flavour or taste,food quality,negative
+29,Chitir chicken serves far better chicken.,Chitir chicken serves far better chicken,overall,positive
+30,Food is good.,Food is Good,food quality,positive
+30,Service is good.,Service is Good,staff attitude,positive
+30,"The staff used the same towel to wipe tables, the trash bin, and order machines.","wiping tables, using the same Towel wiped the trash bin, and using same towel wiped order machines",cleanliness,negative
+31,The energy here is great.,I love the energy here,energy,positive
+31,The staff and young teenagers are friendly.,the staff and young teenagers,staff attitude,positive
+31,The people here feel very real and enjoy being there.,Very real human beings and they all enjoy here,overall,positive
+32,The burger looks like a 6.55 euros burger.,"thats the look of a 6,55 euros burger",price perception,negative
+32,The taste was not bad but felt sad.,taste not bad...just soooo sad,food quality,negative
+32,There was no ketchup available for the fries.,there was no kecthup available at all for the fries,condiments availability,negative
+32,The reviewer urges the restaurant to step it up.,"come on, step it up",overall,negative
+33,Items were missing from the order.,items are missing,order accuracy,negative
+33,The order was normal instead of spicy.,Ordered spicy and got normal,order accuracy,negative
+34,The food was the worst experience ever.,Worst food experience ever,food quality,negative
+34,They will never return.,Never again,overall,negative
+35,KFC in Finland seriously needs an overhaul.,KFC in Finland seriously needs an overhaul,overall,negative
+35,The machines don't work.,machines don't work,ordering system,negative
+35,Orders get mixed up.,orders get mixed up,order accuracy,negative
+35,Receipts don't print properly.,receipts don't print properly,ordering system,negative
+35,"Their restaurants average 2.9 stars or less, which is disappointing.",average 2.9 stars or less,overall,negative
+35,The Nepali staff are helpful and go above and beyond.,"helpful Nepali staff, who go above and beyond",staff attitude,positive
+36,The restaurant had low hygiene.,I didn't see low hygiene like this anywhere before,cleanliness,negative
+36,Food was on the floor.,take the food away from floor,cleanliness,negative
+36,The situation remained dirty when the customer returned to the cashier.,the situation was the same,cleanliness,negative
+36,The workers laughed about the customer's pictures.,start to talk and laughing between each others,staff attitude,negative
+36,The KFC workers don't care about the quality of the food.,don't care about the quality and the hygiene and how they are behaving with the customer,food quality,negative
+36,The KFC workers don't care about hygiene.,don't care about the quality and the hygiene and how they are behaving with the customer,cleanliness,negative
+36,The KFC workers don't care about how they behave with customers.,don't care about the quality and the hygiene and how they are behaving with the customer,staff attitude,negative
+37,They don't have the original KFC taste.,they dont have the original KFC taste,food quality,negative
+37,It is too expensive.,too expensive,price perception,negative
+38,Branches in other countries offer a more distinguished service.,Branches in other countries offer a more distinguished service,overall,positive
+38,The service will improve as more branches open in Finland.,the service will improve,overall,positive
+39,The staff were extremely dishonest.,Extremely dishonest staff,staff attitude,negative
+39,When I takeaway something it appears to be either a wrong item or all together or made with incorrect ingredients.,when I takeaway something. It appears to be either a wrong item or all together or made with incorrect ingredients,order accuracy,negative
+39,They made the Grand Texas burger (hot&spicy) with chicken strips instead of the full Zinger piece without consent.,they made the grand texas burger (hot&spicy) with the chicken strips instead of the full zinger piece without consent,order accuracy,negative
+39,Upon asking they didn’t even bother checking it from the box as they knew what they did.,Upon asking they didnt even bother checking it from the box as they knew what they did,staff attitude,negative
+39,I was told they did it because for Zinger to come out of the fryer it would take another 6 minutes.,I was told they did it because for zinger to come out of the frier it would take another 6 minutes,ordering speed,negative
+39,This is highly unprofessional attitude.,This is highly unprofessional attitude,staff attitude,negative
+39,The burger bun and inside don’t look the same or as appealing as they used to.,doesnt look the same and appealing as it used to be,food quality,negative
+39,The burger is smaller in size.,Smaller in size,portion size,negative
+39,It probably won’t taste as good as it should have.,pretty sure its not gonna taste as good as it should have,food quality,negative
+39,The Zinger in it is pretty small.,Zinger in it is pretty small,portion size,negative
+39,I doubt they added the correct Zinger (hot&spicy) variant.,doubt if they added the correct zinger (hot&spicy) variant,order accuracy,negative
+40,The food was awesome.,Awesome food,food quality,positive
+40,The bucket was huge.,huge bucket for only 15 € (see pic),portion size,positive
+40,The price of 15 € was good.,huge bucket for only 15 € (see pic),price perception,positive
+40,The ordering machine is handy.,Ordering machine is handy,ordering system,positive
+41,The experience was amazing.,Omg amazinggggg,overall,positive
+41,The reviewer loves it.,I love it,overall,positive
+41,The service was five-star.,Service is 5* restaurant,staff attitude,positive
+41,The people were extraordinarily nice.,people are extraordinary nice,staff attitude,positive
+41,It was a unique experience.,unique experience,overall,positive
+42,The manager is excellent.,Excellent Manager!,staff attitude,positive
+42,She was really nice.,She was really nice,staff attitude,positive
+42,The food is very tasty and crispy.,the food is very tasty and crispy,food quality,positive
+42,They managed to serve hundreds of people on the first day of KFC.,They somehow managed to serve hundreds of people even though it's one of the first days of KFC,ordering speed,positive
+42,The staff are nice and hardworking.,Nice hardworking staff,staff attitude,positive
+42,The staff had to be trained but are doing a great job.,the staff had to be trained and considering that they are doing one hell of a job,staff training,positive
+43,The burger was cold.,Recieved cold burger,food quality,negative
+43,The chicken was only warmed for a minute.,they only warmed chicken for minute,food quality,negative
+43,Everything else was served cold from the fridge.,everything else came from fridge,food quality,negative
+43,The cheese had not melted.,even cheese had not melted,food quality,negative
+43,It took a very long time to get food despite only one person ahead.,Took very long to get food with only 1 person before me,waiting time,negative
+43,They suggest going to Kotburger instead.,Go to kotburger across them,overall,negative
+44,Ordering the food from the self ordering kiosks was easy.,Ordering the food from the self ordering kiosks was so easy,ordering system,positive
+44,Payment was easy.,paid with ease,ordering system,positive
+44,It took about five minutes to prepare the meal.,It took them around 5 minutes to prepare the meal,waiting time,neutral
+44,The food was hot and delicious.,The food was hot and delicious,food quality,positive
+44,The chicken wings and tenders were tender and tasted good.,both were so tender and taste so good,food quality,positive
+44,They would easily return and recommend the place to everyone.,I can easily go back there and it's recommended to all,overall,positive
+45,They waited outside for half an hour.,waiting outside for half an hour,waiting time,negative
+45,They waited inside for over half an hour and still did not receive their food.,inside over half an hour and we still don't got our food,waiting time,negative
+45,The staff have no idea what they are doing.,Staff have no idea what they doing,staff training,negative
+45,The staff are overwhelmed with orders and cannot handle them.,They are overwhelmed with orders and can't handle it,staff attitude,negative
+46,There was a long queue.,long long queue,crowding,negative
+46,They waited many hours to get in.,Waited so many hours to get into,waiting time,negative
+47,The experience was bad and they would think twice about visiting again.,"Bad, even think twice to visit again",overall,negative
+47,"Customers cannot wash their hands after eating, which is unsanitary.",did not wash your hand or can not wash your hand after you eat,health safety,negative
+47,There is no place to wash hands despite abundant water.,There is literally no place to wash your hand and Finland has plenty of water,health safety,negative
+48,The food was okay.,Okay food,food quality,neutral
+48,The service was bad.,bad service,staff attitude,negative
+48,The staff couldn't take coupons because they didn't speak Finnish.,Didnt speak Finnish and couldnt take coupons,staff training,negative
+48,"There were many orders pending, causing delays.",5 orders were on the list/to be done list at the time,waiting time,negative
+48,They refused to accept additional coupons.,they took a first coupon with over 6 orsers in but didnt want to take others,order accuracy,negative
+49,The cheese on the cheeseburgers was not even melted.,the cheese was not even melted,food quality,negative
+49,The food was cold as ice.,the food was cold as ice,food quality,negative
+49,The chicken was dropping off the burger and it wasn't placed right.,"the chicken was dropping off the burger, it wasn't placed right",order accuracy,negative
+49,It was hard to even eat.,It was hard to even eat,food quality,negative
+49,The workers were speaking their own mother language in front of other customers and were literally shouting the words out.,"the workers were speaking their own mother language in front of other costumer. Not even speaking, they were literally shouting the words out",staff attitude,negative
+49,The girl at the kassa was nice and knew how to do her job.,"the girl who was in the kassa, she was the only one who was actually nice and knew how to do her job",staff attitude,positive
+49,I was just so disappointed.,I was just so disappointed,overall,negative
+49,I am very disappointed at KFC and will never come back.,"I'm very disappointed at kfc, and personally never coming back",overall,negative
+50,The service is extremely slow and inefficient.,The service is extremely slow and inefficient,ordering speed,negative
+50,The order always takes more than 10 - 15 minutes.,The order always take more than 10 - 15 minutes,waiting time,negative
+50,Calling this fast food is inaccurate.,If you call this is a fast food,overall,negative
+50,The situation is laughably bad.,I definitely laugh my ass off,overall,negative
+51,The staff is not paying attention to the queue of people standing outside the outlet.,The staff is not paying attention to the queue of people standing outside the outlet,staff training,negative
+51,The wait was more than 15 minutes.,Waited for more than 15 mins,waiting time,negative
+51,The staff was not letting in the people standing in the queue despite vacant seats.,staff was not letting in the people standing in the queue,staff attitude,negative
+51,This did not happen last time.,This did not happen last time,overall,negative
+51,Better management is required at this place.,Better management required at this place,management,negative
+51,I love KFC but am now heading to a different place.,I love KFC but now heading to different place,overall,negative
+52,The place is disappointing.,This place is disappointing,overall,negative
+52,The menu is only available at the self service screens.,Menu only at the self service screens,ordering system,neutral
+52,The staff wasn't really helpful at the desk.,staff wasn't really helpful at the desk,staff attitude,negative
+52,The food is expensive for its quality.,Food is expensive for it's quality,price perception,negative
+52,The service is the worst.,the worst thing is the service,staff attitude,negative
+52,The staff gave no thank you or greeting to the customer.,"No thank you, no greeting the customer",staff attitude,negative
+52,The staff made a rude comment about the lack of clean tables.,isn't there any clean ones,staff attitude,negative
+52,The tables were not clean.,isn't there any clean ones,cleanliness,negative
+52,"Nobody checked the tables for 30 minutes, forcing the reviewer to clean them themselves.",During the 30 minutes nobody checked the tables,cleanliness,negative
+52,The menu is limited compared to other KFC locations.,menu is limited compared to the other KFCs,menu variety,negative
+52,The menu lacks items such as coleslaw and mashed potatoes.,"No coleslaw, mashed potatoes",menu variety,negative
+52,The overall experience does not meet the brand promise.,It's a shame that KFC is not what it's brand promise should expect,overall,negative
+53,The food was never served hot.,Never got hot food served,food quality,negative
+53,The finger chips were soggy.,finger chips were soggy,food quality,negative
+53,The taste was average.,average taste,food quality,neutral
+53,The staff was rude.,staff was rude,staff attitude,negative
+53,The display doesn't work.,display doesn't work,ordering system,negative
+53,The staff were screaming for order numbers.,staff screaming for order numbers,staff attitude,negative
+53,It was hard for non-Finnish speakers to understand.,hard for non Finnish speakers to understand,staff training,negative
+53,The floors were dirty.,Dirty floors,cleanliness,negative
+53,The ambience was below average.,below average ambience,energy,negative
+53,There is no reason to return here.,no reason to return here,overall,negative
+54,The chicken was under cooked and extremely salty.,the chicken was under cooked and extremely salty,food quality,negative
+54,The juice was 80% ice and 20% juice.,the juice I ordered was 80% ice and 20-% juice,drink quality,negative
+54,They will never go back to KFC in Finland.,Never again going to KFC in Finland!,overall,negative
+54,The place is giving KFC a very bad reputation.,This place is giving KFC a very bad reputation.,overall,negative
+54,It was a waste of money.,Waste of money trust me,price perception,negative
+55,The flavour in other countries is disappointing compared to the US.,"way more disappointed about the flavour in other countries, is never going to taste as it does in US",food quality,negative
+55,The food here was still good and my boy loved it.,it was still good and my boy loved it,food quality,positive
+55,There is a lack of staff.,lack of staff,staffing,negative
+55,I had to wait 30 minutes for a meal.,I had to wait 30 minutes for a meal,waiting time,negative
+55,The company only cares about profits and not at all about the staff or customers.,only cares about profits and not at all about the staff or customers,management,negative
+55,They also brought the values (implying negative values).,they also brought the values,overall,negative
+56,The reviewer had a bad experience.,I had bad experience,overall,negative
+56,The reviewer will never come back.,I will never come back,overall,negative
+57,The English menu had an error.,English menu error,menu accuracy,negative
+57,They queued for 3 hours.,queued for 3 hours,waiting time,negative
+57,They received the wrong product.,got wrong product,order accuracy,negative
+57,There was an error in the machine that messed up the order.,error in the machine messes up all,ordering system,negative
+57,The staff and management were not prepared.,staff and the management is not prepared yet,management,negative
+57,The staff were not fast enough to handle the load.,"more staff than McDonald's are working, at a peaceful pace, not fast enough to handle the load",staff training,negative
+57,The price varied 5 euros for essentially the same flavour.,price varied 5 euros,price perception,negative
+57,They were frustrated and disappointed.,We were frustrated and disappointed.,overall,negative
+57,They will not go back before the rush went off.,We will not go back to there before the rush went off.,overall,negative
+57,The machine warned them that it would cancel the order if they didn't act quickly.,machine started to warn us that it will cancel the order if we don't act quickly,ordering system,negative
+58,The wings are very good.,Wings are very good,food quality,positive
+58,The drums were a bit soggy.,drums were a bit soggy,food quality,negative
+58,The strips were a bit dry.,strips were a bit dry,food quality,negative
+58,The taste was very good.,the taste was very good,food quality,positive
+58,The food was decent.,food was decent,food quality,positive
+58,The place is far too crowded for anyone to have a comfortable time.,far too crowded for anyone to be able to have a comfortable time,crowding,negative
+58,"The venue is too small, leading to crowding.",Wonder why the 1st KFC did not choose a bigger property,crowding,negative
+59,The queue was long.,Long queue,crowding,negative
+59,Customer service via social media was basically non existent.,customer service via social media basically non existent,staff attitude,negative
+59,They did not answer on Facebook.,"Tried to contact them on Facebook, no answer",staff attitude,negative
+59,"The family bucket did not match the description, missing five pieces.",didn't match the description (-5 pieces),order accuracy,negative
+59,The food was decent.,Food was decent,food quality,positive
+60,The order took 50 minutes to arrive.,Waited 50 minutes for our order to arrive,waiting time,negative
+60,The place did not seem crowded.,The place did not seem that crowded,crowding,neutral
+60,The wait time seemed unjustified.,wait time really seemed unjustified,waiting time,negative
+60,The chicken strips tasted nothing like those at other KFC locations.,taste nothing like the ones available at other KFC locations,food quality,negative
+60,The chicken strips did not use the same batter as other locations.,do not even use the same batter,food quality,negative
+60,The chicken strips were way too hard and salty.,way too hard and salty,food quality,negative
+60,The fries were fresh and tasty.,fries were fresh and tasty,food quality,positive
+60,The chicken wings were fine.,chicken wings were fine,food quality,neutral
+60,The experience was not worth the wait.,not worth the wait,overall,negative
+61,The reviewer is really disappointed with Finland's first KFC.,I am really disappointed with Finland's first KFC.,overall,negative
+61,"An employee was playing with a burger on the food counter, which might have been dirty.",one of the employees was playing with that burger on the food counter and pulled it back and forward at the level of the food counter. It might have been dirty.,health safety,negative
+61,The reviewer worries that employees might want to make customers sick and spit on the food.,If some of the employees want to make the customers sick? and... do they spit on the food too?,health safety,negative
+61,The situation was corrected by other employees but they gave no apologies.,but no apologies,staff attitude,negative
+61,The reviewer rates the place 1/5 and does not recommend it.,"Rating: 1/5, I do not recommend this place.",overall,negative
+61,The chicken burger was cold.,cold chicken burger,food quality,negative
+61,The chicken beef was raw.,raw chicken beef,food quality,negative
+61,The fries were tasteless.,tasteless fries,food quality,negative
+61,Customer service was okay but could be improved.,"Customer service: was ok, but could be improved.",staff attitude,neutral
+61,The cleanliness of the place was sometimes clean and sometimes not clean.,Cleanliness of the place: sometimes clean/non-clean,cleanliness,neutral
+62,I love hot wings.,I love hot wings,overall,positive
+62,Their chicken wings make me vomit and feel sick after every three visits.,after eating their chicken wings after every 3 visits I'm vomiting and sick,food safety,negative
+62,The chicken wings are tasty.,It's tasty,food quality,positive
+63,The food has different taste each visit.,food has different taste,food quality,negative
+63,The food was very salty.,very salty,food quality,negative
+63,The food was very hot.,very hot,food quality,negative
+63,The restaurant was dirty.,It's dirty,cleanliness,negative
+63,The customer does not enjoy the food.,I don't enjoy the food,food quality,negative
+63,The customer does not plan to return.,I didn't think that I go there anymore,overall,negative
+64,They should take care of the cleanliness of the tables and the floor.,cleanliness of the tables and the floor,cleanliness,negative
+65,The reviewer would give the restaurant 0 stars and does not recommend anyone to visit KFC Finland.,I would like to put 0 star!! I would not recommend anyone to visit KFC Finland.,overall,negative
+65,The fried chicken was soft and juicy.,the fried chicken were soft and juicy,food quality,positive
+65,The chicken bucket tasted terrible.,it tasted terrible,food quality,negative
+65,"The fried chicken was not warm, terribly dry, and dark from old oil.","not even warm, terribly dry like old chewing gum and dark ( fried in the old oil)",food quality,negative
+65,The restaurant was quite crowded.,quite crowded,crowding,negative
+66,The chicken was tasteless.,the chicken was tasteless,food quality,negative
+66,The chicken skin was soaking in oil.,"the ""crispy"" skin was soaking in oil",food quality,negative
+66,The fries were thick and the inside was raw potato mush.,The fries were so thick that the inside was raw potato mush,food quality,negative
+66,The Coca Cola was good.,the coca cola I had was good,drink quality,positive
+66,"Don't go for the food, go for the drinks.",don't go for the food go for the drinks,overall,negative
+67,The chicken was very low quality.,Chicken was very low quality (lower than expected),food quality,negative
+67,The food was very expensive.,Very expensive,price perception,negative
+67,The drumsticks tasted like old fish.,drumsticks tasted like old fish,food quality,negative
+67,The strips were dry.,strips were dry,food quality,negative
+67,The crust was hard.,the crust was hard,food quality,negative
+67,They did not have a ketchup dispenser.,did not have a ketchup dispenser,condiments availability,negative
+67,They would not recommend it.,"Overall, would not recommend",overall,negative
+67,Spanish KFC got it way better.,Spanish KFC got it way better,overall,positive
+68,They take a long time to make the food.,they take a long time to make the food,ordering speed,negative
+68,The service is quite slow here in Helsinki.,the service is quite slow here in Helsinki,waiting time,negative
+68,"There was no food at almost all of the tables in the restaurant, and everyone was waiting for the food.","there was no food at almost all of the tables in the restaurant , everyone was waiting for the food",waiting time,negative
+68,"Almost all tables had no food, indicating the restaurant was crowded with waiting customers.","there was no food at almost all of the tables in the restaurant , everyone was waiting for the food",crowding,negative
+69,The overall experience was very bad.,Very BAD experience!,overall,negative
+69,"They waited for an hour and a half on Monday night, which was tolerable.","We waited for an hour and a half on Monday night, which was tolerable.",waiting time,neutral
+69,The family bucket was missing the french fries.,they didn't give us french fries(found it when back home),order accuracy,negative
+69,There was a problem of hygiene.,problem of hygiene,cleanliness,negative
+69,They got sick and had to go to the toilet after returning.,went to the toilet crazily after returning,food safety,negative
+69,They were very disappointed.,Very disappointed!!,overall,negative
+70,The customer service was awful.,customer service was awful,staff attitude,negative
+70,The customer service was not professional.,customer service was not professional,staff attitude,negative
+70,The staff insisted on speaking Finnish even though they knew Finnish.,The staff insisted on talking Finnish even tough they knew Finnish,staff attitude,negative
+70,They did not have ketchup when asked.,they didn't even have ketchup,condiments availability,negative
+70,They gave only a tiny amount of ketchup.,got a tiny ketchup,condiments availability,negative
+70,The experience was awful.,The experince was awful,overall,negative
+71,The food was dry.,Food was dry,food quality,negative
+71,There were no cookies available.,"There were no cookies at all, like the ones I had in Germany (the best I've ever had)",menu variety,negative
+71,The only gluten‑free option offered was fries.,the only gluten free option was fries,menu variety,negative
+72,The food is good in taste.,The food is good in taste,food quality,positive
+72,The waiting time can be prolonged to even 1 hour or more in rush hours.,the waiting time can be prolonged to even 1 hour or more in rush hours,waiting time,negative
+73,The queues were very long.,queues were very long,crowding,negative
+73,Customers had to wait a while to get their order.,one had to wait a while to get her/his order,waiting time,negative
+73,The staff were working as fast as humanly possible.,personnel is working as fast as humanly possible,ordering speed,positive
+73,The service became beyond slow.,stuff became beyond slow,ordering speed,negative
+73,There was only one person packing orders while another did little.,"one person packing the orders and only from time to time. One other is helping to pack from time to time, but mostly hanging around doing nothing",staffing,negative
+73,I have been waiting almost 40 minutes for my order while 8 orders were ahead.,8 orders in front of me and I am waiting for almost 40 mins now… still didn't get my order,waiting time,negative
+74,I took a 1 hour long commute to try KFC.,I took 1 hour long commute to try KFC,overall,neutral
+74,The workers were lazy and standing in the corner talking.,two lazy workers standing in corner and talking,staff attitude,negative
+74,They told the customer the restaurant was closed at 21:30 even though the website says it is open until 22:00.,was told they were closed ... 'We close at 21:30.' While the website and the door says they are open until 22:00,management,negative
+74,The company needs to correct the closing time on the door and website.,"Either the company needs to change the time to correct time when they close, on both door and website",management,negative
+74,The staff want to go home early.,maybe not hire people who want to go home early,staff attitude,negative
+75,The product ordered from the vending machine was different from what was received.,One product I ordered from the vending machine was different from the one I got physically,order accuracy,negative
+75,The flavour of the strips was not proper.,The flavour of the strips was not proper,food quality,negative
+75,There were too many kitchen staff but low efficiency.,Too many kitchen staffs (comparing with its competition) but low efficiency,staffing,negative
+75,A girl was standing at the payment counter with nothing to do because everyone paid at the vending machine.,"There was one girl standing in the payment counter with nothing to do because everybody paid at the vending machine, actually they could assign this girl more tasks, not just standing there.",staffing,negative
+75,"Another girl shouted the order number loudly, which was bad for her health.","Another girl was shouting with her throat the order number which was ready for pick up, which was so bad to her health.",staff attitude,negative
+76,The experience was one of the worst.,One of the worst experiences,overall,negative
+76,The food was served very fast.,how fast they serve the food,ordering speed,positive
+76,The chicken was uncooked.,the chickens are uncooked,food quality,negative
+76,The burgers tasted a little better.,the burgers taste are a little better,food quality,positive
+76,The food was generally disappointing.,generally DISAPPOINTING,food quality,negative
+76,It was very different from what was tried in other countries.,Very different from what I tried in other countries,overall,neutral
+76,It was a waste of money.,Waste of money,price perception,negative
+77,The service is always quick.,I am always served quickly at this restaurant.,waiting time,positive
+77,"The food was good, especially the apple pie.","The food was good, especially the apple pie!",food quality,positive
+78,There was a queue when I first visited.,there was understandably a queue,crowding,neutral
+78,It took around 40 minutes to get my order the first time.,it took around 40 minutes to get my order,waiting time,neutral
+78,The waiting time was totally acceptable.,That was a totally acceptable situation,waiting time,positive
+78,The food tasted good.,the food tasted good,food quality,positive
+78,I got an upset stomach after the food.,I got however an upset stomach after it,food safety,negative
+78,The queue was considerably shorter on my second visit.,the queue was considerably shorter,crowding,neutral
+78,It still took 40 minutes after placing the order to get my food on the second visit.,it still took 40 minutes after placing the order to get my food,waiting time,negative
+78,They have not learned how to do things quickly.,they still seem to not have learned how to do things quickly,ordering speed,negative
+78,The employees were joking with each other.,employees often just joking with one another,staff attitude,negative
+78,Employees had their masks under their noses.,having their masks under their noses,health safety,negative
+78,Staff did not take care of people waiting in line.,not even taking care of people who wait in line,staff attitude,negative
+78,Management was embarrassingly unprofessional.,this was embarassingly unprofessional,management,negative
+78,The food was pretty authentic to KFC abroad.,the food itself was pretty authentic to KFC abroad,food quality,positive
+79,The wait for the take away was over two hours.,2+ hours spent waiting for a take away,waiting time,negative
+79,"The staff wouldn't let me back in, preventing me from leaving the restaurant.",couldn't get out of the restaurant because they wouldn't let me back in,staff attitude,negative
+79,I advise not returning for the next few months until they improve basic customer service.,Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations,overall,negative
+79,"Staff prioritized easy orders over others, slowing down service.",staff selecting easy orders first over others,ordering speed,negative
+79,Two hours is excessive to observe how they work.,2 hours is more than enough to observe how you work,waiting time,negative
+79,They need to get their act together.,Get your act together,overall,negative
+79,Colonel would be ashamed of this place.,Colonel would be ashamed,overall,negative
+80,The staff was not being active.,The staff was not being active,staff attitude,negative
+80,One of the fries was missing.,one of the fries was miss that we have to ask,order accuracy,negative
+80,The chicken was missing.,chicken missing again we have to ask,order accuracy,negative
+80,They served simple water instead of apricot water.,just simple water instead of apricot water which we have to ask again,order accuracy,negative
+80,The chicken was cold.,the chicken was cold,food quality,negative
+80,The chicken seemed to have been on the shelf for a long time.,I think it has been on the shelf for quite long time,food safety,negative
+80,The fries were missing.,even the fries were missing,order accuracy,negative
+80,The staff did not apologize.,staff didn't even said sorry,staff attitude,negative
+80,The overall experience was not good.,Not really good…,overall,negative
+81,There are too many people crowded into one row with no clear queue near the entrance.,"Too many people crowded into one row so that there is no clear queue, especially near the entrance",crowding,negative
+81,"The messy queuing order makes customers closely surrounded by crowds, which is very uncomfortable.","The messy queuing order makes individual customer are closely surrounded by crowds, which is very uncomfortable, especially at this special period",crowding,negative
+81,There are no managers to maintain the queuing order.,there are no managers to maintain the queuing order,management,negative
+81,They will never go again.,Will never go again,overall,negative
+82,The order took two hours to arrive.,We waited for our order for 2 hours,waiting time,negative
+82,"The chicken preparation machine was broken, preventing order fulfillment.","the only machine that can prepare chicken is broken, so they wouldn't be able to fulfill orders",order accuracy,negative
+82,They left without receiving any food after paying and waiting.,we left home without getting any food,order accuracy,negative
+83,The KFC was the worst they have ever had.,By far the worst KFC I've ever had!,food quality,negative
+83,The food was fried flour instead of fried chicken.,All you can eat here is fried flour instead of fried chicken.,food quality,negative
+83,The wings were served cold.,serve cold wings,food quality,negative
+83,They are absolutely disappointed.,Absolutely disappointed!,overall,negative
+84,Service was too long.,Service was too long,waiting time,negative
+84,The food was made unchecked.,The food itself was made unchecked,food quality,negative
+84,The dish had barely any toppings and was a bit burnt on the side.,Barely any toppings and it was also a bit burnt on the side,food quality,negative
+84,The workers were stupid.,Stupid workers,staff attitude,negative
+84,The prices were stupid.,stupid prices,price perception,negative
+85,You should check your to-go chicken on site as soon as you get it.,recommend you to check your food on site as soon as you get,order accuracy,neutral
+85,The order included only 2 drumsticks instead of the 3 requested.,I ordered 3 drumsticks but i found out that i got only 2 drumsticks,order accuracy,negative
+85,"All staff appeared idle, which should not have happened.",all staff looked free so bad,staffing,negative
+85,The staff may not be able to correctly count drumsticks for customers.,i doubt that they are even able to offer the correct number of strips or wings in a bucket to customers,staff training,negative
+85,The restaurant should employ a counting device to ensure correct portion counts.,i think KFC will be better to employ a counting device,ordering system,negative
+85,The drumsticks looked much darker than the picture on the menu.,my drumsticks look much darker than the picture on the menu,menu accuracy,negative
+86,They got a severe stomach problem after eating there.,Got severe stomach problem after eating there,food safety,negative
+86,Nothing compares with this KFC location.,nothing compares With this one,overall,negative
+86,The drumsticks tasted like rotten chicken that had been prepared centuries ago and refried.,The drumsticks were tastes like it's made from rotten chicken which were once prepared centuries before and refried again after you order,food quality,negative
+86,The strips were dry.,The strips were dry,food quality,negative
+86,The wings were okay.,wings were okay,food quality,neutral
+86,They understand the hype of a new restaurant in the country.,I can understand the hype of a new restaurant for the first time in a country,overall,neutral
+86,The restaurant should have been prepared for this.,they should have been prepared for this,staff training,negative
+86,They need to maintain food hygiene and serve fresh chicken.,maintain the food hygiene and serve us fresh chicken,food safety,negative
+86,They had to wait for an hour after ordering.,wait anyhow for 1 hour after ordering,waiting time,negative
+87,The service was quick.,Quickly served,waiting time,positive
+87,The staff are nice and friendly.,Staff is nice and friendly,staff attitude,positive
+88,"The spicy chicken wings were not spicy, just like normal chicken wings.",spicy chicken wings but its not spicy at all. just like normal chicken wings,food quality,negative
+88,The two different dips ordered were both the same.,i order 2 different dipp via their own kiosk machine but they provide 2 same dipp,order accuracy,negative
+88,The requested dip was not available.,they said it's not available,condiments availability,negative
+88,The kiosk should show out‑of‑stock items.,They should update out of stock in their kiosk machine too,ordering system,negative
+88,Updating out‑of‑stock info would help customers choose alternatives.,That help customers to choose some other,ordering system,positive
+89,"The chicken was stale, cold and dry.",Stale cold and dry chicken,food quality,negative
+89,The meal was not worth the price.,Not worth the price,price perception,negative
+89,The Pepsi tasted like Pepsi Max even after getting a new one.,"My normal Pepsi tasted like Pepsi Max, got a new one, same issue",drink quality,negative
+89,The zinger deluxe burger seemed to be just thrown in the box.,The zinger deluxe burger seemed it was just thrown in the box,food quality,negative
+89,You can get a better and nicer meal elsewhere for the same price.,You can get a better and nicer meal elsewhere for the same price,price perception,negative
+90,The quality is a little better here than at Sello.,The quality is little better in here than Sello,food quality,positive
+90,Both places felt a little unhygienic.,both places felt little unhygienic,cleanliness,negative
+90,The ITIS mall itself feels dirty compared to Finnish standards.,ITIS mall itself feels dirty,cleanliness,negative
+90,Both KFC's in here and Sello feel gloomy as if people went for funeral food.,both KFC's in here and Sello feels gloomy,atmosphere,negative
+90,The reviewer acknowledges a bias because they like KFC.,"I like KFC, so, there will always be a bit bias",overall,neutral
+91,The overall experience was horrendous.,Horrendous all around experience,overall,negative
+91,It took 30 minutes to place the order despite automated machines being unused.,Waited 30 mins to order despite it all being automated machines that no one was using,waiting time,negative
+91,There was forced queuing to make the place appear busy.,deliberate forced queuing to make it appear busy to the public to generate interest,crowding,negative
+91,"After ordering, they waited 45 minutes for the food.",waited 45 mins for our food,waiting time,negative
+91,The order was missing a burger.,it was missing a burger,order accuracy,negative
+91,The setup was incompetent and amateurish.,most incompetent amateurish setup,overall,negative
+91,The time (3.30pm) suggests it could be worse during peak hours.,This was at 3.30pm too so i can't imagine how much worse it could be at an actual eating time,overall,negative
+91,Customers should not go unless they have an entire day to waste and want to test stress levels.,Do not go unless you have an entire day to waste and you want to test how high your blood pressure can go through stress,overall,negative
+91,The food was okay.,The food was ok,food quality,neutral
+91,They will never return.,Will never go back,overall,negative
+91,It was the worst experience they have ever had.,Worst experience i have ever had,overall,negative
+91,Staffing levels were low.,Low staffing levels,staffing,negative
+91,There were queues.,queues,crowding,negative
+92,The service was very slow and it took a very long time to get the food ready.,Very very slow service it took very long time to get my food ready,waiting time,negative
+92,There were not enough places for people to enjoy their meals.,there were not enough places for people to enjoy there meals,seating,negative
+92,The cleaning is so bad and slow.,the cleaning is so bad and slow,cleanliness,negative
+92,The trash can is always full.,the trash can is always full,cleanliness,negative
+92,The chicken drumsticks absorbed a lot of oil.,the chicken's drumsticks absorbed very much oil,food quality,negative
+92,The strips and wings were good.,the stripes and wings was good,food quality,positive
+93,The reviewer is very disappointed.,Very disappointed.,overall,negative
+93,The reviewer is super bummed.,Super bummed.,overall,negative
+93,The food tastes literally nothing like KFC.,tastes literally nothing like it,food quality,negative
+93,The crispy strips were so hard they could break a tooth.,The crispy strips were so hard I could have broken a tooth on them,food quality,negative
+93,The chicken tasted worse than most fried chicken in the country.,tasted worst than most fried chicken I've tasted in this country,food quality,negative
+93,There are no potatoes and gravy or corn on the cob.,why there's no potatoes and gravy or corn on the cob,menu variety,negative
+93,You would never pay 70 cents for a sauce in America.,you'd never pay 70 cents a sauce in America either,price perception,negative
+94,The restaurant opened later than the advertised 11:00 time.,"Easter holiday hours say they open at 11:00. At 11:25, they were still casually wiping the tables…",waiting time,negative
+94,The staff were casually wiping the tables at 11:25.,"At 11:25, they were still casually wiping the tables…",staff attitude,negative
+95,The service was disappointing.,really disappointed with the service,staff attitude,negative
+95,The Caesar salad arrived without cutlery.,it came without cutlery,order accuracy,negative
+95,The staff said they didn't have a fork and told the customer to eat however they could.,"they told that they don't have a fork, eat however you can",staff attitude,negative
+96,Both visits were not good.,both experiences were not good,overall,negative
+96,"The restaurant did not have fries, forcing me to buy adult portions for my son because kids portions were unavailable.",they didn't have fries so had to buy adult portions for my son as kids portions didn't exist outside of a meal,menu variety,negative
+96,The meals cost way more than expected because fries were not included.,cost way more than the meals,price perception,negative
+96,My order was wrong.,order it was wrong,order accuracy,negative
+96,It took over 30 minutes to replace the order.,over 30 minutes to replace the order,waiting time,negative
+96,The food was served cold.,it was cold,food quality,negative
+96,The kitchen staff played on her phone while I was waiting.,person in the kitchen ... was playing on her phone the whole time I was waiting,staff attitude,negative
+97,The service was very poor and there was no warm welcome at the kiosk.,"The service was very poor, not warm welcome at the kiosk",staff attitude,negative
+97,The premises was not clean at all.,The premises was not clean at all,cleanliness,negative
+97,"The chicken and fries were not cooked properly, with the chicken drenched in oil.","chicken and the fries were not cooked properly, chicken being drenching with oil",food quality,negative
+97,The fries were so natural with a potato smell and taste.,Fries were so 'natural' with potato smell and taste ;).,food quality,negative
+97,I had been waiting to get the original KFC but it was unavailable.,"I had been waiting to get my hands on the ""original KFC"" at this place but all in vain!",waiting time,negative
+97,"I would recommend other places such as Burger King, McDonald's, and Hesburger instead.",I would recommend (and have seen) the other places such as Burger King + McDonald's + Hesburger swarming with crowd.,overall,positive
+97,There is no more KFC at this location.,"Afterall, no more KFC at this location at least (ItäKeskus).",overall,negative
+98,The service at this KFC is extremely slow.,Possibly the slowest KFC in the universe.,ordering speed,negative
+98,The waiting times are much longer than in the UK.,"Half as fast as the service in the 🇬🇧 UK, the waiting times and cues would be shorter.",waiting time,negative
+98,The tables have not been wiped for over an hour.,No one has been out to wipe the tables in the past hour.,cleanliness,negative
+99,The reviewer was excited to try KFC in Finland.,Was so excited to try kfc in Finland,overall,positive
+99,"The order arrived really fast, within about 10 minutes.",came really fast like with in 10 min,ordering speed,positive
+99,The food was cold and not tasty at all.,was cold and not tasty at all,food quality,negative
+99,They are disappointed and will never return.,Really dispointed not going back again ever,overall,negative
+100,The customer service was very very bad.,VERY VERY BAD CUSTOMER SERVICE,staff attitude,negative
+100,The staff had a very very very bad attitude.,THE STAFF HAVE A VERY VERY VERY BAD ATTITUDE,staff attitude,negative
+100,The staff talked to customers rudely.,They talk to customers rudely,staff attitude,negative
+100,It was the worst place they ever visited in Helsinki.,The worst place i ever visited in helsinki,overall,negative
+101,The food was delicious.,Everything is so delicious,food quality,positive
+101,The manager helped them understand their food choices.,Manager Ajay Sharma helped me to understand my choice food,staff attitude,positive
+101,"The manager provided helpful assistance, showing good management.",Manager Ajay Sharma helped me to understand my choice food,management,positive
+101,They were happy to talk with the staff.,Happy to talk such staff,staff attitude,positive
+102,The KFC chicken and burgers were tasty.,Tasty KFC chicken and burgers,food quality,positive
+102,The restaurant gets quite crowded.,the restaurant gets quite crowded,crowding,negative
+102,Orders take a while to complete.,orders take a while to complete,waiting time,negative
+102,The reviewer recommends visiting if you have time to wait.,I recommend visiting,overall,positive
+103,The waiting time was 15 minutes.,Waited there for 15 minutes,waiting time,negative
+103,The staff member apologized.,person in the counter there told me he is sorry,staff attitude,neutral
+103,The counter had nothing to sell.,he don't have anything to sell,order accuracy,negative
+103,The experience was very disappointing.,Very disappointing,overall,negative
+103,They had run out of everything.,runout of everything,order accuracy,negative
+103,They are not intending to run this place longer.,They are not intending to run this place longer,management,negative
+104,The food took over an hour to arrive.,Have to wait +1 hour to get the food,waiting time,negative
+104,"Orders placed after them were served before theirs, which was unfair.",people who ordered after us got the food,ordering speed,negative
+104,They will not return to eat here.,Would be the last time eating here sadly,overall,negative
+104,The restaurant needs more chairs.,need to have more chairs,seating,negative
+105,"The chicken was dry, hard, and tasted like ordinary chicken.","dry, hard chicken that just tastes like ordinary chicken",food quality,negative
+105,Massive amounts of chicken were served.,Massive amounts of,portion size,neutral
+105,KFC does not include sauces by default.,not include sauces by default,condiments availability,negative
+105,The restaurant is an overhyped failure and no one would queue for it twice.,"Biggest overhype fail since Cyberpunk 2077, I don't believe anyone would queue for this twice",overall,negative
+106,The reviewer was not satisfied at all.,NOT SATISFIED at all,overall,negative
+106,The chicken tasted just like normal chicken.,taste just like normal chicken in my opinion,food quality,negative
+106,No gravy was included with the meal.,NO GRAVY INCLUDED,condiments availability,negative
+106,The mashed potato selection was limited.,mash potato limited selection,menu variety,negative
+106,"KFC in Finland is less satisfying than in New Zealand, Australia, or the Philippines.",philippine kfc is bit more satisfying than here in finland,overall,negative
+106,The reviewer hopes the food will improve in the future.,Hope it gets better in future,overall,neutral
+106,The staff need more training to be efficient.,train the staff more to be efficient,staff training,negative
+107,The chicken was okay but could have been cooked more.,Chimken okay seems like it could be cooked more,food quality,negative
+107,The Jaffa was a bit tasteless.,Jaffa was a bit tasteless for some reason,food quality,negative
+107,The Pepsi was a bit better.,Pepsi a bit better,drink quality,positive
+107,The restaurant was fairly busy.,Fairly busy,crowding,negative
+107,The restaurant was loud.,loud,energy,negative
+107,It took about 20 minutes to get the food.,Took 20 mins to get food or so,waiting time,negative
+108,Food was not good.,Food was not good,food quality,negative
+108,The drumsticks were not cooked well and were smelly.,drumsticks not cooked well and smelly,food quality,negative
+109,The line was long.,The line was long,crowding,negative
+109,It took 40 minutes to get our food.,it took 40 minutes to get our food,waiting time,negative
+109,I got my food 20 minutes before the others.,I got my food 20 minutes before the others,waiting time,negative
+109,The food got a bit cold.,it got a bit cold,food quality,negative
+109,The food was expensive.,The food was expensive,price perception,negative
+109,The food tasted good.,it tasted good,food quality,positive
+109,Overall it was worth going for the experience.,Overall it was worth going for the experience,overall,positive
+109,I would not go there often.,i would not go there often,overall,negative
+110,I encountered a problem with my receipt.,I encountered problem with my receipt,receipt issue,negative
+110,Alisha was quick to help.,staff named alisha was quick to help,staff attitude,positive
+110,The food was delivered fast.,got my food fast,ordering speed,positive
+110,The food was really good.,it was really good,food quality,positive
+110,They will definitely visit again.,will definitely visit again,overall,positive
+111,The wait was one hour.,Waited 1 hour,waiting time,negative
+111,"The refund was promised but never received, just a fake promise.",was promised to get my refund and cafe but there was nothing even she didn't come to give my refund just fake promise,refund handling,negative
+111,The staff member did not come to give the refund and gave a fake promise.,she didn't come to give my refund just fake promise,staff attitude,negative
+112,"The hot wings are not very spicy, which makes them child‑friendly.",Hot wings aren't really spicy which is child-friendly,food quality,neutral
+112,The order was overcooked.,my order was overcooked,food quality,negative
+112,"Both wings and strips were super dry, feeling like chewing wood.",Both wings and strips were super dry! Felt like chewing wood,food quality,negative
+112,It takes around 50‑60 minutes to get food during rush hours.,it takes around 50-60 minutes to get food,waiting time,negative
+113,The fast‑food place was the slowest ever.,Slowest fast-food place of all time,ordering speed,negative
+113,The staff were just standing around looking confused.,Staff just standing around looking confused,staff training,negative
+113,Orders were fulfilled randomly instead of following the queue.,"Orders getting fulfilled randomly, not according to the queue",ordering system,negative
+113,The restaurant does not live up to the standards of other European KFCs.,Does not live up the standards of other european KFC's,food quality,negative
+114,Food is good.,Food is good,food quality,positive
+114,Customer service is good also.,customer service is good also,staff attitude,positive
+114,You have to wait for your order a very long time.,you have to wait for your order a very long time,waiting time,negative
+114,The food is already a bit cold by the time it arrives.,it's already a bit cold,food quality,negative
+114,The food is not that crispy.,not that crispy,food quality,negative
+115,There is no display for the order numbers.,No display for the numbers of your order,ordering system,negative
+115,The child meal is not good.,Child meal is not good,food quality,negative
+115,Paying 4 euro just for a paper toy is overpriced.,pay 4 euro just for a paper toy,price perception,negative
+116,Really disappointed.,Really disappointed,overall,negative
+116,The chicken was not crispy.,Not crispy at all,food quality,negative
+116,The chicken seemed to have been made at least 7 days ago.,Looks like the chicken made at least 7 days ago,food safety,negative
+117,The food was very salty.,The food was very salty,food quality,negative
+117,We can't able to eat.,we can't able to eat,food quality,negative
+117,The experience was very bad.,Very bad experience,overall,negative
+118,The chicken was pretty good.,it was pretty good,food quality,positive
+118,The waiting times are quite long.,the waiting times are quite long,waiting time,negative
+118,It is not suitable for customers in a hurry.,not if you are in a hurry,waiting time,negative
+118,Overall I recommend the place.,overall i recommend,overall,positive
+119,The experience will be disappointing compared to KFC overseas.,you will be disappointed,overall,negative
+119,The meat is not juicy.,The meat is impressed and not juicy,food quality,negative
+119,Service waits 20-30 minutes late.,Service waits 20-30 minutes late,waiting time,negative
+119,The service is good.,only service is good,staff attitude,positive
+120,"They wouldn't accept the campaign code, claiming it was already used.",they wouldn't take it as they claimed it was already used,refund handling,negative
+120,The service is a scam.,Scam service,overall,negative
+120,There was zero customer service.,0 customer service,staff attitude,negative
+122,The service was extremely poor.,Extremely poor and slow service,staff attitude,negative
+122,The service was extremely slow.,Extremely poor and slow service,waiting time,negative
+122,"The chicken wings arrived 26 minutes later, after the customer had finished their meal.",got my chicken wings later after 26 mins when I already finished my meal,waiting time,negative
+122,The cleanliness was poor.,cleanliness is also poor,cleanliness,negative
+122,The customer was very disappointed.,Very disappointed,overall,negative
+123,Staff mostly just stood around and chatted.,Staff mostly just stood around and chatted,staff attitude,negative
+123,It took an hour to get our order.,took an hour to get our order,waiting time,negative
+123,Wolt orders were dealt with much faster.,Wolt orders seemed to be dealt with much faster,waiting time,positive
+123,Customers at the location got their orders slower than Wolt orders.,than the customers who were at the location,waiting time,negative
+124,The food is really average and not up to KFC standard.,"Food is really average, definitely not KFC standard",food quality,negative
+124,The restaurant needs more staff working.,seriously needs more staff working…,staffing,negative
+124,Customers should not have to wait over 45 minutes after ordering.,i shouldn't have to wait anywhere for over 45min after ordering,waiting time,negative
+125,The food is fairly good.,Food is fairly good,food quality,positive
+125,The serving is extremely slow.,serving is extremely slow,waiting time,negative
+125,They can only serve around 10 meals per hour.,Only capable to serve around 10 meals per hour,ordering speed,negative
+125,The service is low efficient and entirely unacceptable.,low efficient and entirely unacceptable,overall,negative
+126,The food made them sick with diarrhea and they have been feeling ill for two days.,we both have got diarrhea and are feeling sick for two days now,food safety,negative
+126,They do not care about service quality because they were poisoned.,I dont care if service is good as long as i have got poisoned,overall,negative
+127,The visit was a waste of coming.,This was waste of coming,overall,negative
+127,We waited 10-20 for the machine to work.,we waited for 10-20 for the machine to work,waiting time,negative
+127,The machine was slow to work.,we waited for 10-20 for the machine to work,ordering system,negative
+128,The restaurant is total garbage and not recommended to anyone.,"Total garbage, I would not recommend this to anyone.",overall,negative
+128,"There were no side dishes, only chicken.","No sidedishes, just chicken.",menu variety,negative
+128,The sauces were provided in supersmall plastic boxes.,Sauces in supersmall plastic boxes.,condiments availability,negative
+128,"The fast‑food was the worst they have ever had, even crappier that Taco Bell.",worst fastfood Ive ever had (even crappier that Taco Bell),food quality,negative
+129,The popcorn chicken was perfect.,Popcorn chicken 10 points. Perfect.,food quality,positive
+129,The popcorn chicken had a real taste.,got popcorn chicken with real taste,food quality,positive
+129,"The popcorn chicken was a bit spicy, as it should be.",A bit spicy as it should be,food quality,positive
+130,Burgers and wraps are good.,burgers/wraps are good,food quality,positive
+130,Burgers and wraps are affordable.,burgers/wraps are good and affordable,price perception,positive
+130,The fried chicken is too expensive.,the fried chicken itself is too expensive,price perception,negative
+132,The experience was so bad.,My experience was so bad,overall,negative
+132,There are not a lot of orders going on inside.,It's not alot of orders going on inside,crowding,neutral
+132,The customer had to wait outside in a queue before ordering even for take away.,I have to wait outside in queue before I can make order even if it's take away,waiting time,negative
+132,The reviewer asks the service to be managed well.,Please manage your service well,overall,negative
+133,The KFC experience was perfect as expected.,"Pretty much the KFC experience you'd expect, perfect!",overall,positive
+133,The selection is not as big as KFCs in England but still good.,"Selection isn't as big as the KFCs in England, but still good",menu variety,positive
+133,The reviewer recommends the restaurant.,Recommended.,overall,positive
+134,"The ordering machine only allows payment with a card, preventing the order.",the machine only allows you to pay for the order you made with a card,ordering system,negative
+135,The chicken tastes amazing.,Chicken tastes amazing!,food quality,positive
+135,The prices are reasonable.,Reasonable prices.,price perception,positive
+135,The value for money is top for fast food.,Top fast food value for money.,price perception,positive
+135,The order came quickly.,My order came quickly.,ordering speed,positive
+135,Everything was well.,All well.,overall,positive
+137,The waiting time was 30 minutes.,I waited food for30min,waiting time,negative
+137,The staff quit a lot.,The ppl quit a lot,staffing,negative
+138,I expected too much.,Clearly I expected too much.,overall,negative
+138,They needed to wait 15 minutes for the food.,needed to wait 15 minutes,waiting time,negative
+138,The drumstick meal was limp and tasteless.,a limp tasteless result,food quality,negative
+139,The order took 20 minutes to be prepared.,It took 20 minutes to prepare my order,waiting time,negative
+139,They stole my burger.,they even stole my burger,order accuracy,negative
+139,The reviewer advises to avoid this place.,Avoid this place at all costs!,overall,negative
+140,You know what you get at KFC.,This is KFC so you know what you get,overall,neutral
+140,The food was ok.,Food was ok,food quality,neutral
+140,There are often some offers.,there often some offers,promotions,neutral
+140,The order automats are good.,order automats so good,ordering system,positive
+141,They couldn't serve me in Finnish.,They couldn't serve me in Finnish,staff training,negative
+141,I shouldn't buy food in Finland now if I don't know English.,I shouldn't buy food in Finland now if I don't know English,overall,negative
+142,The order was missing the potato chips.,they didn't put potatoes chips inside,order accuracy,negative
+142,There was a big line.,big line,crowding,negative
+142,They had to wait for two hours again.,two hours,waiting time,negative
+142,It was a bad experience.,bad experience,overall,negative
+142,Food should be checked and opened before leaving.,check and open your food before you leave,food safety,negative
+143,The service took 30 minutes for a small order.,The service took so long took us 30min just for an small order,waiting time,negative
+144,The queue took an hour to move despite few people ordering inside.,queue didn't moved for 1h even there were not so many ppl ordering inside the restaurant,waiting time,negative
+144,The food was nice.,Food was nice,food quality,positive
+145,The ice cream was appreciated.,Thank you for the ice cream,food quality,positive
+146,The chicken was juiciest.,Juciest chicken,food quality,positive
+147,The order was for a normal bucket but a spicy one was delivered.,I ordered normal bucket for my children but I got spicy one,order accuracy,negative
+147,No one in the family eats spicy food.,no one in our family eat spicy,food quality,negative
+147,The customer service was very poor.,Very poor customer service,staff attitude,negative
+148,The restaurant is always packed.,Always packed,crowding,negative
+148,Orders take forever.,orders take forever,waiting time,negative
+148,The staff is rude and unprofessional.,the staff is rude and unprofessional,staff attitude,negative
+148,The service was terrible.,Terrible service,overall,negative
+148,You should not waste your time or money here.,Don't waste your time or money here,overall,negative
+150,The wait was not worth it.,Not worth the wait,waiting time,negative
+150,The place is worth trying when there is no line.,"If there is no line, you should give it a go",crowding,positive
+150,Customers should check the line number before ordering.,check the latest number on the line before ordering,crowding,neutral
+151,The wait for food was two hours.,First 2 HR wait for food,waiting time,negative
+151,The food was not worth the time and money.,not worth the time and money,price perception,negative
+151,The queue stretched outdoors in the cold and dry.,"standing in a queue that stretches outdoors in cold , dry",crowding,negative
+151,The chicken was dry and had no spice.,dry chicken with no spice what so ever,food quality,negative
+151,The chicken tasted nothing like what they have tasted in other countries.,nothing like what I have tasted in other countries,food quality,negative
+152,KFC has always been meh for the reviewer.,KFC has always been 'meh' for me,food quality,negative
+152,"The service was lightning fast, deserving five stars.",5 stars for LIGHTNING FAST service,ordering speed,positive
+152,Hesburger should take notes.,Hesburger should take notes,overall,negative
+153,The food was very good.,Very good food,food quality,positive
+153,The service by manager Ajay Sharma was ultimate.,Ultimate service by manager Ajay Sharma,management,positive
+153,Well-done!,Well-done!,overall,positive
+154,The KFC was the worst they have ever had.,That was the worse KFC I ever had in my life.,overall,negative
+154,The wings were overcooked and tasteless.,The wings were overcooked and tasteless.,food quality,negative
+154,It was a terrible experience.,Terrible experience.,overall,negative
+155,The wings are definitely worth trying.,Definitely try the wings,food quality,positive
+155,Desis will love the spice.,Desis will love the spice,food quality,positive
+155,The food is halal.,Halal,halal certification,positive
+155,The food is good.,good,food quality,positive
+156,The food was too cold.,Food was too cold,food quality,negative
+156,The place was too dirty.,place was too dirty,cleanliness,negative
+156,The experience was bad.,Bad experience,overall,negative
+156,You should not go there if you want clean food.,If u guys looking for a clean food don't go there seriously!,overall,negative
+157,The service was slow.,Slow,waiting time,negative
+157,The service was bad.,bad service,staff attitude,negative
+157,The food was mediocre.,mid food,food quality,negative
+157,They recommend going somewhere else.,just go somewhere Else,overall,negative
+158,The KFC was great.,Great KFC,overall,positive
+158,The crispy wings are recommended.,I'd recommend the crispy wings,food quality,positive
+158,The original drumsticks were not crispy enough.,it wasn't crispy enough,food quality,negative
+159,The order was normal but arrived ultra spicy.,ordered normal but got ultra spicy instead,order accuracy,negative
+159,The food was ultra spicy.,ultra spicy,food quality,negative
+159,The food caused stomach pain for days.,had stomach pain for days,food safety,negative
+160,The food was cold.,My food was cold,food quality,negative
+160,The food tasted awful.,it tasted awful,food quality,negative
+160,The cheese was cold and not even melted at all.,the cheese was cold and not even melted av all,food quality,negative
+160,It was very expensive.,It was very expensive too,price perception,negative
+161,The service was very bad.,Very bad and bad service,staff attitude,negative
+161,They do not recommend it.,I do not recommend it,overall,negative
+161,The order was wrong.,"When you take an order, you must make sure of it because it is wrong",order accuracy,negative
+161,They prefer to go to Chitir Chicken instead.,I prefer to go to Chitir Chicken,overall,negative
+162,It was pretty good.,Pretty good,overall,positive
+162,It was a bit dirty.,a bit dirty,cleanliness,negative
+163,The service is really poor.,The service is really poor,staff attitude,negative
+163,The workers were lazy and had no interest in customer service.,the workers was so lazy they had no interest in costumer service,staff attitude,negative
+163,The reviewer is very disappointed with KFC's standard.,Is this a standard of kfc very dispointed,overall,negative
+164,KFC delivers very quickly.,KFC will be @ur door step like a speed of light,ordering speed,positive
+165,The food contains toxins and chemicals.,toxins and chemicals from food,food safety,negative
+166,The restaurant is one of the most luxurious.,one of the most luxurious restaurants,luxury,positive
+166,They liked the street food.,I liked the street food,food quality,positive
+166,The order was quick.,quick order,ordering speed,positive
+167,The taste was really bad.,The taste was really bad,food quality,negative
+167,It took ages.,It took ages,waiting time,negative
+167,The order was incomplete.,the order was incomplete,order accuracy,negative
+167,They will never return.,Never again!,overall,negative
+168,The service was very good and excellent.,It's a very good and excellent service,service quality,positive
+168,All the staff were very helpful.,All the staff were very helpful,staff attitude,positive
+169,The order took 45 minutes.,It took 45min for my order of 15 chicken strips and 2 sodas.,waiting time,negative
+169,There was no apology or acknowledgment of poor service.,Not even an apology or acknowledgment of poor service.,staff attitude,negative
+170,It was too expensive.,Too expencive,price perception,negative
+170,Orders get mixed up.,Orders get mixed up,order accuracy,negative
+170,The zinger burger was cold.,zinger burger was cold,food quality,negative
+170,The batter on the drumsticks was soggy.,batter on the drumsticks was soggy,food quality,negative
+170,The reviewer was very disappointed.,Very disappointed,overall,negative
+171,The venue needs extensions to help customers get plares in seat and eat.,needs extensions to help customers get plares in seat and eat,seating,negative
+172,The door always slams instead of closing softly.,The door is always slamming instead of closing softly.,door operation,negative
+172,The food is Rockstar excellent.,The food is Rockstar excellent!,food quality,positive
+173,The food was finger licking good.,Finger licking good,food quality,positive
+174,Customer service was zero.,Custmer service 0,service quality,negative
+175,,,,
+176,Oona did some wonderful service.,Oona did some wonderfull service!,service quality,positive
+176,The reviewer hopes the service will be noticed.,I hope this will be noticed,overall,positive
+177,The burgers were cold.,cold burgers,food quality,negative
+177,The mayonnaise quality was very bad.,majonese quality very bad,food quality,negative
+177,There was a shower of ketchup.,a shower of ketchup,condiments availability,negative
+177,The cheese was not melted.,the cheese was not melted,food quality,negative
+177,The experience was horrible.,horrible,overall,negative
+177,The overall experience was -3.,-3 experience,overall,negative
+178,The waiting time was unsatisfactory.,I was not happy with the waiting time.,waiting time,negative
+178,They waited more than 1 hour without being served.,I wait more than 1 hour and nothing was served.,waiting time,negative
+178,People who arrived later received their orders sooner.,People came later get their order sooner than me.,waiting time,negative
+178,The situation was really annoying.,Really annoying.,overall,negative
+179,The place is quite busy most of the time.,Quite busy most of the time,crowding,negative
+179,It is a good place to eat.,Good place to eat,overall,positive
+180,The service was poor.,Poor service,service quality,negative
+180,The staff don't speak Finnish.,they don't speak Finnish,staff training,negative
+180,There are no bathrooms.,there are no bathrooms,restroom availability,negative
+181,The wait was 2 hours.,Waited for 2 hours,waiting time,negative
+181,It was worth it.,it was worth it,overall,positive
+181,The burbur was juicy.,burbur was juicy,food quality,positive
+181,The chimken was nice.,chimken was nice,food quality,positive
+182,There was no place to sit.,No place to sit 🪑,seating,negative
+182,Customers had to wait a long time for seating and for the food.,have to wait for long time & also for the food I had to wait,waiting time,negative
+182,They didn't like the food because it was not as expected.,"Didn't like food, not as expected",food quality,negative
+183,The tables and seats were filthy.,Filthy tables and seats,cleanliness,negative
+183,The chicken wings were not good.,the chickenwings are not good,food quality,negative
+183,The tortillas were good.,The only good thing was their tortillas,food quality,positive
+184,The chicken strips are just rock.,Chicken stripces is just rock,food quality,negative
+184,The price is insane.,price is insane,price perception,negative
+184,The french fries are good.,french fries is good,food quality,positive
+186,The place is very nice.,Very nice place,energy,positive
+186,The meal is delivered in less than 5 mins.,You get your meal in let than 5 mins,service quality,positive
+187,They ordered crispy chicken but received plain chicken.,We ordered crispy chicken but got just chicken.,order accuracy,negative
+187,The chicken was not crispy.,We ordered crispy chicken but got just chicken.,food quality,negative
+187,They want their money back for the non‑crispy chicken.,We want our crispy money back.,refund handling,negative
+188,The picture does not match what you get.,What you see in picture is not what you get,menu accuracy,negative
+189,The waiting time was almost one hour.,waiting time almost one hour,waiting time,negative
+189,The staff moved like snails in the kitchen.,Staff moving like snails in the kitchen,staff attitude,negative
+190,The chicken was bland.,The chicken was bland,food quality,negative
+190,The sauce cup was too small to dip the chicken in.,sauce cup too small to dip the chicken in,condiments availability,negative
+190,The experience was disappointing.,"Honestly, dissapointing",overall,negative
+190,They will not try this again.,No need to try this again,overall,negative
+191,They can't even make burgers properly.,They cant even make burgers. Properly,food quality,negative
+192,The service was really slow at KFC.,The service seems to be really slow at KFC,service quality,negative
+192,Customers waited over 20 minutes for their orders.,Everyone ended up waiting for over 20 minutes for their orders,waiting time,negative
+192,The food was okay.,Food was okay,food quality,neutral
+193,The food quality and taste were the worst compared to others they have tasted.,Worst food quality and taste compared to others I have tasted!!,food quality,negative
+194,The wait was 2 hours.,waiting for 2 hours,waiting time,negative
+194,The crispy machine is broken.,the crispy machine is broken,service quality,negative
+194,The staff were very unprofessional.,Very unprofessional,staff attitude,negative
+195,The quality of the food is quite bad.,The quality of the food he's quite bad,food quality,negative
+195,This is the worst KFC they have been to.,this is the worst,overall,negative
+195,The waiting time for takeout was 20 minutes.,20 minutes waiting for a takeout,waiting time,negative
+196,The food was so good.,The food was so good,food quality,positive
+196,They liked it.,it was quite I liked it,overall,positive
+196,The service was good.,the service was good,service quality,positive
+197,The order was missing gravy and popcorn chicken.,No gravy or popcorn chicken,order accuracy,negative
+197,The reviewer suggests consulting the KFC global brand book.,Please consult KFC global brand book,overall,negative
+198,Spicy chicken strips are really good.,Spicy chicken strips are really good,food quality,positive
+198,Service quality is also good.,Service quality is also good,service quality,positive
+199,The KFC is probably the best in Finland.,Probably the best Kfc in Finland.,food quality,positive
+200,It is worth the money you spend.,Worth for money you spend,price perception,positive
+200,The food has good taste.,Good taste foods,food quality,positive
+201,The KFC is pretty good.,pretty goooood,overall,positive
+202,The vegetarian menu was nothing good.,The vegetarian menu was nothing good,food quality,negative
+202,The prices were quite expensive.,Quite expensive,price perception,negative
+202,The service was slow.,slow service,waiting time,negative
+203,Very good.,Very good,overall,positive
+203,The dip was wonderful with the fried chicken.,The dip was wonderful with the fried chicken,food quality,positive
+204,The food was cold.,The food we got was cold,food quality,negative
+204,The fries were extremely stale.,the fries had been sitting out for who knows how long because they were extremely stale,food quality,negative
+204,They will not go again.,would not go again,overall,negative
+205,Sello and isomena have better service.,Sello and isomena have better service,service quality,positive
+205,Sello and isomena have better food.,Sello and isomena have better food,food quality,positive
+206,The quality of chickens is not suitable.,The quality of chickens isn't suitable at all.,food quality,negative
+207,The food quality was better than KFC's.,Had better quality kfc,food quality,positive
+207,The management was very bad during the opening days.,Very bad management in the opening days,management,negative
+209,"The chicken is great, especially hot wings.","The chicken is great, especially hot wings",food quality,positive
+209,It is too crowded.,Too crowd though,crowding,negative
+210,The food quality was average and not impressive.,Average quality of food,food quality,negative
+210,The atmosphere was average and not impressive.,atmosphere,atmosphere,negative
+211,The food was really amazing.,Food was really amazing,food quality,positive
+211,The service was amazing.,as will service,service quality,positive
+212,Everything was good.,Everything was good,overall,positive
+212,The food was good.,especially the food,food quality,positive
+212,The workers were good.,the workers as well,staff attitude,positive
+213,The food was excellent.,Excellent food,food quality,positive
+213,The service was excellent.,Excellent food and service,service quality,positive
+214,The place is exciting.,Exciting place,energy,positive
+214,There was a delay in collecting the order.,had delay in collecting order,ordering speed,negative
+215,The burgers were terribly small.,Terribly small and misleading burgers,portion size,negative
+215,The burgers were misleading.,Terribly small and misleading burgers,menu accuracy,negative
+215,The experience was a bit of a joke.,Bit of a joke really,overall,negative
+216,The place is lovely.,Lovely 😍,overall,positive
+216,I like it.,I like it,overall,positive
+217,The food was good.,good food,food quality,positive
+217,The place is nice.,Nice,overall,positive
+217,It is near to the metro station.,near to metro station,location proximity,positive
+218,The wait times were insane.,Insane wait times,waiting time,negative
+218,The chicken was fine once I got it.,Chicken was fine once I got it,food quality,positive
+219,The service was slow.,Slow,ordering speed,negative
+219,The staff barely moved and executed random orders.,The staff barely moves they execute random orders,staff attitude,negative
+219,People who ordered after us received their orders first.,People ordering after us got it first,waiting time,negative
+220,The tables have a bit of crums.,Tables have a bit of crums,cleanliness,negative
+220,It still was okay.,it still was okay,overall,positive
+221,It was just amazing.,Just amazing,overall,positive
+223,Waiting for a few pieces of chicken for one hour is ridiculous.,Waiting few piece of chicken for one hour is just ridiculous,waiting time,negative
+223,They will not return to this place.,Newer again to this place,overall,negative
+224,There were too many small children.,Too many small children,crowding,negative
+224,The food was good.,Food good,food quality,positive
+225,The customer service was the worst.,Worst customer service,service quality,negative
+225,The food was yucky.,Yucky food,food quality,negative
+225,The burgers were served cold.,cold burgers,food quality,negative
+225,The drinks had no fizz.,drinks which ran out of fizz,drink quality,negative

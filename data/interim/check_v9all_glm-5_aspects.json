@@ -1,0 +1,90 @@
+[
+ {
+  "name": "crowd",
+  "description": "How crowded the restaurant is and the number of people waiting."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long the customer waited to order or to get the food."
+ },
+ {
+  "name": "staff training",
+  "description": "How well trained and prepared the staff are."
+ },
+ {
+  "name": "safety",
+  "description": "Safety measures and conditions in the restaurant, including covid-19 protocols."
+ },
+ {
+  "name": "staff attitude",
+  "description": "The mood, attitude and demeanor of the staff."
+ },
+ {
+  "name": "seating",
+  "description": "The availability and amount of seating for customers."
+ },
+ {
+  "name": "ordering system",
+  "description": "The functionality and reliability of the ordering system and screens."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Sauces, ketchup and dips, and whether they are available."
+ },
+ {
+  "name": "restaurant comparison",
+  "description": "How the restaurant compares to other locations or branches."
+ },
+ {
+  "name": "cleanliness",
+  "description": "How clean the restaurant and its facilities are."
+ },
+ {
+  "name": "experience",
+  "description": "The overall feeling and emotional impact of the visit."
+ },
+ {
+  "name": "refunds",
+  "description": "Requests for refunds and how the restaurant handles money back."
+ },
+ {
+  "name": "menu accuracy",
+  "description": "How accurately the menu items match the advertised pictures and descriptions."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order was complete and correct."
+ },
+ {
+  "name": "facilities",
+  "description": "The physical condition, functionality and upkeep of the restaurant building and equipment."
+ },
+ {
+  "name": "management",
+  "description": "How the management handles issues and runs the restaurant."
+ },
+ {
+  "name": "access",
+  "description": "How easy or difficult it is to enter the restaurant."
+ },
+ {
+  "name": "staff performance",
+  "description": "How well the staff and security perform their jobs and handle customer demand."
+ },
+ {
+  "name": "portion size",
+  "description": "The amount or size of the food and drink portions served."
+ },
+ {
+  "name": "opening hours",
+  "description": "The restaurant's operating hours and whether they are accurate or adhered to."
+ },
+ {
+  "name": "parking",
+  "description": "Parking availability, cost and issues at or near the restaurant."
+ }
+]

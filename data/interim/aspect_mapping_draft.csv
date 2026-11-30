@@ -1,0 +1,35 @@
+original aspect,opinions,final aspect,why,description
+staff training,19,? (Q1),YOUR CHOICE,The level of staff preparation and training for handling situations.
+staffing,8,? (Q1),YOUR CHOICE,Number of staff available to serve customers and handle demand.
+food safety,11,? (Q2),YOUR CHOICE,"Safety of the food, including contamination or ingredients that cause illness."
+health safety,8,? (Q2),YOUR CHOICE,Measures and decisions related to public health concerns such as COVID-19.
+condiments availability,13,? (Q3),YOUR CHOICE,"Provision of complimentary sauces, ketchup, or other side condiments."
+menu variety,10,? (Q4),YOUR CHOICE,Availability of additional menu items or side dishes beyond those currently offered.
+portion size,7,? (Q4),YOUR CHOICE,"Size of food portions, such as fries or other side items."
+menu accuracy,6,? (Q4),YOUR CHOICE,"How correctly the menu represents the actual dishes, including descriptions and pictures."
+halal certification,3,? (Q4),YOUR CHOICE,Whether the restaurant provides halal‑certified food or menu items.
+lighting,1,? (Q5),YOUR CHOICE,"Issues related to lighting such as flickering, brightness, or malfunction."
+location proximity,1,? (Q6),YOUR CHOICE,"How close the restaurant is to public transport or other landmarks, indicating convenience of access."
+energy,5,atmosphere,AI merge v2,"The overall vibe, liveliness, and dynamic feel of the place."
+atmosphere,2,atmosphere,AI merge v2,(used by the AI without a description)
+luxury,1,atmosphere,proposed (feel of the place),Perception of the restaurant’s upscale or high‑end feel.
+cleanliness,26,cleanliness,unchanged,"Cleanliness of tables, floors, and overall environment in the restaurant."
+drink quality,8,drinks,your rule: drinks separate (as SemEval),"Quality of beverages served, including taste, temperature, and proportion of ice to drink."
+crowding,29,facilities,your rule: space under facilities,"The number of people waiting or present, indicating how crowded the venue is."
+seating,10,facilities,your rule: space under facilities,Availability of seats for customers.
+restroom availability,3,facilities,your rule: space under facilities,"Presence, accessibility, and convenience of restroom facilities for customers."
+door operation,1,facilities,your rule: space under facilities,"Issues with doors opening, closing, or slamming in the restaurant."
+food quality,229,food quality,unchanged,"Taste, temperature, freshness, and overall quality of the food."
+management,11,management,unchanged,Quality of management and oversight of restaurant operations.
+order accuracy,42,order accuracy,unchanged,"Whether the order arrived complete and correct, including missing or wrong items."
+ordering system,22,ordering machine,your rule: machine faults = ordering machine,Reliability and functionality of the ordering interface and progress display.
+overall,164,overall,unchanged,(rule category)
+refund handling,6,payment,AI merge v2 + your rule: payment,How requests for refunds or compensation are dealt with by the restaurant.
+receipt issue,1,payment,AI merge v2 + your rule: payment,"Problems related to the receipt, billing, or payment documentation."
+price perception,25,price,your rule: price,Customer's perception of the cost or price relative to the offering.
+promotions,1,price,your rule: price,"Presence of special offers, discounts, or deals."
+beverage availability,2,product availability,your rule: out of stock = product availability,Whether requested drinks such as sodas are provided to the customer.
+service quality,13,service,your rule: service = general service,"Overall quality of the service provided, including speed, helpfulness, and professionalism."
+staff attitude,82,staff attitude,unchanged,The demeanor and emotional state of staff toward customers.
+waiting time,94,waiting time,your rule: one waiting time,"How long customers wait for service, orders, or seating."
+ordering speed,23,waiting time,your rule: one waiting time,How quickly an order can be placed or requested.

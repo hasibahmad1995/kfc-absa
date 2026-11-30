@@ -1,0 +1,15 @@
+,1 baseline,2 rules,3 rules + examples,3 rules + examples (notebook 23 run)
+F1 (22 blind),0.88 (0.81-0.95),0.79 (0.65-0.90),0.89 (0.80-0.96),0.89 (0.81-0.95)
+precision,0.82 (0.72-0.92),0.82 (0.70-0.93),0.87 (0.79-0.95),0.84 (0.77-0.92)
+recall,0.96 (0.89-1.00),0.77 (0.58-0.93),0.90 (0.80-0.98),0.94 (0.84-1.00)
+F1 aspect only,0.93,0.85,0.90,0.91
+3 seen reviews correct,3/4/0,3/1/0,3/0/0,3/0/0
+opinions per review,3.6,2.7,2.9,3.2
+prompt tokens / review,388,1424,9851,9851
+cached,282,952,8225,9400
+output tokens / review,441,3790,2012,2225
+thinking / review,321,3469,1706,1897
+cost 25 reviews ($),0.0029,0.0808,0.0374,
+estimate 225 reviews ($),0.03,0.76,0.34,
+seconds 25 reviews,60.0,1120.0,486.0,
+labels outside the lists,[],[],[],[]

@@ -1,0 +1,78 @@
+[
+ {
+  "name": "queue length",
+  "description": "Number of people waiting, crowd size and how busy the restaurant is."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long customers wait for service, ordering or receiving food."
+ },
+ {
+  "name": "staff competence",
+  "description": "Skill level, training and preparedness of staff to handle customers."
+ },
+ {
+  "name": "health safety",
+  "description": "Adherence to health guidelines and safety measures such as COVID-19 protocols."
+ },
+ {
+  "name": "staff attitude",
+  "description": "The demeanor, mood and friendliness of the staff."
+ },
+ {
+  "name": "seating",
+  "description": "Availability of seats for customers while they wait or dine."
+ },
+ {
+  "name": "order taking speed",
+  "description": "How quickly staff take and process customer orders."
+ },
+ {
+  "name": "order system",
+  "description": "Reliability and correctness of the ordering/display system, including order numbers."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and overall quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Availability of sauces, ketchup and other dipping items."
+ },
+ {
+  "name": "authenticity",
+  "description": "How closely the restaurant matches the style, menu and experience of its counterpart in another country, reflecting authenticity."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order was complete, correct and matched what was requested."
+ },
+ {
+  "name": "lighting",
+  "description": "Condition and behavior of the restaurant's lighting, such as flickering or illumination issues."
+ },
+ {
+  "name": "management",
+  "description": "How managers handle problems, resolve issues, and overall effectiveness of restaurant management."
+ },
+ {
+  "name": "menu options",
+  "description": "Availability and variety of menu items such as sides, extras, and additional dishes beyond the main offerings."
+ },
+ {
+  "name": "portion size",
+  "description": "Size and amount of food portions, such as fries, burgers, and other items."
+ },
+ {
+  "name": "operating hours",
+  "description": "Accuracy and consistency of the restaurant's advertised opening and closing times with its actual operating hours."
+ },
+ {
+  "name": "parking",
+  "description": "Issues related to parking availability, restrictions, tickets, and access for customers."
+ },
+ {
+  "name": "customer service operations",
+  "description": "Effectiveness and reliability of basic customer service processes such as order handling, communication, and issue resolution."
+ }
+]
