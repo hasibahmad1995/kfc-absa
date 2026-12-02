@@ -1,0 +1,1025 @@
+{
+ "10": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "Sentence 1 complains about how many people were waiting; the opening date is the context. Crowding is about the place.",
+     "evidence": [
+      "nearly a month after the grand opening",
+      "there were too many people waiting at the place"
+     ],
+     "opinion": "About a month after the grand opening, there were too many people waiting at this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "Place"
+     ],
+     "sub_aspect": "crowding"
+    },
+    {
+     "why": "The wait is stated twice, so one opinion with both quotes; \"takes ages\" repeats the 2 hours.",
+     "evidence": [
+      "It took us 2 hours to receive our takeaway orders",
+      "waiting to receive one takes ages"
+     ],
+     "opinion": "The customer waited 2 hours to receive their takeaway orders, which they say takes ages.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "waiting time for takeaway orders"
+    },
+    {
+     "why": "The suggestion shows a fault: the staff were not trained or prepared for this situation.",
+     "evidence": [
+      "The staff should have been better trained and prepared for situations of overflooding diners"
+     ],
+     "opinion": "The staff at this KFC were not well trained or prepared to handle a flood of diners.",
+     "sentiment": "negative",
+     "aspects": [
+      "Management"
+     ],
+     "sub_aspect": "staff training"
+    },
+    {
+     "why": "A decision the customer judges as wrong during the pandemic; \"as in our case\" is the context.",
+     "evidence": [
+      "As in our case, they decided to lure everyone inside and close the gate",
+      "despite covid-19 is still tensed these days"
+     ],
+     "opinion": "In the customer's case, this KFC decided to lure everyone inside and close the gate even though covid-19 was still a serious concern.",
+     "sentiment": "negative",
+     "aspects": [
+      "Management"
+     ],
+     "sub_aspect": "crowd handling during covid"
+    },
+    {
+     "why": "How the staff seemed to the customer.",
+     "evidence": [
+      "They also seemed rather annoyed and tired"
+     ],
+     "opinion": "The staff at this KFC seemed annoyed and tired.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "staff manner"
+    },
+    {
+     "why": "Standing for 2 hours is the consequence of no seats, so it stays in the same opinion.",
+     "evidence": [
+      "There were no seats, so we had to stand throughout those 2 hours"
+     ],
+     "opinion": "There were no seats at this KFC, so the customer had to stand for the whole 2 hours.",
+     "sentiment": "negative",
+     "aspects": [
+      "Place"
+     ],
+     "sub_aspect": "seats"
+    },
+    {
+     "why": "\"but\" separates the fast ordering from the long wait, so it is its own positive point.",
+     "evidence": [
+      "Requesting a takeaway order was fast"
+     ],
+     "opinion": "Requesting a takeaway order at this KFC was fast.",
+     "sentiment": "positive",
+     "aspects": [
+      "Ordering system"
+     ],
+     "sub_aspect": "placing takeaway orders"
+    },
+    {
+     "why": "The problem, what it looked like, and \"needs improving\" all judge the same thing, so one opinion.",
+     "evidence": [
+      "The progress screen and perhaps the ordering system also had problems",
+      "some order numbers were still shown although they were taken already",
+      "That should be taken into notice and needs improving"
+     ],
+     "opinion": "The order progress screen and possibly the ordering system at this KFC had problems, showing order numbers that had already been taken, which the customer says needs improving.",
+     "sentiment": "negative",
+     "aspects": [
+      "Ordering system"
+     ],
+     "sub_aspect": "progress screen"
+    },
+    {
+     "why": "\"On the bright side\" marks this as the positive point of the review.",
+     "evidence": [
+      "On the bright side, the food was quite good"
+     ],
+     "opinion": "The food at this KFC was quite good.",
+     "sentiment": "positive",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "food"
+    },
+    {
+     "why": "A verdict on the whole visit, never left out; the double negative in the review means the waiting is not worth it.",
+     "evidence": [
+      "I'd recommend that you wait a few more months to try out the food",
+      "I don't think spending hours waiting isn't worth it that much here"
+     ],
+     "opinion": "The customer recommends waiting a few more months before trying this KFC because spending hours waiting is not worth it.",
+     "sentiment": "negative",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "recommendation"
+    }
+   ],
+   "wishes": [],
+   "skipped": [
+    {
+     "quote": "They don't offer complimentary ketchup or any dippings here, so we used our own.",
+     "why": "A complaint about the restaurant's policy of not giving free ketchup or dips, with no wish expressed."
+    }
+   ]
+  },
+  "usage": {
+   "prompt_tokens": 9242,
+   "cached_tokens": 0,
+   "completion_tokens": 4796,
+   "reasoning_tokens": 3770
+  }
+ },
+ "185": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "One sentence judging one thing: the taste of the food, compared with Bangladesh. A comparison is written as what it says about this KFC.",
+     "evidence": [
+      "The food tastes much better than Bangladesh KFC."
+     ],
+     "opinion": "The food at this KFC tastes much better than at KFC in Bangladesh.",
+     "sentiment": "positive",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "taste compared with other KFCs"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9035,
+   "cached_tokens": 0,
+   "completion_tokens": 272,
+   "reasoning_tokens": 156
+  }
+ },
+ "121": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "One sentence judging the whole restaurant, never left out. A comparison with other KFCs is written about this KFC.",
+     "evidence": [
+      "Worst KFC I ever had."
+     ],
+     "opinion": "This KFC is the worst KFC the customer has ever had.",
+     "sentiment": "negative",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "compared with other KFCs"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9032,
+   "cached_tokens": 0,
+   "completion_tokens": 160,
+   "reasoning_tokens": 53
+  }
+ },
+ "208": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "A verdict on the whole restaurant, never left out.",
+     "evidence": [
+      "Never come again"
+     ],
+     "opinion": "The customer will never come to this KFC again.",
+     "sentiment": "negative",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "coming back"
+    },
+    {
+     "why": "A comparison with KFC elsewhere, written about this KFC. The 1 stars and the complaints after it show the customer means it is worse.",
+     "evidence": [
+      "not like the other country"
+     ],
+     "opinion": "This KFC is not as good as KFC in other countries.",
+     "sentiment": "negative",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "compared with KFC in other countries"
+    },
+    {
+     "why": "A direct complaint about the cleanliness of the place.",
+     "evidence": [
+      "The place not clean"
+     ],
+     "opinion": "The place at this KFC is not clean.",
+     "sentiment": "negative",
+     "aspects": [
+      "Cleanliness"
+     ],
+     "sub_aspect": "general cleanliness"
+    },
+    {
+     "why": "The ellipsis marks sarcasm, and the customer writes informally. With the 1 stars and the complaints around it, \"good for sit\" means the opposite: the dirty place is not good to sit in.",
+     "evidence": [
+      "and good for sit"
+     ],
+     "opinion": "The place at this KFC is not good to sit in.",
+     "sentiment": "negative",
+     "aspects": [
+      "Place"
+     ],
+     "sub_aspect": "sitting"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9044,
+   "cached_tokens": 0,
+   "completion_tokens": 3481,
+   "reasoning_tokens": 3149
+  }
+ },
+ "149": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "The whole review is one feeling about the visit as a whole: it brought the customer's childhood memories back, so it belongs to Overall.",
+     "evidence": [
+      "Childhood memories RELIVED"
+     ],
+     "opinion": "Visiting this KFC brought the customer's childhood memories back.",
+     "sentiment": "positive",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "general impression"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9029,
+   "cached_tokens": 0,
+   "completion_tokens": 232,
+   "reasoning_tokens": 131
+  }
+ },
+ "222": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "Two things are judged, so two opinions. \"Quick order\" is praise of how fast ordering went.",
+     "evidence": [
+      "Quick order"
+     ],
+     "opinion": "Ordering at this KFC was quick.",
+     "sentiment": "positive",
+     "aspects": [
+      "Ordering system"
+     ],
+     "sub_aspect": "ordering speed"
+    },
+    {
+     "why": "The second thing: the food.",
+     "evidence": [
+      "delicious food"
+     ],
+     "opinion": "The food at this KFC is delicious.",
+     "sentiment": "positive",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "food"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9030,
+   "cached_tokens": 0,
+   "completion_tokens": 170,
+   "reasoning_tokens": 26
+  }
+ },
+ "136": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "How long the customer waited.",
+     "evidence": [
+      "30 minutes waiting for my food"
+     ],
+     "opinion": "The customer waited 30 minutes for their food at this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "waiting time"
+    },
+    {
+     "why": "Asking for the money back is what the customer did because of the wait, so both parts of the sentence are quoted.",
+     "evidence": [
+      "30 minutes waiting for my food and I asked my money back"
+     ],
+     "opinion": "The customer asked for their money back at this KFC after waiting 30 minutes for their food.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "asking for money back"
+    },
+    {
+     "why": "A verdict on the whole restaurant, never left out.",
+     "evidence": [
+      "never again I will eat in kfc"
+     ],
+     "opinion": "The customer will never eat at this KFC again.",
+     "sentiment": "negative",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "coming back"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9047,
+   "cached_tokens": 8960,
+   "completion_tokens": 2348,
+   "reasoning_tokens": 2104
+  }
+ },
+ "28": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "Both halves mean the same: the item does not match the picture, so the verdict stays together with its reason. The complaint is about how the menu shows the item versus what the customer got.",
+     "evidence": [
+      "this menu was a joke",
+      "has nothing to do with the picture"
+     ],
+     "opinion": "What the customer got at this KFC looked nothing like the menu picture, which they found a joke.",
+     "sentiment": "negative",
+     "aspects": [
+      "Menu & portions"
+     ],
+     "sub_aspect": "menu picture versus actual food"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9039,
+   "cached_tokens": 8960,
+   "completion_tokens": 869,
+   "reasoning_tokens": 735
+  }
+ },
+ "131": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "\"okay\" is neutral.",
+     "evidence": [
+      "Chicken is okay"
+     ],
+     "opinion": "The chicken at this KFC is okay.",
+     "sentiment": "neutral",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "chicken"
+    },
+    {
+     "why": "Spicy tasting the same as non-spicy is a flaw of the food, so the words give the direction.",
+     "evidence": [
+      "Spicy and non spicy taste exactly same.."
+     ],
+     "opinion": "The spicy and non-spicy chicken at this KFC taste exactly the same.",
+     "sentiment": "negative",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "spicy and non-spicy chicken"
+    },
+    {
+     "why": "The missing fries and \"didnt even get right order\" judge the same thing in the same way, so one opinion with both quotes.",
+     "evidence": [
+      "Family bucket that we ordered was missing fries",
+      "didnt even get right order?"
+     ],
+     "opinion": "The customer's family bucket was missing fries, so they did not get the order they ordered.",
+     "sentiment": "negative",
+     "aspects": [
+      "Order accuracy"
+     ],
+     "sub_aspect": "missing fries"
+    },
+    {
+     "why": "How long the customer waited.",
+     "evidence": [
+      "waited 45min"
+     ],
+     "opinion": "The customer waited 45 minutes at this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "waiting time"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9057,
+   "cached_tokens": 8960,
+   "completion_tokens": 927,
+   "reasoning_tokens": 604
+  }
+ },
+ "3": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "Sentence 1 holds two problems (the light, finding a seat), so two opinions. The light is part of the space.",
+     "evidence": [
+      "The light was blinking"
+     ],
+     "opinion": "A light at this KFC was blinking.",
+     "sentiment": "negative",
+     "aspects": [
+      "Place"
+     ],
+     "sub_aspect": "lighting"
+    },
+    {
+     "why": "The second problem in the sentence; \"hustle\" is a typo for \"hassle\".",
+     "evidence": [
+      "it was a hustle to find a good place to sit down"
+     ],
+     "opinion": "It was a hassle for the customer to find a good place to sit at this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "Place"
+     ],
+     "sub_aspect": "seating"
+    },
+    {
+     "why": "Sentence 2 praises how the manager handled the problems from sentence 1, which give \"all issues\" its meaning.",
+     "evidence": [
+      "The light was blinking and it was a hustle to find a good place to sit down",
+      "the manager resolved all issues neatly"
+     ],
+     "opinion": "The manager at this KFC neatly resolved the problems with the blinking light and the seating.",
+     "sentiment": "positive",
+     "aspects": [
+      "Management"
+     ],
+     "sub_aspect": "manager response"
+    },
+    {
+     "why": "A second way the manager is judged: he did more than expected.",
+     "evidence": [
+      "He went above and beyond"
+     ],
+     "opinion": "The manager at this KFC went above and beyond.",
+     "sentiment": "positive",
+     "aspects": [
+      "Management"
+     ],
+     "sub_aspect": "manager response"
+    }
+   ],
+   "wishes": [],
+   "skipped": [
+    {
+     "quote": "(evening shift, 06.06.26)",
+     "why": "Says when it happened; no opinion."
+    }
+   ]
+  },
+  "usage": {
+   "prompt_tokens": 9068,
+   "cached_tokens": 9024,
+   "completion_tokens": 1245,
+   "reasoning_tokens": 862
+  }
+ },
+ "9": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "The feeling (\"extremely satisfied\") and the verdict (\"All were great!\") are about the same chicken, so they stay together as one opinion.",
+     "evidence": [
+      "we were extremely satisfied with our Chicken",
+      "All were great!"
+     ],
+     "opinion": "The customer was extremely satisfied with the chicken at this KFC and found it great.",
+     "sentiment": "positive",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "chicken"
+    },
+    {
+     "why": "\"All were great!\" covers the items listed, so one opinion per item.",
+     "evidence": [
+      "We tried the Original and Spicy Strips, Hot Wings and Coleslaw.",
+      "All were great!"
+     ],
+     "opinion": "The Spicy Strips at this KFC were great.",
+     "sentiment": "positive",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "spicy strips"
+    },
+    {
+     "why": "The next item under the same \"All were great!\".",
+     "evidence": [
+      "We tried the Original and Spicy Strips, Hot Wings and Coleslaw.",
+      "All were great!"
+     ],
+     "opinion": "The Hot Wings at this KFC were great.",
+     "sentiment": "positive",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "hot wings"
+    },
+    {
+     "why": "The last item under the same \"All were great!\".",
+     "evidence": [
+      "We tried the Original and Spicy Strips, Hot Wings and Coleslaw.",
+      "All were great!"
+     ],
+     "opinion": "The Coleslaw at this KFC was great.",
+     "sentiment": "positive",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "coleslaw"
+    },
+    {
+     "why": "Staff and security are judged as two groups, so two opinions. The high demand is the reason for the praise, so it stays with it.",
+     "evidence": [
+      "the staff and security are doing an amazing job",
+      "given the demand is so high"
+     ],
+     "opinion": "The staff at this KFC are doing an amazing job given how high the demand is.",
+     "sentiment": "positive",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "staff under high demand"
+    },
+    {
+     "why": "The second group praised in the same sentence.",
+     "evidence": [
+      "the staff and security are doing an amazing job",
+      "given the demand is so high"
+     ],
+     "opinion": "The security at this KFC is doing an amazing job given how high the demand is.",
+     "sentiment": "positive",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "security under high demand"
+    }
+   ],
+   "wishes": [
+    {
+     "why": "A wish for an item the restaurant does not offer, so it has no sentiment. \"Please!\" repeats the request.",
+     "evidence": [
+      "I only wish that you bring the Mashed Potatoes and GRAVY... Please!"
+     ],
+     "wish": "The customer wishes this KFC offered mashed potatoes and gravy.",
+     "aspects": [
+      "Menu & portions"
+     ],
+     "sub_aspect": "mashed potatoes and gravy"
+    }
+   ],
+   "skipped": [
+    {
+     "quote": "After 3 attempts we finally got in!!",
+     "why": "Proves the high demand that the customer mentions with the praise; no opinion of its own."
+    },
+    {
+     "quote": "Having had KFC in Denmark, Thailand and most recently Poland(also, grew up in the states)..",
+     "why": "Background about the customer's experience with KFC elsewhere; only introduces the satisfaction already written."
+    }
+   ]
+  },
+  "usage": {
+   "prompt_tokens": 9127,
+   "cached_tokens": 8960,
+   "completion_tokens": 6122,
+   "reasoning_tokens": 5391
+  }
+ },
+ "85": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "The core fault of the visit; the sarcastic \"Just 3 drumsticks!\" makes the same point, so one opinion quoting both places. It was a to-go order, found only when opened.",
+     "evidence": [
+      "I ordered 3 drumsticks but i found out that i got only 2 drumsticks when i opened the to-go container",
+      "Just 3 drumsticks!"
+     ],
+     "opinion": "The customer ordered 3 drumsticks to go at this KFC but got only 2 in the container.",
+     "sentiment": "negative",
+     "aspects": [
+      "Order accuracy"
+     ],
+     "sub_aspect": "missing drumstick in to-go order"
+    },
+    {
+     "why": "The advice is a suggestion that shows to-go orders here can be wrong, so it is an opinion, not a wish.",
+     "evidence": [
+      "If you order your chicken to go, i recommend you to check your food on site as soon as you get"
+     ],
+     "opinion": "The customer recommends checking your to-go order on site as soon as you get it at this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "Order accuracy"
+     ],
+     "sub_aspect": "to-go order reliability"
+    },
+    {
+     "why": "The verdict \"should not have happened\" stays together with its reason, that all the staff looked free.",
+     "evidence": [
+      "I hope the staff made a mistake but this mistake should not have happened because all staff looked free so bad"
+     ],
+     "opinion": "The customer thinks the mistake with their to-go order should not have happened because all the staff at this KFC looked free.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "staff care"
+    },
+    {
+     "why": "The sarcasm about counting and the counting-device joke make the same point, so one opinion quoting both places.",
+     "evidence": [
+      "If the \"3\" is kind of a big number for staff to count, i doubt that they are even able to offer the correct number of strips or wings in a bucket to customers",
+      "Or i think KFC will be better to employ a counting device."
+     ],
+     "opinion": "The customer doubts the staff at this KFC can give the correct number of strips or wings in a bucket, joking that KFC should employ a counting device.",
+     "sentiment": "negative",
+     "aspects": [
+      "Order accuracy"
+     ],
+     "sub_aspect": "correct piece counts"
+    },
+    {
+     "why": "A complaint about how the food looked, kept together with the customer's suspicion about the cause.",
+     "evidence": [
+      "i don't understand why my drumsticks look much darker than the picture on the menu",
+      "Is it because the cooking oil has been overused? Who knows."
+     ],
+     "opinion": "The customer's drumsticks at this KFC looked much darker than the picture on the menu, and the customer suspects the cooking oil may have been overused.",
+     "sentiment": "negative",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "appearance compared with menu picture"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9187,
+   "cached_tokens": 0,
+   "completion_tokens": 6413,
+   "reasoning_tokens": 5773
+  }
+ },
+ "12": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "The first sentence is a comparison with KFC abroad; the later sentence about frying makes the same point and gives the customer's belief about the cause, so one opinion with both quotes.",
+     "evidence": [
+      "The taste is not same that I have eaten abroad",
+      "Don't know how they fried those chicken but it appears not same way as abroad"
+     ],
+     "opinion": "The food at this KFC does not taste the same as KFC abroad, and the customer believes it is not fried the same way.",
+     "sentiment": "negative",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "taste compared with KFC abroad"
+    },
+    {
+     "why": "A general judgment of the food quality.",
+     "evidence": [
+      "The quality is very poor."
+     ],
+     "opinion": "The quality of the food at this KFC is very poor.",
+     "sentiment": "negative",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "food quality"
+    },
+    {
+     "why": "The wait to try KFC for the first time in Finland, the decision to skip it next time, and the disappointment are one verdict on the whole restaurant, never left out; the comparison with other places is kept as the customer's reason.",
+     "evidence": [
+      "Waited to eat 1st time in Finland",
+      "with poor quality I skip it next and eat somewhere else where they know how make better fried chicken with good crust",
+      "I am so disappointed that no more KFC in Finland!"
+     ],
+     "opinion": "The customer had waited to eat at KFC for the first time in Finland, but is so disappointed with the poor quality that they will skip this KFC next time, eat somewhere else where the fried chicken and crust are better, and never eat at KFC in Finland again.",
+     "sentiment": "negative",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "verdict"
+    },
+    {
+     "why": "Sentence 4 holds two waits, so two opinions. Waiting to order is about the ordering process.",
+     "evidence": [
+      "Waited 15 min to order"
+     ],
+     "opinion": "The customer waited 15 minutes to order at this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "waiting to order"
+    },
+    {
+     "why": "The second wait in the same sentence.",
+     "evidence": [
+      "and 1 hour to get them"
+     ],
+     "opinion": "The customer waited an hour to get their food at this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "waiting for food"
+    },
+    {
+     "why": "The Original XL is judged in two ways (crust, chicken), so two opinions.",
+     "evidence": [
+      "I ordered original XL which had crust but it was not crispy at all"
+     ],
+     "opinion": "The crust on the customer's Original XL at this KFC was not crispy at all.",
+     "sentiment": "negative",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "Original XL crust"
+    },
+    {
+     "why": "The second judgment of the same item.",
+     "evidence": [
+      "chicken no juicy"
+     ],
+     "opinion": "The chicken in the customer's Original XL at this KFC was not juicy.",
+     "sentiment": "negative",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "Original XL chicken juiciness"
+    },
+    {
+     "why": "Both sentences say the same thing, the fries being very small, so one opinion with both quotes. Size is about the portion.",
+     "evidence": [
+      "Also very small fries.",
+      "Smallest fries bag size I ever seen."
+     ],
+     "opinion": "The customer's fries portion at this KFC was very small, the smallest fries bag they have ever seen.",
+     "sentiment": "negative",
+     "aspects": [
+      "Menu & portions"
+     ],
+     "sub_aspect": "fries portion size"
+    },
+    {
+     "why": "A different item, judged on dryness.",
+     "evidence": [
+      "The spicy wings were very dried."
+     ],
+     "opinion": "The spicy wings at this KFC were very dry.",
+     "sentiment": "negative",
+     "aspects": [
+      "Food"
+     ],
+     "sub_aspect": "spicy wings"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9160,
+   "cached_tokens": 8960,
+   "completion_tokens": 4988,
+   "reasoning_tokens": 4110
+  }
+ },
+ "74": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "The event and the contradiction are one point: the customer arrived during what should be opening hours and was told it was closed. The suggestion to fix the times shows the fault: the posted hours are wrong.",
+     "evidence": [
+      "I got in at 21:35 and was told they were closed",
+      "'We close at 21:30.'",
+      "While the website and the door says they are open until 22:00.",
+      "Either the company needs to change the time to correct time when they close, on both door and website"
+     ],
+     "opinion": "The customer arrived at 21:35 and was told this KFC was closed at 21:30, even though the website and the door say it is open until 22:00.",
+     "sentiment": "negative",
+     "aspects": [
+      "Management"
+     ],
+     "sub_aspect": "posted opening hours"
+    },
+    {
+     "why": "The staff are judged as lazy, with what they said and the customer's belief about why they closed early, which stays with the verdict.",
+     "evidence": [
+      "by two lazy workers standing in corner and talking",
+      "'We have our orders' the girl said.",
+      "or maybe not hire people who want to go home early"
+     ],
+     "opinion": "Two lazy staff members who stood in the corner talking and said they had their own orders told the customer the restaurant was closed, and the customer thinks they wanted to go home early.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "staff attitude"
+    }
+   ],
+   "wishes": [],
+   "skipped": [
+    {
+     "quote": "I took 1 hour long commute to try KFC.",
+     "why": "Says how far the customer travelled; no opinion about the restaurant."
+    },
+    {
+     "quote": "I thought I would go in the last hour when it would be less busy.",
+     "why": "The customer's plan for the visit; no opinion."
+    }
+   ]
+  },
+  "usage": {
+   "prompt_tokens": 9149,
+   "cached_tokens": 0,
+   "completion_tokens": 3102,
+   "reasoning_tokens": 2695
+  }
+ },
+ "79": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "How long the customer waited for their takeaway.",
+     "evidence": [
+      "2+ hours spent waiting for a take away.."
+     ],
+     "opinion": "The customer waited over 2 hours for their takeaway order at this KFC.",
+     "sentiment": "negative",
+     "aspects": [
+      "Delivery & takeout"
+     ],
+     "sub_aspect": "waiting time for takeaway"
+    },
+    {
+     "why": "The customer's belief about the cause of the ticket is kept. Being blocked by staff so that they could not even leave is about how the staff handle customers.",
+     "evidence": [
+      "Got a parking ticket because couldn't get out of the restaurant because they wouldn't let me back in."
+     ],
+     "opinion": "The customer got a parking ticket because staff at this KFC would not let them back into the restaurant, so they could not get out.",
+     "sentiment": "negative",
+     "aspects": [
+      "Service"
+     ],
+     "sub_aspect": "handling of customers"
+    },
+    {
+     "why": "A verdict on the whole restaurant, made in three places with the same meaning, so one opinion with all quotes.",
+     "evidence": [
+      "Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations.",
+      "Get your act together.",
+      "Colonel would be ashamed."
+     ],
+     "opinion": "The customer tells people not to come to this KFC for the next few months until it learns basic customer service, and says it should get its act together because the Colonel would be ashamed of it.",
+     "sentiment": "negative",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "recommendation"
+    },
+    {
+     "why": "How the staff work the orders: they pick easy orders first instead of putting customers first.",
+     "evidence": [
+      "You guys just don't know how to prioritize your customers, instead I see staff selecting easy orders first over others."
+     ],
+     "opinion": "Staff at this KFC select the easy orders first over others instead of prioritizing customers.",
+     "sentiment": "negative",
+     "aspects": [
+      "Management"
+     ],
+     "sub_aspect": "prioritizing orders"
+    }
+   ],
+   "wishes": [],
+   "skipped": [
+    {
+     "quote": "Thanks for that.",
+     "why": "Sarcasm that only repeats the anger about the parking ticket."
+    },
+    {
+     "quote": "Yes, 2 hours is more than enough to observe how you work.",
+     "why": "Repeats the 2 hours and only proves the observation of how the staff work."
+    }
+   ]
+  },
+  "usage": {
+   "prompt_tokens": 9133,
+   "cached_tokens": 0,
+   "completion_tokens": 4879,
+   "reasoning_tokens": 4364
+  }
+ },
+ "81": {
+  "answer": {
+   "opinions": [
+    {
+     "why": "Sentences 1 and 2 make the same point: the queue is messy and crowded, so one opinion quoting both. The feeling of discomfort is the effect of the messiness, so it stays with it.",
+     "evidence": [
+      "Too many people crowded into one row so that there is no clear queue, especially near the entrance.",
+      "The messy queuing order makes individual customer are closely surrounded by crowds, which is very uncomfortable, especially at this special period."
+     ],
+     "opinion": "At this KFC the queuing is messy and crowded, with no clear queue near the entrance, and the customer felt very uncomfortable being closely surrounded by crowds, especially at this special period.",
+     "sentiment": "negative",
+     "aspects": [
+      "Place"
+     ],
+     "sub_aspect": "crowded, unclear queuing"
+    },
+    {
+     "why": "A separate missing thing: nobody keeps order in the queue. Who should do it names the aspect.",
+     "evidence": [
+      "And there are no managers to maintain the queuing order."
+     ],
+     "opinion": "There are no managers at this KFC to maintain the queuing order.",
+     "sentiment": "negative",
+     "aspects": [
+      "Management"
+     ],
+     "sub_aspect": "queue management"
+    },
+    {
+     "why": "A verdict on the whole restaurant, never left out.",
+     "evidence": [
+      "Will never go again."
+     ],
+     "opinion": "The customer will never go to this KFC again.",
+     "sentiment": "negative",
+     "aspects": [
+      "Overall"
+     ],
+     "sub_aspect": "coming back"
+    }
+   ],
+   "wishes": [],
+   "skipped": []
+  },
+  "usage": {
+   "prompt_tokens": 9087,
+   "cached_tokens": 8960,
+   "completion_tokens": 2925,
+   "reasoning_tokens": 2591
+  }
+ }
+}

@@ -1,0 +1,4097 @@
+{
+ "1-1-Order accuracy": {
+  "target": "cheeseburger",
+  "opinion_word": "missing",
+  "quality": "completeness"
+ },
+ "1-2-Food": {
+  "target": "food",
+  "opinion_word": "okay",
+  "quality": "overall"
+ },
+ "1-3-Order accuracy": {
+  "target": "staff",
+  "opinion_word": "careless",
+  "quality": "order accuracy"
+ },
+ "2-1-Order accuracy": {
+  "target": "takeaway orders",
+  "opinion_word": "incomplete",
+  "quality": "completeness"
+ },
+ "2-2-Ordering system": {
+  "target": "receipt",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "2-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "3-1-Place": {
+  "target": "lighting",
+  "opinion_word": "blinking",
+  "quality": "condition"
+ },
+ "3-2-Place": {
+  "target": "seating",
+  "opinion_word": "hassle",
+  "quality": "availability"
+ },
+ "3-3-Management": {
+  "target": "manager",
+  "opinion_word": "helpful",
+  "quality": "service"
+ },
+ "4-1-Food": {
+  "target": "food",
+  "opinion_word": "tastes just like kfc",
+  "quality": "taste"
+ },
+ "4-2-Food safety": {
+  "target": "chicken",
+  "opinion_word": "cooked",
+  "quality": "doneness"
+ },
+ "4-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "5 stars",
+  "quality": "overall"
+ },
+ "5-1-Food": {
+  "target": "chicken",
+  "opinion_word": "tasty",
+  "quality": "taste"
+ },
+ "5-2-Food": {
+  "target": "chicken strips",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "5-3-Extras": {
+  "target": "sauces",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "5-4-Ordering system": {
+  "target": "ordering machines",
+  "opinion_word": "simple",
+  "quality": "usability"
+ },
+ "5-5-Service": {
+  "target": "wait",
+  "opinion_word": "not too bad",
+  "quality": "speed"
+ },
+ "5-6-Service": {
+  "target": "queue",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "6-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "6-2-Food": {
+  "target": "chicken",
+  "opinion_word": "raw",
+  "quality": "cooking"
+ },
+ "6-2-Food safety": {
+  "target": "chicken",
+  "opinion_word": "raw",
+  "quality": "doneness"
+ },
+ "6-3-Order accuracy": {
+  "target": "burger",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "6-4-Menu & portions": {
+  "target": "nuggets",
+  "opinion_word": "tiny",
+  "quality": "size"
+ },
+ "6-5-Food": {
+  "target": "nuggets",
+  "opinion_word": "strange",
+  "quality": "appearance"
+ },
+ "6-6-Order accuracy": {
+  "target": "order",
+  "opinion_word": "missing",
+  "quality": "completeness"
+ },
+ "6-7-Order accuracy": {
+  "target": "order",
+  "opinion_word": "missing",
+  "quality": "completeness"
+ },
+ "6-8-Ordering system": {
+  "target": "ordering system",
+  "opinion_word": "faulty",
+  "quality": "reliability"
+ },
+ "7-1-Food": {
+  "target": "chicken",
+  "opinion_word": "pink",
+  "quality": "doneness"
+ },
+ "7-1-Food safety": {
+  "target": "chicken",
+  "opinion_word": "pink",
+  "quality": "doneness"
+ },
+ "7-1-Management": {
+  "target": "chicken",
+  "opinion_word": "pink",
+  "quality": "doneness"
+ },
+ "7-2-Food": {
+  "target": "chicken",
+  "opinion_word": "pink",
+  "quality": "doneness"
+ },
+ "7-2-Food safety": {
+  "target": "chicken",
+  "opinion_word": "pink",
+  "quality": "safety"
+ },
+ "8-1-Food": {
+  "target": "vegetarian chicken",
+  "opinion_word": "realistic",
+  "quality": "overall"
+ },
+ "9-1-Food": {
+  "target": "chicken",
+  "opinion_word": "satisfied",
+  "quality": "overall"
+ },
+ "9-2-Food": {
+  "target": "chicken",
+  "opinion_word": "great",
+  "quality": "taste"
+ },
+ "9-3-Food": {
+  "target": "spicy strips",
+  "opinion_word": "great",
+  "quality": "taste"
+ },
+ "9-4-Food": {
+  "target": "wings",
+  "opinion_word": "great",
+  "quality": "taste"
+ },
+ "9-5-Food": {
+  "target": "coleslaw",
+  "opinion_word": "great",
+  "quality": "overall"
+ },
+ "9-6-Service": {
+  "target": "staff",
+  "opinion_word": "amazing",
+  "quality": "overall"
+ },
+ "9-7-Service": {
+  "target": "security staff",
+  "opinion_word": "amazing",
+  "quality": "overall"
+ },
+ "10-1-Place": {
+  "target": "restaurant",
+  "opinion_word": "overcrowded",
+  "quality": "capacity"
+ },
+ "10-2-Service": {
+  "target": "takeaway orders",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "10-3-Management": {
+  "target": "staff",
+  "opinion_word": "untrained",
+  "quality": "training"
+ },
+ "10-4-Management": {
+  "target": "crowd control",
+  "opinion_word": "careless",
+  "quality": "safety"
+ },
+ "10-5-Service": {
+  "target": "staff",
+  "opinion_word": "annoyed",
+  "quality": "manner"
+ },
+ "10-6-Place": {
+  "target": "seats",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "10-7-Ordering system": {
+  "target": "ordering system",
+  "opinion_word": "fast",
+  "quality": "speed"
+ },
+ "10-8-Ordering system": {
+  "target": "order progress screen",
+  "opinion_word": "needs improving",
+  "quality": "accuracy"
+ },
+ "10-9-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "10-10-Extras": {
+  "target": "ketchup",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "10-11-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not worth it",
+  "quality": "overall"
+ },
+ "11-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "11-2-Service": {
+  "target": "service",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "12-1-Food": {
+  "target": "fried chicken",
+  "opinion_word": "different",
+  "quality": "taste"
+ },
+ "12-2-Food": {
+  "target": "food",
+  "opinion_word": "poor",
+  "quality": "overall"
+ },
+ "12-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "poor",
+  "quality": "overall"
+ },
+ "12-4-Food": {
+  "target": "crust",
+  "opinion_word": "not crispy",
+  "quality": "texture"
+ },
+ "12-5-Service": {
+  "target": "ordering",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "12-6-Service": {
+  "target": "wait",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "12-7-Food": {
+  "target": "chicken",
+  "opinion_word": "not juicy",
+  "quality": "moisture"
+ },
+ "12-8-Menu & portions": {
+  "target": "fries",
+  "opinion_word": "small",
+  "quality": "portion size"
+ },
+ "12-9-Food": {
+  "target": "wings",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "13-1-Food": {
+  "target": "chicken",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "13-2-Service": {
+  "target": "queue",
+  "opinion_word": "long",
+  "quality": "length"
+ },
+ "13-3-Place": {
+  "target": "restaurant",
+  "opinion_word": "small",
+  "quality": "size"
+ },
+ "14-1-Service": {
+  "target": "wait",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "14-2-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "14-3-Food": {
+  "target": "food",
+  "opinion_word": "not crispy",
+  "quality": "texture"
+ },
+ "14-4-Place": {
+  "target": "restaurant",
+  "opinion_word": "small",
+  "quality": "size"
+ },
+ "15-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "15-2-Food": {
+  "target": "crunch burger",
+  "opinion_word": "poor",
+  "quality": "quality"
+ },
+ "15-3-Food": {
+  "target": "crunch burger",
+  "opinion_word": "worse",
+  "quality": "overall"
+ },
+ "15-4-Food": {
+  "target": "fries",
+  "opinion_word": "awful",
+  "quality": "overall"
+ },
+ "15-5-Menu & portions": {
+  "target": "drinks",
+  "opinion_word": "watered down",
+  "quality": "portion"
+ },
+ "15-6-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not recommended",
+  "quality": "overall"
+ },
+ "16-1-Food": {
+  "target": "food",
+  "opinion_word": "salty",
+  "quality": "saltiness"
+ },
+ "16-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not recommended",
+  "quality": "overall"
+ },
+ "16-3-Order accuracy": {
+  "target": "fries",
+  "opinion_word": "missing",
+  "quality": "completeness"
+ },
+ "16-4-Food safety": {
+  "target": "food",
+  "opinion_word": "unsafe",
+  "quality": "safety"
+ },
+ "16-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not recommended",
+  "quality": "overall"
+ },
+ "17-1-Price & value": {
+  "target": "meal",
+  "opinion_word": "worthless",
+  "quality": "value"
+ },
+ "17-2-Food": {
+  "target": "food",
+  "opinion_word": "worthless",
+  "quality": "overall"
+ },
+ "17-3-Food": {
+  "target": "food",
+  "opinion_word": "too salty",
+  "quality": "salt level"
+ },
+ "17-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worthless",
+  "quality": "overall"
+ },
+ "18-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "18-2-Food": {
+  "target": "food",
+  "opinion_word": "not hot",
+  "quality": "temperature"
+ },
+ "18-3-Food": {
+  "target": "chicken drumsticks",
+  "opinion_word": "soft",
+  "quality": "texture"
+ },
+ "18-4-Food": {
+  "target": "batter",
+  "opinion_word": "not crunchy",
+  "quality": "texture"
+ },
+ "18-5-Menu & portions": {
+  "target": "cola",
+  "opinion_word": "underfilled",
+  "quality": "portion size"
+ },
+ "18-6-Menu & portions": {
+  "target": "refill machine",
+  "opinion_word": "missing",
+  "quality": "menu offerings"
+ },
+ "18-7-Food": {
+  "target": "fries",
+  "opinion_word": "soggy",
+  "quality": "texture"
+ },
+ "18-8-Cleanliness": {
+  "target": "tables",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "18-9-Cleanliness": {
+  "target": "floor",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "18-10-Ordering system": {
+  "target": "ordering system",
+  "opinion_word": "missing",
+  "quality": "order notifications"
+ },
+ "18-11-Service": {
+  "target": "staff",
+  "opinion_word": "loud",
+  "quality": "clarity"
+ },
+ "19-1-Food": {
+  "target": "chicken",
+  "opinion_word": "halal",
+  "quality": "dietary compliance"
+ },
+ "19-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "recommended",
+  "quality": "overall"
+ },
+ "20-1-Overall": {
+  "target": "food",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "20-2-Food": {
+  "target": "chicken",
+  "opinion_word": "slimy",
+  "quality": "texture"
+ },
+ "20-2-Food safety": {
+  "target": "chicken",
+  "opinion_word": "slimy",
+  "quality": "safety"
+ },
+ "20-3-Food": {
+  "target": "chicken",
+  "opinion_word": "bad tasting",
+  "quality": "taste"
+ },
+ "20-4-Food": {
+  "target": "chicken strips",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "20-5-Food": {
+  "target": "wings",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "20-6-Delivery & takeout": {
+  "target": "communication",
+  "opinion_word": "bad",
+  "quality": "accuracy"
+ },
+ "20-7-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worse",
+  "quality": "overall"
+ },
+ "21-1-Food": {
+  "target": "food",
+  "opinion_word": "fresh",
+  "quality": "freshness"
+ },
+ "21-2-Menu & portions": {
+  "target": "menu",
+  "opinion_word": "varied",
+  "quality": "variety"
+ },
+ "21-3-Service": {
+  "target": "service",
+  "opinion_word": "friendly",
+  "quality": "manner"
+ },
+ "21-4-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "clean",
+  "quality": "cleanliness"
+ },
+ "21-5-Food": {
+  "target": "kiwi lemonade",
+  "opinion_word": "favorite",
+  "quality": "taste"
+ },
+ "22-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "22-2-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "22-3-Management": {
+  "target": "staff",
+  "opinion_word": "need retraining",
+  "quality": "training"
+ },
+ "23-1-Place": {
+  "target": "restaurant",
+  "opinion_word": "friendly",
+  "quality": "atmosphere"
+ },
+ "23-2-Service": {
+  "target": "service",
+  "opinion_word": "great",
+  "quality": "overall"
+ },
+ "23-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "great",
+  "quality": "overall"
+ },
+ "24-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "24-2-Cleanliness": {
+  "target": "table",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "24-3-Place": {
+  "target": "toilet",
+  "opinion_word": "missing",
+  "quality": "facilities"
+ },
+ "24-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not good",
+  "quality": "suitability"
+ },
+ "25-1-Service": {
+  "target": "staff",
+  "opinion_word": "unqualified",
+  "quality": "language skills"
+ },
+ "25-2-Management": {
+  "target": "manager",
+  "opinion_word": "outrageous",
+  "quality": "language skills"
+ },
+ "25-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not recommended",
+  "quality": "overall"
+ },
+ "25-4-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "25-5-Management": {
+  "target": "staff",
+  "opinion_word": "unqualified",
+  "quality": "competence"
+ },
+ "26-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "26-2-Service": {
+  "target": "service",
+  "opinion_word": "good",
+  "quality": "manner"
+ },
+ "27-1-Service": {
+  "target": "staff",
+  "opinion_word": "helpful",
+  "quality": "communication"
+ },
+ "27-2-Service": {
+  "target": "service",
+  "opinion_word": "amazing",
+  "quality": "overall"
+ },
+ "27-3-Food": {
+  "target": "burgers",
+  "opinion_word": "loved",
+  "quality": "overall"
+ },
+ "27-4-Service": {
+  "target": "wait",
+  "opinion_word": "worth it",
+  "quality": "overall"
+ },
+ "28-1-Food": {
+  "target": "meal",
+  "opinion_word": "joke",
+  "quality": "overall"
+ },
+ "28-1-Menu & portions": {
+  "target": "meal",
+  "opinion_word": "joke",
+  "quality": "portion"
+ },
+ "29-1-Food": {
+  "target": "chicken fries",
+  "opinion_word": "worst",
+  "quality": "taste"
+ },
+ "29-2-Food": {
+  "target": "food",
+  "opinion_word": "flavourless",
+  "quality": "flavour"
+ },
+ "29-3-Food": {
+  "target": "chicken",
+  "opinion_word": "worse",
+  "quality": "taste"
+ },
+ "30-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "30-2-Service": {
+  "target": "service",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "30-3-Cleanliness": {
+  "target": "staff",
+  "opinion_word": "unhygienic",
+  "quality": "hygiene"
+ },
+ "31-1-Place": {
+  "target": "atmosphere",
+  "opinion_word": "great",
+  "quality": "vibe"
+ },
+ "31-1-Service": {
+  "target": "staff",
+  "opinion_word": "real",
+  "quality": "manner"
+ },
+ "32-1-Food": {
+  "target": "burger",
+  "opinion_word": "sad",
+  "quality": "appearance"
+ },
+ "32-1-Price & value": {
+  "target": "burger",
+  "opinion_word": "sad",
+  "quality": "appearance"
+ },
+ "32-2-Food": {
+  "target": "burger",
+  "opinion_word": "not bad",
+  "quality": "taste"
+ },
+ "32-3-Extras": {
+  "target": "ketchup",
+  "opinion_word": "unavailable",
+  "quality": "availability"
+ },
+ "33-1-Order accuracy": {
+  "target": "order",
+  "opinion_word": "missing",
+  "quality": "accuracy"
+ },
+ "33-2-Order accuracy": {
+  "target": "order",
+  "opinion_word": "incorrect",
+  "quality": "accuracy"
+ },
+ "34-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "35-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "needs an overhaul",
+  "quality": "overall"
+ },
+ "35-2-Management": {
+  "target": "system",
+  "opinion_word": "chaotic",
+  "quality": "organisation"
+ },
+ "35-3-Ordering system": {
+  "target": "ordering machines",
+  "opinion_word": "broken",
+  "quality": "functionality"
+ },
+ "35-4-Order accuracy": {
+  "target": "orders",
+  "opinion_word": "mixed up",
+  "quality": "accuracy"
+ },
+ "35-5-Ordering system": {
+  "target": "receipts",
+  "opinion_word": "printing improperly",
+  "quality": "printing"
+ },
+ "35-6-Service": {
+  "target": "staff",
+  "opinion_word": "helpful",
+  "quality": "manner"
+ },
+ "36-1-Cleanliness": {
+  "target": "floor",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "36-2-Service": {
+  "target": "staff",
+  "opinion_word": "unprofessional",
+  "quality": "manner"
+ },
+ "36-3-Food": {
+  "target": "food",
+  "opinion_word": "unhygienic",
+  "quality": "hygiene"
+ },
+ "36-3-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "unclean",
+  "quality": "hygiene"
+ },
+ "36-3-Service": {
+  "target": "workers",
+  "opinion_word": "careless",
+  "quality": "manner"
+ },
+ "37-1-Food": {
+  "target": "food",
+  "opinion_word": "not original",
+  "quality": "taste"
+ },
+ "37-2-Price & value": {
+  "target": "restaurant",
+  "opinion_word": "expensive",
+  "quality": "price"
+ },
+ "38-1-Service": {
+  "target": "service",
+  "opinion_word": "less distinguished",
+  "quality": "overall"
+ },
+ "38-2-Service": {
+  "target": "service",
+  "opinion_word": "improve",
+  "quality": "overall"
+ },
+ "39-1-Service": {
+  "target": "staff",
+  "opinion_word": "dishonest",
+  "quality": "honesty"
+ },
+ "39-2-Order accuracy": {
+  "target": "orders",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "39-3-Order accuracy": {
+  "target": "burger",
+  "opinion_word": "incorrect",
+  "quality": "accuracy"
+ },
+ "39-4-Service": {
+  "target": "staff",
+  "opinion_word": "dishonest",
+  "quality": "honesty"
+ },
+ "39-5-Service": {
+  "target": "staff",
+  "opinion_word": "unprofessional",
+  "quality": "manner"
+ },
+ "39-6-Food": {
+  "target": "burger",
+  "opinion_word": "unappealing",
+  "quality": "appearance"
+ },
+ "39-7-Menu & portions": {
+  "target": "burger",
+  "opinion_word": "small",
+  "quality": "size"
+ },
+ "39-8-Food": {
+  "target": "burger",
+  "opinion_word": "bad",
+  "quality": "taste"
+ },
+ "39-9-Menu & portions": {
+  "target": "burger",
+  "opinion_word": "small",
+  "quality": "size"
+ },
+ "39-10-Order accuracy": {
+  "target": "burger",
+  "opinion_word": "incorrect",
+  "quality": "accuracy"
+ },
+ "40-1-Food": {
+  "target": "food",
+  "opinion_word": "awesome",
+  "quality": "overall"
+ },
+ "40-2-Menu & portions": {
+  "target": "bucket",
+  "opinion_word": "huge",
+  "quality": "size"
+ },
+ "40-3-Price & value": {
+  "target": "bucket",
+  "opinion_word": "good value",
+  "quality": "value"
+ },
+ "40-4-Ordering system": {
+  "target": "ordering machine",
+  "opinion_word": "handy",
+  "quality": "usability"
+ },
+ "41-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "amazing",
+  "quality": "overall"
+ },
+ "41-2-Service": {
+  "target": "service",
+  "opinion_word": "5-star",
+  "quality": "overall"
+ },
+ "41-3-Service": {
+  "target": "staff",
+  "opinion_word": "nice",
+  "quality": "manner"
+ },
+ "41-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "unique",
+  "quality": "overall"
+ },
+ "42-1-Management": {
+  "target": "manager",
+  "opinion_word": "excellent",
+  "quality": "overall"
+ },
+ "42-2-Management": {
+  "target": "manager",
+  "opinion_word": "nice",
+  "quality": "manner"
+ },
+ "42-3-Food": {
+  "target": "food",
+  "opinion_word": "tasty",
+  "quality": "taste"
+ },
+ "42-4-Food": {
+  "target": "food",
+  "opinion_word": "crispy",
+  "quality": "texture"
+ },
+ "42-5-Management": {
+  "target": "staff",
+  "opinion_word": "hardworking",
+  "quality": "work ethic"
+ },
+ "42-6-Service": {
+  "target": "staff",
+  "opinion_word": "nice",
+  "quality": "manner"
+ },
+ "42-7-Service": {
+  "target": "staff",
+  "opinion_word": "hardworking",
+  "quality": "effort"
+ },
+ "42-8-Service": {
+  "target": "staff",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "43-1-Food": {
+  "target": "burger",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "43-2-Service": {
+  "target": "waiting time",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "43-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not recommended",
+  "quality": "overall"
+ },
+ "44-1-Ordering system": {
+  "target": "kiosks",
+  "opinion_word": "easy",
+  "quality": "ease of use"
+ },
+ "44-2-Service": {
+  "target": "staff",
+  "opinion_word": "fast",
+  "quality": "speed"
+ },
+ "44-3-Food": {
+  "target": "food",
+  "opinion_word": "hot",
+  "quality": "temperature"
+ },
+ "44-4-Food": {
+  "target": "food",
+  "opinion_word": "delicious",
+  "quality": "taste"
+ },
+ "44-5-Food": {
+  "target": "chicken wings",
+  "opinion_word": "tender",
+  "quality": "texture"
+ },
+ "44-6-Food": {
+  "target": "chicken wings",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "44-7-Food": {
+  "target": "tenders",
+  "opinion_word": "tender",
+  "quality": "texture"
+ },
+ "44-8-Food": {
+  "target": "tenders",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "44-9-Overall": {
+  "target": "restaurant",
+  "opinion_word": "recommended",
+  "quality": "overall"
+ },
+ "44-10-Overall": {
+  "target": "restaurant",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "45-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "45-2-Service": {
+  "target": "staff",
+  "opinion_word": "overwhelmed",
+  "quality": "competence"
+ },
+ "46-1-Service": {
+  "target": "queue",
+  "opinion_word": "long",
+  "quality": "length"
+ },
+ "47-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "47-2-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "no place to wash your hands",
+  "quality": "handwashing facilities"
+ },
+ "48-1-Food": {
+  "target": "food",
+  "opinion_word": "okay",
+  "quality": "overall"
+ },
+ "48-2-Service": {
+  "target": "service",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "48-3-Service": {
+  "target": "staff",
+  "opinion_word": "unhelpful",
+  "quality": "language"
+ },
+ "48-4-Service": {
+  "target": "staff",
+  "opinion_word": "uncooperative",
+  "quality": "coupon handling"
+ },
+ "49-1-Food": {
+  "target": "cheese",
+  "opinion_word": "not melted",
+  "quality": "temperature"
+ },
+ "49-2-Food": {
+  "target": "food",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "49-3-Food": {
+  "target": "burger",
+  "opinion_word": "hard to eat",
+  "quality": "preparation"
+ },
+ "49-4-Service": {
+  "target": "workers",
+  "opinion_word": "unprofessional",
+  "quality": "manner"
+ },
+ "49-5-Service": {
+  "target": "cashier",
+  "opinion_word": "nice",
+  "quality": "manner"
+ },
+ "49-6-Service": {
+  "target": "cashier",
+  "opinion_word": "competent",
+  "quality": "competence"
+ },
+ "49-7-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointed",
+  "quality": "overall"
+ },
+ "49-8-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "50-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "51-1-Service": {
+  "target": "staff",
+  "opinion_word": "inattentive",
+  "quality": "attention"
+ },
+ "51-2-Service": {
+  "target": "wait",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "51-3-Service": {
+  "target": "staff",
+  "opinion_word": "inattentive",
+  "quality": "attentiveness"
+ },
+ "51-4-Service": {
+  "target": "queue",
+  "opinion_word": "ignored",
+  "quality": "staffing"
+ },
+ "51-5-Management": {
+  "target": "management",
+  "opinion_word": "better",
+  "quality": "management"
+ },
+ "51-6-Overall": {
+  "target": "restaurant",
+  "opinion_word": "poorly managed",
+  "quality": "management"
+ },
+ "52-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "52-2-Ordering system": {
+  "target": "menu",
+  "opinion_word": "limited",
+  "quality": "availability"
+ },
+ "52-3-Service": {
+  "target": "staff",
+  "opinion_word": "unhelpful",
+  "quality": "helpfulness"
+ },
+ "52-4-Price & value": {
+  "target": "food",
+  "opinion_word": "expensive",
+  "quality": "value"
+ },
+ "52-5-Service": {
+  "target": "service",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "52-6-Service": {
+  "target": "staff",
+  "opinion_word": "rude",
+  "quality": "manner"
+ },
+ "52-7-Service": {
+  "target": "staff",
+  "opinion_word": "rude",
+  "quality": "manner"
+ },
+ "52-8-Cleanliness": {
+  "target": "tables",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "52-9-Menu & portions": {
+  "target": "menu",
+  "opinion_word": "limited",
+  "quality": "variety"
+ },
+ "53-1-Food": {
+  "target": "food",
+  "opinion_word": "not hot",
+  "quality": "temperature"
+ },
+ "53-2-Food": {
+  "target": "fries",
+  "opinion_word": "soggy",
+  "quality": "texture"
+ },
+ "53-3-Food": {
+  "target": "food",
+  "opinion_word": "average",
+  "quality": "taste"
+ },
+ "53-4-Service": {
+  "target": "staff",
+  "opinion_word": "rude",
+  "quality": "manner"
+ },
+ "53-5-Ordering system": {
+  "target": "order display screen",
+  "opinion_word": "broken",
+  "quality": "functionality"
+ },
+ "53-6-Service": {
+  "target": "staff",
+  "opinion_word": "screaming",
+  "quality": "manner"
+ },
+ "53-7-Cleanliness": {
+  "target": "floors",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "53-8-Place": {
+  "target": "ambience",
+  "opinion_word": "below average",
+  "quality": "overall"
+ },
+ "53-9-Overall": {
+  "target": "restaurant",
+  "opinion_word": "no reason to return",
+  "quality": "overall"
+ },
+ "54-1-Food": {
+  "target": "chicken strips",
+  "opinion_word": "undercooked",
+  "quality": "cooking"
+ },
+ "54-1-Food safety": {
+  "target": "chicken strips",
+  "opinion_word": "undercooked",
+  "quality": "doneness"
+ },
+ "54-2-Food": {
+  "target": "chicken strips",
+  "opinion_word": "salty",
+  "quality": "saltiness"
+ },
+ "54-3-Menu & portions": {
+  "target": "kiwi juice",
+  "opinion_word": "mostly ice",
+  "quality": "portion"
+ },
+ "54-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "54-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "54-6-Price & value": {
+  "target": "restaurant",
+  "opinion_word": "wasted",
+  "quality": "value"
+ },
+ "55-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "55-2-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "55-3-Food": {
+  "target": "food",
+  "opinion_word": "loved",
+  "quality": "overall"
+ },
+ "55-4-Management": {
+  "target": "staff",
+  "opinion_word": "lacking",
+  "quality": "staffing"
+ },
+ "55-5-Service": {
+  "target": "meal",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "55-6-Management": {
+  "target": "staff",
+  "opinion_word": "lack of staff",
+  "quality": "staffing"
+ },
+ "56-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "57-1-Service": {
+  "target": "queue",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "57-2-Order accuracy": {
+  "target": "order",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "57-3-Ordering system": {
+  "target": "ordering machine",
+  "opinion_word": "inaccurate",
+  "quality": "accuracy"
+ },
+ "57-4-Ordering system": {
+  "target": "ordering machine",
+  "opinion_word": "rushed",
+  "quality": "time pressure"
+ },
+ "57-5-Menu & portions": {
+  "target": "menu",
+  "opinion_word": "unclear",
+  "quality": "clarity"
+ },
+ "57-6-Price & value": {
+  "target": "wings",
+  "opinion_word": "overpriced",
+  "quality": "price"
+ },
+ "57-7-Management": {
+  "target": "staff",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "57-7-Service": {
+  "target": "staff",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "57-8-Overall": {
+  "target": "visit",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "57-9-Overall": {
+  "target": "restaurant",
+  "opinion_word": "problematic",
+  "quality": "overall"
+ },
+ "57-10-Overall": {
+  "target": "restaurant",
+  "opinion_word": "avoided",
+  "quality": "overall"
+ },
+ "58-1-Food": {
+  "target": "wings",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "58-2-Food": {
+  "target": "drums",
+  "opinion_word": "soggy",
+  "quality": "texture"
+ },
+ "58-3-Food": {
+  "target": "strips",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "58-4-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "58-5-Food": {
+  "target": "food",
+  "opinion_word": "decent",
+  "quality": "overall"
+ },
+ "58-6-Place": {
+  "target": "place",
+  "opinion_word": "crowded",
+  "quality": "space"
+ },
+ "59-1-Service": {
+  "target": "queue",
+  "opinion_word": "long",
+  "quality": "speed"
+ },
+ "59-2-Service": {
+  "target": "social media service",
+  "opinion_word": "non-existent",
+  "quality": "responsiveness"
+ },
+ "59-3-Order accuracy": {
+  "target": "bucket",
+  "opinion_word": "missing",
+  "quality": "completeness"
+ },
+ "59-4-Food": {
+  "target": "fillets",
+  "opinion_word": "not spicy",
+  "quality": "taste"
+ },
+ "59-5-Food": {
+  "target": "food",
+  "opinion_word": "decent",
+  "quality": "overall"
+ },
+ "60-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "60-2-Food": {
+  "target": "chicken strips",
+  "opinion_word": "hard",
+  "quality": "texture"
+ },
+ "60-3-Food": {
+  "target": "chicken strips",
+  "opinion_word": "hard",
+  "quality": "texture"
+ },
+ "60-4-Food": {
+  "target": "chicken strips",
+  "opinion_word": "salty",
+  "quality": "saltiness"
+ },
+ "60-5-Food": {
+  "target": "fries",
+  "opinion_word": "fresh",
+  "quality": "freshness"
+ },
+ "60-6-Food": {
+  "target": "fries",
+  "opinion_word": "tasty",
+  "quality": "taste"
+ },
+ "60-7-Food": {
+  "target": "chicken wings",
+  "opinion_word": "fine",
+  "quality": "overall"
+ },
+ "60-8-Price & value": {
+  "target": "restaurant",
+  "opinion_word": "not worth",
+  "quality": "value"
+ },
+ "61-1-Food": {
+  "target": "food handling",
+  "opinion_word": "poor",
+  "quality": "hygiene"
+ },
+ "61-1-Food safety": {
+  "target": "food",
+  "opinion_word": "dirty",
+  "quality": "hygiene"
+ },
+ "61-2-Food safety": {
+  "target": "food safety",
+  "opinion_word": "poor",
+  "quality": "hygiene"
+ },
+ "61-3-Service": {
+  "target": "staff",
+  "opinion_word": "corrected",
+  "quality": "problem handling"
+ },
+ "61-4-Service": {
+  "target": "staff",
+  "opinion_word": "unapologetic",
+  "quality": "manner"
+ },
+ "61-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "61-6-Food": {
+  "target": "chicken burger",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "61-7-Food": {
+  "target": "chicken",
+  "opinion_word": "raw",
+  "quality": "doneness"
+ },
+ "61-7-Food safety": {
+  "target": "chicken",
+  "opinion_word": "raw",
+  "quality": "doneness"
+ },
+ "61-8-Food": {
+  "target": "fries",
+  "opinion_word": "tasteless",
+  "quality": "taste"
+ },
+ "61-9-Service": {
+  "target": "customer service",
+  "opinion_word": "ok",
+  "quality": "overall"
+ },
+ "61-10-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "inconsistent",
+  "quality": "cleanliness"
+ },
+ "62-1-Food safety": {
+  "target": "wings",
+  "opinion_word": "sick",
+  "quality": "safety"
+ },
+ "62-2-Food": {
+  "target": "chicken wings",
+  "opinion_word": "tasty",
+  "quality": "taste"
+ },
+ "63-1-Food": {
+  "target": "food",
+  "opinion_word": "inconsistent",
+  "quality": "consistency"
+ },
+ "63-2-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "63-3-Food": {
+  "target": "food",
+  "opinion_word": "enjoyable",
+  "quality": "taste"
+ },
+ "63-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "poor",
+  "quality": "overall"
+ },
+ "64-1-Cleanliness": {
+  "target": "tables",
+  "opinion_word": "not clean",
+  "quality": "cleanliness"
+ },
+ "64-2-Cleanliness": {
+  "target": "floor",
+  "opinion_word": "not clean",
+  "quality": "cleanliness"
+ },
+ "65-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "terrible",
+  "quality": "overall"
+ },
+ "65-2-Food": {
+  "target": "fried chicken",
+  "opinion_word": "juicy",
+  "quality": "texture"
+ },
+ "65-3-Food": {
+  "target": "chicken",
+  "opinion_word": "terrible",
+  "quality": "taste"
+ },
+ "65-4-Food safety": {
+  "target": "chicken",
+  "opinion_word": "expired",
+  "quality": "freshness"
+ },
+ "65-5-Food": {
+  "target": "fried chicken",
+  "opinion_word": "not warm",
+  "quality": "temperature"
+ },
+ "65-6-Food": {
+  "target": "fried chicken",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "65-7-Food": {
+  "target": "fried chicken",
+  "opinion_word": "dark",
+  "quality": "freshness"
+ },
+ "65-7-Food safety": {
+  "target": "fried chicken",
+  "opinion_word": "dark",
+  "quality": "freshness"
+ },
+ "66-1-Food": {
+  "target": "chicken",
+  "opinion_word": "tasteless",
+  "quality": "taste"
+ },
+ "66-2-Food": {
+  "target": "chicken skin",
+  "opinion_word": "soaking in oil",
+  "quality": "crispiness"
+ },
+ "66-3-Food": {
+  "target": "fries",
+  "opinion_word": "raw",
+  "quality": "cooking"
+ },
+ "66-4-Food": {
+  "target": "coca cola",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "66-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "67-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "horrible",
+  "quality": "overall"
+ },
+ "67-2-Food": {
+  "target": "chicken",
+  "opinion_word": "low quality",
+  "quality": "overall"
+ },
+ "67-3-Price & value": {
+  "target": "restaurant",
+  "opinion_word": "expensive",
+  "quality": "price"
+ },
+ "67-4-Food": {
+  "target": "drumsticks",
+  "opinion_word": "old fish",
+  "quality": "taste"
+ },
+ "67-5-Food": {
+  "target": "chicken strips",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "67-6-Food": {
+  "target": "chicken strips",
+  "opinion_word": "hard",
+  "quality": "texture"
+ },
+ "67-7-Extras": {
+  "target": "ketchup dispenser",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "67-8-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worse",
+  "quality": "overall"
+ },
+ "68-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "69-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "69-2-Service": {
+  "target": "wait",
+  "opinion_word": "tolerable",
+  "quality": "waiting time"
+ },
+ "69-3-Order accuracy": {
+  "target": "french fries",
+  "opinion_word": "missing",
+  "quality": "order accuracy"
+ },
+ "69-4-Cleanliness": {
+  "target": "hygiene",
+  "opinion_word": "poor",
+  "quality": "cleanliness"
+ },
+ "69-4-Food safety": {
+  "target": "food",
+  "opinion_word": "unhygienic",
+  "quality": "hygiene"
+ },
+ "70-1-Service": {
+  "target": "customer service",
+  "opinion_word": "awful",
+  "quality": "overall"
+ },
+ "70-2-Service": {
+  "target": "staff",
+  "opinion_word": "unprofessional",
+  "quality": "professionalism"
+ },
+ "70-3-Extras": {
+  "target": "ketchup",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "70-4-Service": {
+  "target": "staff",
+  "opinion_word": "stingy",
+  "quality": "service"
+ },
+ "70-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "awful",
+  "quality": "overall"
+ },
+ "71-1-Food": {
+  "target": "food",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "71-2-Menu & portions": {
+  "target": "cookies",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "71-3-Menu & portions": {
+  "target": "gluten-free options",
+  "opinion_word": "limited",
+  "quality": "variety"
+ },
+ "72-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "72-2-Service": {
+  "target": "waiting time",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "73-1-Service": {
+  "target": "queues",
+  "opinion_word": "long",
+  "quality": "length"
+ },
+ "73-2-Service": {
+  "target": "queues",
+  "opinion_word": "gone",
+  "quality": "length"
+ },
+ "73-3-Service": {
+  "target": "staff",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "73-4-Management": {
+  "target": "staff",
+  "opinion_word": "too few",
+  "quality": "staffing"
+ },
+ "73-5-Service": {
+  "target": "staff",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "73-6-Service": {
+  "target": "order",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "74-1-Service": {
+  "target": "staff",
+  "opinion_word": "lazy",
+  "quality": "manner"
+ },
+ "74-1-Management": {
+  "target": "staff",
+  "opinion_word": "lazy",
+  "quality": "manner"
+ },
+ "74-2-Service": {
+  "target": "staff",
+  "opinion_word": "lazy",
+  "quality": "work ethic"
+ },
+ "75-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "75-2-Order accuracy": {
+  "target": "product",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "75-3-Food": {
+  "target": "strips",
+  "opinion_word": "improper",
+  "quality": "flavour"
+ },
+ "75-4-Management": {
+  "target": "staff",
+  "opinion_word": "inefficient",
+  "quality": "efficiency"
+ },
+ "75-5-Management": {
+  "target": "staff",
+  "opinion_word": "bad",
+  "quality": "management"
+ },
+ "76-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "76-2-Food": {
+  "target": "chicken",
+  "opinion_word": "uncooked",
+  "quality": "doneness"
+ },
+ "76-2-Food safety": {
+  "target": "chickens",
+  "opinion_word": "uncooked",
+  "quality": "doneness"
+ },
+ "76-3-Food": {
+  "target": "burgers",
+  "opinion_word": "better",
+  "quality": "taste"
+ },
+ "76-4-Food": {
+  "target": "food",
+  "opinion_word": "different",
+  "quality": "overall"
+ },
+ "76-5-Price & value": {
+  "target": "restaurant",
+  "opinion_word": "wasted",
+  "quality": "value"
+ },
+ "77-1-Service": {
+  "target": "staff",
+  "opinion_word": "quick",
+  "quality": "speed"
+ },
+ "77-2-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "77-3-Food": {
+  "target": "apple pie",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "78-1-Service": {
+  "target": "wait",
+  "opinion_word": "acceptable",
+  "quality": "speed"
+ },
+ "78-2-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "78-3-Food safety": {
+  "target": "food",
+  "opinion_word": "unsafe",
+  "quality": "safety"
+ },
+ "78-4-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "78-5-Management": {
+  "target": "restaurant",
+  "opinion_word": "inefficient",
+  "quality": "efficiency"
+ },
+ "78-6-Service": {
+  "target": "staff",
+  "opinion_word": "unprofessional",
+  "quality": "manner"
+ },
+ "78-7-Cleanliness": {
+  "target": "employees",
+  "opinion_word": "unhygienic",
+  "quality": "cleanliness"
+ },
+ "78-8-Service": {
+  "target": "staff",
+  "opinion_word": "neglectful",
+  "quality": "manner"
+ },
+ "78-9-Management": {
+  "target": "management",
+  "opinion_word": "unprofessional",
+  "quality": "professionalism"
+ },
+ "78-10-Food": {
+  "target": "food",
+  "opinion_word": "authentic",
+  "quality": "taste"
+ },
+ "78-11-Overall": {
+  "target": "restaurant",
+  "opinion_word": "badly run",
+  "quality": "management"
+ },
+ "79-1-Service": {
+  "target": "takeaway",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "79-2-Service": {
+  "target": "staff",
+  "opinion_word": "unhelpful",
+  "quality": "manner"
+ },
+ "79-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not recommended",
+  "quality": "overall"
+ },
+ "79-4-Management": {
+  "target": "staff",
+  "opinion_word": "slow",
+  "quality": "staffing"
+ },
+ "80-1-Service": {
+  "target": "staff",
+  "opinion_word": "inactive",
+  "quality": "attentiveness"
+ },
+ "80-2-Order accuracy": {
+  "target": "fries",
+  "opinion_word": "missing",
+  "quality": "order accuracy"
+ },
+ "80-3-Order accuracy": {
+  "target": "chicken",
+  "opinion_word": "missing",
+  "quality": "completeness"
+ },
+ "80-4-Order accuracy": {
+  "target": "drink",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "80-5-Food": {
+  "target": "chicken",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "80-6-Service": {
+  "target": "staff",
+  "opinion_word": "unapologetic",
+  "quality": "manner"
+ },
+ "80-7-Overall": {
+  "target": "visit",
+  "opinion_word": "not really good",
+  "quality": "overall"
+ },
+ "81-1-Place": {
+  "target": "restaurant",
+  "opinion_word": "crowded",
+  "quality": "space"
+ },
+ "81-2-Management": {
+  "target": "managers",
+  "opinion_word": "absent",
+  "quality": "staffing"
+ },
+ "81-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "never go again",
+  "quality": "overall"
+ },
+ "82-1-Service": {
+  "target": "order",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "82-2-Management": {
+  "target": "equipment",
+  "opinion_word": "broken",
+  "quality": "condition"
+ },
+ "82-3-Service": {
+  "target": "order",
+  "opinion_word": "not delivered",
+  "quality": "order fulfilment"
+ },
+ "83-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "83-2-Food": {
+  "target": "chicken",
+  "opinion_word": "fried batter",
+  "quality": "quality"
+ },
+ "83-3-Food": {
+  "target": "wings",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "84-1-Service": {
+  "target": "service",
+  "opinion_word": "too long",
+  "quality": "speed"
+ },
+ "84-2-Food": {
+  "target": "food",
+  "opinion_word": "unchecked",
+  "quality": "quality"
+ },
+ "84-3-Menu & portions": {
+  "target": "toppings",
+  "opinion_word": "barely any",
+  "quality": "amount"
+ },
+ "84-4-Food": {
+  "target": "food",
+  "opinion_word": "burnt",
+  "quality": "cooking"
+ },
+ "84-5-Service": {
+  "target": "workers",
+  "opinion_word": "stupid",
+  "quality": "competence"
+ },
+ "84-6-Price & value": {
+  "target": "prices",
+  "opinion_word": "stupid",
+  "quality": "value"
+ },
+ "85-1-Order accuracy": {
+  "target": "order",
+  "opinion_word": "incomplete",
+  "quality": "accuracy"
+ },
+ "85-2-Service": {
+  "target": "staff",
+  "opinion_word": "careless",
+  "quality": "accuracy"
+ },
+ "85-3-Food": {
+  "target": "drumsticks",
+  "opinion_word": "dark",
+  "quality": "appearance"
+ },
+ "86-1-Food safety": {
+  "target": "chicken",
+  "opinion_word": "rotten",
+  "quality": "freshness"
+ },
+ "86-2-Overall": {
+  "target": "kfc",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "86-3-Food": {
+  "target": "chicken",
+  "opinion_word": "not fresh",
+  "quality": "freshness"
+ },
+ "86-3-Food safety": {
+  "target": "chicken",
+  "opinion_word": "not fresh",
+  "quality": "freshness"
+ },
+ "86-4-Food": {
+  "target": "strips",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "86-5-Food": {
+  "target": "wings",
+  "opinion_word": "okay",
+  "quality": "overall"
+ },
+ "86-6-Management": {
+  "target": "restaurant",
+  "opinion_word": "unprepared",
+  "quality": "management"
+ },
+ "86-7-Food safety": {
+  "target": "food hygiene",
+  "opinion_word": "poor",
+  "quality": "hygiene"
+ },
+ "86-8-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "87-1-Service": {
+  "target": "staff",
+  "opinion_word": "quickly",
+  "quality": "speed"
+ },
+ "87-2-Service": {
+  "target": "staff",
+  "opinion_word": "nice",
+  "quality": "manner"
+ },
+ "88-1-Food": {
+  "target": "wings",
+  "opinion_word": "not spicy",
+  "quality": "spiciness"
+ },
+ "88-2-Order accuracy": {
+  "target": "dips",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "88-3-Ordering system": {
+  "target": "kiosk",
+  "opinion_word": "uninformative",
+  "quality": "stock information"
+ },
+ "89-1-Food": {
+  "target": "chicken",
+  "opinion_word": "stale",
+  "quality": "freshness"
+ },
+ "89-2-Food": {
+  "target": "chicken",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "89-3-Food": {
+  "target": "chicken",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "89-4-Price & value": {
+  "target": "food",
+  "opinion_word": "not worth",
+  "quality": "value"
+ },
+ "89-5-Order accuracy": {
+  "target": "pepsi",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "89-6-Service": {
+  "target": "packing",
+  "opinion_word": "careless",
+  "quality": "packing"
+ },
+ "89-7-Price & value": {
+  "target": "meal",
+  "opinion_word": "better",
+  "quality": "overall"
+ },
+ "90-1-Food": {
+  "target": "food",
+  "opinion_word": "better",
+  "quality": "overall"
+ },
+ "90-2-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "unhygienic",
+  "quality": "cleanliness"
+ },
+ "90-3-Place": {
+  "target": "restaurant",
+  "opinion_word": "gloomy",
+  "quality": "atmosphere"
+ },
+ "91-1-Service": {
+  "target": "ordering",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "91-2-Service": {
+  "target": "food",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "91-3-Order accuracy": {
+  "target": "order",
+  "opinion_word": "missing",
+  "quality": "completeness"
+ },
+ "91-4-Management": {
+  "target": "staffing",
+  "opinion_word": "low",
+  "quality": "staffing"
+ },
+ "91-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "incompetent",
+  "quality": "overall"
+ },
+ "91-6-Overall": {
+  "target": "restaurant",
+  "opinion_word": "horrendous",
+  "quality": "overall"
+ },
+ "91-7-Food": {
+  "target": "food",
+  "opinion_word": "ok",
+  "quality": "overall"
+ },
+ "91-8-Overall": {
+  "target": "restaurant",
+  "opinion_word": "horrendous",
+  "quality": "overall"
+ },
+ "92-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "92-2-Place": {
+  "target": "seating",
+  "opinion_word": "insufficient",
+  "quality": "capacity"
+ },
+ "92-3-Cleanliness": {
+  "target": "cleaning",
+  "opinion_word": "bad",
+  "quality": "cleanliness"
+ },
+ "92-4-Cleanliness": {
+  "target": "trash cans",
+  "opinion_word": "full",
+  "quality": "cleanliness"
+ },
+ "92-5-Food": {
+  "target": "drumsticks",
+  "opinion_word": "oily",
+  "quality": "oiliness"
+ },
+ "92-6-Food": {
+  "target": "strips",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "92-7-Food": {
+  "target": "wings",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "93-1-Food": {
+  "target": "food",
+  "opinion_word": "disappointing",
+  "quality": "taste"
+ },
+ "93-2-Food": {
+  "target": "crispy strips",
+  "opinion_word": "hard",
+  "quality": "texture"
+ },
+ "93-3-Food": {
+  "target": "food",
+  "opinion_word": "worst",
+  "quality": "taste"
+ },
+ "93-4-Price & value": {
+  "target": "sauce",
+  "opinion_word": "overpriced",
+  "quality": "price"
+ },
+ "94-1-Management": {
+  "target": "restaurant",
+  "opinion_word": "closed",
+  "quality": "opening hours"
+ },
+ "95-1-Service": {
+  "target": "service",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "95-2-Extras": {
+  "target": "cutlery",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "95-3-Service": {
+  "target": "staff",
+  "opinion_word": "unhelpful",
+  "quality": "manner"
+ },
+ "96-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not good",
+  "quality": "overall"
+ },
+ "96-2-Menu & portions": {
+  "target": "fries",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "96-3-Menu & portions": {
+  "target": "kids portions",
+  "opinion_word": "unavailable",
+  "quality": "availability"
+ },
+ "96-4-Price & value": {
+  "target": "adult portions",
+  "opinion_word": "overpriced",
+  "quality": "value"
+ },
+ "96-5-Order accuracy": {
+  "target": "order",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "96-6-Service": {
+  "target": "order",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "96-7-Order accuracy": {
+  "target": "order",
+  "opinion_word": "right",
+  "quality": "accuracy"
+ },
+ "96-8-Food": {
+  "target": "food",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "96-9-Food safety": {
+  "target": "kitchen worker",
+  "opinion_word": "unhygienic",
+  "quality": "hygiene"
+ },
+ "96-10-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not good",
+  "quality": "overall"
+ },
+ "97-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "97-2-Service": {
+  "target": "service",
+  "opinion_word": "poor",
+  "quality": "manner"
+ },
+ "97-3-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "not clean",
+  "quality": "cleanliness"
+ },
+ "97-4-Food": {
+  "target": "chicken",
+  "opinion_word": "greasy",
+  "quality": "cooking"
+ },
+ "97-5-Food": {
+  "target": "fries",
+  "opinion_word": "undercooked",
+  "quality": "doneness"
+ },
+ "97-6-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "97-7-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "98-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "98-2-Service": {
+  "target": "kitchen staff",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "98-3-Cleanliness": {
+  "target": "tables",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "99-1-Delivery & takeout": {
+  "target": "delivery",
+  "opinion_word": "fast",
+  "quality": "speed"
+ },
+ "99-2-Delivery & takeout": {
+  "target": "food",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "99-3-Food": {
+  "target": "food",
+  "opinion_word": "not tasty",
+  "quality": "taste"
+ },
+ "99-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "100-1-Service": {
+  "target": "staff",
+  "opinion_word": "rude",
+  "quality": "manner"
+ },
+ "100-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "101-1-Food": {
+  "target": "food",
+  "opinion_word": "delicious",
+  "quality": "taste"
+ },
+ "101-2-Service": {
+  "target": "staff",
+  "opinion_word": "helpful",
+  "quality": "manner"
+ },
+ "102-1-Food": {
+  "target": "chicken",
+  "opinion_word": "tasty",
+  "quality": "taste"
+ },
+ "102-2-Food": {
+  "target": "burgers",
+  "opinion_word": "tasty",
+  "quality": "taste"
+ },
+ "102-3-Place": {
+  "target": "restaurant",
+  "opinion_word": "crowded",
+  "quality": "space"
+ },
+ "102-4-Service": {
+  "target": "orders",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "102-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "103-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "103-2-Menu & portions": {
+  "target": "menu",
+  "opinion_word": "disappointing",
+  "quality": "availability"
+ },
+ "103-3-Management": {
+  "target": "restaurant",
+  "opinion_word": "run-down",
+  "quality": "management"
+ },
+ "104-1-Service": {
+  "target": "wait",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "104-2-Service": {
+  "target": "queue",
+  "opinion_word": "unfair",
+  "quality": "fairness"
+ },
+ "104-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "104-4-Place": {
+  "target": "chairs",
+  "opinion_word": "not enough",
+  "quality": "quantity"
+ },
+ "105-1-Food": {
+  "target": "chicken",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "105-2-Food": {
+  "target": "chicken",
+  "opinion_word": "ordinary",
+  "quality": "taste"
+ },
+ "105-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "overhype fail",
+  "quality": "overall"
+ },
+ "105-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "106-1-Food": {
+  "target": "chicken",
+  "opinion_word": "ordinary",
+  "quality": "taste"
+ },
+ "106-2-Menu & portions": {
+  "target": "gravy",
+  "opinion_word": "missing",
+  "quality": "inclusion"
+ },
+ "106-3-Menu & portions": {
+  "target": "mash potato",
+  "opinion_word": "limited",
+  "quality": "selection"
+ },
+ "106-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "satisfying",
+  "quality": "overall"
+ },
+ "106-5-Service": {
+  "target": "staff",
+  "opinion_word": "inefficient",
+  "quality": "efficiency"
+ },
+ "107-1-Food": {
+  "target": "chicken",
+  "opinion_word": "okay",
+  "quality": "overall"
+ },
+ "107-2-Food": {
+  "target": "chicken",
+  "opinion_word": "undercooked",
+  "quality": "cooking"
+ },
+ "107-2-Food safety": {
+  "target": "chicken",
+  "opinion_word": "undercooked",
+  "quality": "doneness"
+ },
+ "107-3-Food": {
+  "target": "jaffa soft drink",
+  "opinion_word": "tasteless",
+  "quality": "taste"
+ },
+ "107-4-Food": {
+  "target": "pepsi",
+  "opinion_word": "better",
+  "quality": "taste"
+ },
+ "107-5-Place": {
+  "target": "restaurant",
+  "opinion_word": "busy",
+  "quality": "crowdedness"
+ },
+ "107-6-Place": {
+  "target": "restaurant",
+  "opinion_word": "loud",
+  "quality": "noise level"
+ },
+ "107-7-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "108-1-Food": {
+  "target": "food",
+  "opinion_word": "not good",
+  "quality": "overall"
+ },
+ "108-2-Food": {
+  "target": "drumsticks",
+  "opinion_word": "not cooked well",
+  "quality": "cooking"
+ },
+ "108-2-Food safety": {
+  "target": "drumsticks",
+  "opinion_word": "undercooked",
+  "quality": "cooking"
+ },
+ "108-3-Food": {
+  "target": "drumsticks",
+  "opinion_word": "smelly",
+  "quality": "smell"
+ },
+ "109-1-Service": {
+  "target": "queue",
+  "opinion_word": "long",
+  "quality": "length"
+ },
+ "109-2-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "109-3-Food": {
+  "target": "food",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "109-4-Price & value": {
+  "target": "food",
+  "opinion_word": "expensive",
+  "quality": "price"
+ },
+ "109-5-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "109-6-Overall": {
+  "target": "experience",
+  "opinion_word": "worth it",
+  "quality": "overall"
+ },
+ "109-7-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not worth visiting often",
+  "quality": "overall"
+ },
+ "110-1-Ordering system": {
+  "target": "receipt",
+  "opinion_word": "problematic",
+  "quality": "accuracy"
+ },
+ "110-2-Service": {
+  "target": "staff",
+  "opinion_word": "quick",
+  "quality": "speed"
+ },
+ "110-3-Service": {
+  "target": "staff",
+  "opinion_word": "quick",
+  "quality": "speed"
+ },
+ "110-4-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "110-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "111-1-Service": {
+  "target": "wait",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "111-2-Service": {
+  "target": "staff",
+  "opinion_word": "fake",
+  "quality": "trustworthiness"
+ },
+ "111-3-Service": {
+  "target": "staff",
+  "opinion_word": "dishonest",
+  "quality": "trustworthiness"
+ },
+ "112-1-Food": {
+  "target": "wings",
+  "opinion_word": "not spicy",
+  "quality": "spiciness"
+ },
+ "112-2-Food": {
+  "target": "order",
+  "opinion_word": "overcooked",
+  "quality": "cooking"
+ },
+ "112-3-Food": {
+  "target": "wings",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "112-4-Food": {
+  "target": "strips",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "112-5-Service": {
+  "target": "restaurant",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "113-1-Service": {
+  "target": "restaurant",
+  "opinion_word": "slowest",
+  "quality": "speed"
+ },
+ "113-2-Service": {
+  "target": "staff",
+  "opinion_word": "confused",
+  "quality": "competence"
+ },
+ "113-3-Management": {
+  "target": "restaurant",
+  "opinion_word": "disorganised",
+  "quality": "management"
+ },
+ "113-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "subpar",
+  "quality": "overall"
+ },
+ "114-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "114-2-Service": {
+  "target": "customer service",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "114-3-Service": {
+  "target": "order",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "114-4-Food": {
+  "target": "food",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "114-5-Food": {
+  "target": "food",
+  "opinion_word": "not that crispy",
+  "quality": "crispiness"
+ },
+ "115-1-Ordering system": {
+  "target": "order display",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "115-2-Food": {
+  "target": "child meal",
+  "opinion_word": "not good",
+  "quality": "overall"
+ },
+ "115-3-Price & value": {
+  "target": "child meal",
+  "opinion_word": "overpriced",
+  "quality": "value"
+ },
+ "116-1-Food": {
+  "target": "chicken",
+  "opinion_word": "not crispy",
+  "quality": "texture"
+ },
+ "116-2-Food": {
+  "target": "chicken",
+  "opinion_word": "stale",
+  "quality": "freshness"
+ },
+ "117-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "117-2-Food": {
+  "target": "food",
+  "opinion_word": "salty",
+  "quality": "taste"
+ },
+ "118-1-Food": {
+  "target": "chicken",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "118-2-Service": {
+  "target": "waiting times",
+  "opinion_word": "long",
+  "quality": "speed"
+ },
+ "118-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "recommend",
+  "quality": "overall"
+ },
+ "119-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "119-2-Food": {
+  "target": "meat",
+  "opinion_word": "not juicy",
+  "quality": "moisture"
+ },
+ "119-3-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "119-4-Service": {
+  "target": "service",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "120-1-Service": {
+  "target": "staff",
+  "opinion_word": "unhelpful",
+  "quality": "problem handling"
+ },
+ "120-2-Service": {
+  "target": "service",
+  "opinion_word": "scam",
+  "quality": "overall"
+ },
+ "121-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "122-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "122-2-Service": {
+  "target": "service",
+  "opinion_word": "poor",
+  "quality": "overall"
+ },
+ "122-3-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "poor",
+  "quality": "cleanliness"
+ },
+ "122-4-Overall": {
+  "target": "visit",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "123-1-Service": {
+  "target": "staff",
+  "opinion_word": "inattentive",
+  "quality": "service"
+ },
+ "123-2-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "123-3-Management": {
+  "target": "in-person customers",
+  "opinion_word": "slower",
+  "quality": "speed"
+ },
+ "124-1-Food": {
+  "target": "food",
+  "opinion_word": "average",
+  "quality": "overall"
+ },
+ "124-2-Food": {
+  "target": "food",
+  "opinion_word": "below standard",
+  "quality": "quality"
+ },
+ "124-3-Management": {
+  "target": "staff",
+  "opinion_word": "understaffed",
+  "quality": "staffing"
+ },
+ "124-4-Service": {
+  "target": "wait",
+  "opinion_word": "unacceptable",
+  "quality": "waiting time"
+ },
+ "125-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "125-2-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "125-3-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "126-1-Food safety": {
+  "target": "food",
+  "opinion_word": "poisoned",
+  "quality": "safety"
+ },
+ "126-2-Food safety": {
+  "target": "food",
+  "opinion_word": "poisoned",
+  "quality": "safety"
+ },
+ "126-3-Service": {
+  "target": "service",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "127-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "waste",
+  "quality": "overall"
+ },
+ "127-1-Ordering system": {
+  "target": "ordering machine",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "128-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "garbage",
+  "quality": "overall"
+ },
+ "128-2-Menu & portions": {
+  "target": "meal",
+  "opinion_word": "missing",
+  "quality": "portions"
+ },
+ "128-3-Extras": {
+  "target": "sauces",
+  "opinion_word": "supersmall",
+  "quality": "portion size"
+ },
+ "129-1-Food": {
+  "target": "popcorn chicken",
+  "opinion_word": "perfect",
+  "quality": "taste"
+ },
+ "129-2-Food": {
+  "target": "popcorn chicken",
+  "opinion_word": "real",
+  "quality": "taste"
+ },
+ "129-3-Food": {
+  "target": "popcorn chicken",
+  "opinion_word": "spicy",
+  "quality": "taste"
+ },
+ "130-1-Food": {
+  "target": "burgers",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "130-2-Food": {
+  "target": "wraps",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "130-3-Price & value": {
+  "target": "burgers",
+  "opinion_word": "affordable",
+  "quality": "price"
+ },
+ "130-4-Price & value": {
+  "target": "wraps",
+  "opinion_word": "affordable",
+  "quality": "price"
+ },
+ "130-5-Price & value": {
+  "target": "fried chicken",
+  "opinion_word": "expensive",
+  "quality": "price"
+ },
+ "131-1-Food": {
+  "target": "chicken",
+  "opinion_word": "okay",
+  "quality": "overall"
+ },
+ "131-2-Food": {
+  "target": "chicken",
+  "opinion_word": "identical",
+  "quality": "flavour"
+ },
+ "131-3-Order accuracy": {
+  "target": "order",
+  "opinion_word": "missing",
+  "quality": "accuracy"
+ },
+ "131-4-Service": {
+  "target": "wait",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "132-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "132-2-Service": {
+  "target": "queue",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "132-3-Management": {
+  "target": "service",
+  "opinion_word": "not managed well",
+  "quality": "management"
+ },
+ "133-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "perfect",
+  "quality": "overall"
+ },
+ "133-2-Menu & portions": {
+  "target": "selection",
+  "opinion_word": "smaller",
+  "quality": "size"
+ },
+ "133-3-Menu & portions": {
+  "target": "selection",
+  "opinion_word": "good",
+  "quality": "variety"
+ },
+ "133-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "recommended",
+  "quality": "overall"
+ },
+ "134-1-Ordering system": {
+  "target": "ordering kiosk",
+  "opinion_word": "inconvenient",
+  "quality": "payment options"
+ },
+ "135-1-Food": {
+  "target": "chicken",
+  "opinion_word": "amazing",
+  "quality": "taste"
+ },
+ "135-2-Price & value": {
+  "target": "prices",
+  "opinion_word": "reasonable",
+  "quality": "cost"
+ },
+ "135-3-Price & value": {
+  "target": "restaurant",
+  "opinion_word": "top",
+  "quality": "value for money"
+ },
+ "135-4-Service": {
+  "target": "order",
+  "opinion_word": "quickly",
+  "quality": "speed"
+ },
+ "135-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "well",
+  "quality": "overall"
+ },
+ "136-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "136-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "never again",
+  "quality": "overall"
+ },
+ "137-1-Service": {
+  "target": "staff",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "137-2-Management": {
+  "target": "staff",
+  "opinion_word": "high turnover",
+  "quality": "staffing"
+ },
+ "138-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "138-2-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "138-3-Food": {
+  "target": "drumstick meal",
+  "opinion_word": "limp",
+  "quality": "texture"
+ },
+ "138-4-Food": {
+  "target": "drumstick meal",
+  "opinion_word": "tasteless",
+  "quality": "taste"
+ },
+ "139-1-Service": {
+  "target": "order",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "139-2-Order accuracy": {
+  "target": "burger",
+  "opinion_word": "missing",
+  "quality": "completeness"
+ },
+ "139-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "avoid",
+  "quality": "overall"
+ },
+ "140-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "standard",
+  "quality": "overall"
+ },
+ "140-2-Food": {
+  "target": "food",
+  "opinion_word": "ok",
+  "quality": "overall"
+ },
+ "140-3-Price & value": {
+  "target": "offers",
+  "opinion_word": "frequent",
+  "quality": "availability"
+ },
+ "140-4-Ordering system": {
+  "target": "ordering kiosks",
+  "opinion_word": "good",
+  "quality": "availability"
+ },
+ "141-1-Service": {
+  "target": "staff",
+  "opinion_word": "unhelpful",
+  "quality": "language"
+ },
+ "142-1-Order accuracy": {
+  "target": "chips",
+  "opinion_word": "missing",
+  "quality": "order accuracy"
+ },
+ "142-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "142-3-Service": {
+  "target": "queue",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "143-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "144-1-Service": {
+  "target": "queue",
+  "opinion_word": "ridiculous",
+  "quality": "speed"
+ },
+ "144-2-Food": {
+  "target": "food",
+  "opinion_word": "nice",
+  "quality": "overall"
+ },
+ "145-1-Extras": {
+  "target": "ice cream",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "146-1-Food": {
+  "target": "chicken",
+  "opinion_word": "juiciest",
+  "quality": "moisture"
+ },
+ "147-1-Order accuracy": {
+  "target": "bucket",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "147-2-Service": {
+  "target": "customer service",
+  "opinion_word": "poor",
+  "quality": "overall"
+ },
+ "148-1-Service": {
+  "target": "service",
+  "opinion_word": "terrible",
+  "quality": "overall"
+ },
+ "148-2-Place": {
+  "target": "restaurant",
+  "opinion_word": "packed",
+  "quality": "crowdedness"
+ },
+ "148-3-Service": {
+  "target": "orders",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "148-4-Service": {
+  "target": "staff",
+  "opinion_word": "rude",
+  "quality": "manner"
+ },
+ "148-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "terrible",
+  "quality": "overall"
+ },
+ "149-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "nostalgic",
+  "quality": "overall"
+ },
+ "150-1-Service": {
+  "target": "restaurant",
+  "opinion_word": "not worth the wait",
+  "quality": "waiting time"
+ },
+ "150-2-Service": {
+  "target": "queue",
+  "opinion_word": "not worth the wait",
+  "quality": "waiting time"
+ },
+ "151-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "151-2-Service": {
+  "target": "queue",
+  "opinion_word": "not worth the time",
+  "quality": "speed"
+ },
+ "151-2-Price & value": {
+  "target": "food",
+  "opinion_word": "not worth it",
+  "quality": "value for money"
+ },
+ "151-3-Food": {
+  "target": "chicken",
+  "opinion_word": "dry",
+  "quality": "moisture"
+ },
+ "151-4-Food": {
+  "target": "chicken",
+  "opinion_word": "bland",
+  "quality": "taste"
+ },
+ "151-5-Food": {
+  "target": "chicken",
+  "opinion_word": "different",
+  "quality": "taste"
+ },
+ "152-1-Service": {
+  "target": "service",
+  "opinion_word": "lightning fast",
+  "quality": "speed"
+ },
+ "153-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "153-2-Service": {
+  "target": "service",
+  "opinion_word": "excellent",
+  "quality": "overall"
+ },
+ "154-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "terrible",
+  "quality": "overall"
+ },
+ "154-2-Food": {
+  "target": "wings",
+  "opinion_word": "overcooked",
+  "quality": "cooking"
+ },
+ "154-3-Food": {
+  "target": "wings",
+  "opinion_word": "tasteless",
+  "quality": "taste"
+ },
+ "155-1-Food": {
+  "target": "wings",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "155-2-Food": {
+  "target": "wings",
+  "opinion_word": "spicy",
+  "quality": "taste"
+ },
+ "155-3-Menu & portions": {
+  "target": "food",
+  "opinion_word": "halal",
+  "quality": "dietary compliance"
+ },
+ "155-4-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "156-1-Food": {
+  "target": "food",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "156-2-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "156-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "156-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "unclean",
+  "quality": "cleanliness"
+ },
+ "157-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "157-2-Service": {
+  "target": "service",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "157-3-Food": {
+  "target": "food",
+  "opinion_word": "mediocre",
+  "quality": "quality"
+ },
+ "157-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "158-1-Overall": {
+  "target": "kfc",
+  "opinion_word": "great",
+  "quality": "overall"
+ },
+ "158-2-Food": {
+  "target": "wings",
+  "opinion_word": "recommendable",
+  "quality": "overall"
+ },
+ "158-3-Food": {
+  "target": "drumsticks",
+  "opinion_word": "not crispy enough",
+  "quality": "crispiness"
+ },
+ "159-1-Order accuracy": {
+  "target": "order",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "159-2-Food safety": {
+  "target": "food",
+  "opinion_word": "unsafe",
+  "quality": "safety"
+ },
+ "160-1-Food": {
+  "target": "food",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "160-2-Food": {
+  "target": "food",
+  "opinion_word": "awful",
+  "quality": "taste"
+ },
+ "160-3-Food": {
+  "target": "cheese",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "160-4-Price & value": {
+  "target": "meal",
+  "opinion_word": "expensive",
+  "quality": "price"
+ },
+ "161-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "161-2-Service": {
+  "target": "service",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "161-3-Order accuracy": {
+  "target": "orders",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "161-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "162-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "162-2-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "dirty",
+  "quality": "cleanliness"
+ },
+ "163-1-Service": {
+  "target": "service",
+  "opinion_word": "poor",
+  "quality": "overall"
+ },
+ "163-2-Service": {
+  "target": "staff",
+  "opinion_word": "lazy",
+  "quality": "manner"
+ },
+ "163-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointed",
+  "quality": "overall"
+ },
+ "164-1-Delivery & takeout": {
+  "target": "delivery",
+  "opinion_word": "fast",
+  "quality": "speed"
+ },
+ "165-1-Food safety": {
+  "target": "food",
+  "opinion_word": "toxic",
+  "quality": "safety"
+ },
+ "166-1-Place": {
+  "target": "restaurant",
+  "opinion_word": "luxurious",
+  "quality": "ambience"
+ },
+ "166-2-Food": {
+  "target": "street food",
+  "opinion_word": "liked",
+  "quality": "overall"
+ },
+ "166-3-Service": {
+  "target": "ordering",
+  "opinion_word": "quick",
+  "quality": "speed"
+ },
+ "167-1-Food": {
+  "target": "food",
+  "opinion_word": "bad",
+  "quality": "taste"
+ },
+ "167-1-Overall": {
+  "target": "food",
+  "opinion_word": "bad",
+  "quality": "taste"
+ },
+ "167-2-Service": {
+  "target": "staff",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "167-3-Order accuracy": {
+  "target": "order",
+  "opinion_word": "incomplete",
+  "quality": "completeness"
+ },
+ "167-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "awful",
+  "quality": "overall"
+ },
+ "168-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "168-2-Service": {
+  "target": "service",
+  "opinion_word": "excellent",
+  "quality": "overall"
+ },
+ "168-3-Service": {
+  "target": "staff",
+  "opinion_word": "helpful",
+  "quality": "manner"
+ },
+ "169-1-Service": {
+  "target": "wait",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "169-2-Service": {
+  "target": "staff",
+  "opinion_word": "unapologetic",
+  "quality": "manner"
+ },
+ "170-1-Price & value": {
+  "target": "restaurant",
+  "opinion_word": "expensive",
+  "quality": "price"
+ },
+ "170-2-Order accuracy": {
+  "target": "orders",
+  "opinion_word": "mixed up",
+  "quality": "accuracy"
+ },
+ "170-3-Food": {
+  "target": "zinger burger",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "170-4-Food": {
+  "target": "batter",
+  "opinion_word": "soggy",
+  "quality": "texture"
+ },
+ "170-5-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointed",
+  "quality": "overall"
+ },
+ "172-1-Place": {
+  "target": "door",
+  "opinion_word": "slams",
+  "quality": "closing"
+ },
+ "172-2-Food": {
+  "target": "food",
+  "opinion_word": "excellent",
+  "quality": "overall"
+ },
+ "173-1-Food": {
+  "target": "food",
+  "opinion_word": "finger licking good",
+  "quality": "taste"
+ },
+ "174-1-Service": {
+  "target": "customer service",
+  "opinion_word": "worth zero",
+  "quality": "overall"
+ },
+ "175-1-Unsure": {
+  "target": "restaurant",
+  "opinion_word": "mami",
+  "quality": "overall"
+ },
+ "176-1-Service": {
+  "target": "service",
+  "opinion_word": "wonderful",
+  "quality": "overall"
+ },
+ "177-1-Overall": {
+  "target": "experience",
+  "opinion_word": "horrible",
+  "quality": "overall"
+ },
+ "177-2-Food": {
+  "target": "burgers",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "177-3-Food": {
+  "target": "mayonnaise",
+  "opinion_word": "bad",
+  "quality": "quality"
+ },
+ "177-4-Food": {
+  "target": "burger",
+  "opinion_word": "covered in ketchup",
+  "quality": "preparation"
+ },
+ "177-5-Food": {
+  "target": "cheese",
+  "opinion_word": "not melted",
+  "quality": "temperature"
+ },
+ "178-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "178-2-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "179-1-Place": {
+  "target": "restaurant",
+  "opinion_word": "busy",
+  "quality": "crowdedness"
+ },
+ "179-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "180-1-Service": {
+  "target": "staff",
+  "opinion_word": "poor",
+  "quality": "manner"
+ },
+ "180-2-Place": {
+  "target": "restaurant",
+  "opinion_word": "missing",
+  "quality": "facilities"
+ },
+ "181-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "181-2-Food": {
+  "target": "burger",
+  "opinion_word": "juicy",
+  "quality": "moisture"
+ },
+ "181-3-Food": {
+  "target": "chicken",
+  "opinion_word": "nice",
+  "quality": "taste"
+ },
+ "182-1-Place": {
+  "target": "seating",
+  "opinion_word": "missing",
+  "quality": "availability"
+ },
+ "182-2-Service": {
+  "target": "restaurant",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "182-3-Service": {
+  "target": "food",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "182-4-Food": {
+  "target": "food",
+  "opinion_word": "not as expected",
+  "quality": "overall"
+ },
+ "183-1-Cleanliness": {
+  "target": "tables and seats",
+  "opinion_word": "filthy",
+  "quality": "cleanliness"
+ },
+ "183-2-Food": {
+  "target": "chicken wings",
+  "opinion_word": "not good",
+  "quality": "overall"
+ },
+ "183-3-Food": {
+  "target": "tortillas",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "184-1-Food": {
+  "target": "chicken strips",
+  "opinion_word": "hard",
+  "quality": "texture"
+ },
+ "184-2-Price & value": {
+  "target": "prices",
+  "opinion_word": "insane",
+  "quality": "cost"
+ },
+ "184-3-Food": {
+  "target": "fries",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "185-1-Food": {
+  "target": "food",
+  "opinion_word": "much better",
+  "quality": "taste"
+ },
+ "186-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "nice",
+  "quality": "overall"
+ },
+ "186-2-Service": {
+  "target": "service",
+  "opinion_word": "fast",
+  "quality": "speed"
+ },
+ "187-1-Order accuracy": {
+  "target": "chicken",
+  "opinion_word": "wrong",
+  "quality": "accuracy"
+ },
+ "188-1-Menu & portions": {
+  "target": "food",
+  "opinion_word": "different",
+  "quality": "presentation"
+ },
+ "189-1-Service": {
+  "target": "waiting time",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "189-2-Service": {
+  "target": "staff",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "190-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "190-2-Food": {
+  "target": "chicken",
+  "opinion_word": "bland",
+  "quality": "taste"
+ },
+ "190-3-Extras": {
+  "target": "sauce cup",
+  "opinion_word": "too small",
+  "quality": "size"
+ },
+ "190-4-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not worth trying again",
+  "quality": "overall"
+ },
+ "191-1-Food": {
+  "target": "burgers",
+  "opinion_word": "improperly",
+  "quality": "preparation"
+ },
+ "192-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "192-2-Food": {
+  "target": "food",
+  "opinion_word": "okay",
+  "quality": "overall"
+ },
+ "193-1-Food": {
+  "target": "food",
+  "opinion_word": "worst",
+  "quality": "quality"
+ },
+ "194-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "194-2-Management": {
+  "target": "management",
+  "opinion_word": "unprofessional",
+  "quality": "competence"
+ },
+ "194-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "unprofessional",
+  "quality": "professionalism"
+ },
+ "195-1-Food": {
+  "target": "food",
+  "opinion_word": "bad",
+  "quality": "quality"
+ },
+ "195-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "worst",
+  "quality": "overall"
+ },
+ "195-3-Service": {
+  "target": "wait",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "196-1-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "196-2-Place": {
+  "target": "restaurant",
+  "opinion_word": "quiet",
+  "quality": "noise level"
+ },
+ "196-3-Service": {
+  "target": "service",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "197-1-Menu & portions": {
+  "target": "gravy",
+  "opinion_word": "unavailable",
+  "quality": "availability"
+ },
+ "197-2-Menu & portions": {
+  "target": "popcorn chicken",
+  "opinion_word": "missing",
+  "quality": "menu variety"
+ },
+ "198-1-Food": {
+  "target": "chicken strips",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "198-2-Service": {
+  "target": "service",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "199-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "best",
+  "quality": "overall"
+ },
+ "200-1-Price & value": {
+  "target": "food",
+  "opinion_word": "worth",
+  "quality": "value"
+ },
+ "200-2-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "taste"
+ },
+ "201-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "202-1-Menu & portions": {
+  "target": "vegetarian menu",
+  "opinion_word": "not good",
+  "quality": "overall"
+ },
+ "202-2-Price & value": {
+  "target": "restaurant",
+  "opinion_word": "expensive",
+  "quality": "price"
+ },
+ "202-3-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "203-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "203-2-Food": {
+  "target": "dip",
+  "opinion_word": "wonderful",
+  "quality": "taste"
+ },
+ "204-1-Food": {
+  "target": "food",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "204-2-Food": {
+  "target": "fries",
+  "opinion_word": "stale",
+  "quality": "freshness"
+ },
+ "204-3-Overall": {
+  "target": "restaurant",
+  "opinion_word": "would not go again",
+  "quality": "overall"
+ },
+ "205-1-Service": {
+  "target": "service",
+  "opinion_word": "worse",
+  "quality": "overall"
+ },
+ "205-2-Food": {
+  "target": "food",
+  "opinion_word": "worse",
+  "quality": "overall"
+ },
+ "206-1-Food": {
+  "target": "chicken",
+  "opinion_word": "unsuitable",
+  "quality": "quality"
+ },
+ "207-1-Food": {
+  "target": "food",
+  "opinion_word": "worse",
+  "quality": "overall"
+ },
+ "207-2-Management": {
+  "target": "management",
+  "opinion_word": "bad",
+  "quality": "overall"
+ },
+ "208-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "never come again",
+  "quality": "overall"
+ },
+ "208-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "not like other countries",
+  "quality": "overall"
+ },
+ "208-3-Cleanliness": {
+  "target": "restaurant",
+  "opinion_word": "not clean",
+  "quality": "cleanliness"
+ },
+ "208-3-Place": {
+  "target": "restaurant",
+  "opinion_word": "not clean",
+  "quality": "cleanliness"
+ },
+ "209-1-Food": {
+  "target": "chicken",
+  "opinion_word": "great",
+  "quality": "taste"
+ },
+ "209-2-Place": {
+  "target": "restaurant",
+  "opinion_word": "crowded",
+  "quality": "spaciousness"
+ },
+ "210-1-Food": {
+  "target": "food",
+  "opinion_word": "average",
+  "quality": "quality"
+ },
+ "210-2-Place": {
+  "target": "atmosphere",
+  "opinion_word": "average",
+  "quality": "overall"
+ },
+ "211-1-Food": {
+  "target": "food",
+  "opinion_word": "amazing",
+  "quality": "overall"
+ },
+ "211-2-Service": {
+  "target": "service",
+  "opinion_word": "amazing",
+  "quality": "overall"
+ },
+ "212-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "212-2-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "212-3-Service": {
+  "target": "staff",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "213-1-Food": {
+  "target": "food",
+  "opinion_word": "excellent",
+  "quality": "overall"
+ },
+ "213-2-Service": {
+  "target": "service",
+  "opinion_word": "excellent",
+  "quality": "overall"
+ },
+ "214-1-Place": {
+  "target": "restaurant",
+  "opinion_word": "exciting",
+  "quality": "atmosphere"
+ },
+ "214-2-Service": {
+  "target": "order collection",
+  "opinion_word": "delayed",
+  "quality": "speed"
+ },
+ "215-1-Menu & portions": {
+  "target": "burgers",
+  "opinion_word": "small",
+  "quality": "size"
+ },
+ "215-2-Menu & portions": {
+  "target": "burgers",
+  "opinion_word": "misleading",
+  "quality": "portion size"
+ },
+ "216-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "lovely",
+  "quality": "overall"
+ },
+ "217-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "nice",
+  "quality": "overall"
+ },
+ "217-2-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "217-3-Location": {
+  "target": "location",
+  "opinion_word": "near",
+  "quality": "accessibility"
+ },
+ "218-1-Service": {
+  "target": "wait times",
+  "opinion_word": "insane",
+  "quality": "speed"
+ },
+ "218-2-Food": {
+  "target": "chicken",
+  "opinion_word": "fine",
+  "quality": "overall"
+ },
+ "219-1-Service": {
+  "target": "service",
+  "opinion_word": "slow",
+  "quality": "speed"
+ },
+ "219-2-Service": {
+  "target": "staff",
+  "opinion_word": "disorganized",
+  "quality": "order handling"
+ },
+ "220-1-Cleanliness": {
+  "target": "tables",
+  "opinion_word": "crumbs",
+  "quality": "cleanliness"
+ },
+ "220-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "okay",
+  "quality": "overall"
+ },
+ "221-1-Overall": {
+  "target": "restaurant",
+  "opinion_word": "amazing",
+  "quality": "overall"
+ },
+ "222-1-Ordering system": {
+  "target": "ordering",
+  "opinion_word": "quick",
+  "quality": "speed"
+ },
+ "222-2-Food": {
+  "target": "food",
+  "opinion_word": "delicious",
+  "quality": "taste"
+ },
+ "223-1-Service": {
+  "target": "wait",
+  "opinion_word": "ridiculous",
+  "quality": "speed"
+ },
+ "223-2-Overall": {
+  "target": "restaurant",
+  "opinion_word": "disappointing",
+  "quality": "overall"
+ },
+ "224-1-Place": {
+  "target": "restaurant",
+  "opinion_word": "too many small children",
+  "quality": "atmosphere"
+ },
+ "224-2-Food": {
+  "target": "food",
+  "opinion_word": "good",
+  "quality": "overall"
+ },
+ "225-1-Food": {
+  "target": "burgers",
+  "opinion_word": "cold",
+  "quality": "temperature"
+ },
+ "225-2-Food": {
+  "target": "drinks",
+  "opinion_word": "flat",
+  "quality": "fizziness"
+ },
+ "225-3-Service": {
+  "target": "service",
+  "opinion_word": "worst",
+  "quality": "overall"
+ }
+}

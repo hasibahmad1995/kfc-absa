@@ -1,0 +1,229 @@
+setup,id,n,opinion,haiku-5.5: stands_alone,haiku-5.5: adds_nothing,haiku-5.5: keeps_meaning,gpt-oss-120b: stands_alone,gpt-oss-120b: adds_nothing,gpt-oss-120b: keeps_meaning
+1 baseline,6,1,very bad experience,False,True,True,False,True,True
+1 baseline,6,2,chicken was raw,True,True,True,True,True,True
+1 baseline,6,3,nuggets in burger instead of breasts/fillet,True,True,True,True,True,True
+1 baseline,6,4,nuggets were tiny and strange looking,True,True,True,True,True,True
+1 baseline,6,5,"no 7up, no garlic mayo",False,True,True,False,True,True
+1 baseline,6,6,"order was rejected, yet machine withdrew the money",True,True,True,True,True,True
+1 baseline,13,1,The chicken is good,True,True,True,True,True,True
+1 baseline,13,2,The line was really long,True,True,True,True,True,True
+1 baseline,13,3,The weather is cold while waiting in line,True,True,True,True,True,True
+1 baseline,13,4,The restaurant should be bigger or customers should be able to queue indoors,True,True,True,True,True,True
+1 baseline,35,1,KFC in Finland seriously needs an overhaul,True,True,True,True,True,True
+1 baseline,35,2,Their system is chaotic and the machines don't work,False,True,True,False,True,True
+1 baseline,35,3,Orders get mixed up,True,True,True,True,True,True
+1 baseline,35,4,Receipts don't print properly,True,True,True,True,True,True
+1 baseline,35,5,Their restaurants average 2.9 stars or less,False,True,True,False,True,True
+1 baseline,35,6,The helpful Nepali staff go above and beyond despite the mess,False,True,True,True,True,True
+1 baseline,43,1,Recieved cold burger,True,True,True,False,True,True
+1 baseline,43,2,It was like they only warmed chicken for a minute and everything else came from fridge,False,True,True,False,True,True
+1 baseline,43,3,Even cheese had not melted,False,True,True,True,True,True
+1 baseline,43,4,Took very long to get food with only 1 person before me,True,True,True,False,True,True
+1 baseline,43,5,Go to kotburger across them!,False,True,True,False,True,True
+1 baseline,47,1,"Bad experience, will think twice before visiting again",True,True,True,True,True,True
+1 baseline,47,2,"There is no place to wash your hands after eating, so you are forced to lick your fingers clean",True,False,True,True,True,True
+1 baseline,47,3,The restaurant fails to provide hand-washing facilities despite Finland having plenty of water,True,True,True,True,True,True
+1 baseline,57,1,"Queued for 3 hours (1 hour in the cold wind in the open air, 1.5 hours in the building, 0.5 hour in the shop for picking up the food)",True,True,True,True,True,True
+1 baseline,57,2,The English menu has an error: the machine showed 'Hot and Spicy Wing' while the online menu only has 'Hot and Spicy Strips',True,True,True,True,True,True
+1 baseline,57,3,The English menu is probably not used much so no one noticed the error,False,True,True,True,True,True
+1 baseline,57,4,They were given 'Crispy Strips' instead of the 'Hot and Spicy Wings' they ordered,False,True,True,False,True,True
+1 baseline,57,5,The printed ticket also showed the wrong item,False,True,True,True,True,True
+1 baseline,57,6,The machine pressured them by warning it would cancel the order if they didn't act quickly,True,True,True,True,False,True
+1 baseline,57,7,They doubted why 'Hot wings' cost €13 while 'Hot and Spicy Wing' cost about €18 when they only differ in flavour,False,True,True,False,True,True
+1 baseline,57,8,"They were unsure whether 'hot' wings are spicy, since they wanted spicy wings",False,True,True,False,True,True
+1 baseline,57,9,"Staff worked at a peaceful pace, not fast enough to handle the customer load, in comparison with McDonald's or Burger King",True,True,True,True,True,True
+1 baseline,57,10,The rush of the newly opening shop is not handled well,True,True,True,True,True,True
+1 baseline,57,11,"The staff and the management are not prepared yet, despite KFC having experience with opening rushes",True,True,True,True,True,True
+1 baseline,57,12,"Such an error in the vending machine, the most important interface of an international fast food chain, was unexpected",False,True,True,False,True,True
+1 baseline,57,13,After 3 hours of waiting they were not in the mood to stay longer to check the ticket and bag content,False,True,True,False,True,True
+1 baseline,57,14,They were frustrated and disappointed and will not go back before the rush is over,False,True,True,False,True,True
+1 baseline,66,1,the chicken was tasteless,True,True,True,True,True,True
+1 baseline,66,2,the 'crispy' skin was soaking in oil,True,True,True,True,True,True
+1 baseline,66,3,took literally one bite out of the chicken and couldn't take another,True,True,True,False,True,True
+1 baseline,66,4,the fries were so thick that the inside was raw potato mush,True,True,True,True,True,True
+1 baseline,66,5,the coca cola was good,True,True,True,True,True,True
+1 baseline,66,6,don't go for the food go for the drinks,True,True,True,True,True,True
+1 baseline,100,1,Very very bad customer service,True,True,True,True,True,True
+1 baseline,100,2,The staff have a very bad attitude,True,True,True,True,True,True
+1 baseline,100,3,They talk to customers rudely,False,True,True,False,True,True
+1 baseline,100,4,The worst place ever visited in Helsinki,False,True,True,False,True,True
+1 baseline,116,1,Really disappointed,False,True,True,False,True,True
+1 baseline,116,2,Not crispy at all,False,True,True,False,True,True
+1 baseline,116,3,Looks like the chicken made at least 7 days ago,True,True,True,False,True,True
+1 baseline,120,1,"They wouldn't accept the campaign code, claiming it was already used even though it was just received",False,True,True,False,True,True
+1 baseline,120,2,Scam service,False,True,True,False,True,True
+1 baseline,120,3,0 customer service,False,True,True,False,True,True
+1 baseline,130,1,burgers/wraps are good,True,True,True,True,True,True
+1 baseline,130,2,burgers/wraps are affordable,True,True,True,True,True,True
+1 baseline,130,3,the fried chicken itself is too expensive,True,True,True,True,True,True
+1 baseline,132,1,My experience was so bad,False,True,True,False,True,True
+1 baseline,132,2,"It's not a lot of orders going on inside, but I have to wait outside in queue before I can make order even if it's take away",True,True,True,False,True,True
+1 baseline,132,3,Please manage your service well,True,True,True,True,True,True
+1 baseline,134,1,Could not place an order because the ordering machine only allows payment by card,True,True,True,True,True,True
+1 baseline,134,2,"Unlike other similar establishments, there is no option to order on the screen and pay at the cash register",True,True,True,True,True,True
+1 baseline,144,1,"Ridiculous queueing time, queue didn't move for 1h even there were not so many ppl ordering inside the restaurant",True,True,True,True,True,True
+1 baseline,144,2,Food was nice,True,True,True,True,True,True
+1 baseline,145,1,Thank you for the ice cream (sarcastic complaint),False,True,True,True,False,True
+1 baseline,165,1,The food contains toxins and chemicals that harm the customer.,True,True,True,True,True,True
+1 baseline,168,1,The service is very good and excellent,True,True,True,True,True,True
+1 baseline,168,2,All the staff were very helpful,True,True,True,True,True,True
+1 baseline,169,1,The order took 45 minutes to be ready,True,True,True,True,True,True
+1 baseline,169,2,The staff did not apologize or acknowledge the poor service,True,True,True,True,True,True
+1 baseline,176,1,Oona did some wonderful service,True,True,True,True,True,True
+1 baseline,176,2,I hope this will be noticed,False,True,True,False,True,True
+1 baseline,177,1,horrible,False,True,True,False,True,True
+1 baseline,177,2,cold burgers,False,True,True,False,True,True
+1 baseline,177,3,mayonnaise quality very bad,True,True,True,False,True,True
+1 baseline,177,4,a shower of ketchup,False,True,True,False,True,True
+1 baseline,177,5,even the cheese was not melted,True,True,True,True,True,True
+1 baseline,177,6,-3 experience,False,True,True,False,True,True
+1 baseline,181,1,Waited for 2 hours,False,True,True,False,True,True
+1 baseline,181,2,The wait was worth it,True,True,True,False,True,True
+1 baseline,181,3,The burger was juicy,True,True,True,True,True,True
+1 baseline,181,4,The chicken was nice,True,True,True,True,True,True
+1 baseline,195,1,The quality of the food is quite bad,True,True,True,True,True,True
+1 baseline,195,2,This is the worst KFC compared to many others around the world,True,True,True,False,True,True
+1 baseline,195,3,20 minutes waiting for a takeout,True,True,True,True,True,True
+1 baseline,213,1,Excellent food,True,True,True,True,True,True
+1 baseline,213,2,Excellent service,False,True,True,False,True,True
+1 baseline,214,1,Exciting place,False,True,True,False,True,True
+1 baseline,214,2,Delay in collecting order due to high demand,True,True,True,True,True,True
+1 baseline,220,1,Tables have a bit of crumbs,True,True,True,True,True,True
+1 baseline,220,2,It still was okay,False,True,True,False,True,True
+2 rules,6,1,The customer had a very bad experience at this KFC.,True,True,True,True,True,True
+2 rules,6,2,The chicken the customer was served at this KFC was raw.,True,True,True,True,True,True
+2 rules,6,3,The customer's burger at this KFC came with nuggets inside instead of the chicken breast/fillet they ordered.,True,True,True,True,True,True
+2 rules,6,4,The nuggets the customer got at this KFC were tiny and strange looking.,True,True,True,True,True,True
+2 rules,6,5,The customer's order from this KFC was missing the 7up and the garlic mayo.,True,True,True,True,True,True
+2 rules,6,6,"The customer's order at this KFC was rejected, but the machine still withdrew their money.",True,True,True,True,True,True
+2 rules,13,1,The chicken at this KFC is good.,True,True,True,True,True,True
+2 rules,13,2,"The line at this KFC was really long, and the customer had to queue outside in cold weather.",True,True,True,True,True,True
+2 rules,35,1,"The customer believes KFC in Finland seriously needs an overhaul, saying it is no surprise that its restaurants average 2.9 stars or less.",True,True,True,True,True,True
+2 rules,35,2,The customer finds the system at KFC in Finland chaotic.,True,True,True,True,True,True
+2 rules,35,3,The customer says the ordering machines at KFC in Finland don't work.,True,True,True,True,True,True
+2 rules,35,4,The customer says orders at KFC in Finland get mixed up.,True,True,True,True,True,True
+2 rules,35,5,The customer says receipts at KFC in Finland don't print properly.,True,True,True,True,True,True
+2 rules,35,6,"The customer says the only positive at KFC is the helpful Nepali staff, who go above and beyond despite the mess.",True,True,True,True,True,True
+2 rules,43,1,"The customer received a cold burger from this KFC, as if the chicken had only been warmed for a minute and everything else came straight from the fridge, with even the cheese not melted.",True,True,True,True,True,True
+2 rules,43,2,The customer had to wait a very long time for their food at this KFC even though only one person was ahead of them in line.,True,True,True,True,True,True
+2 rules,43,3,The customer recommends going to the Kotburger across the street instead of this KFC.,True,True,True,True,True,True
+2 rules,47,1,The customer finds this KFC bad and even thinks twice about visiting again.,True,True,True,True,True,True
+2 rules,47,2,"The customer sarcastically notes that at this KFC your fingers 'must be licking good' because you eat with unwashed hands and cannot wash them after eating, since there is literally no place to wash your hands even though Finland has plenty of water.",True,True,True,True,False,True
+2 rules,66,1,"The chicken at this KFC was tasteless, and the customer took literally one bite of it and couldn't take another.",True,True,True,True,True,True
+2 rules,66,2,The 'crispy' chicken skin at this KFC was soaking in oil.,True,True,True,True,True,True
+2 rules,66,3,The fries at this KFC were so thick that the inside was raw potato mush.,True,True,True,True,True,True
+2 rules,66,4,The Coca Cola the customer had at this KFC was good.,True,True,True,True,True,True
+2 rules,66,5,The customer advises others not to go to this KFC for the food.,True,True,True,True,True,True
+2 rules,66,6,The customer recommends going to this KFC for the drinks.,True,True,True,True,True,True
+2 rules,100,1,The customer service at this KFC is very bad.,True,True,True,True,True,True
+2 rules,100,2,The staff at this KFC have a very bad attitude and talk to customers rudely.,True,True,True,True,True,True
+2 rules,100,3,"For the customer, this KFC is the worst place they have ever visited in Helsinki.",True,True,True,True,True,True
+2 rules,116,1,The customer is really disappointed with their meal at this KFC.,True,True,True,True,True,True
+2 rules,116,2,The chicken the customer got at this KFC was not crispy at all.,True,True,True,True,True,True
+2 rules,116,3,The customer says the chicken they got at this KFC looked like it had been made at least 7 days earlier.,True,True,True,True,True,True
+2 rules,120,1,"Staff at this KFC refused to accept a campaign code that the customer had just received, claiming it had already been used, and the customer calls the service a scam with zero customer service.",True,True,True,True,True,True
+2 rules,130,1,The burgers and wraps at this KFC are good.,True,True,True,True,True,True
+2 rules,130,2,The burgers and wraps at this KFC are affordable.,True,True,True,True,True,True
+2 rules,130,3,"The fried chicken at this KFC is too expensive, in contrast to the affordable burgers and wraps.",True,True,True,True,True,True
+2 rules,132,1,The customer's experience at this KFC was very bad.,True,True,True,True,True,True
+2 rules,132,2,"At this KFC the customer had to wait outside in a queue before being able to order, even for takeaway, although there were not many orders going on inside.",True,True,True,True,True,True
+2 rules,132,3,The customer believes this KFC's service is not managed well and asks the restaurant to manage its service well.,True,True,True,True,True,True
+2 rules,134,1,"The customer came to this KFC to order food but could not, because the ordering machine only allows paying for the order with a card, unlike in other establishments of this type where you order on the screen and pay at the cash register.",True,True,True,True,True,True
+2 rules,144,1,"The customer found the queueing time at this KFC ridiculous, because the queue did not move for an hour even though there were not many people ordering inside the restaurant.",True,True,True,True,True,True
+2 rules,144,2,The customer thought the food at this KFC was nice.,True,True,True,True,True,True
+2 rules,145,1,"The customer's 'thank you for the ice cream' at this KFC is sarcastic, and with their 1-star rating it shows they were unhappy with the ice cream they got.",True,True,True,True,False,False
+2 rules,165,1,"The customer claims the food at this KFC always contains toxins and chemicals, saying in exaggeration that they 'always die' from it.",True,False,True,True,False,True
+2 rules,168,1,The customer found the service at this KFC very good and excellent.,True,True,True,True,True,True
+2 rules,168,2,All the staff at this KFC were very helpful.,True,True,True,True,True,True
+2 rules,169,1,The customer had to wait 45 minutes for their order of 15 chicken strips and 2 sodas at this KFC.,True,True,True,True,True,True
+2 rules,169,2,The staff gave no apology and did not acknowledge the poor service the customer experienced at this KFC.,True,True,True,True,True,True
+2 rules,176,1,The customer got wonderful service from the staff member Oona at this KFC.,True,True,True,True,True,True
+2 rules,177,1,"The customer found their whole experience at this KFC horrible, rating it as a '-3 experience'.",True,True,True,True,True,True
+2 rules,177,2,The burgers the customer was served at this KFC were cold.,True,True,True,True,True,True
+2 rules,177,3,The customer thought the mayonnaise at this KFC was of very bad quality.,True,True,True,True,True,True
+2 rules,177,4,The customer's food at this KFC came with a 'shower of ketchup' — far too much ketchup.,True,True,True,True,False,True
+2 rules,177,5,The cheese on the customer's food at this KFC was not melted.,True,True,True,True,True,True
+2 rules,181,1,The customer waited 2 hours for their food at this KFC but felt the wait was worth it.,True,True,True,True,True,True
+2 rules,181,2,The customer found the burger at this KFC juicy.,True,True,True,True,True,True
+2 rules,181,3,The customer found the chicken at this KFC nice.,True,True,True,True,True,True
+2 rules,195,1,The customer finds the quality of the food at this KFC quite bad.,True,True,True,True,True,True
+2 rules,195,2,"Of the many KFC restaurants the customer has visited around the world, this KFC is the worst.",True,True,True,True,True,True
+2 rules,195,3,The customer had to wait 20 minutes for their takeout order at this KFC.,True,True,True,True,True,True
+2 rules,213,1,The customer found the food at this KFC excellent.,True,True,True,True,True,True
+2 rules,213,2,The customer found the service at this KFC excellent.,True,True,True,True,True,True
+2 rules,214,1,The customer finds this KFC an exciting place.,True,True,True,True,True,True
+2 rules,214,2,"The customer had a delay when collecting their order at this KFC, which they attribute to high demand.",True,True,True,True,True,True
+2 rules,220,1,The tables at this KFC had a bit of crumbs on them.,True,True,True,True,True,True
+2 rules,220,2,"Despite the crumbs on the tables, the customer's visit to this KFC was still okay.",True,True,True,True,True,True
+3 rules + examples,6,1,The customer had a very bad experience at this KFC.,True,True,True,True,True,True
+3 rules + examples,6,2,The chicken the customer got at this KFC was raw.,True,True,True,True,True,True
+3 rules + examples,6,3,The customer's burger at this KFC came with nuggets instead of chicken breast or fillet.,True,True,True,True,True,True
+3 rules + examples,6,4,The nuggets at this KFC were tiny and strange looking.,True,True,True,True,True,True
+3 rules + examples,6,5,The customer's order at this KFC was missing the 7up.,True,True,True,True,True,True
+3 rules + examples,6,6,The customer's order at this KFC was missing the garlic mayo.,True,True,True,True,True,True
+3 rules + examples,6,7,The ordering machine at this KFC withdrew the customer's money even though the order was rejected.,True,True,True,True,True,True
+3 rules + examples,13,1,The chicken at this KFC is good.,True,True,True,True,True,True
+3 rules + examples,13,2,"The line at this KFC was really long, and the customer had to wait in the cold weather.",True,True,True,True,True,True
+3 rules + examples,13,3,"This KFC is too small for its queue, so customers have to line up outdoors.",True,True,True,True,True,True
+3 rules + examples,35,1,"This KFC in Finland seriously needs an overhaul, and the customer says it is no surprise its restaurants average 2.9 stars or less.",True,True,True,True,True,True
+3 rules + examples,35,2,At this KFC the system is chaotic and the machines do not work.,True,True,True,True,True,True
+3 rules + examples,35,3,At this KFC orders get mixed up as part of a chaotic system.,True,True,True,True,True,True
+3 rules + examples,35,4,At this KFC receipts do not print properly as part of a chaotic system.,True,True,True,True,True,True
+3 rules + examples,35,5,"The Nepali staff at this KFC are helpful and go above and beyond despite the mess, which the customer sees as the only positive.",False,True,True,True,True,True
+3 rules + examples,43,1,"The customer's burger at this KFC was cold, as if only the chicken had been warmed for a minute and the rest came from the fridge, so even the cheese had not melted.",True,True,True,True,True,True
+3 rules + examples,43,2,The customer waited a very long time for their food even though only one person was ahead of them in the queue.,True,True,True,True,True,True
+3 rules + examples,43,3,The customer tells people to go to the Kotburger across from this KFC instead.,True,True,True,False,True,True
+3 rules + examples,47,1,"This KFC is bad, so much that the customer thinks twice about visiting again.",True,True,True,True,True,True
+3 rules + examples,47,2,"This KFC has literally no place to wash your hands after eating, which the customer mocks by saying the fingers must be licking good when you cannot wash them, even though Finland has plenty of water.",True,True,True,True,True,True
+3 rules + examples,57,1,"The customer was angry, frustrated and disappointed by this KFC, warns others to be aware, and will not go back until the opening rush is over.",True,True,True,True,True,True
+3 rules + examples,57,2,"The customer and their pregnant wife queued for 3 hours at this KFC: an hour in the cold wind outside, an hour and a half in the building and half an hour in the shop waiting to pick up the food.",True,True,True,True,True,True
+3 rules + examples,57,3,"The English menu on this KFC's ordering machine has an error: it shows strips as 'Hot and Spicy Wings' but the item is passed to the system as strips, while the online menu has no Hot and Spicy Wings, and the customer says this machine error messed up everything, guessing no one noticed because the English menu is used less than the Finnish one.",True,True,True,True,True,True
+3 rules + examples,57,4,"The ordering machine at this KFC warned that it would cancel the order if the customer did not act quickly, so they picked the Hot and Spicy Wings.",True,True,True,True,True,True
+3 rules + examples,57,5,"The customer ordered Hot and Spicy Wings at this KFC but was given Crispy Strips, which are not wings, and even the ticket showed the wrong item; they only found out at home because after the 3-hour wait they were in no mood to check the bag at the shop.",True,True,True,True,True,True
+3 rules + examples,57,6,The customer wondered why the Hot and Spicy Wings cost about 5 euros more than the Hot Wings at this KFC when the two only differ in flavour.,True,True,True,True,True,True
+3 rules + examples,57,7,The customer wanted spicy wings but could not tell whether the 'Hot Wings' at this KFC are spicy.,True,True,True,True,True,True
+3 rules + examples,57,8,"The customer thinks the opening rush is not handled well at this newly opened KFC: more staff than at McDonald's were working but at a peaceful pace, not fast enough for the customer load compared with McDonald's or Burger King, so the staff and management are not prepared yet.",True,True,True,True,True,True
+3 rules + examples,57,9,"The customer knew a new restaurant's opening is a mess but did not expect such a long wait and such an error in the ordering machine at this KFC, an international fast food chain.",True,True,True,True,True,True
+3 rules + examples,66,1,The chicken at this KFC was so tasteless that the customer took one bite and could not take another.,True,True,True,True,True,True
+3 rules + examples,66,2,"The chicken skin at this KFC, sold as crispy, was soaking in oil.",True,True,True,True,True,True
+3 rules + examples,66,3,The fries at this KFC were so thick that the inside was raw potato mush.,True,True,True,True,True,True
+3 rules + examples,66,4,The Coca-Cola the customer had at this KFC was good.,True,True,True,True,True,True
+3 rules + examples,66,5,"The customer says to come to this KFC for the drinks, not for the food.",True,True,True,True,True,True
+3 rules + examples,100,1,The customer service at this KFC is very bad: the staff have a very bad attitude and talk to customers rudely.,True,True,True,True,True,True
+3 rules + examples,100,2,This KFC is the worst place the customer has ever visited in Helsinki.,True,True,True,True,True,True
+3 rules + examples,116,1,The customer was really disappointed that the chicken at this KFC was not crispy at all.,True,True,True,True,True,True
+3 rules + examples,116,2,The chicken at this KFC looked to the customer like it had been made at least 7 days earlier.,True,True,True,True,True,True
+3 rules + examples,120,1,"The staff at this KFC refused the customer's campaign code, claiming it was already used, even though the customer had just received it.",True,True,True,True,True,True
+3 rules + examples,120,2,The customer calls the service at this KFC a scam with zero customer service.,True,True,True,True,True,True
+3 rules + examples,130,1,The burgers at this KFC are good.,True,True,True,True,True,True
+3 rules + examples,130,2,The wraps at this KFC are good.,True,True,True,True,True,True
+3 rules + examples,130,3,The burgers and wraps at this KFC are affordable.,True,True,True,True,True,True
+3 rules + examples,130,4,The fried chicken at this KFC is too expensive.,True,True,True,True,True,True
+3 rules + examples,132,1,The customer's experience at this KFC was so bad.,True,True,True,True,True,True
+3 rules + examples,132,2,"Even though there were not many orders going on inside, the customer had to wait in a queue outside before they could place their order, even for takeaway.",True,True,True,True,True,True
+3 rules + examples,132,3,The service at this KFC is not managed well.,True,True,True,True,True,True
+3 rules + examples,134,1,"The customer could not order food at this KFC because the ordering machine only accepts card payment, unlike in other similar establishments where you order on the screen and pay at the cash register.",True,True,True,True,True,True
+3 rules + examples,144,1,"The queue at this KFC was ridiculously slow and did not move for an hour, even though there were not many people ordering inside the restaurant.",True,True,True,True,True,True
+3 rules + examples,144,2,The food at this KFC was nice.,True,True,True,True,True,True
+3 rules + examples,145,1,The customer sarcastically thanks this KFC for the ice cream in a 1-star review.,True,True,True,True,True,True
+3 rules + examples,165,1,"The customer says the food at this KFC is full of toxins and chemicals, exaggerating that they always 'die' from it.",True,False,True,True,False,True
+3 rules + examples,168,1,"The customer found the service at this KFC very good and excellent, with all the staff very helpful.",True,True,True,True,True,True
+3 rules + examples,169,1,The customer waited 45 minutes for their order of 15 chicken strips and 2 sodas at this KFC.,True,True,True,True,True,True
+3 rules + examples,169,2,The staff at this KFC gave no apology or acknowledgment of the poor service.,True,True,True,True,True,True
+3 rules + examples,176,1,"Oona gave wonderful service at this KFC, and the customer hopes this will be noticed.",True,True,True,True,True,True
+3 rules + examples,177,1,"The customer found their visit to this KFC horrible, a -3 experience.",True,True,True,True,True,True
+3 rules + examples,177,2,The burgers at this KFC were cold.,True,True,True,True,True,True
+3 rules + examples,177,3,The mayonnaise at this KFC was of very bad quality.,True,True,True,True,True,True
+3 rules + examples,177,4,"The customer's food came covered in a shower of ketchup, far too much.",True,True,True,True,False,True
+3 rules + examples,177,5,The cheese on the customer's food was not melted.,True,True,True,True,True,True
+3 rules + examples,181,1,The customer waited 2 hours at this KFC but found it worth it.,True,True,True,True,True,True
+3 rules + examples,181,2,The burger at this KFC was juicy.,True,True,True,True,True,True
+3 rules + examples,181,3,The chicken at this KFC was nice.,True,True,True,True,True,True
+3 rules + examples,195,1,The quality of the food at this KFC is quite bad.,True,True,True,True,True,True
+3 rules + examples,195,2,"Of the many KFCs the customer has visited around the world, this KFC is the worst.",True,True,True,True,True,True
+3 rules + examples,195,3,The customer waited 20 minutes for a takeout order at this KFC.,True,True,True,True,True,True
+3 rules + examples,213,1,The food at this KFC is excellent.,True,True,True,True,True,True
+3 rules + examples,213,2,The service at this KFC is excellent.,True,True,True,True,True,True
+3 rules + examples,214,1,This KFC is an exciting place.,True,True,True,True,True,True
+3 rules + examples,214,2,"Collecting the order at this KFC was delayed, which the customer puts down to high demand.",True,True,True,True,True,True
+3 rules + examples,220,1,"The tables at this KFC had a bit of crumbs, but the customer still found the place okay.",True,True,True,True,True,True

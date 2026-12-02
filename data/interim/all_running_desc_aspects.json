@@ -1,0 +1,130 @@
+[
+ {
+  "name": "crowding",
+  "description": "The number of people waiting or present, indicating how crowded the venue is."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long customers wait for service, orders, or seating."
+ },
+ {
+  "name": "staff training",
+  "description": "The level of staff preparation and training for handling situations."
+ },
+ {
+  "name": "health safety",
+  "description": "Measures and decisions related to public health concerns such as COVID-19."
+ },
+ {
+  "name": "staff attitude",
+  "description": "The demeanor and emotional state of staff toward customers."
+ },
+ {
+  "name": "seating",
+  "description": "Availability of seats for customers."
+ },
+ {
+  "name": "ordering speed",
+  "description": "How quickly an order can be placed or requested."
+ },
+ {
+  "name": "ordering system",
+  "description": "Reliability and functionality of the ordering interface and progress display."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, temperature, freshness, and overall quality of the food."
+ },
+ {
+  "name": "condiments availability",
+  "description": "Provision of complimentary sauces, ketchup, or other side condiments."
+ },
+ {
+  "name": "refund handling",
+  "description": "How requests for refunds or compensation are dealt with by the restaurant."
+ },
+ {
+  "name": "menu accuracy",
+  "description": "How correctly the menu represents the actual dishes, including descriptions and pictures."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order arrived complete and correct, including missing or wrong items."
+ },
+ {
+  "name": "lighting",
+  "description": "Issues related to lighting such as flickering, brightness, or malfunction."
+ },
+ {
+  "name": "beverage availability",
+  "description": "Whether requested drinks such as sodas are provided to the customer."
+ },
+ {
+  "name": "menu variety",
+  "description": "Availability of additional menu items or side dishes beyond those currently offered."
+ },
+ {
+  "name": "portion size",
+  "description": "Size of food portions, such as fries or other side items."
+ },
+ {
+  "name": "drink quality",
+  "description": "Quality of beverages served, including taste, temperature, and proportion of ice to drink."
+ },
+ {
+  "name": "cleanliness",
+  "description": "Cleanliness of tables, floors, and overall environment in the restaurant."
+ },
+ {
+  "name": "halal certification",
+  "description": "Whether the restaurant provides halal\u2011certified food or menu items."
+ },
+ {
+  "name": "restroom availability",
+  "description": "Presence, accessibility, and convenience of restroom facilities for customers."
+ },
+ {
+  "name": "energy",
+  "description": "The overall vibe, liveliness, and dynamic feel of the place."
+ },
+ {
+  "name": "price perception",
+  "description": "Customer's perception of the cost or price relative to the offering."
+ },
+ {
+  "name": "management",
+  "description": "Quality of management and oversight of restaurant operations."
+ },
+ {
+  "name": "staffing",
+  "description": "Number of staff available to serve customers and handle demand."
+ },
+ {
+  "name": "food safety",
+  "description": "Safety of the food, including contamination or ingredients that cause illness."
+ },
+ {
+  "name": "receipt issue",
+  "description": "Problems related to the receipt, billing, or payment documentation."
+ },
+ {
+  "name": "promotions",
+  "description": "Presence of special offers, discounts, or deals."
+ },
+ {
+  "name": "luxury",
+  "description": "Perception of the restaurant\u2019s upscale or high\u2011end feel."
+ },
+ {
+  "name": "service quality",
+  "description": "Overall quality of the service provided, including speed, helpfulness, and professionalism."
+ },
+ {
+  "name": "door operation",
+  "description": "Issues with doors opening, closing, or slamming in the restaurant."
+ },
+ {
+  "name": "location proximity",
+  "description": "How close the restaurant is to public transport or other landmarks, indicating convenience of access."
+ }
+]

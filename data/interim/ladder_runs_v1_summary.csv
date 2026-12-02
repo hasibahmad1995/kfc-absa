@@ -1,0 +1,15 @@
+,1 baseline,2 rules,3 rules + examples
+F1 run 1,0.88,0.79,0.89
+F1 run 2,0.83,0.87,0.93
+F1 run 3,0.87,0.93,0.89
+F1 average of 3,0.86 (0.79-0.93),0.86 (0.79-0.93),0.90 (0.85-0.95)
+precision average,0.79 (0.70-0.88),0.84 (0.76-0.91),0.88 (0.82-0.95)
+recall average,0.96 (0.88-1.00),0.90 (0.81-0.97),0.92 (0.85-0.98)
+reviews with no answer (3 runs),0,1,0
+prompt tokens / review,388,1436,9851
+cached,265,872,8148
+output tokens / review,451,4328,2133
+thinking / review,336,3956,1819
+"cost per run, 25 reviews ($)",0.0032,0.0632,0.0393
+estimate 225 reviews ($),0.03,0.58,0.35
+"seconds per run, 25 reviews",61,795,429

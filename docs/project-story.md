@@ -1,0 +1,218 @@
+# The project story
+
+What I built, what failed, how I fixed it, and what is still open.
+Every number here comes from a saved notebook (named in brackets), so it can be checked.
+"Notebook 02" is one of the six main notebooks in `notebooks/`. "History notebook 17" is in `notebooks/history/`, under its original number.
+
+---
+
+## In one minute
+
+I took 225 Google Maps reviews of one KFC in Helsinki.
+I wanted to know what customers praise and what they complain about, not just the star rating.
+
+An AI model reads each review. It breaks the review into small opinions. Each opinion gets:
+
+- the customer's exact words (a **quote**), so it can be checked against the review;
+- one or more topics from a fixed list of 15 (Food, Service, Order accuracy, ...);
+- a feeling: positive, negative or neutral.
+
+The first versions failed in clear ways. The AI invented too many topic names. Its opinions lost their context.
+I fixed this step by step, over 14 versions of the instructions. The rules for splitting a review are my own.
+
+Then I tested whether the rules were worth it. I compared them with a plain, short instruction.
+On topic and feeling, the plain instruction was almost as good (F1 0.86 against 0.90; the gap is not proven).
+But only the rules gave opinions with exact quotes that make sense when read alone. That is what the next step needs:
+a database that can be searched by questions.
+
+The full run on 225 reviews cost $0.32.
+
+---
+
+## Chapter 1. Getting the data
+
+**Goal.** Collect all reviews of one restaurant.
+
+**First try: a free browser scraper (Playwright).** Google showed a signed-out browser only 5 of 1,439 reviews.
+Then it asked to sign in. Signing in from a script breaks Google's terms. So I stopped.
+I wrote up the test with screenshots: [`scraping-with-playwright.md`](scraping-with-playwright.md).
+
+**Solution.** A paid API (SerpApi). It gave 225 reviews, from November 2021 to September 2026.
+111 of them are one-star.
+
+**Cleaning.** One row per review. Text normalised, language detected. The reviewer's name is dropped.
+This code is in `src/kfc_absa/` with tests. The cleaning rules come from standards (Unicode categories), not from reading the data.
+[notebook 01]
+
+**Solved.**
+
+---
+
+## Chapter 2. Let the AI find the topics (failed)
+
+**Idea.** Do not give the AI a topic list. Let it find the topics in the data.
+
+I tried two ways on 10 practice reviews:
+
+- **Method A:** the AI keeps a running list of topics. For each review, it reuses a topic or adds a new one. [history notebook 02]
+- **Method B:** the AI names each opinion freely. Then similar names are grouped by meaning (embeddings and clustering). [history notebooks 03, 05]
+
+**A first check on the 25 test reviews** [history notebook 04]:
+
+| | Method A | Method B | Person |
+|---|---|---|---|
+| Opinions found | 88% | 93% | |
+| Topic names | 21 | 33 | 15 |
+
+**What went wrong.**
+- The AI made many narrow names, so the same thing had different names.
+- Clustering joined names because they shared a word, not because they meant the same thing.
+
+**Second try: topics with a one-line description** [history notebooks 06, 07].
+Each topic got a name and a description, and the AI filed each opinion by the description.
+I ran this on all 225 reviews: 887 opinions under 32 topics plus "overall" [history notebook 07].
+
+**What went wrong.**
+- The opinions lost their context. "Calling this fast food is inaccurate" no longer said that the order was slow.
+- "Overall" became a place for anything that did not fit.
+- Invented examples in the prompt did not fix this [history notebook 08].
+
+**What I learned.** Topic names made by the AI are not stable. A person must own the topic list.
+
+---
+
+## Chapter 3. Teach the model my rules (14 versions)
+
+**Idea.** I broke real reviews into opinions by hand. I wrote down every decision as a rule.
+The rules then went into the instruction for the model (the **prompt**).
+
+My main rules ([`labelling-rules.md`](labelling-rules.md)):
+- The whole review is the context. Never judge a phrase alone.
+- Break a review down to the core: one opinion judges one thing in one way.
+- Rewrite each opinion so it makes sense alone. Add nothing. Remove nothing.
+- Quote the customer's exact words.
+- A wish ("wish they had popcorn chicken") has no feeling. It goes on its own list.
+
+**Things that failed on the way, and the fix for each:**
+
+| Problem | Fix | Where |
+|---|---|---|
+| Opinions lost their context, so the topic step had to guess | Two steps: first break the review down with the whole review in view, then file each opinion | history notebook 09 |
+| Two opinions kept in one sentence, meaning added ("indicating very slow service"), "The customer says" in front of every opinion | My breakdown steps written out, each with an example from my own breakdowns; add nothing; mention the customer only for what they did or felt | history notebooks 10-12 |
+| One call never finished and used most of the money of its run ($0.60 for 16 reviews) | A cap on the answer length, a retry, and a log of failures | history notebook 13 |
+| A rule with a list of things to keep ("numbers, items, times") was read as "keep every word" | Rules by meaning, never lists. A list reads as the only things that count | history notebook 14 |
+| Real reviews were used as examples in the prompt | Made-up reviews in the same style. I broke each one down by hand | history notebook 19 |
+| The model invented topics again | My fixed list of 15 topics. One opinion can have more than one topic (raw chicken = Food and Food safety) | history notebook 19 |
+| A phrase was judged out of its context | The whole review is the context for every split and every rewrite (prompt v14) | history notebooks 21, 22 |
+
+**Choosing the model** [history notebook 17, same prompt, 16 check reviews]:
+
+| Model | Exact quotes | Cost per review | Note |
+|---|---|---|---|
+| GLM-5 | 100% | $0.027 | 2 reviews got no answer |
+| gpt-oss-120b | 97% | $0.001 | most rule mistakes when I read the output |
+| GLM-5.3-Flash | 100% | $0.0025 | fewest rule mistakes when I read the output |
+
+I chose GLM-5.3-Flash.
+
+**Final run, prompt v14 on all 225 reviews** [notebook 02]:
+- 225 of 225 reviews answered.
+- 792 opinions (3.5 per review), 6 wishes, 50 parts left out with a reason.
+- Every quote is word for word in the review.
+- Cost: $0.32.
+
+**Solved:** opinions that stand alone, with exact quotes, under a fixed topic list.
+
+---
+
+## Chapter 4. More detail below the topic (partly solved)
+
+**Goal.** "Food, negative" is too broad. I want "Food, chicken, doneness, negative".
+
+**Try 1: merge the model's free sub-topic names by their description** [history notebooks 24, 25].
+457 names became 190 groups. But Food mixed things (wings) with qualities (temperature). Failed.
+
+**Try 2: let a score pick how many groups** [history notebook 26].
+The score (silhouette) picked the finest cut: 339 groups. Far too many. Failed.
+
+**Try 3, my idea: build the detail from the opinion's own adjective** [history notebook 27, notebook 03].
+"The wings were very dry": the thing is *wings*, the word is *dry*, the quality is *moisture*.
+This is close to a known method (aspect-sentiment triplets). The model reads the opinion together with the review.
+Result: Food has 23 things and 17 qualities. Cost: $0.10.
+
+**Not solved yet.**
+- No person has checked these labels.
+- A few look wrong. In review 7 (pink chicken, and the manager blamed the marinade), the Management row got chicken > "doneness". Doneness is about the food, not about management.
+
+---
+
+## Chapter 5. Is it any good? (evaluation)
+
+**Score on the 22 blind test reviews** [notebook 04].
+I labelled 25 test reviews by hand. 3 of them shaped the rules, so only 22 are scored.
+Topic + feeling: F1 0.89. The range is 0.81 to 0.95 (bootstrap, 2,000 draws).
+
+**But a score alone means little. So I compared with a plain prompt** (no rules, no examples) [history notebook 30, notebook 05].
+Each set-up ran three times:
+
+| | Plain prompt | Rules only | Rules + examples |
+|---|---|---|---|
+| F1, average of 3 runs | 0.86 | 0.86 | 0.90 |
+| Cost for 225 reviews | $0.03 | $0.58 | $0.35 |
+
+- The 0.04 lead is **not proven**: its range runs from -0.03 to +0.12. 22 reviews are too few.
+- Rules without examples did not help, and cost the most.
+- The model is not fully repeatable. All three runs agreed on only 13-15 of 25 reviews.
+
+**What the rules are really for** [history notebook 32, notebook 06]:
+
+| | Plain prompt | Rules + examples |
+|---|---|---|
+| Opinion has the exact words | 0% | 100% |
+| Opinion makes sense alone | 63% | 99% |
+
+This is the real gain. The opinions will be stored and searched one by one, without the review.
+
+**Can the AI judge be trusted?** A second AI model checked "makes sense alone" and the other questions.
+I answered the same questions on 30 opinions, blind (I did not know which set-up or what the judge said).
+- The judges agreed with me on 90-100% of items. When we disagreed, the judge was stricter.
+- I found no bad opinion in the 30. So the check cannot show how well the judge catches bad ones.
+
+The full write-up: [`rules-eval.md`](rules-eval.md) ([PDF](rules-eval.pdf)). Cost of the whole evaluation: $0.38.
+
+---
+
+## What is solved, what is not
+
+| Solved | Not solved yet |
+|---|---|
+| Data collection, and why the free way does not work | The rules' gain on topic + feeling is not proven (test too small) |
+| Opinions with exact quotes, 100% | The model gives different answers run to run |
+| Opinions that make sense alone (99%) | Did the model find *every* opinion in a review? Not checked |
+| A fixed topic list, with more than one topic per opinion | The detail below the topic is not checked by a person |
+| A cheap model ($0.32 for 225 reviews) | The judge check had no bad items, so kappa cannot be computed |
+| An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
+| | Database, text-to-SQL, RAG and the router are not built yet |
+
+---
+
+## What I learned
+
+1. **Test the free option first, and write down why it fails.**
+2. **A person must own the topic list.** Names made by the AI drift.
+3. **Write rules by meaning, not as lists.** A list reads as the only things that count.
+4. **Read the outputs.** Exact quotes were 100% while the opinions were still wrong in meaning.
+5. **Compare with a baseline.** A plain prompt was almost as good on the headline score. The rules paid off somewhere else.
+6. **Run more than once, and give every score a range.**
+7. **Check the AI judge against a person.** And put weak items in the sample, or the check proves little.
+8. **Control the cost.** A cheap model, answer caching, length caps and a spend limit per run.
+
+---
+
+## Next
+
+1. A SQLite database: reviews, opinions, topics, and a search index of the opinions.
+2. Text-to-SQL for counting questions ("How many reviews complain about waiting?").
+3. RAG for "why" questions (find the most similar opinions and answer from them).
+4. A router that sends each question to SQL, to RAG, or to both.
+5. Each part gets its own test questions with answers written by me.

@@ -1,0 +1,7 @@
+id,step,prompt_tokens,completion_tokens,route
+208,decompose,2830,1229,openrouter
+208,file,1766,751,openrouter
+3,decompose,2854,3585,openrouter
+3,file,1839,1489,openrouter
+12,decompose,2946,1951,openrouter
+12,file,1971,818,openrouter

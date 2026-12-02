@@ -1,0 +1,458 @@
+master,sub,n,description,group,group_name
+Cleanliness,floor,2,How clean the floor is.,0,floor
+Cleanliness,floors,1,How clean the restaurant's floors are.,0,floor
+Cleanliness,"food left on the floor, not cleaned",1,Whether dropped food on the floor gets picked up and cleaned.,0,floor
+Cleanliness,general cleanliness,7,The overall cleanliness of the restaurant.,4,general cleanliness
+Cleanliness,cleaning,1,How well and how often the restaurant is cleaned.,4,general cleanliness
+Cleanliness,cleanliness,1,The overall cleanliness and hygiene of the restaurant.,4,general cleanliness
+Cleanliness,hygiene,1,Whether the restaurant's hygiene makes the food safe to eat without getting sick.,4,general cleanliness
+Cleanliness,unclean place,1,How clean the restaurant's space is overall.,4,general cleanliness
+Cleanliness,no place to wash hands,1,Whether the restaurant has a place for customers to wash their hands.,5,no place to wash hands
+Cleanliness,staff attitude,1,Whether the staff seem to care about hygiene and cleanliness.,2,staff attitude
+Cleanliness,staff hygiene,1,Whether the staff follow hygiene practices while working.,2,staff attitude
+Cleanliness,tables,4,How clean the tables in the restaurant are.,1,tables
+Cleanliness,hygiene of tables and ordering machines,1,How hygienically the tables and self-service ordering machines are kept and cleaned.,1,tables
+Cleanliness,table cleaning,1,"Whether tables are cleaned, kept tidy, and ready for customers to use.",1,tables
+Cleanliness,tables and seats,1,How clean the tables and seats are.,1,tables
+Cleanliness,tables not wiped,1,Whether tables are wiped and kept clean.,1,tables
+Cleanliness,trash cans,1,How well the trash cans are emptied and kept from overflowing.,3,trash cans
+Delivery & takeout,delivery speed,1,How long the delivery takes to arrive.,0,delivery speed
+Delivery & takeout,delivery time,1,How long the delivery takes to arrive.,0,delivery speed
+Delivery & takeout,food temperature on arrival,1,Whether delivered food arrives hot or cold.,2,food temperature on arrival
+Delivery & takeout,pickup communication,1,How clearly and timely the restaurant communicates the order status for pickup or delivery.,1,pickup communication
+Extras,cutlery,1,Whether utensils like forks and spoons are included with the order when needed.,3,cutlery
+Extras,ice cream,1,The ice cream served as an extra alongside the food.,1,ice cream
+Extras,ketchup availability,2,Whether ketchup is available for customers to have with their food.,0,ketchup availability
+Extras,complimentary ketchup and dips,1,"Whether free ketchup, dips, and sauces come with the food without extra charge.",0,ketchup availability
+Extras,ketchup dispenser,1,Whether the restaurant has a ketchup dispenser available for customers.,0,ketchup availability
+Extras,sauce containers,1,The size and type of containers the sauces come in.,2,sauce containers
+Extras,sauce cup size,1,How much sauce fits in the cups it comes in and whether they work for dipping.,2,sauce containers
+Extras,sauces not included,1,Whether sauces come with the order or must be bought separately.,2,sauce containers
+Food,apple pie,1,How the apple pie tastes and its quality.,33,apple pie
+Food,burgers,4,How the burgers taste and their quality.,7,burgers
+Food,burger,1,How the burger tastes and its quality.,7,burgers
+Food,burger appearance,1,How the burger looks when served: how appealing and well-assembled it appears.,7,burgers
+Food,burger appearance for the price,1,How the burger looks compared to what it costs.,7,burgers
+Food,burger assembly,1,How the burger is put together and how well it holds while being eaten.,7,burgers
+Food,burger taste,1,How the burgers taste.,7,burgers
+Food,burnt food,1,Whether the food is burnt or overcooked.,20,burnt food
+Food,overcooked food,1,"Whether the food is cooked too much, such as being burnt, dry, or overdone.",20,burnt food
+Food,cheese,2,"The cheese on the food, especially whether it is melted and properly prepared.",24,cheese
+Food,cheese on burger,1,"How the cheese on burgers is, such as whether it is melted and its quality.",24,cheese
+Food,chicken,13,The taste and quality of the chicken dishes.,0,chicken
+Food,chicken taste,5,"How the chicken itself tastes, such as its flavor and whether it is bland or tasty.",0,chicken
+Food,chicken quality,2,How good the chicken itself is.,0,chicken
+Food,chicken bucket taste,1,How the chicken from a bucket tastes.,0,chicken
+Food,original chicken,1,How the original recipe chicken tastes and its quality.,0,chicken
+Food,popcorn chicken,1,How the popcorn chicken tastes and its quality.,0,chicken
+Food,popcorn chicken compared with other kfcs,1,How the popcorn chicken here compares with popcorn chicken at other KFC locations.,0,chicken
+Food,tenders taste,1,How the chicken tenders taste.,0,chicken
+Food,vegetarian chicken,1,How the vegetarian chicken items taste and how close they are to real chicken.,0,chicken
+Food,chicken color and frying oil,1,"The appearance of the fried chicken, especially its color, and whether old frying oil affects it.",39,chicken color and frying oil
+Food,chicken freshness,2,How fresh the chicken is.,32,chicken freshness
+Food,freshness,1,How fresh the food is.,32,chicken freshness
+Food,freshness of the chicken,1,How fresh the chicken is when served.,32,chicken freshness
+Food,chicken juiciness,1,How juicy and moist the chicken is.,16,chicken juiciness
+Food,meat juiciness,1,How juicy the meat is.,16,chicken juiciness
+Food,chicken spice,1,How spicy the chicken is and its seasoning.,42,chicken spice
+Food,chicken dryness,1,How moist or dry the chicken is.,5,chicken texture
+Food,chicken moisture,1,How moist or dry the chicken is.,5,chicken texture
+Food,chicken skin,1,The crispiness and oiliness of the chicken's skin.,5,chicken texture
+Food,chicken sliminess,1,Whether the chicken has an unpleasant slimy texture.,5,chicken texture
+Food,chicken texture,1,"How the chicken feels to eat, such as dryness, toughness, or tenderness.",5,chicken texture
+Food,dryness,1,How dry or moist the food is.,5,chicken texture
+Food,child meal,1,The quality and taste of the children's meal.,8,child meal
+Food,"food, the son's opinion",1,How children in the customer's family liked the food.,8,child meal
+Food,coca cola,1,The taste and quality of the Coca-Cola served.,35,coca cola
+Food,coleslaw,1,How the coleslaw tastes and its quality.,30,coleslaw
+Food,crunch burger,1,The taste and quality of the Crunch burger and whether it matches expectations.,9,crunch burger compared with other kfcs
+Food,crunch burger compared with other kfcs,1,How the Crunch burger compares to the ones served at other KFC locations.,9,crunch burger compared with other kfcs
+Food,crust,2,The crispy coating on the chicken and how it feels and tastes.,18,crust
+Food,batter,1,The coating on the fried chicken and how crispy it is.,18,crust
+Food,dip,1,How the dipping sauces taste and go with the food.,37,dip
+Food,chicken drumsticks,1,How the chicken drumsticks taste and their quality.,2,drums
+Food,drums,1,How the drumstick pieces of chicken taste and their quality.,2,drums
+Food,drumstick batter,1,The batter coating on the chicken drumsticks and how it tastes and holds up.,2,drums
+Food,drumsticks,1,How the drumsticks taste and their quality.,2,drums
+Food,drumsticks crispiness,1,How crispy the drumsticks are.,2,drums
+Food,drumsticks greasiness,1,How greasy or oily the drumsticks are.,2,drums
+Food,drumsticks smell,1,How the drumsticks smell.,2,drums
+Food,undercooked drumsticks,1,Whether chicken drumsticks are cooked fully through.,2,drums
+Food,drumstick appearance,1,"How the drumsticks look, such as their color compared to what is shown on the menu.",40,drumstick appearance
+Food,flat drinks,1,"Whether the drinks, especially soft drinks, are properly carbonated.",29,flat drinks
+Food,food,29,The taste and quality of the food in general.,3,food
+Food,taste,14,How the food tastes.,3,food
+Food,food quality,5,How good the food itself is in general quality.,3,food
+Food,expected taste,1,Whether the food tastes as good as the customer expects it to.,3,food
+Food,food overall,1,An overall judgment of the food's taste and quality.,3,food
+Food,food quality and taste,1,How good the food tastes and how good its quality is.,3,food
+Food,food taste,1,How the food tastes.,3,food
+Food,food verdict,1,An overall judgment of the food's taste and quality.,3,food
+Food,quality,1,The overall quality of the food itself.,3,food
+Food,rest of the meal,1,"How the other items in the meal, besides the main ones mentioned, taste and their quality.",3,food
+Food,street food,1,How the street food items taste and their quality.,3,food
+Food,food temperature,8,How hot or cold the food is when served.,1,food temperature
+Food,burger temperature,4,How warm or cold the burgers are when served.,1,food temperature
+Food,chicken temperature,3,How warm or cold the chicken is when served.,1,food temperature
+Food,burgers served cold,1,Whether the burgers are served warm or arrive cold.,1,food temperature
+Food,food temperature when served,1,How hot or cold the food is when it is served.,1,food temperature
+Food,temperature,1,How hot or cold the food is when served.,1,food temperature
+Food,wings temperature,1,How hot or cold the wings are when served.,1,food temperature
+Food,fried chicken on a past visit,1,"How the fried chicken was on a past visit, judged on things like freshness and juiciness.",41,fried chicken on a past visit
+Food,fries,3,How the fries taste and how well they are cooked.,15,fries
+Food,fries freshness,2,How fresh the fries are.,15,fries
+Food,fries taste,2,How the fries taste.,15,fries
+Food,chicken fries,1,How the chicken fries taste and their quality.,15,fries
+Food,french fries,1,How the french fries taste and their quality.,15,fries
+Food,fries doneness,1,How well the fries are cooked through.,15,fries
+Food,fries texture,1,"The texture of the fries, such as whether they are crispy or soggy.",15,fries
+Food,halal certificate,1,"Whether the restaurant has a halal certificate, so customers who eat halal can trust the food.",36,halal certificate
+Food,inconsistent taste,1,"Whether the food tastes the same from visit to visit, with flavor and seasoning changing between orders.",28,inconsistent taste
+Food,ketchup amount,1,How much ketchup is put on the food.,31,ketchup amount
+Food,kiwi lemonade,1,How the kiwi lemonade drink tastes and its quality.,17,kiwi lemonade
+Food,mayonnaise quality,1,How the mayonnaise served with the food tastes and its quality.,21,mayonnaise quality
+Food,meal not matching the picture,1,Whether the food served matches the pictures shown on the menu.,27,meal not matching the picture
+Food,nugget appearance,1,How the nuggets look.,23,nugget appearance
+Food,jaffa taste,1,How the Jaffa soft drink tastes.,14,pepsi compared with jaffa
+Food,pepsi compared with jaffa,1,How the Pepsi compares to the Jaffa as a drink choice.,14,pepsi compared with jaffa
+Food,poor food handling,1,"How well staff handle food, and whether touching or messing with it makes it unsafe or unappetizing.",34,poor food handling
+Food,preparation,1,How the food is prepared and whether it is checked before serving.,13,preparation
+Food,saltiness,3,How salty the food is.,6,saltiness
+Food,chicken strips saltiness,1,How salty the chicken strips are.,6,saltiness
+Food,salt,1,How salty the food is.,6,saltiness
+Food,spiciness,4,How spicy the food is and whether the heat matches what's expected.,19,spiciness
+Food,fillet spiciness,1,How spicy the fillet is and whether it matches what's expected.,19,spiciness
+Food,staff attitude,1,How the staff behave toward customers and care about their work.,22,staff attitude
+Food,strips,5,"How the chicken strips taste, especially their moistness and texture.",4,strips
+Food,chicken strips,3,"How the chicken strips taste and their quality, such as texture and moisture.",4,strips
+Food,chicken strips compared with other kfcs,1,How the chicken strips here compare with those at other KFC locations.,4,strips
+Food,chicken strips texture,1,"How the texture of the chicken strips feels when eaten, such as hardness.",4,strips
+Food,crispy strips,1,"The taste, texture, and quality of the crispy strips.",4,strips
+Food,spicy chicken strips,1,How the spicy chicken strips taste and their quality.,4,strips
+Food,spicy strips,1,How the spicy strips taste and their quality.,4,strips
+Food,strips flavour compared with other kfcs,1,How the flavour of the chicken strips compares with what other KFC locations serve.,4,strips
+Food,taste compared with other kfcs,3,How the food's taste compares to KFC restaurants in other countries.,10,taste compared with other kfcs
+Food,authenticity compared with other kfcs,1,How the food compares in taste and quality to what other KFC locations serve.,10,taste compared with other kfcs
+Food,burgers compared with the chicken,1,How the burgers taste and compare in quality with the chicken.,10,taste compared with other kfcs
+Food,chicken compared with other countries,1,How the chicken tastes or its quality compared with KFC chicken in other countries.,10,taste compared with other kfcs
+Food,chicken compared with other kfcs,1,How the chicken here compares to chicken at other KFC locations.,10,taste compared with other kfcs
+Food,chicken compared with other places in finland,1,How the chicken here compares to chicken at other restaurants in Finland.,10,taste compared with other kfcs
+Food,chicken compared with other restaurants,1,How the chicken compares to that at other restaurants.,10,taste compared with other kfcs
+Food,compared with other countries,1,How the food compares to what KFC serves in other countries.,10,taste compared with other kfcs
+Food,food compared with kfc standard,1,How the food compares to what KFC serves at its other locations.,10,taste compared with other kfcs
+Food,food compared with other kfcs,1,How the food at this restaurant compares to food at other KFC locations.,10,taste compared with other kfcs
+Food,quality compared with other kfcs,1,How the food compares in quality to other KFC locations.,10,taste compared with other kfcs
+Food,quality compared with sello kfc,1,How this restaurant's food quality compares with the KFC in Sello.,10,taste compared with other kfcs
+Food,taste compared with american kfc,1,How the food's taste compares to KFC in the United States.,10,taste compared with other kfcs
+Food,taste compared with kfc abroad,1,How the food's taste compares to KFC restaurants in other countries.,10,taste compared with other kfcs
+Food,taste compared with kfc in the us,1,How the food's taste compares to KFC in the US.,10,taste compared with other kfcs
+Food,taste compared with kfc standard,1,Whether the food tastes the same as at other KFC locations.,10,taste compared with other kfcs
+Food,taste compared with other fried chicken in finland,1,How the food's taste compares with other fried chicken in Finland.,10,taste compared with other kfcs
+Food,tenders texture,1,"How the tenders feel in texture, such as tenderness or crispness.",25,tenders texture
+Food,texture,2,"How the food feels in texture, such as crispness or limpness.",11,texture
+Food,chicken crispiness,1,How crispy the chicken is.,11,texture
+Food,crispiness,1,How crispy the food is in texture.,11,texture
+Food,crispiness when served,1,How crispy the food is when it is served to the customer.,11,texture
+Food,tortillas,1,How the tortillas taste and their quality.,12,tortillas
+Food,wraps,1,How the wraps taste and their quality.,12,tortillas
+Food,pink chicken,2,Whether the chicken is undercooked and pink inside.,38,undercooked chicken
+Food,raw chicken,2,Whether the chicken is served undercooked or raw.,38,undercooked chicken
+Food,undercooked chicken,2,Whether the chicken is fully cooked or served undercooked.,38,undercooked chicken
+Food,uncooked chicken,1,Whether the chicken is fully cooked through or served raw inside.,38,undercooked chicken
+Food,wings,7,How the chicken wings taste and their quality.,26,wings
+Food,chicken wings,2,How the chicken wings taste and their quality.,26,wings
+Food,wings taste,2,How the chicken wings taste.,26,wings
+Food,chicken wings taste,1,How the chicken wings taste.,26,wings
+Food,crispy wings,1,How the crispy wings taste and their quality.,26,wings
+Food,hot wings,1,How the hot wings taste and their quality.,26,wings
+Food,spiciness of hot wings,1,How spicy the hot wings taste.,26,wings
+Food,spicy wings,1,How the spicy wings taste and their quality.,26,wings
+Food,wings texture,1,"How the wings feel to eat, such as tenderness or crispness.",26,wings
+Food safety,chicken color and frying oil,1,"Whether the chicken's color and frying oil suggest the food was cooked in fresh, safe oil.",5,chicken color and frying oil
+Food safety,chicken kept past its time limit,1,Whether chicken is kept and sold past its time limit instead of being discarded.,0,chicken kept past its time limit
+Food safety,freshness of the chicken,1,"How fresh the chicken is, including whether it tastes stale, old, or spoiled.",0,chicken kept past its time limit
+Food safety,chicken sliminess,1,Whether the chicken has a slimy texture that makes it seem unsafe to eat.,7,chicken sliminess
+Food safety,chicken wings making the customer sick,1,Whether eating the chicken wings makes customers feel ill afterwards.,6,chicken wings making the customer sick
+Food safety,food poisoning,3,Whether eating the food made customers ill with symptoms like food poisoning.,4,food poisoning
+Food safety,stomach pain,1,Whether eating the food caused stomach pain or other physical discomfort afterwards.,4,food poisoning
+Food safety,stomach problems after eating,1,Whether eating the food caused customers stomach problems or illness.,4,food poisoning
+Food safety,upset stomach after eating,1,"Whether eating the food leaves customers feeling sick, such as getting an upset stomach afterwards.",4,food poisoning
+Food safety,food hygiene,1,How hygienic the food and its handling are.,2,hygiene
+Food safety,hygiene,1,How hygienic the restaurant and its food handling are.,2,hygiene
+Food safety,hygiene practices,1,How well the staff follow hygiene rules when preparing and handling food.,2,hygiene
+Food safety,kitchen hygiene,1,How hygienic the kitchen and food preparation practices are.,2,hygiene
+Food safety,poor food handling,1,Whether staff handle food in hygienic and safe ways.,2,hygiene
+Food safety,pink chicken,2,Whether the chicken is cooked through or still pink inside.,1,raw chicken
+Food safety,raw chicken,2,Whether chicken is served raw or undercooked.,1,raw chicken
+Food safety,undercooked chicken,2,Whether the chicken is fully cooked through and safe to eat.,1,raw chicken
+Food safety,chicken cooked properly,1,Whether the chicken is fully cooked and not raw or undercooked.,1,raw chicken
+Food safety,uncooked chicken,1,Whether the chicken is fully cooked and safe to eat.,1,raw chicken
+Food safety,undercooked drumsticks,1,"Whether the chicken, especially drumsticks, is cooked through enough to be safe to eat.",1,raw chicken
+Food safety,toxins and chemicals in the food,1,Whether the food contains harmful toxins or chemicals.,3,toxins and chemicals in the food
+Location,metro station,1,How close the restaurant is to a metro station and how easy it is to reach by metro.,0,metro station
+Management,broken chicken machine,1,Whether the restaurant's chicken-cooking equipment works and what happens when it breaks down.,6,broken chicken machine
+Management,broken equipment,1,"Whether equipment at the restaurant is working or out of order, and how this affects customers.",6,broken chicken machine
+Management,chaotic system,1,How well organized the restaurant's overall system and way of running things are.,12,chaotic system
+Management,closing before posted hours,1,Whether the restaurant actually stays open until its posted closing time.,10,closing before posted hours
+Management,opening hours,1,"Whether the restaurant opens and closes at its posted hours, including holiday schedules.",10,closing before posted hours
+Management,crowd control during covid,1,How the restaurant manages crowds and limits entry during the covid-19 pandemic.,11,crowd control during covid
+Management,handling of orders,1,"How the restaurant handles and prioritizes different types of orders, such as in-person versus delivery orders.",4,handling of orders
+Management,order handling,1,"How the restaurant processes and fulfils orders, such as the order customers get served.",4,handling of orders
+Management,prioritizing customers and orders,1,"How the staff decide which customers and orders to serve first, and whether that's fair and efficient.",4,handling of orders
+Management,handling busy days,1,"How the restaurant copes when there are many customers, such as during rush times or special events.",1,handling of the opening rush and staff pace
+Management,handling of the opening rush and staff pace,1,How well the restaurant is staffed and how quickly the team works during busy opening periods.,1,handling of the opening rush and staff pace
+Management,opening days,1,How the restaurant performed during its initial opening period.,1,handling of the opening rush and staff pace
+Management,preparedness for the opening hype,1,How well the restaurant prepared for the large crowds and attention of its opening.,1,handling of the opening rush and staff pace
+Management,how ready orders are called out,1,How customers are notified that their order is ready for pickup.,14,how ready orders are called out
+Management,manager,1,The manager and how well they do their job.,2,manager handling of problems
+Management,manager handling of problems,1,How the manager handles problems and complaints that come up.,2,manager handling of problems
+Management,manager manner,1,How the manager behaves and treats customers.,2,manager handling of problems
+Management,manager language,1,Whether the manager can speak the local language.,7,manager language
+Management,managers on the floor,1,Whether managers are present on the floor overseeing the restaurant and helping customers.,13,managers on the floor
+Management,pink chicken,1,Whether the chicken is properly cooked or served pink inside.,8,pink chicken
+Management,staff training,2,How well the staff are trained to do their jobs and handle situations.,3,staff training
+Management,staff qualification,1,Whether the staff have the skills and training needed for their jobs.,3,staff training
+Management,staff turnover,1,How often staff leave and how stable the workforce is.,5,staff turnover
+Management,staffing,3,How many staff are on hand to run the restaurant.,0,staffing
+Management,company priorities,1,Whether the company behind the restaurant cares about profit at the expense of staff and customers.,0,staffing
+Management,efficiency,1,How efficiently the restaurant runs its operations.,0,staffing
+Management,how the restaurant is run,1,How the restaurant is managed and operated overall.,0,staffing
+Management,management compared with other fast food chains,1,How the restaurant's management compares with that of other fast food chains.,0,staffing
+Management,management quality,1,How well the restaurant is run overall.,0,staffing
+Management,service management,1,How well the service at the restaurant is organized and run.,0,staffing
+Management,staffing and efficiency,1,How many staff work at the restaurant and how well their work is organized and used.,0,staffing
+Management,staffing for packing orders,1,How many staff handle packing orders and how reliably they do it.,9,staffing for packing orders
+Menu & portions,amount of toppings,1,How much of the toppings the customer gets on their food.,20,amount of toppings
+Menu & portions,burger size,2,How large the burgers are compared to what customers expect.,0,burger size
+Menu & portions,burgers not as shown,1,Whether the burgers match how they are presented or advertised.,0,burger size
+Menu & portions,cola amount,1,How much cola the customer gets in their drink.,6,cola amount
+Menu & portions,drink mostly ice,1,How much of a drink is ice versus actual beverage.,6,cola amount
+Menu & portions,drink portion,1,"How much drink the customer actually gets, such as the amount of ice versus the drink itself.",6,cola amount
+Menu & portions,cookies,1,Whether cookies are available at the restaurant.,19,cookies
+Menu & portions,drink refill machine,1,Whether the restaurant has a self-service drink refill machine and how refill policy compares to other branches.,15,drink refill machine
+Menu & portions,fries availability,1,Whether fries are in stock and available to order.,12,fries availability
+Menu & portions,fries portion size,1,How many fries the customer gets in their portion.,5,fries portion size
+Menu & portions,portion size,1,How much food the customer gets with their order.,5,fries portion size
+Menu & portions,gluten-free options,1,What gluten-free choices the restaurant offers on its menu.,9,gluten-free options
+Menu & portions,gravy not included,1,Whether gravy comes with meals without extra charge or must be bought separately.,1,gravy not included
+Menu & portions,gravy on the menu,1,Whether gravy is offered on the menu.,1,gravy not included
+Menu & portions,halal food,1,Whether the food on offer is halal.,18,halal food
+Menu & portions,item naming clarity,1,How clearly menu item names tell customers what the items actually are.,17,item naming clarity
+Menu & portions,kids portions only with meals,1,"Whether kids portions are only available as part of a meal, limiting what customers can buy for children.",10,kids portions only with meals
+Menu & portions,limited menu compared with other kfcs,1,"How the menu selection compares to other KFC locations, including items not available here.",2,limited menu compared with other kfcs
+Menu & portions,selection,1,The range of items the restaurant offers on its menu.,2,limited menu compared with other kfcs
+Menu & portions,selection compared with other kfcs,1,How the range of items offered compares to that at other KFC locations.,2,limited menu compared with other kfcs
+Menu & portions,mash potato selection,1,The variety of mash potato options offered on the menu.,13,mash potato selection
+Menu & portions,meal not matching the picture,1,Whether the meal served matches how it looks in the menu pictures or ads.,3,meal not matching the picture
+Menu & portions,menu pictures,1,How well the pictures on the menu match the actual food.,3,meal not matching the picture
+Menu & portions,nugget size,1,How big the nuggets are.,4,nugget size
+Menu & portions,popcorn chicken on the menu,1,Whether popcorn chicken is offered on the menu.,16,popcorn chicken on the menu
+Menu & portions,running out of food,1,Whether items or food are unavailable or sold out.,11,running out of food
+Menu & portions,side dishes,1,The side dishes offered and served with meals.,14,side dishes
+Menu & portions,vegetarian menu,1,What vegetarian options the restaurant offers and how they taste.,8,vegetarian menu
+Menu & portions,veggie option,1,What vegetarian options the menu offers.,8,vegetarian menu
+Menu & portions,zinger piece size,1,How large the Zinger chicken piece is in the burger.,7,zinger piece size
+Order accuracy,burger made with wrong chicken without consent,1,"Whether the burger is made with the type of chicken the customer ordered, without substitutions made without asking.",2,burger made with wrong chicken without consent
+Order accuracy,wrong chicken,1,"Whether the customer received the right kind of chicken, rather than a different one than ordered.",2,burger made with wrong chicken without consent
+Order accuracy,family bucket contents,1,Whether the family bucket contains everything it is described as having.,7,family bucket contents
+Order accuracy,missing burger,1,Whether a burger ordered by the customer is missing from the order.,5,missing burger
+Order accuracy,wrong item in burger,1,Whether the burger contains the right filling or item as ordered.,5,missing burger
+Order accuracy,missing drink,1,Whether drinks ordered by the customer are included in the order.,11,missing drink
+Order accuracy,missing drumstick in to-go order,1,Whether items ordered to take away are all included in the bag or box when the customer receives it.,8,missing drumstick in to-go order
+Order accuracy,missing fries,4,Whether ordered fries are included in the order or left out.,0,missing fries
+Order accuracy,missing chicken,1,Whether ordered chicken items are left out of the order.,0,missing fries
+Order accuracy,missing potato chips in parcel,1,Whether ordered potato chips are included in the parcel or left out.,0,missing fries
+Order accuracy,missing item in takeaway order,2,Whether items are missing from takeaway orders when the customer checks them at home.,4,missing item in takeaway order
+Order accuracy,incomplete takeaway orders,1,Whether takeaway orders include all the items the customer ordered.,4,missing item in takeaway order
+Order accuracy,missing items in takeaway order,1,"Whether items are left out of takeaway orders, and that customers only notice after leaving.",4,missing item in takeaway order
+Order accuracy,repeated wrong takeaway orders,1,"Whether takeaway orders are repeatedly wrong, with mistakes happening across multiple orders over time.",4,missing item in takeaway order
+Order accuracy,missing sauce,1,Whether sauces that were ordered or expected come with the food.,9,missing sauce
+Order accuracy,order correct on second visit,1,Whether orders are filled correctly on a return visit to the restaurant.,3,order correct on second visit
+Order accuracy,staff care with orders,1,How carefully the staff put together and handle orders.,12,staff care with orders
+Order accuracy,suspected wrong zinger variant,1,"Whether the customer gets the specific Zinger variant they ordered, such as hot & spicy.",13,suspected wrong zinger variant
+Order accuracy,wrong bucket,1,Whether the customer receives the right type of bucket that they ordered.,6,wrong bucket
+Order accuracy,wrong dip given,1,Whether the customer received the dips they actually ordered.,10,wrong dip given
+Order accuracy,wrong drink,2,Whether the drink the customer received matches what they ordered.,1,wrong drink
+Order accuracy,incomplete order,1,Whether the order arrives with all the items the customer ordered.,1,wrong drink
+Order accuracy,mixed up orders,1,Whether customers receive someone else's order or items swapped between orders.,1,wrong drink
+Order accuracy,mixed-up orders,1,Whether orders get mixed up or swapped with other customers' orders.,1,wrong drink
+Order accuracy,wrong item,1,"Whether customers receive the items they actually ordered, instead of something different.",1,wrong drink
+Order accuracy,wrong item received,1,Whether the customer received an item different from the one they ordered.,1,wrong drink
+Order accuracy,wrong items,1,Whether the customer receives items different from what they ordered.,1,wrong drink
+Order accuracy,wrong order,1,Whether the customer received items different from what they ordered.,1,wrong drink
+Order accuracy,wrong orders,1,Whether customers receive the wrong items or a different order than requested.,1,wrong drink
+Order accuracy,wrong product,1,"Whether the customer receives the product they actually ordered, or a different one instead.",1,wrong drink
+Ordering system,english menu mislabels strips as wings,1,Whether the English menu and ordering screens label items correctly and match what the restaurant actually sells.,5,english menu mislabels strips as wings
+Ordering system,kiosk card-only payment,1,That the ordering kiosks only accept card payments and no other payment methods.,7,kiosk card-only payment
+Ordering system,kiosk out-of-stock information,1,Whether the ordering kiosks show correct information about items being out of stock.,9,kiosk out-of-stock information
+Ordering system,kiosks,2,How easy the self-service ordering kiosks are to use for ordering and paying.,0,kiosks
+Ordering system,kiosk,1,How the self-service ordering kiosks work and how easy they are to use.,0,kiosks
+Ordering system,machines,1,How well the self-service ordering kiosks work.,0,kiosks
+Ordering system,ordering kiosks,1,The self-service ordering kiosks: how many there are and how well they work for placing orders.,0,kiosks
+Ordering system,wasted visit because the ordering machine did not work,1,Whether a broken or slow self-service ordering machine makes the customer's trip pointless.,0,kiosks
+Ordering system,menu only on screens,1,Whether the menu is available only on screens instead of other ways.,8,menu only on screens
+Ordering system,order cancellation warning,1,Whether the ordering machine warns customers that unconfirmed orders may be cancelled and how quickly they must act.,10,order cancellation warning
+Ordering system,order display screen,1,How the screen that shows order status works.,6,order display screen
+Ordering system,progress screen,1,How the order progress screen displays order status and whether it is accurate.,6,order display screen
+Ordering system,order number display,1,Whether the restaurant displays customers' order numbers so they know when their food is ready.,4,order number display
+Ordering system,order number screen,1,Whether there is a screen showing order numbers for customers waiting for their food.,4,order number display
+Ordering system,ordering speed,1,How fast customers can place their order.,1,ordering speed
+Ordering system,speed of placing takeaway orders,1,How quickly customers can place takeaway orders.,1,ordering speed
+Ordering system,payment for rejected order,1,How the restaurant handles charging customers when an order is rejected or not fulfilled.,3,payment for rejected order
+Ordering system,receipt,1,"The receipt the customer gets, such as what it shows and how it is printed or given.",2,receipt
+Ordering system,receipt problem,1,"Issues with receipts, such as not getting one or it being wrong.",2,receipt
+Ordering system,receipts,1,Whether receipts print correctly when ordering and paying.,2,receipt
+Overall,coming back,22,Whether customers say they will return to this KFC or not.,10,coming back
+Overall,coming back compared with other restaurants,1,Whether customers would return or choose this restaurant over other similar restaurants.,10,coming back
+Overall,leaving for another restaurant,1,Whether the customer chooses to go elsewhere instead of this restaurant.,10,coming back
+Overall,returning,1,Whether customers plan to come back to the restaurant.,10,coming back
+Overall,compared with other kfcs,7,How this KFC compares with other KFC locations abroad or elsewhere.,2,compared with other kfcs
+Overall,verdict compared with other kfcs,2,How this restaurant compares with other KFC branches.,2,compared with other kfcs
+Overall,compared with kfc in other countries,1,How this KFC compares to KFC locations in other countries.,2,compared with other kfcs
+Overall,reputation,1,How the restaurant reflects on or affects the KFC brand's overall image.,2,compared with other kfcs
+Overall,verdict on kfc in finland,1,A general judgement of KFC as a chain in Finland.,2,compared with other kfcs
+Overall,disappointment,1,Overall disappointment with the restaurant or visit.,4,disappointment
+Overall,pity about the visit,1,A mix of feelings where something good about the restaurant or food is spoiled by its shortcomings.,4,disappointment
+Overall,general impression,5,The customer's overall opinion of the restaurant.,0,general impression
+Overall,expectations,3,Whether the visit and the restaurant lived up to what the customer expected.,0,general impression
+Overall,feeling about the visit,1,The customer's overall emotional reaction to the visit.,0,general impression
+Overall,first visit,1,Whether the customer's first visit to the restaurant was a good or bad experience.,0,general impression
+Overall,the visit,1,The customer's overall impression of the visit to the restaurant as a whole.,0,general impression
+Overall,visit,1,The customer's overall judgment of a single visit to the restaurant.,0,general impression
+Overall,worth the visit,1,Whether a visit to the restaurant is overall worth it for the customer.,0,general impression
+Overall,halal certificate,1,Whether the restaurant has a halal certificate and suits halal diets.,6,halal certificate
+Overall,"no toilet, suitability for kids",1,"How well the restaurant suits families with children, especially given the lack of its own toilet.",9,"no toilet, suitability for kids"
+Overall,nostalgia,1,Whether the visit brings back fond memories of the past.,7,nostalgia
+Overall,recommendation,17,Whether the customer would recommend this restaurant to others.,1,recommendation
+Overall,compared with other restaurants,1,How this restaurant compares to other similar restaurants.,1,recommendation
+Overall,rating,1,The star rating the customer gives the restaurant as an overall verdict.,1,recommendation
+Overall,recommendation compared with other restaurants,1,Whether reviewers would point people to this restaurant or to other restaurants instead.,1,recommendation
+Overall,taste,1,An overall verdict on how the food tastes.,11,taste
+Overall,verdict,41,An overall judgment of the restaurant and whether the customer would return.,3,verdict
+Overall,verdict on the visit,1,An overall judgment of how the visit went as a whole.,3,verdict
+Overall,verdict on two visits,1,A verdict comparing two separate visits to the restaurant.,3,verdict
+Overall,warning to other customers,1,Whether reviewers advise other customers to be careful about or avoid the restaurant.,5,warning to other customers
+Overall,wasted visit because the ordering machine did not work,1,Whether the visit was wasted because ordering machines did not work.,8,wasted visit because the ordering machine did not work
+Place,atmosphere,3,The mood and feeling of the restaurant's space.,0,atmosphere
+Place,ambience,1,The atmosphere and overall feel of the restaurant space.,0,atmosphere
+Place,how the place feels,1,The atmosphere and overall feel of the restaurant as a place to be in.,0,atmosphere
+Place,lighting,1,The lighting in the restaurant and whether it works properly.,0,atmosphere
+Place,look and feel of the restaurant,1,"How the restaurant's interior looks and feels, including its style and atmosphere.",0,atmosphere
+Place,bathrooms,1,Whether the restaurant has bathrooms and their availability to customers.,3,bathrooms
+Place,"no toilet, suitability for kids",1,Whether the restaurant has a toilet and how well the place suits families with children.,3,bathrooms
+Place,crowding,6,How crowded or busy the restaurant gets.,1,crowding
+Place,crowding and property size,1,How crowded the restaurant is and whether the space is big enough for customers.,1,crowding
+Place,size,1,How big or spacious the restaurant is.,1,crowding
+Place,size and indoor queuing,1,How big the restaurant is and whether customers can queue inside instead of outside.,1,crowding
+Place,crowding and unclear queuing,1,How crowded the space is and whether the queue is clear and comfortable to wait in.,7,crowding and unclear queuing
+Place,door,1,"How the restaurant's door behaves, such as whether it closes quietly and safely.",2,door
+Place,noise level,1,How noisy or quiet the restaurant is inside.,2,door
+Place,quietness,1,How quiet or noisy the restaurant is.,2,door
+Place,energy from the young staff,1,"The lively, positive energy that the young staff bring to the place.",5,energy from the young staff
+Place,seating,4,How much seating and chairs the restaurant offers for customers to sit and eat.,6,seating
+Place,finding seating,1,How easy it is to find a place to sit in the restaurant.,6,seating
+Place,small children,1,How the presence of small children affects the atmosphere of the space.,4,small children
+Place,unclean place,1,How clean the restaurant's space is.,8,unclean place
+Price & value,bucket price,1,How much a bucket of chicken costs and whether it is worth the price.,3,bucket price
+Price & value,fried chicken price,1,How much the fried chicken costs and whether it is worth the price.,3,bucket price
+Price & value,burger appearance for the price,1,How the burger looks given what it costs.,6,burger price
+Price & value,burger price,1,How much the burgers cost.,6,burger price
+Price & value,child meal value,1,How much the kids' meal costs and whether it is worth the price.,0,child meal value
+Price & value,cost of adult portions instead of meals,1,How buying separate adult portions instead of meals affects what the customer pays.,0,child meal value
+Price & value,meal price,1,How much a meal costs.,0,child meal value
+Price & value,not worth the time and money,1,Whether visiting the restaurant is worth the time and money spent.,2,not worth the time and money
+Price & value,worth the wait,1,Whether the food or experience is worth the time spent waiting for it.,2,not worth the time and money
+Price & value,offers,1,The deals and discounts the restaurant offers.,9,offers
+Price & value,price difference between wing items,1,"How the prices of different wing items compare to each other, given their differences.",7,price difference between wing items
+Price & value,price level,7,How expensive the food is at this KFC.,1,price level
+Price & value,value,3,Whether the food is worth the money spent.,1,price level
+Price & value,value for money,3,Whether the food is worth what it costs.,1,price level
+Price & value,price vs quality,1,Whether the food is worth what it costs compared to its quality.,1,price level
+Price & value,value compared with other places,1,Whether the food is worth the price compared to what other restaurants offer.,1,price level
+Price & value,prices,1,How expensive or cheap the menu items are.,5,prices
+Price & value,sauce price compared with america,1,How the cost of sauces here compares to what they cost in America.,4,sauce price compared with america
+Price & value,wrap price,1,How much the wraps cost.,8,wrap price
+Service,apology,1,Whether the staff apologize when something goes wrong with an order or visit.,17,apology
+Service,no apology,1,Whether the staff apologize when something goes wrong with the order.,17,apology
+Service,calling order numbers,1,How the restaurant announces order numbers to customers waiting for their food.,4,calling out orders
+Service,calling out orders,1,"How orders are called out to customers for pickup, such as how the numbers are announced and how easy they are to hear.",4,calling out orders
+Service,closing before posted hours,1,Whether the restaurant closes earlier than its posted opening hours say.,27,closing before posted hours
+Service,compared with previous visits,1,How the service compares to what customers experienced on earlier visits.,29,compared with previous visits
+Service,coupon acceptance,1,Whether the staff accept customers' coupons.,30,coupon acceptance
+Service,fake refund promise,1,Whether promised refunds are actually given.,16,fake refund promise
+Service,future improvement,1,Whether the restaurant's service might get better in the future.,19,future improvement
+Service,handling of campaign code,1,How the staff handle campaign or discount codes when customers use them.,25,handling of campaign code
+Service,handling of problems,2,"How the staff respond when customers raise a problem or complaint, such as fixing it or apologizing.",11,handling of problems
+Service,handling of the problem,1,How staff respond when a customer reports an issue with their order.,11,handling of problems
+Service,staff response,1,How staff respond when customers ask for something or raise an issue.,11,handling of problems
+Service,handling of the ketchup request,1,How the staff respond when customers ask for ketchup.,24,handling of the ketchup request
+Service,attention to queue,1,How well the staff notice and attend to customers waiting in the queue.,1,handling of the opening rush and staff pace
+Service,handling of the opening rush and staff pace,1,How well the staff keep up their pace and handle customer flow during busy opening periods.,1,handling of the opening rush and staff pace
+Service,kitchen staff speed compared with uk,1,"How fast the kitchen staff prepare food, judged against expectations from KFC elsewhere.",8,kitchen staff speed compared with uk
+Service,service compared with other countries,1,How the service at this restaurant compares to KFC locations in other countries.,8,kitchen staff speed compared with uk
+Service,service compared with other kfcs,1,How the service here compares with the service at other KFC locations.,8,kitchen staff speed compared with uk
+Service,left without food,1,Whether customers ended up leaving without receiving any food.,5,left without food
+Service,orders served out of turn,1,"Whether customers receive their food in the order they placed it, compared to others waiting.",5,left without food
+Service,letting in customers,1,Whether staff let waiting customers enter the restaurant.,13,letting in customers
+Service,letting in waiting customers,1,Whether staff notice and let in customers waiting at the door.,13,letting in customers
+Service,staff would not let the customer back in,1,"Whether staff allow customers back inside the restaurant after leaving, such as when exiting briefly.",13,letting in customers
+Service,not worth the time and money,1,Whether waiting and spending at the restaurant feels worth the customer's time and money.,18,not worth the time and money
+Service,whether the wait is worth it,1,Whether the length of the wait is justified by what the customer gets.,18,not worth the time and money
+Service,order handling,2,Whether the staff process and hand out orders in a fair and sensible order.,14,order handling
+Service,staff handling orders,1,How well the staff manage and process customers' orders.,14,order handling
+Service,packing,1,How the food is packed and presented in its packaging.,31,packing
+Service,preparation time,1,How long it takes the restaurant to prepare the food.,15,preparation time
+Service,queue length,3,How long the lines are at the restaurant.,10,queue length
+Service,past queues and waiting,1,How long customers wait in line and how fast the queues move.,10,queue length
+Service,queue,1,How long the line to order is and how fast it moves.,10,queue length
+Service,queue and waiting time,1,How long customers wait in line and how quickly they are served.,10,queue length
+Service,queue before ordering,1,How long customers wait in line before they can place their order.,10,queue length
+Service,queue length nowadays,1,How long the lines to order are at the moment.,10,queue length
+Service,queue time,1,How long customers wait in line before ordering or getting food.,10,queue length
+Service,queue to get in,1,How long customers have to wait in line to enter the restaurant.,10,queue length
+Service,when to visit given the queue,1,How busy the restaurant is and how the line affects when it is worth going.,10,queue length
+Service,security handling the demand,1,How well the security staff handle customer demand and keep order at the restaurant.,3,security handling the demand
+Service,staff performance under high demand,1,How well the staff handle their work when the restaurant is very busy.,3,security handling the demand
+Service,service,9,The overall quality of the service provided by the staff.,2,service
+Service,service quality,6,The overall quality of the service customers receive.,2,service
+Service,customer service,5,How well the staff treat and serve customers overall.,2,service
+Service,overall service,2,The overall quality of the service at the restaurant.,2,service
+Service,manager service,1,How the manager personally serves and helps customers.,2,service
+Service,service experience,1,The customer's overall experience with the service during their visit.,2,service
+Service,service in general,1,Overall impressions of the service as a whole.,2,service
+Service,staff service quality,1,How well the staff serve customers and the quality of their service.,2,service
+Service,service and welcome,1,How customers are greeted and welcomed when they arrive or order.,20,service and welcome
+Service,service verdict,1,An overall verdict on how good the service is.,26,service verdict
+Service,social media customer service,1,How the restaurant responds to customers who contact it through social media.,21,social media customer service
+Service,staff attitude,12,"How the staff behave toward customers: their friendliness, politeness, and professionalism.",0,staff attitude
+Service,staff manner,6,"How friendly, respectful, and professional the staff are toward customers.",0,staff attitude
+Service,staff helpfulness,5,How willing the staff are to help customers with their needs and problems.,0,staff attitude
+Service,staff,2,How the staff behave and how good they are at their job.,0,staff attitude
+Service,staff behaviour,2,"How staff members conduct themselves around customers, such as their talking, laughing, and general manner.",0,staff attitude
+Service,staff effort,2,How much effort the staff put into their work and helping customers.,0,staff attitude
+Service,energy from the young staff,1,The enthusiasm and lively attitude shown by the young staff when serving customers.,0,staff attitude
+Service,staff attentiveness,1,How attentive and proactive the staff are in noticing and responding to customers' needs.,0,staff attitude
+Service,staff competence,1,How well the staff know and can do their jobs.,0,staff attitude
+Service,staff conduct,1,"How the staff behave while working, such as being professional or fooling around.",0,staff attitude
+Service,staff courtesy,1,How polite and friendly the staff are toward customers.,0,staff attitude
+Service,staff honesty,1,Whether the staff are honest and trustworthy in their dealings with customers.,0,staff attitude
+Service,staff member abiral,1,How a specific staff member serves customers and treats them.,0,staff attitude
+Service,staff performance,1,"How well the staff do their jobs, including their skill and effort in serving customers.",0,staff attitude
+Service,staff competence with order counts,1,Whether the staff can count and give customers the correct number of food items in an order.,23,staff competence with order counts
+Service,staff efficiency,1,How quickly and effectively the staff do their work.,12,staff efficiency
+Service,staff speed,1,How quickly the staff work and prepare orders.,12,staff efficiency
+Service,staff informing and offering alternatives,1,How well staff keep customers informed about delays or issues and offer alternatives.,28,staff informing and offering alternatives
+Service,staff language,4,Which languages the staff speak and use with customers.,22,staff language
+Service,language,1,The staff's ability to serve customers in Finnish and other languages.,22,staff language
+Service,time to replace order,1,How long it takes the staff to replace an incorrect order.,7,time to replace order
+Service,unfulfilled café promise,1,"Whether promises made by staff, such as free items or other gestures, are actually honored.",9,unfulfilled café promise
+Service,waiting time,49,How long customers have to wait for their food or orders.,6,waiting time
+Service,speed,20,How quickly customers receive their food and how long they wait for their orders.,6,waiting time
+Service,waiting time for food,2,How long customers wait to get their food after ordering.,6,waiting time
+Service,waiting time to order,2,How long customers wait before they can place their order.,6,waiting time
+Service,order completion time,1,How long it takes from ordering until the customer receives their food.,6,waiting time
+Service,waiting time during rush hours,1,How long customers wait for their food during busy periods.,6,waiting time
+Service,waiting time in rush hours,1,How long customers have to wait during busy times.,6,waiting time
+Service,waiting time on first visit,1,How long the customer waited for their order on their first visit to the restaurant.,6,waiting time
+Service,waiting time on second visit,1,How long customers wait for their food on a repeat visit.,6,waiting time
+Unsure,unclear one-word comment,1,"Reviews that contain only a vague or unclear word, with no clear topic to judge.",0,unclear one-word comment

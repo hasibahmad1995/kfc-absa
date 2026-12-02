@@ -1,0 +1,51 @@
+master,sub_a,sub_b,same
+Service,waiting time,speed,1
+Service,waiting time,waiting time for food,1
+Service,waiting time,order completion time,1
+Service,queue length,queue time,1
+Service,staff attitude,staff manner,1
+Service,staff attitude,staff behaviour,1
+Service,staff manner,staff courtesy,1
+Service,handling of problems,handling of the problem,1
+Service,speed,staff speed,1
+Service,staff language,language,1
+Food,food temperature,burger temperature,1
+Food,raw chicken,undercooked chicken,1
+Food,pink chicken,uncooked chicken,1
+Food,crust,crispiness,1
+Food,saltiness,salt,1
+Food,chicken dryness,dryness,1
+Food,taste compared with other kfcs,taste compared with kfc abroad,1
+Food,wings,chicken wings,1
+Food,strips,chicken strips,1
+Overall,coming back,returning,1
+Overall,verdict,general impression,1
+Overall,compared with other kfcs,verdict compared with other kfcs,1
+Management,staffing,staffing and efficiency,1
+Management,broken chicken machine,broken equipment,1
+Management,opening hours,closing before posted hours,1
+Service,waiting time,staff attitude,0
+Service,speed,staff manner,0
+Service,staff language,waiting time,0
+Service,packing,queue length,0
+Service,staff helpfulness,queue length,0
+Service,staff honesty,speed,0
+Service,handling of problems,waiting time,0
+Service,staff language,staff attitude,0
+Food,food temperature,spiciness,0
+Food,saltiness,crust,0
+Food,raw chicken,fries taste,0
+Food,wings,fries,0
+Food,chicken,fries,0
+Food,taste,food temperature,0
+Food,coleslaw,spiciness,0
+Food,cheese,chicken dryness,0
+Overall,coming back,recommendation,0
+Overall,coming back,compared with other kfcs,0
+Overall,nostalgia,warning to other customers,0
+Management,staffing,broken equipment,0
+Management,opening hours,staff training,0
+Management,manager language,broken chicken machine,0
+Management,staff turnover,opening days,0
+Overall,expectations,coming back,0
+Food,freshness,spiciness,0

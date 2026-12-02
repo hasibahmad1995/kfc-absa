@@ -1,0 +1,17 @@
+id,opinion,evidence,sentiment,aspect
+208,The customer will never come again.,"[""Never come again""]",negative,overall
+208,This restaurant is not like the restaurants in other countries.,"[""not like the other country""]",negative,consistency
+208,The place is not clean.,"[""The place not clean""]",negative,cleanliness
+208,The place is good for sitting.,"[""good for sit""]",positive,seating
+3,The light was blinking.,"[""The light was blinking""]",negative,facilities
+3,It was a hustle to find a good place to sit down.,"[""it was a hustle to find a good place to sit down""]",negative,seating
+3,The manager resolved all issues neatly.,"[""the manager resolved all issues neatly.""]",positive,management
+3,The manager on the evening shift of 06.06.26 went above and beyond.,"[""He went above and beyond (evening shift, 06.06.26)""]",positive,management
+12,The taste is not the same as the KFC the customer has eaten abroad.,"[""The taste is not same that I have eaten abroad.""]",negative,consistency
+12,The quality is very poor.,"[""The quality is very poor.""]",negative,food quality
+12,"The customer is so disappointed that they will skip this KFC next time, eat somewhere else, and not eat KFC in Finland anymore.","[""I skip it next and eat somewhere else where they know how make better fried chicken with good crust"", ""I am so disappointed that no more KFC in Finland!""]",negative,overall
+12,The customer waited 15 minutes to order and 1 hour to get the food.,"[""Waited 15 min to order and 1 hour to get them.""]",negative,waiting time
+12,The original XL chicken was not crispy at all and was not juicy.,"[""I ordered original XL which had crust but it was not crispy at all and chicken no juicy.""]",negative,food quality
+12,The chicken appears to not be fried the same way as abroad.,"[""Don't know how they fried those chicken but it appears not same way as abroad.""]",negative,consistency
+12,"The fries were very small, in the smallest bag size the customer has ever seen.","[""Also very small fries."", ""Smallest fries bag size I ever seen.""]",negative,portion size
+12,The spicy wings were very dry.,"[""The spicy wings were very dried.""]",negative,food quality

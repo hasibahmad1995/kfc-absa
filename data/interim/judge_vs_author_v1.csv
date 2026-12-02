@@ -1,0 +1,7 @@
+question,judge,items,unsure,author yes,judge yes,agreement,kappa
+stands_alone,haiku-5.5,29,1,29,26,90%,n/a (one side gave one answer only)
+stands_alone,gpt-oss-120b,29,1,29,26,90%,n/a (one side gave one answer only)
+adds_nothing,haiku-5.5,30,0,30,29,97%,n/a (one side gave one answer only)
+adds_nothing,gpt-oss-120b,30,0,30,27,90%,n/a (one side gave one answer only)
+keeps_meaning,haiku-5.5,28,2,28,28,100%,n/a (one side gave one answer only)
+keeps_meaning,gpt-oss-120b,28,2,28,28,100%,n/a (one side gave one answer only)

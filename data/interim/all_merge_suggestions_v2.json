@@ -1,0 +1,80 @@
+{
+ "merges": [
+  {
+   "name": "ambience",
+   "description": "Overall vibe, mood and feel of the restaurant interior.",
+   "members": [
+    "energy",
+    "atmosphere"
+   ],
+   "reason": "Both aspects judge the general atmosphere and liveliness of the place."
+  },
+  {
+   "name": "payment issues",
+   "description": "Problems related to billing, receipts and refunds.",
+   "members": [
+    "refund handling",
+    "receipt issue"
+   ],
+   "reason": "Both involve errors or difficulties in the payment and documentation process."
+  }
+ ],
+ "kept_apart": [
+  {
+   "aspects": [
+    "waiting time",
+    "ordering speed"
+   ],
+   "reason": "One measures how long customers wait after ordering, the other measures how fast an order can be placed."
+  },
+  {
+   "aspects": [
+    "staff attitude",
+    "service quality"
+   ],
+   "reason": "Attitude focuses on demeanor, while service quality also includes speed and professionalism."
+  },
+  {
+   "aspects": [
+    "crowding",
+    "seating"
+   ],
+   "reason": "Crowding describes how many people are present, whereas seating concerns the availability of seats."
+  },
+  {
+   "aspects": [
+    "cleanliness",
+    "health safety"
+   ],
+   "reason": "Cleanliness is about visible tidiness; health safety covers broader public\u2011health measures."
+  },
+  {
+   "aspects": [
+    "food safety",
+    "health safety"
+   ],
+   "reason": "Food safety deals with contamination of food, health safety addresses overall pandemic\u2011related protocols."
+  },
+  {
+   "aspects": [
+    "drink quality",
+    "beverage availability"
+   ],
+   "reason": "One evaluates taste and temperature, the other whether the requested drink is stocked."
+  },
+  {
+   "aspects": [
+    "condiments availability",
+    "beverage availability"
+   ],
+   "reason": "They refer to different types of side items (sauces vs drinks)."
+  },
+  {
+   "aspects": [
+    "price perception",
+    "promotions"
+   ],
+   "reason": "Price perception is about value judgment, while promotions describe specific discount offers."
+  }
+ ]
+}

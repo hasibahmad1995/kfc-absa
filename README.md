@@ -1,73 +1,103 @@
-# KFC ABSA
+# KFC ABSA: what customers really say about one restaurant
 
-Aspect-based sentiment analysis of Google Maps reviews for one KFC branch: what do customers like or dislike about the food, the service, the waiting time and so on, beyond a single star rating.
+Aspect-based sentiment analysis (ABSA) of 225 Google Maps reviews of KFC Itis, Helsinki.
+A star rating says *how* happy a customer was. This project finds *what* they praise or complain about: the food, the waiting time, wrong orders, cleanliness, and so on.
 
-**Status:** data collection and cleaning are done. The sentiment analysis is the next step.
+An LLM (GLM-5.3-Flash) breaks each review into small opinions. Each opinion is one sentence that makes sense on its own, with:
 
-## Data
-- 225 reviews of one branch, collected through [SerpApi](https://serpapi.com/)'s Google Maps Reviews API.
-- Each review has a star rating, a date, free text, optional detail scores (food, service, atmosphere, wait time, order type, meal type, price per person) and sometimes a reply from the business.
-- The reviewer identifier is dropped. The raw JSON is not in the repo; `data/processed/reviews.csv` is.
+- the customer's **exact words** as evidence (checked by code: 100% word for word),
+- one or more **topics** from a fixed list of 15 (Food, Service, Order accuracy, Food safety, ...),
+- a **sentiment**: positive, negative or neutral.
+
+> **Start here:** [`docs/project-story.md`](docs/project-story.md) tells the whole story: what was tried, what failed, how it was fixed, and what is still open.
+
+## Results
+
+| | |
+|---|---|
+| Reviews processed | 225 of 225 |
+| Opinions extracted | 792 (3.5 per review), plus 6 wishes |
+| Quotes found word for word in the review | 100% |
+| Topic + sentiment on 22 blind test reviews | F1 0.90, range 0.85-0.95 (3 runs) |
+| Opinions that make sense alone (AI judge, checked against a person) | 99%, against 63% for a plain prompt |
+| Cost of the full run | $0.32 |
+
+The rules were tested against a plain prompt with no rules. On topic + sentiment the gain is small and not proven (0.90 against 0.86).
+The clear gain is in quotes and opinions that stand alone. Full evaluation: [`docs/rules-eval.md`](docs/rules-eval.md) ([PDF](docs/rules-eval.pdf)).
+
+## Example
+
+Review 7, one star:
+
+> chicken was pink told the manager they said it was the marinate but marinate cannot go that deep into the chicken. This was not the first time me getting pink chicken NOT GOOD!!!
+
+The model's output (`data/interim/opinions_v14.csv`):
+
+| Opinion | Evidence (exact quotes) | Topics | Sentiment |
+|---|---|---|---|
+| The customer's chicken was pink; the manager said it was the marinade, but the customer does not believe the marinade can go that deep into the chicken. | "chicken was pink", "told the manager they said it was the marinate", "but marinate cannot go that deep into the chicken", "NOT GOOD!!!" | Food, Food safety, Management | negative |
+| The customer has gotten pink chicken at this KFC more than once. | "This was not the first time me getting pink chicken" | Food, Food safety | negative |
+
+Each opinion reads on its own, without the review. That matters for the next step: storing the opinions and searching them one by one.
 
 ## How it works
-```
-SerpApi  ->  data/raw/raw_reviews.json  ->  data/processed/reviews.csv  ->  analysis
- scrape        (not in the repo)             flatten + normalize text
-```
-1. **Scrape** (`scripts/run_scrape.py`): follows the API's page tokens until the last page and saves the raw answer. Uses SerpApi credits, so it is run once.
-2. **Clean** (`scripts/run_clean.py`): flattens each nested review into one row and adds `clean_text` (line breaks, extra spaces and curly quotes normalized) and the detected `language` with a confidence and a `language_reliable` flag. The original `text` is kept next to it. Case, punctuation and emoji are left alone because they can carry sentiment.
 
-Decisions and problems found along the way are written up in [`notebooks/01_exploration.ipynb`](notebooks/01_exploration.ipynb). Why the data comes from SerpApi and not from a free browser scraper: [`docs/scraping-with-playwright.md`](docs/scraping-with-playwright.md) (Google shows a signed-out browser only 5 of 1,439 reviews, then asks to sign in).
-
-## Project layout
 ```
-src/kfc_absa/
-    scraping.py     fetch_reviews(client, data_id)
-    cleaning.py     flatten_reviews(raw), normalize_text(text)
-    language.py     detect_languages(texts), add_language(df)
-    profile.py      profile_texts(texts): counts only, never shows review text
-    data_io.py      load/save the raw JSON and the CSV
-    config.py       paths
-scripts/            run_scrape.py, run_clean.py
-notebooks/          01_exploration.ipynb
-                    02-05: aspect extraction experiments (work in progress, practice reviews only)
-docs/               write-ups of decisions, with screenshots in docs/img/; references.md lists sources
-experiments/        one-off tests kept as evidence (not part of the pipeline)
-data/               raw/ (git-ignored), processed/reviews.csv,
-                    labels/test_set_25.csv (25 held-out test reviews, labelled by hand),
-                    interim/ (saved LLM answers, so notebooks re-run without new API calls)
+SerpApi ──> reviews.csv ──> LLM extraction (prompt v14) ──> opinions ──> evaluation
+ scrape      clean, 225       one call per review:           792 rows     baseline, 3 runs,
+             reviews          split, rewrite, quote,                       bootstrap ranges,
+                              topic, sentiment                             AI judge + person
 ```
 
-**Test labels.** The labels in `data/labels/test_set_25.csv` were first drafted with AI help, then reviewed and corrected by the author, who also set the labelling rules. These 25 reviews are never used to tune prompts.
+1. **Collect.** SerpApi's Google Maps Reviews API. A free browser scraper was tested first and fails after 5 reviews: [`docs/scraping-with-playwright.md`](docs/scraping-with-playwright.md).
+2. **Clean.** Flatten, normalise text, detect language (`src/kfc_absa/`, with tests).
+3. **Extract.** One LLM call per review. The prompt follows the author's labelling rules ([`docs/labelling-rules.md`](docs/labelling-rules.md)) and 25 made-up example reviews. No real review is in any prompt.
+4. **Evaluate.** Against a hand-labelled test set, with a plain-prompt baseline, three runs per set-up, bootstrap ranges and a checked AI judge.
 
-## Design rule
-Cleaning rules come from standards (Unicode categories) and from parameters, never from reading the data. Optional review fields are discovered from the data. `profile_texts` summarises a text column with counts only, so data you may not read can still be checked.
+## Repository layout
+
+```
+docs/               project story, evaluation report, labelling rules, references
+notebooks/          6 main notebooks, one per step; history/ keeps the 27 earlier attempts (guide: notebooks/README.md)
+src/kfc_absa/       reusable code: scraping, cleaning, language detection, counting (with tests)
+scripts/            run_scrape.py, run_clean.py, make_rules_eval_report.py
+tests/              pytest tests for src/
+data/               processed reviews, labels, and saved model answers (guide: data/README.md)
+experiments/        the browser-scraper test, kept as evidence
+```
+
+Every number in the docs comes from a saved notebook with its outputs. Model answers are cached in `data/interim/`, so the notebooks re-run without new API calls.
 
 ## Setup
+
 ```
 python -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\activate          # Windows; on macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-```
-To scrape, copy `.env.example` to `.env` and put your SerpApi key in it:
-```
-python scripts/run_scrape.py
-```
-To rebuild the CSV from the raw file:
-```
-python scripts/run_clean.py
-```
-
-## Tests
-```
 pytest
 ```
 
-## Roadmap
-- [x] Keep emoji intact in `normalize_text`
-- [x] Language detection
-- [x] Tests for the cleaning functions
-- [ ] Aspect-based sentiment analysis with an LLM, compared against the star ratings and the food/service/atmosphere scores
-  - [ ] Discover the aspect list from the data (LLM proposes, a person approves), saved as configuration
-  - [ ] Extract sentiment per aspect for each review with a fixed output schema, batched and validated
-  - [ ] Build a table: one row per review, one column per aspect
+API keys go in a `.env` file (never committed): `SERP_API_KEY` (scraping), `OPENROUTER_API_KEY` (models), `GROQ_API_KEY` (older notebooks).
+
+```
+python scripts/run_scrape.py              # collect reviews (uses SerpApi credits)
+python scripts/run_clean.py               # build data/processed/reviews.csv
+python scripts/make_rules_eval_report.py  # rebuild the evaluation report from saved results
+```
+
+## Data and labels
+
+- The reviewer's name is dropped. The raw API answer is not in the repo; `data/processed/reviews.csv` is.
+- **Test labels** (`data/labels/test_set_25.csv`) were first drafted with AI help, then reviewed and corrected by the author, who also set the labelling rules. The 22 blind test reviews were never used to tune the prompt.
+
+## Status and next steps
+
+- [x] Data collection and cleaning
+- [x] Opinion extraction on all 225 reviews (prompt v14)
+- [x] Evaluation against a baseline, with a checked AI judge
+- [ ] Finer detail below each topic (thing + quality, e.g. chicken > doneness): built in notebook 03, not yet checked by a person
+- [ ] SQLite database of reviews, opinions and topics
+- [ ] Text-to-SQL for counting questions and RAG for "why" questions, with a router that picks one or both
+- [ ] A small app to ask questions
+
+Papers and docs behind the design choices: [`docs/references.md`](docs/references.md).

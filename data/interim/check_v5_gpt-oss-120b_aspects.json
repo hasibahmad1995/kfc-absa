@@ -1,0 +1,50 @@
+[
+ {
+  "name": "waiting time",
+  "description": "How long the customer waited, to order or to get the food."
+ },
+ {
+  "name": "service quality",
+  "description": "How well the restaurant serves customers in general: speed, efficiency and care."
+ },
+ {
+  "name": "health safety",
+  "description": "Adherence to health and safety regulations, including pandemic measures."
+ },
+ {
+  "name": "seating",
+  "description": "Availability of seats and comfort for diners."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Availability of sauces, ketchup and dips."
+ },
+ {
+  "name": "ordering system",
+  "description": "Functionality and reliability of the system used to place and track orders."
+ },
+ {
+  "name": "refund",
+  "description": "Requests for money back, compensation, or issues with payment."
+ },
+ {
+  "name": "menu quality",
+  "description": "Quality, relevance, accuracy and representation of the menu items and descriptions."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the delivered order is complete, correct, and matches what was requested."
+ },
+ {
+  "name": "management",
+  "description": "How the restaurant's management handles issues, staff, and overall operation."
+ },
+ {
+  "name": "portion size",
+  "description": "The size or amount of food servings and portion dimensions."
+ }
+]

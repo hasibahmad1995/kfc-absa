@@ -18,6 +18,33 @@ Chau Minh Pham, Alexander Hoyle, Simeng Sun, Philip Resnik, Mohit Iyyer. NAACL 2
 - Temperature 0 (§4.4). Shuffling the document order or using another sample changed results little (Table 2).
 - Warning (§5.4): weaker models failed at generation. Mistral-7B produced 1,418 topics and GPT-3.5 produced 151, mostly overly specific; only GPT-4 worked well. Assignment worked with the weaker models. Our model must be checked for this.
 
+**TnT-LLM: Text Mining at Scale with Large Language Models**
+Mengting Wan et al. (Microsoft). KDD 2024. [arXiv:2403.12173](https://arxiv.org/abs/2403.12173) · Read: main text and Appendix A-C (not the prompt templates in Appendix D)
+- Two phases (§3): (1) build a label taxonomy with an LLM, (2) freeze it and classify every text against it.
+- Taxonomy generation (§3.1): summarize each text, then split the summaries into minibatches; one prompt creates a first taxonomy, an update prompt revises it on each new minibatch, a review prompt checks the final one. Every prompt states the use case, the output format, the target number of labels and words per label.
+- Hierarchy: rerun the taxonomy step inside each group to get finer labels.
+- Before classification, a "lightweight human calibration" made the labels clearer, with added examples (§5.3, Appendix A).
+- Coverage check (§4.1): the assignment prompt has an "Other"/"Undefined" option by design; the share of texts that land there measures how well the taxonomy covers the data.
+- Label accuracy (§4.1): for each text, a rater picks between the assigned label and a random other label from the taxonomy.
+
+**Clio: Privacy-Preserving Insights into Real-World AI Use**
+Alex Tamkin et al. (Anthropic). 2024 preprint. [arXiv:2412.13678](https://arxiv.org/abs/2412.13678) · Read: §1-2, Appendix B, C.1-C.2, G.1-G.7
+- Pipeline (§2.2, App. G): an LLM extracts a short summary per item, summaries are embedded (all-mpnet-base-v2) and clustered with k-means, then an LLM names each cluster from in-cluster examples plus nearby out-of-cluster examples (so the name says what makes the cluster different).
+- Hierarchy (App. G.7): broad parents are built bottom-up. Cluster names are grouped into neighbourhoods; the LLM proposes parent names, removes duplicates across neighbourhoods, assigns every child cluster to one parent, then renames each parent from its children. The authors tried HDBSCAN and agglomerative clustering for this step and found them worse than the LLM-based approach (no numbers given).
+- Validation (App. C): manual review of assignments (about 3% of items per cluster did not clearly belong) and a synthetic test where known categories are rebuilt (94% accuracy).
+
+## Restaurant aspect categories
+
+**SemEval-2015 Task 12, Restaurant Reviews Annotation Guidelines**
+Maria Pontiki et al. 2015. [PDF](http://alt.qcri.org/semeval2015/task12/data/uploads/semeval2015_absa_restaurants_annotationguidelines.pdf) · [task page](https://alt.qcri.org/semeval2015/task12/) · Read: full (5 pages)
+- Aspect category = entity # attribute. Entities: FOOD, DRINKS, SERVICE, AMBIENCE, LOCATION, RESTAURANT. Attributes: GENERAL, PRICES, QUALITY, STYLE&OPTIONS, MISCELLANEOUS.
+- FOOD covers food in general *and specific dishes* ("The pizza was great" = FOOD#QUALITY). Menu variety and portion size = FOOD#STYLE&OPTIONS.
+- SERVICE covers staff attitude, promptness, wait time, food preparation, takeout, and things not brought ("I've waited over one hour for food", "They never brought us complimentary noodles, ignored repeated requests for sugar" = SERVICE#GENERAL). "Fast seating" = SERVICE.
+- RESTAURANT#GENERAL = verdicts on the place as a whole ("Avoid this place!", "Everything was wonderful"). Close to our `overall`.
+- Labels are given per sentence but "taking into account the context of the whole review".
+- One sentence can get several categories ("the food here is rather good, but only if you like to wait for it" = FOOD and SERVICE).
+- Comparisons with other restaurants are out of scope in SemEval (we label them; see our labelling rules).
+
 ## Aspect-based sentiment with LLMs
 
 **Large Language Models for Aspect-Based Sentiment Analysis**
@@ -59,3 +86,20 @@ Caveat for all three ABSA papers: they score against fixed benchmark labels with
 
 **Groq: Structured outputs.** [console.groq.com](https://console.groq.com/docs/structured-outputs) · Read: docs (search summary)
 - `json_object` mode is used now; `json_schema` with `strict: true` is listed for `openai/gpt-oss-120b`. Community reports of it being ignored or failing ([thread](https://community.groq.com/t/structured-outputs-ignored-by-openai-gpt-oss-120b/687)) are why outputs are still validated in code.
+
+## Rewriting opinions to stand alone
+
+**Decontextualization: Making Sentences Stand-Alone**
+Eunsol Choi, Jennimaria Palomaki, Matthew Lamm, Tom Kwiatkowski, Dipanjan Das, Michael Collins. TACL 9 (2021), pp. 447–461. [aclanthology.org/2021.tacl-1.27](https://aclanthology.org/2021.tacl-1.27) · Read: abstract (search summary)
+- Rewrite a sentence, using its surrounding text, so it can be understood with no context and keeps the same meaning.
+- Used here for the "opinion" sentence: it must carry the context from the rest of the review that it needs (what it is about, and why), not only replace pronouns.
+
+**Dense X Retrieval: What Retrieval Granularity Should We Use?**
+Tong Chen, Hongwei Wang, Sihao Chen, Wenhao Yu, Kaixin Ma, Xinran Zhao, Hongming Zhang, Dong Yu. EMNLP 2024, pp. 15159–15177. [aclanthology.org/2024.emnlp-main.845](https://aclanthology.org/2024.emnlp-main.845) · Read: abstract (search summary)
+- Propositions: minimal, self-contained units of meaning that include the context needed to read them (for example resolved pronouns).
+- Indexing by propositions beat indexing by passages for retrieval, and the retrieved text carried less irrelevant content.
+- Supports storing each opinion as a self-contained sentence with only the quote it comes from, for RAG later.
+
+**Anthropic: Introducing Contextual Retrieval** (Sept 2024). [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval) · Read: blog (search summary)
+- Add short chunk-specific context, written by an LLM from the whole document, to each chunk before indexing.
+- Reported: top-20 retrieval failures down 49% (contextual embeddings + contextual BM25), 67% with reranking. A later independent study reports smaller gains, so treat the numbers as the vendor's own.

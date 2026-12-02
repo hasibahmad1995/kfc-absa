@@ -1,0 +1,59 @@
+id,opinion,evidence,sentiment,aspect
+10,The restaurant had too many people waiting even a month after its grand opening.,"[""We went there nearly a month after the grand opening and yet there were too many people waiting at the place.""]",negative,queue length
+10,The customer waited 2 hours to receive their takeaway order.,"[""It took us 2 hours to receive our takeaway orders.""]",negative,waiting time
+10,The staff were not sufficiently trained or prepared for high customer volume.,"[""The staff should have been better trained and prepared for situations of overflooding diners.""]",negative,staff competence
+10,The staff lured everyone inside and closed the gate despite ongoing COVID-19 concerns.,"[""they decided to lure everyone inside and close the gate, despite covid-19 is still tensed these days.""]",negative,health safety
+10,The staff appeared annoyed and tired.,"[""They also seemed rather annoyed and tired.""]",negative,staff attitude
+10,"There were no seats, so customers had to stand for the entire 2‑hour wait.","[""There were no seats, so we had to stand throughout those 2 hours.""]",negative,seating
+10,Requesting a takeaway order was fast.,"[""Requesting a takeaway order was fast""]",positive,order taking speed
+10,Receiving the takeaway order took ages.,"[""waiting to receive one takes ages.""]",negative,waiting time
+10,The progress screen and ordering system displayed order numbers that had already been taken.,"[""The progress screen and perhaps the ordering system also had problems because some order numbers were still shown although they were taken already.""]",negative,order system
+10,The food was quite good.,"[""On the bright side, the food was quite good.""]",positive,food quality
+10,The restaurant does not provide complimentary ketchup or any dipping sauces.,"[""They don't offer complimentary ketchup or any dippings here""]",neutral,condiments
+10,The customer recommends waiting a few more months before visiting because the long wait is not worth it.,"[""I'd recommend that you wait a few more months to try out the food, because honestly I don't think spending hours waiting isn't worth it that much here.""]",negative,waiting time
+10,The customer recommends waiting a few more months before visiting because the long wait is not worth it.,"[""I'd recommend that you wait a few more months to try out the food, because honestly I don't think spending hours waiting isn't worth it that much here.""]",negative,overall
+208,The customer will never come again.,"[""Never come again""]",negative,overall
+208,The restaurant is not like the other country.,"[""not like the other country""]",negative,authenticity
+208,The place is not clean.,"[""The place not clean""]",negative,health safety
+208,The place is good for sitting.,"[""good for sit""]",positive,seating
+131,The chicken is okay.,"[""Chicken is okay""]",neutral,food quality
+131,The spicy and non-spicy chicken taste exactly the same.,"[""Spicy and non spicy taste exactly same""]",negative,food quality
+131,The family bucket ordered was missing fries.,"[""Family bucket that we ordered was missing fries""]",negative,order accuracy
+131,The order took 45 minutes and the customer did not receive the correct order.,"[""waited 45min and didnt even get right order""]",negative,order accuracy
+3,The light was blinking.,"[""The light was blinking""]",neutral,lighting
+3,It was a hustle to find a good place to sit down.,"[""it was a hustle to find a good place to sit down""]",negative,seating
+3,The manager resolved all issues neatly.,"[""the manager resolved all issues neatly""]",positive,management
+3,The manager went above and beyond.,"[""He went above and beyond""]",positive,management
+9,"It was difficult to get in, requiring three attempts.","[""After 3 attempts we finally got in!!""]",neutral,queue length
+9,The customer was extremely satisfied with the chicken.,"[""we were extremely satisfied with our Chicken""]",positive,food quality
+9,"The Original and Spicy Strips, Hot Wings and Coleslaw were all great.","[""All were great!""]",positive,food quality
+9,"The restaurant does not offer mashed potatoes and gravy, which the customer wishes were available.","[""I only wish that you bring the Mashed Potatoes and GRAVY... Please!""]",negative,menu options
+9,The staff and security are doing an amazing job given the high demand.,"[""the staff and security are doing an amazing job given the demand is so high!""]",positive,staff competence
+12,The taste of the food is not the same as the taste the customer has experienced abroad.,"[""The taste is not same that I have eaten abroad""]",negative,authenticity
+12,The quality of the food is very poor.,"[""The quality is very poor""]",negative,food quality
+12,The customer will skip this KFC next time and eat elsewhere where they know how to make better fried chicken with a good crust.,"[""with poor quality I skip it next and eat somewhere else where they know how make better fried chicken with good crust""]",negative,food quality
+12,The customer will skip this KFC next time and eat elsewhere where they know how to make better fried chicken with a good crust.,"[""with poor quality I skip it next and eat somewhere else where they know how make better fried chicken with good crust""]",negative,overall
+12,The customer waited 15 minutes to place the order.,"[""Waited 15 min to order""]",negative,order taking speed
+12,The customer waited one hour to receive the food.,"[""and 1 hour to get them""]",negative,waiting time
+12,The crust on the original XL was not crispy at all.,"[""crust but it was not crispy at all""]",negative,food quality
+12,The chicken in the original XL was not juicy.,"[""chicken no juicy""]",negative,food quality
+12,The chicken is fried in a way that is different from how it is fried abroad.,"[""Don't know how they fried those chicken but it appears not same way as abroad""]",negative,authenticity
+12,"The fries are very small, the smallest fries bag size the customer has ever seen.","[""Also very small fries. Smallest fries bag size I ever seen""]",negative,portion size
+12,The spicy wings were very dried.,"[""The spicy wings were very dried""]",negative,food quality
+12,The customer is so disappointed that there will be no more KFC in Finland.,"[""I am so disappointed that no more KFC in Finland""]",negative,overall
+74,The workers who told the customer the restaurant was closed were lazy.,"[""two lazy workers standing in corner and talking""]",negative,staff attitude
+74,"The staff said the restaurant closed at 21:30, which contradicts the website and door that state it is open until 22:00.","[""'We close at 21:30.' While the website and the door says they are open until 22:00""]",negative,operating hours
+74,The restaurant closed earlier than the advertised hours.,"[""We close at 21:30"", ""open until 22:00""]",negative,operating hours
+74,The customer recommends that the company correct the closing time information on both the door and the website.,"[""Either the company needs to change the time to correct time when they close, on both door and website""]",negative,operating hours
+74,The customer suggests the company should not hire people who want to go home early.,"[""or maybe not hire people who want to go home early""]",negative,management
+79,The customer waited more than two hours for a takeaway order.,"[""2+ hours spent waiting for a take away..""]",negative,waiting time
+79,The customer received a parking ticket because they could not exit the restaurant as they were not allowed back in.,"[""Got a parking ticket because couldn't get out of the restaurant because they wouldn't let me back in.""]",negative,parking
+79,The customer advises not to visit the restaurant for the next few months until basic customer service operations are fixed.,"[""Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations.""]",negative,customer service operations
+79,The customer advises not to visit the restaurant for the next few months until basic customer service operations are fixed.,"[""Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations.""]",negative,overall
+79,The staff do not know how to prioritize customers.,"[""You guys just don't know how to prioritize your customers""]",negative,staff competence
+79,The staff select easy orders first over other orders.,"[""instead I see staff selecting easy orders first over others.""]",negative,staff competence
+79,The restaurant needs to improve its operations and get its act together.,"[""Get your act together.""]",negative,management
+81,"The restaurant has too many people crowded into one row, resulting in no clear queue, especially near the entrance.","[""Too many people crowded into one row so that there is no clear queue, especially near the entrance.""]",negative,queue length
+81,"The messy queuing order makes individual customers closely surrounded by crowds, which is very uncomfortable, especially during this special period.","[""The messy queuing order makes individual customer are closely surrounded by crowds, which is very uncomfortable, especially at this special period.""]",negative,queue length
+81,There are no managers to maintain the queuing order.,"[""And there are no managers to maintain the queuing order.""]",negative,management
+81,The customer will never go again.,"[""Will never go again.""]",negative,overall

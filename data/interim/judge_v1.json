@@ -1,0 +1,4334 @@
+{
+ "1 baseline|6|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 247,
+  "completion_tokens": 218,
+  "route": "groq"
+ },
+ "1 baseline|6|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's description without adding new info and matches its meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 324,
+  "completion_tokens": 201,
+  "route": "groq"
+ },
+ "1 baseline|6|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 247,
+  "completion_tokens": 136,
+  "route": "groq"
+ },
+ "1 baseline|6|2|faithful": {
+  "answer": {
+   "reason": "Opinion repeats a fact stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 324,
+  "completion_tokens": 198,
+  "route": "groq"
+ },
+ "1 baseline|6|3|standalone": {
+  "answer": {
+   "reason": "sentence is a fragment lacking explicit judgment",
+   "stands_alone": false
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 274,
+  "route": "groq"
+ },
+ "1 baseline|6|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a fact stated verbatim in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 330,
+  "completion_tokens": 197,
+  "route": "groq"
+ },
+ "1 baseline|6|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 120,
+  "route": "groq"
+ },
+ "1 baseline|6|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a detail explicitly stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 327,
+  "completion_tokens": 181,
+  "route": "groq"
+ },
+ "1 baseline|6|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 252,
+  "completion_tokens": 248,
+  "route": "groq"
+ },
+ "1 baseline|6|5|faithful": {
+  "answer": {
+   "reason": "The opinion repeats two missing items already stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 329,
+  "completion_tokens": 236,
+  "route": "groq"
+ },
+ "1 baseline|6|6|standalone": {
+  "answer": {
+   "reason": "The sentence clearly describes a problem with the order and payment, allowing the reader to understand the judgment and sentiment.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 194,
+  "route": "groq"
+ },
+ "1 baseline|6|6|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly from the review without alteration.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 330,
+  "completion_tokens": 252,
+  "route": "groq"
+ },
+ "1 baseline|13|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 99,
+  "route": "groq"
+ },
+ "1 baseline|13|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly from the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 307,
+  "completion_tokens": 232,
+  "route": "groq"
+ },
+ "1 baseline|13|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 131,
+  "route": "groq"
+ },
+ "1 baseline|13|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly present in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 308,
+  "completion_tokens": 165,
+  "route": "groq"
+ },
+ "1 baseline|13|3|standalone": {
+  "answer": {
+   "reason": "The sentence lacks a clear judgment about the restaurant",
+   "stands_alone": false
+  },
+  "prompt_tokens": 252,
+  "completion_tokens": 204,
+  "route": "groq"
+ },
+ "1 baseline|13|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates facts from the review without adding new information and preserves the intended meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 311,
+  "completion_tokens": 362,
+  "route": "groq"
+ },
+ "1 baseline|13|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 131,
+  "route": "groq"
+ },
+ "1 baseline|13|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's suggestion without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 316,
+  "completion_tokens": 269,
+  "route": "groq"
+ },
+ "1 baseline|35|1|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the subject (KFC in Finland) and gives a clear negative judgment (needs an overhaul).",
+   "stands_alone": true
+  },
+  "prompt_tokens": 252,
+  "completion_tokens": 128,
+  "route": "groq"
+ },
+ "1 baseline|35|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 344,
+  "completion_tokens": 143,
+  "route": "groq"
+ },
+ "1 baseline|35|2|standalone": {
+  "answer": {
+   "reason": "One short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 444,
+  "route": "groq"
+ },
+ "1 baseline|35|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats statements directly from the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 345,
+  "completion_tokens": 146,
+  "route": "groq"
+ },
+ "1 baseline|35|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 192,
+  "route": "groq"
+ },
+ "1 baseline|35|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a claim directly stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 340,
+  "completion_tokens": 193,
+  "route": "groq"
+ },
+ "1 baseline|35|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 144,
+  "route": "groq"
+ },
+ "1 baseline|35|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a fact directly stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 341,
+  "completion_tokens": 122,
+  "route": "groq"
+ },
+ "1 baseline|35|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 254,
+  "completion_tokens": 266,
+  "route": "groq"
+ },
+ "1 baseline|35|5|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly present in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 346,
+  "completion_tokens": 178,
+  "route": "groq"
+ },
+ "1 baseline|35|6|standalone": {
+  "answer": {
+   "reason": "The sentence clearly judges the staff as helpful and going above and beyond despite a mess, providing both subject and opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 192,
+  "route": "groq"
+ },
+ "1 baseline|35|6|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly from the review without alteration.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 348,
+  "completion_tokens": 186,
+  "route": "groq"
+ },
+ "1 baseline|43|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 264,
+  "route": "groq"
+ },
+ "1 baseline|43|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement without adding or altering meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 325,
+  "completion_tokens": 223,
+  "route": "groq"
+ },
+ "1 baseline|43|2|standalone": {
+  "answer": {
+   "reason": "Uses ambiguous pronouns, no clear subject",
+   "stands_alone": false
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 143,
+  "route": "groq"
+ },
+ "1 baseline|43|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a sentence from the review without alteration.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 337,
+  "completion_tokens": 280,
+  "route": "groq"
+ },
+ "1 baseline|43|3|standalone": {
+  "answer": {
+   "reason": "One short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 287,
+  "route": "groq"
+ },
+ "1 baseline|43|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly from the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 326,
+  "completion_tokens": 168,
+  "route": "groq"
+ },
+ "1 baseline|43|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 158,
+  "route": "groq"
+ },
+ "1 baseline|43|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the exact complaint from the review without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 334,
+  "completion_tokens": 218,
+  "route": "groq"
+ },
+ "1 baseline|43|5|standalone": {
+  "answer": {
+   "reason": "The sentence uses “them” without context and gives no clear judgment about KFC",
+   "stands_alone": false
+  },
+  "prompt_tokens": 251,
+  "completion_tokens": 140,
+  "route": "groq"
+ },
+ "1 baseline|43|5|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's recommendation verbatim, adding no new content and preserving its intent",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 328,
+  "completion_tokens": 232,
+  "route": "groq"
+ },
+ "1 baseline|47|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly conveys a negative opinion about the visit to the restaurant",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 144,
+  "route": "groq"
+ },
+ "1 baseline|47|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's negative sentiment and caution without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 330,
+  "completion_tokens": 133,
+  "route": "groq"
+ },
+ "1 baseline|47|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 264,
+  "completion_tokens": 233,
+  "route": "groq"
+ },
+ "1 baseline|47|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's point about no hand‑washing facilities leading to licking fingers",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 341,
+  "completion_tokens": 544,
+  "route": "groq"
+ },
+ "1 baseline|47|3|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the subject and the negative judgment about hand‑washing facilities.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 176,
+  "route": "groq"
+ },
+ "1 baseline|47|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 336,
+  "completion_tokens": 275,
+  "route": "groq"
+ },
+ "1 baseline|57|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 285,
+  "completion_tokens": 169,
+  "route": "groq"
+ },
+ "1 baseline|57|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement about the 3‑hour wait without adding or altering meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 801,
+  "completion_tokens": 215,
+  "route": "groq"
+ },
+ "1 baseline|57|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 275,
+  "completion_tokens": 221,
+  "route": "groq"
+ },
+ "1 baseline|57|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates a factual claim made in the review without adding new information or altering its meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 791,
+  "completion_tokens": 169,
+  "route": "groq"
+ },
+ "1 baseline|57|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 258,
+  "completion_tokens": 276,
+  "route": "groq"
+ },
+ "1 baseline|57|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates a speculation already present in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 774,
+  "completion_tokens": 232,
+  "route": "groq"
+ },
+ "1 baseline|57|4|standalone": {
+  "answer": {
+   "reason": "The sentence clearly states the order mistake, allowing inference of a negative judgment",
+   "stands_alone": true
+  },
+  "prompt_tokens": 266,
+  "completion_tokens": 402,
+  "route": "groq"
+ },
+ "1 baseline|57|4|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact directly mentioned in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 782,
+  "completion_tokens": 189,
+  "route": "groq"
+ },
+ "1 baseline|57|5|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the printed ticket as showing a wrong item, indicating a negative judgment.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 252,
+  "completion_tokens": 315,
+  "route": "groq"
+ },
+ "1 baseline|57|5|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a fact already stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 768,
+  "completion_tokens": 127,
+  "route": "groq"
+ },
+ "1 baseline|57|6|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 524,
+  "route": "groq"
+ },
+ "1 baseline|57|6|faithful": {
+  "answer": {
+   "reason": "The opinion adds a judgment of pressure not explicitly stated, but it accurately reflects the review's warning",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 776,
+  "completion_tokens": 296,
+  "route": "groq"
+ },
+ "1 baseline|57|7|standalone": {
+  "answer": {
+   "reason": "Uses ambiguous pronoun 'They' without context",
+   "stands_alone": false
+  },
+  "prompt_tokens": 273,
+  "completion_tokens": 185,
+  "route": "groq"
+ },
+ "1 baseline|57|7|faithful": {
+  "answer": {
+   "reason": "The opinion restates the reviewer's expressed doubt about the price difference without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 789,
+  "completion_tokens": 222,
+  "route": "groq"
+ },
+ "1 baseline|57|8|standalone": {
+  "answer": {
+   "reason": "Pronoun \"They\" lacks reference and no clear judgment about KFC",
+   "stands_alone": false
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 163,
+  "route": "groq"
+ },
+ "1 baseline|57|8|faithful": {
+  "answer": {
+   "reason": "The opinion restates the reviewer's expressed uncertainty about hot wings being spicy",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 776,
+  "completion_tokens": 237,
+  "route": "groq"
+ },
+ "1 baseline|57|9|standalone": {
+  "answer": {
+   "reason": "The sentence clearly judges staff speed and conveys the customer's view that it was too slow, without relying on external context.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 268,
+  "completion_tokens": 182,
+  "route": "groq"
+ },
+ "1 baseline|57|9|faithful": {
+  "answer": {
+   "reason": "Opinion restates a statement directly from the review without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 784,
+  "completion_tokens": 219,
+  "route": "groq"
+ },
+ "1 baseline|57|10|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 165,
+  "route": "groq"
+ },
+ "1 baseline|57|10|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's claim about poor handling of the opening rush",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 771,
+  "completion_tokens": 208,
+  "route": "groq"
+ },
+ "1 baseline|57|11|standalone": {
+  "answer": {
+   "reason": "The sentence clearly judges staff and management preparedness and conveys a negative view",
+   "stands_alone": true
+  },
+  "prompt_tokens": 263,
+  "completion_tokens": 134,
+  "route": "groq"
+ },
+ "1 baseline|57|11|faithful": {
+  "answer": {
+   "reason": "Opinion repeats the review's claim about unprepared staff but adds an inferred contrast about KFC's experience",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 779,
+  "completion_tokens": 479,
+  "route": "groq"
+ },
+ "1 baseline|57|12|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the error in the vending machine as unexpected, providing both the subject and the judgment.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 180,
+  "route": "groq"
+ },
+ "1 baseline|57|12|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement that the vending‑machine error was unexpected without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 781,
+  "completion_tokens": 274,
+  "route": "groq"
+ },
+ "1 baseline|57|13|standalone": {
+  "answer": {
+   "reason": "Ambiguous pronoun and no clear judgment of KFC",
+   "stands_alone": false
+  },
+  "prompt_tokens": 266,
+  "completion_tokens": 152,
+  "route": "groq"
+ },
+ "1 baseline|57|13|faithful": {
+  "answer": {
+   "reason": "The opinion restates a point explicitly made in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 782,
+  "completion_tokens": 245,
+  "route": "groq"
+ },
+ "1 baseline|57|14|standalone": {
+  "answer": {
+   "reason": "Uses ambiguous pronoun “They” without context, so the subject and judgment are unclear",
+   "stands_alone": false
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 159,
+  "route": "groq"
+ },
+ "1 baseline|57|14|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's expressed frustration, disappointment, and intention not to return until the rush ends",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 775,
+  "completion_tokens": 138,
+  "route": "groq"
+ },
+ "1 baseline|66|1|standalone": {
+  "answer": {
+   "reason": "the sentence clearly judges the chicken’s taste as negative",
+   "stands_alone": true
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 120,
+  "route": "groq"
+ },
+ "1 baseline|66|1|faithful": {
+  "answer": {
+   "reason": "The opinion directly repeats the review's statement about the chicken being tasteless.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 345,
+  "completion_tokens": 228,
+  "route": "groq"
+ },
+ "1 baseline|66|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 254,
+  "completion_tokens": 163,
+  "route": "groq"
+ },
+ "1 baseline|66|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a direct statement from the review without alteration.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 350,
+  "completion_tokens": 238,
+  "route": "groq"
+ },
+ "1 baseline|66|3|standalone": {
+  "answer": {
+   "reason": "Missing subject and unclear judgment",
+   "stands_alone": false
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 115,
+  "route": "groq"
+ },
+ "1 baseline|66|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a phrase directly from the review without altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 352,
+  "completion_tokens": 259,
+  "route": "groq"
+ },
+ "1 baseline|66|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 115,
+  "route": "groq"
+ },
+ "1 baseline|66|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's exact statement about the fries.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 352,
+  "completion_tokens": 284,
+  "route": "groq"
+ },
+ "1 baseline|66|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 99,
+  "route": "groq"
+ },
+ "1 baseline|66|5|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement present in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 345,
+  "completion_tokens": 137,
+  "route": "groq"
+ },
+ "1 baseline|66|6|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 152,
+  "route": "groq"
+ },
+ "1 baseline|66|6|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the exact recommendation from the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 349,
+  "completion_tokens": 303,
+  "route": "groq"
+ },
+ "1 baseline|100|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 138,
+  "route": "groq"
+ },
+ "1 baseline|100|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 314,
+  "completion_tokens": 224,
+  "route": "groq"
+ },
+ "1 baseline|100|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 251,
+  "completion_tokens": 95,
+  "route": "groq"
+ },
+ "1 baseline|100|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly made in the review without altering its meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 316,
+  "completion_tokens": 255,
+  "route": "groq"
+ },
+ "1 baseline|100|3|standalone": {
+  "answer": {
+   "reason": "Uses pronoun \"They\" without a clear referent, making the subject ambiguous",
+   "stands_alone": false
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 334,
+  "route": "groq"
+ },
+ "1 baseline|100|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement from the review, adding no new information and preserving its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 315,
+  "completion_tokens": 208,
+  "route": "groq"
+ },
+ "1 baseline|100|4|standalone": {
+  "answer": {
+   "reason": "The sentence lacks a clear referent for the judged entity, making it unclear what is being evaluated",
+   "stands_alone": false
+  },
+  "prompt_tokens": 251,
+  "completion_tokens": 651,
+  "route": "groq"
+ },
+ "1 baseline|100|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's claim without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 316,
+  "completion_tokens": 243,
+  "route": "groq"
+ },
+ "1 baseline|116|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 246,
+  "completion_tokens": 135,
+  "route": "groq"
+ },
+ "1 baseline|116|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's opening phrase, adding no new info and preserving its meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 557,
+  "completion_tokens": 217,
+  "route": "groq"
+ },
+ "1 baseline|116|2|standalone": {
+  "answer": {
+   "reason": "Not crispy at all lacks a clear subject, so the reader cannot know what is being judged",
+   "stands_alone": false
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 113,
+  "route": "groq"
+ },
+ "1 baseline|116|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a phrase directly from the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 303,
+  "completion_tokens": 187,
+  "route": "groq"
+ },
+ "1 baseline|116|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 256,
+  "route": "groq"
+ },
+ "1 baseline|116|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a phrase directly from the review without alteration.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 310,
+  "completion_tokens": 206,
+  "route": "groq"
+ },
+ "1 baseline|120|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 262,
+  "route": "groq"
+ },
+ "1 baseline|120|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review without adding new info or altering its tone",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 323,
+  "completion_tokens": 245,
+  "route": "groq"
+ },
+ "1 baseline|120|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 246,
+  "completion_tokens": 191,
+  "route": "groq"
+ },
+ "1 baseline|120|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the exact phrase from the review and retains its negative connotation",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 307,
+  "completion_tokens": 197,
+  "route": "groq"
+ },
+ "1 baseline|120|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 327,
+  "route": "groq"
+ },
+ "1 baseline|120|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a phrase verbatim and retains its negative context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 309,
+  "completion_tokens": 199,
+  "route": "groq"
+ },
+ "1 baseline|130|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 114,
+  "route": "groq"
+ },
+ "1 baseline|130|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly from the review without altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 554,
+  "completion_tokens": 242,
+  "route": "groq"
+ },
+ "1 baseline|130|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 119,
+  "route": "groq"
+ },
+ "1 baseline|130|2|faithful": {
+  "answer": {
+   "reason": "Opinion repeats a claim directly stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 298,
+  "completion_tokens": 176,
+  "route": "groq"
+ },
+ "1 baseline|130|3|standalone": {
+  "answer": {
+   "reason": "the sentence clearly states the judged item and opinion",
+   "stands_alone": true
+  },
+  "prompt_tokens": 251,
+  "completion_tokens": 139,
+  "route": "groq"
+ },
+ "1 baseline|130|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly from the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 299,
+  "completion_tokens": 170,
+  "route": "groq"
+ },
+ "1 baseline|132|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 324,
+  "route": "groq"
+ },
+ "1 baseline|132|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a phrase from the review without altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 319,
+  "completion_tokens": 227,
+  "route": "groq"
+ },
+ "1 baseline|132|2|standalone": {
+  "answer": {
+   "reason": "One short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 272,
+  "completion_tokens": 169,
+  "route": "groq"
+ },
+ "1 baseline|132|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's complaint without adding new information or altering its sense.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 342,
+  "completion_tokens": 323,
+  "route": "groq"
+ },
+ "1 baseline|132|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 246,
+  "route": "groq"
+ },
+ "1 baseline|132|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's request verbatim, adding no new content and preserving its meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 319,
+  "completion_tokens": 275,
+  "route": "groq"
+ },
+ "1 baseline|134|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly states the issue with the ordering machine and the negative experience, without needing external context.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 258,
+  "completion_tokens": 176,
+  "route": "groq"
+ },
+ "1 baseline|134|1|faithful": {
+  "answer": {
+   "reason": "The opinion accurately reflects the review without adding new information or altering its meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 336,
+  "completion_tokens": 259,
+  "route": "groq"
+ },
+ "1 baseline|134|2|standalone": {
+  "answer": {
+   "reason": "does not express judgment or opinion",
+   "stands_alone": false
+  },
+  "prompt_tokens": 264,
+  "completion_tokens": 204,
+  "route": "groq"
+ },
+ "1 baseline|134|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's point without adding new information and preserves the original meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 342,
+  "completion_tokens": 393,
+  "route": "groq"
+ },
+ "1 baseline|144|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly judges the queueing time as ridiculous and conveys a negative opinion without needing external context.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 268,
+  "completion_tokens": 169,
+  "route": "groq"
+ },
+ "1 baseline|144|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the complaint part of the review without alteration.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 328,
+  "completion_tokens": 253,
+  "route": "groq"
+ },
+ "1 baseline|144|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 247,
+  "completion_tokens": 121,
+  "route": "groq"
+ },
+ "1 baseline|144|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement about the food without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 307,
+  "completion_tokens": 200,
+  "route": "groq"
+ },
+ "1 baseline|145|1|standalone": {
+  "answer": {
+   "reason": "It identifies the item and sentiment",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 183,
+  "route": "groq"
+ },
+ "1 baseline|145|1|faithful": {
+  "answer": {
+   "reason": "The opinion adds the label “sarcastic complaint” which isn’t in the review text, but it correctly reflects the review’s sarcastic intent",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 549,
+  "completion_tokens": 273,
+  "route": "groq"
+ },
+ "1 baseline|165|1|standalone": {
+  "answer": {
+   "reason": "It identifies the food and expresses a negative judgment.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 171,
+  "route": "groq"
+ },
+ "1 baseline|165|1|faithful": {
+  "answer": {
+   "reason": "The opinion generalizes the reviewer’s claim to all customers, adding new information, but it preserves the harmful meaning.",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 295,
+  "completion_tokens": 472,
+  "route": "groq"
+ },
+ "1 baseline|168|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 251,
+  "completion_tokens": 104,
+  "route": "groq"
+ },
+ "1 baseline|168|1|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's description of the service",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 295,
+  "completion_tokens": 188,
+  "route": "groq"
+ },
+ "1 baseline|168|2|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the staff and their helpfulness",
+   "stands_alone": true
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 112,
+  "route": "groq"
+ },
+ "1 baseline|168|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly from the review without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 294,
+  "completion_tokens": 128,
+  "route": "groq"
+ },
+ "1 baseline|169|1|standalone": {
+  "answer": {
+   "reason": "The sentence states a fact but doesn't explicitly convey the customer's opinion",
+   "stands_alone": false
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 282,
+  "route": "groq"
+ },
+ "1 baseline|169|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's fact without adding or altering meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 278,
+  "route": "groq"
+ },
+ "1 baseline|169|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 254,
+  "completion_tokens": 139,
+  "route": "groq"
+ },
+ "1 baseline|169|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates exactly what the review states without adding or altering meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 313,
+  "completion_tokens": 183,
+  "route": "groq"
+ },
+ "1 baseline|176|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 159,
+  "route": "groq"
+ },
+ "1 baseline|176|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's praise without adding new content",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 295,
+  "completion_tokens": 212,
+  "route": "groq"
+ },
+ "1 baseline|176|2|standalone": {
+  "answer": {
+   "reason": "Uses vague pronoun \"this\" without context",
+   "stands_alone": false
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 127,
+  "route": "groq"
+ },
+ "1 baseline|176|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a line from the review without altering its meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 295,
+  "completion_tokens": 244,
+  "route": "groq"
+ },
+ "1 baseline|177|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 245,
+  "completion_tokens": 135,
+  "route": "groq"
+ },
+ "1 baseline|177|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's explicit descriptor without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 303,
+  "completion_tokens": 190,
+  "route": "groq"
+ },
+ "1 baseline|177|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 246,
+  "completion_tokens": 159,
+  "route": "groq"
+ },
+ "1 baseline|177|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a point directly stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 304,
+  "completion_tokens": 212,
+  "route": "groq"
+ },
+ "1 baseline|177|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 120,
+  "route": "groq"
+ },
+ "1 baseline|177|3|faithful": {
+  "answer": {
+   "reason": "Opinion directly repeats a statement from the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 306,
+  "completion_tokens": 208,
+  "route": "groq"
+ },
+ "1 baseline|177|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 145,
+  "route": "groq"
+ },
+ "1 baseline|177|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a phrase directly from the review without adding new content and retains its negative context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 306,
+  "completion_tokens": 345,
+  "route": "groq"
+ },
+ "1 baseline|177|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 160,
+  "route": "groq"
+ },
+ "1 baseline|177|5|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a direct complaint from the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 308,
+  "completion_tokens": 194,
+  "route": "groq"
+ },
+ "1 baseline|177|6|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 247,
+  "completion_tokens": 534,
+  "route": "groq"
+ },
+ "1 baseline|177|6|faithful": {
+  "answer": {
+   "reason": "The opinion merely repeats the review's phrase without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 305,
+  "completion_tokens": 195,
+  "route": "groq"
+ },
+ "1 baseline|181|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 290,
+  "route": "groq"
+ },
+ "1 baseline|181|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a fact directly stated in the review without altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 307,
+  "completion_tokens": 349,
+  "route": "groq"
+ },
+ "1 baseline|181|2|standalone": {
+  "answer": {
+   "reason": "The sentence uses the pronoun \"it\" without a clear referent, making it unclear what is being judged.",
+   "stands_alone": false
+  },
+  "prompt_tokens": 249,
+  "completion_tokens": 301,
+  "route": "groq"
+ },
+ "1 baseline|181|2|faithful": {
+  "answer": {
+   "reason": "The opinion directly restates the review's statement that the wait was worthwhile.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 306,
+  "completion_tokens": 236,
+  "route": "groq"
+ },
+ "1 baseline|181|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 127,
+  "route": "groq"
+ },
+ "1 baseline|181|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly present in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 305,
+  "completion_tokens": 191,
+  "route": "groq"
+ },
+ "1 baseline|181|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 129,
+  "route": "groq"
+ },
+ "1 baseline|181|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's positive comment about the chicken without altering its meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 305,
+  "completion_tokens": 204,
+  "route": "groq"
+ },
+ "1 baseline|195|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 252,
+  "completion_tokens": 108,
+  "route": "groq"
+ },
+ "1 baseline|195|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement about food quality without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 316,
+  "completion_tokens": 237,
+  "route": "groq"
+ },
+ "1 baseline|195|2|standalone": {
+  "answer": {
+   "reason": "One short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 275,
+  "route": "groq"
+ },
+ "1 baseline|195|2|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's claim without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 321,
+  "completion_tokens": 311,
+  "route": "groq"
+ },
+ "1 baseline|195|3|standalone": {
+  "answer": {
+   "reason": "Sentence is a fragment lacking explicit judgment and subject",
+   "stands_alone": false
+  },
+  "prompt_tokens": 252,
+  "completion_tokens": 225,
+  "route": "groq"
+ },
+ "1 baseline|195|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the wait time mentioned in the review without adding new information or altering context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 316,
+  "completion_tokens": 297,
+  "route": "groq"
+ },
+ "1 baseline|213|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 246,
+  "completion_tokens": 142,
+  "route": "groq"
+ },
+ "1 baseline|213|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a claim already made in the review without adding new information or altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 537,
+  "completion_tokens": 171,
+  "route": "groq"
+ },
+ "1 baseline|213|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 246,
+  "completion_tokens": 119,
+  "route": "groq"
+ },
+ "1 baseline|213|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a claim already made in the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 537,
+  "completion_tokens": 154,
+  "route": "groq"
+ },
+ "1 baseline|214|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 247,
+  "completion_tokens": 283,
+  "route": "groq"
+ },
+ "1 baseline|214|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a phrase directly from the review without adding new content.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 547,
+  "completion_tokens": 204,
+  "route": "groq"
+ },
+ "1 baseline|214|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 252,
+  "completion_tokens": 295,
+  "route": "groq"
+ },
+ "1 baseline|214|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement about the delay caused by high demand.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 296,
+  "completion_tokens": 191,
+  "route": "groq"
+ },
+ "1 baseline|220|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 250,
+  "completion_tokens": 180,
+  "route": "groq"
+ },
+ "1 baseline|220|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a factual statement from the review without adding new information or altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 293,
+  "completion_tokens": 275,
+  "route": "groq"
+ },
+ "1 baseline|220|2|standalone": {
+  "answer": {
+   "reason": "The sentence lacks a clear referent.",
+   "stands_alone": false
+  },
+  "prompt_tokens": 248,
+  "completion_tokens": 236,
+  "route": "groq"
+ },
+ "1 baseline|220|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's conclusion without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 547,
+  "completion_tokens": 191,
+  "route": "groq"
+ },
+ "2 rules|6|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 136,
+  "route": "groq"
+ },
+ "2 rules|6|1|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's overall sentiment without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 333,
+  "completion_tokens": 211,
+  "route": "groq"
+ },
+ "2 rules|6|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 184,
+  "route": "groq"
+ },
+ "2 rules|6|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact directly stated in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 334,
+  "completion_tokens": 230,
+  "route": "groq"
+ },
+ "2 rules|6|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 266,
+  "completion_tokens": 436,
+  "route": "groq"
+ },
+ "2 rules|6|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates a point directly mentioned in the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 343,
+  "completion_tokens": 208,
+  "route": "groq"
+ },
+ "2 rules|6|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 156,
+  "route": "groq"
+ },
+ "2 rules|6|4|faithful": {
+  "answer": {
+   "reason": "The opinion directly repeats a description from the review without alteration.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 336,
+  "completion_tokens": 202,
+  "route": "groq"
+ },
+ "2 rules|6|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 230,
+  "route": "groq"
+ },
+ "2 rules|6|5|faithful": {
+  "answer": {
+   "reason": "The opinion restates facts already present in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 339,
+  "completion_tokens": 230,
+  "route": "groq"
+ },
+ "2 rules|6|6|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 288,
+  "route": "groq"
+ },
+ "2 rules|6|6|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact directly mentioned in the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 339,
+  "completion_tokens": 218,
+  "route": "groq"
+ },
+ "2 rules|13|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 109,
+  "route": "groq"
+ },
+ "2 rules|13|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly present in the review without altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 272,
+  "route": "groq"
+ },
+ "2 rules|13|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 318,
+  "route": "groq"
+ },
+ "2 rules|13|2|faithful": {
+  "answer": {
+   "reason": "The opinion adds the detail that customers queued outside, which is not explicitly stated in the review",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 324,
+  "completion_tokens": 487,
+  "route": "groq"
+ },
+ "2 rules|35|1|standalone": {
+  "answer": {
+   "reason": "The sentence includes a clear subject and judgment about KFC in Finland",
+   "stands_alone": true
+  },
+  "prompt_tokens": 273,
+  "completion_tokens": 255,
+  "route": "groq"
+ },
+ "2 rules|35|1|faithful": {
+  "answer": {
+   "reason": "Opinion restates review statements without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 365,
+  "completion_tokens": 298,
+  "route": "groq"
+ },
+ "2 rules|35|2|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the judged aspect and the customer's opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 167,
+  "route": "groq"
+ },
+ "2 rules|35|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about chaos without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 348,
+  "completion_tokens": 152,
+  "route": "groq"
+ },
+ "2 rules|35|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 258,
+  "completion_tokens": 175,
+  "route": "groq"
+ },
+ "2 rules|35|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact directly mentioned in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 350,
+  "completion_tokens": 173,
+  "route": "groq"
+ },
+ "2 rules|35|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 209,
+  "route": "groq"
+ },
+ "2 rules|35|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a fact stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 349,
+  "completion_tokens": 123,
+  "route": "groq"
+ },
+ "2 rules|35|5|standalone": {
+  "answer": {
+   "reason": "The sentence includes both the judged item and the opinion about it.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 200,
+  "route": "groq"
+ },
+ "2 rules|35|5|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a fact stated in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 349,
+  "completion_tokens": 122,
+  "route": "groq"
+ },
+ "2 rules|35|6|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 269,
+  "completion_tokens": 169,
+  "route": "groq"
+ },
+ "2 rules|35|6|faithful": {
+  "answer": {
+   "reason": "The opinion merely restates a line from the review without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 361,
+  "completion_tokens": 145,
+  "route": "groq"
+ },
+ "2 rules|43|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly judges the food quality at this KFC and conveys a negative opinion",
+   "stands_alone": true
+  },
+  "prompt_tokens": 282,
+  "completion_tokens": 156,
+  "route": "groq"
+ },
+ "2 rules|43|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's description without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 359,
+  "completion_tokens": 273,
+  "route": "groq"
+ },
+ "2 rules|43|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 272,
+  "completion_tokens": 152,
+  "route": "groq"
+ },
+ "2 rules|43|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's point about the long wait with only one person ahead, without adding new information or altering tone.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 349,
+  "completion_tokens": 355,
+  "route": "groq"
+ },
+ "2 rules|43|3|standalone": {
+  "answer": {
+   "reason": "The sentence clearly indicates a recommendation against the KFC",
+   "stands_alone": true
+  },
+  "prompt_tokens": 261,
+  "completion_tokens": 548,
+  "route": "groq"
+ },
+ "2 rules|43|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's suggestion to go to Kotburger without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 338,
+  "completion_tokens": 257,
+  "route": "groq"
+ },
+ "2 rules|47|1|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the KFC and the customer's negative opinion clearly.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 397,
+  "route": "groq"
+ },
+ "2 rules|47|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's negative view and hesitation without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 336,
+  "completion_tokens": 239,
+  "route": "groq"
+ },
+ "2 rules|47|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 294,
+  "completion_tokens": 191,
+  "route": "groq"
+ },
+ "2 rules|47|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review’s sarcasm and complaint without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 371,
+  "completion_tokens": 643,
+  "route": "groq"
+ },
+ "2 rules|66|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the chicken at this KFC as tasteless and shows the customer's negative reaction.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 268,
+  "completion_tokens": 215,
+  "route": "groq"
+ },
+ "2 rules|66|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statements without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 364,
+  "completion_tokens": 180,
+  "route": "groq"
+ },
+ "2 rules|66|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 183,
+  "route": "groq"
+ },
+ "2 rules|66|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a claim directly stated in the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 356,
+  "completion_tokens": 194,
+  "route": "groq"
+ },
+ "2 rules|66|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 261,
+  "completion_tokens": 172,
+  "route": "groq"
+ },
+ "2 rules|66|3|faithful": {
+  "answer": {
+   "reason": "The opinion directly quotes the review's complaint about the fries",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 357,
+  "completion_tokens": 197,
+  "route": "groq"
+ },
+ "2 rules|66|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 189,
+  "route": "groq"
+ },
+ "2 rules|66|4|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's positive comment about the Coca Cola.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 353,
+  "completion_tokens": 157,
+  "route": "groq"
+ },
+ "2 rules|66|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 467,
+  "route": "groq"
+ },
+ "2 rules|66|5|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's advice not to eat the food",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 355,
+  "completion_tokens": 345,
+  "route": "groq"
+ },
+ "2 rules|66|6|standalone": {
+  "answer": {
+   "reason": "The sentence clearly states a recommendation for the drinks at this KFC, providing both the subject and opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 253,
+  "route": "groq"
+ },
+ "2 rules|66|6|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's suggestion to visit for drinks without adding new info.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 352,
+  "completion_tokens": 297,
+  "route": "groq"
+ },
+ "2 rules|100|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the judged aspect and opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 121,
+  "route": "groq"
+ },
+ "2 rules|100|1|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's claim about poor customer service",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 320,
+  "completion_tokens": 202,
+  "route": "groq"
+ },
+ "2 rules|100|2|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the staff at this KFC and expresses a negative judgment about their attitude and behavior.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 183,
+  "route": "groq"
+ },
+ "2 rules|100|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statements without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 327,
+  "completion_tokens": 261,
+  "route": "groq"
+ },
+ "2 rules|100|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 214,
+  "route": "groq"
+ },
+ "2 rules|100|3|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's claim without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 327,
+  "completion_tokens": 280,
+  "route": "groq"
+ },
+ "2 rules|116|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 199,
+  "route": "groq"
+ },
+ "2 rules|116|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's expressed disappointment without altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 215,
+  "route": "groq"
+ },
+ "2 rules|116|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 134,
+  "route": "groq"
+ },
+ "2 rules|116|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about the chicken not being crispy",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 314,
+  "completion_tokens": 166,
+  "route": "groq"
+ },
+ "2 rules|116|3|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the judged item and the customer's opinion",
+   "stands_alone": true
+  },
+  "prompt_tokens": 268,
+  "completion_tokens": 219,
+  "route": "groq"
+ },
+ "2 rules|116|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 323,
+  "completion_tokens": 204,
+  "route": "groq"
+ },
+ "2 rules|120|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 282,
+  "completion_tokens": 229,
+  "route": "groq"
+ },
+ "2 rules|120|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review without adding new info and preserves its negative meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 343,
+  "completion_tokens": 249,
+  "route": "groq"
+ },
+ "2 rules|130|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 135,
+  "route": "groq"
+ },
+ "2 rules|130|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement from the review without adding new information or altering context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 303,
+  "completion_tokens": 216,
+  "route": "groq"
+ },
+ "2 rules|130|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 141,
+  "route": "groq"
+ },
+ "2 rules|130|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates a claim from the review without adding new info or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 303,
+  "completion_tokens": 231,
+  "route": "groq"
+ },
+ "2 rules|130|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 264,
+  "completion_tokens": 161,
+  "route": "groq"
+ },
+ "2 rules|130|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's points without adding new information and preserves the original meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 259,
+  "route": "groq"
+ },
+ "2 rules|132|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 109,
+  "route": "groq"
+ },
+ "2 rules|132|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's negative experience without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 325,
+  "completion_tokens": 321,
+  "route": "groq"
+ },
+ "2 rules|132|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 277,
+  "completion_tokens": 217,
+  "route": "groq"
+ },
+ "2 rules|132|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's factual content without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 347,
+  "completion_tokens": 265,
+  "route": "groq"
+ },
+ "2 rules|132|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 266,
+  "completion_tokens": 172,
+  "route": "groq"
+ },
+ "2 rules|132|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's complaint about poor service management without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 336,
+  "completion_tokens": 300,
+  "route": "groq"
+ },
+ "2 rules|134|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 292,
+  "completion_tokens": 530,
+  "route": "groq"
+ },
+ "2 rules|134|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review without adding new information or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 370,
+  "completion_tokens": 339,
+  "route": "groq"
+ },
+ "2 rules|144|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 278,
+  "completion_tokens": 163,
+  "route": "groq"
+ },
+ "2 rules|144|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's complaint without adding new info or altering its tone",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 338,
+  "completion_tokens": 301,
+  "route": "groq"
+ },
+ "2 rules|144|2|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the subject (food at this KFC) and the judgment (nice).",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 136,
+  "route": "groq"
+ },
+ "2 rules|144|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement that the food was nice",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 316,
+  "completion_tokens": 222,
+  "route": "groq"
+ },
+ "2 rules|145|1|standalone": {
+  "answer": {
+   "reason": "The sentence provides enough context to understand the judgment and sentiment.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 281,
+  "completion_tokens": 198,
+  "route": "groq"
+ },
+ "2 rules|145|1|faithful": {
+  "answer": {
+   "reason": "The opinion infers sarcasm not stated, but aligns with the 1‑star rating's negative sentiment",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 318,
+  "completion_tokens": 610,
+  "route": "groq"
+ },
+ "2 rules|165|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 272,
+  "completion_tokens": 163,
+  "route": "groq"
+ },
+ "2 rules|165|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review’s claim and acknowledges its exaggeration without adding new information or altering intent.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 356,
+  "route": "groq"
+ },
+ "2 rules|168|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 258,
+  "completion_tokens": 124,
+  "route": "groq"
+ },
+ "2 rules|168|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's praise of service without adding new info or altering tone.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 302,
+  "completion_tokens": 258,
+  "route": "groq"
+ },
+ "2 rules|168|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 135,
+  "route": "groq"
+ },
+ "2 rules|168|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates a claim directly made in the review without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 299,
+  "completion_tokens": 172,
+  "route": "groq"
+ },
+ "2 rules|169|1|standalone": {
+  "answer": {
+   "reason": "The sentence states a fact without explicit opinion",
+   "stands_alone": false
+  },
+  "prompt_tokens": 270,
+  "completion_tokens": 288,
+  "route": "groq"
+ },
+ "2 rules|169|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's factual claim without adding new information or altering tone.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 329,
+  "completion_tokens": 283,
+  "route": "groq"
+ },
+ "2 rules|169|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 264,
+  "completion_tokens": 171,
+  "route": "groq"
+ },
+ "2 rules|169|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim without adding new information and preserves its meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 323,
+  "completion_tokens": 186,
+  "route": "groq"
+ },
+ "2 rules|176|1|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the judged aspect and the opinion",
+   "stands_alone": true
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 150,
+  "route": "groq"
+ },
+ "2 rules|176|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's praise without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 305,
+  "completion_tokens": 337,
+  "route": "groq"
+ },
+ "2 rules|177|1|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the subject, the judged experience, and the negative rating",
+   "stands_alone": true
+  },
+  "prompt_tokens": 264,
+  "completion_tokens": 132,
+  "route": "groq"
+ },
+ "2 rules|177|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review’s negativity and the -3 rating without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 322,
+  "completion_tokens": 246,
+  "route": "groq"
+ },
+ "2 rules|177|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 208,
+  "route": "groq"
+ },
+ "2 rules|177|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact directly mentioned in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 315,
+  "completion_tokens": 189,
+  "route": "groq"
+ },
+ "2 rules|177|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 142,
+  "route": "groq"
+ },
+ "2 rules|177|3|faithful": {
+  "answer": {
+   "reason": "The opinion directly restates the review's comment about the mayonnaise quality.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 317,
+  "completion_tokens": 231,
+  "route": "groq"
+ },
+ "2 rules|177|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 266,
+  "completion_tokens": 162,
+  "route": "groq"
+ },
+ "2 rules|177|4|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's comment about excessive ketchup without altering its sense.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 324,
+  "completion_tokens": 448,
+  "route": "groq"
+ },
+ "2 rules|177|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 258,
+  "completion_tokens": 170,
+  "route": "groq"
+ },
+ "2 rules|177|5|faithful": {
+  "answer": {
+   "reason": "The opinion restates a claim directly made in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 316,
+  "completion_tokens": 198,
+  "route": "groq"
+ },
+ "2 rules|181|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 170,
+  "route": "groq"
+ },
+ "2 rules|181|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about the 2‑hour wait being worthwhile without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 322,
+  "completion_tokens": 355,
+  "route": "groq"
+ },
+ "2 rules|181|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 120,
+  "route": "groq"
+ },
+ "2 rules|181|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement about the burger being juicy without altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 210,
+  "route": "groq"
+ },
+ "2 rules|181|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 126,
+  "route": "groq"
+ },
+ "2 rules|181|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement about the chicken being nice.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 258,
+  "route": "groq"
+ },
+ "2 rules|195|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 123,
+  "route": "groq"
+ },
+ "2 rules|195|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement about bad food quality without adding new info.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 323,
+  "completion_tokens": 290,
+  "route": "groq"
+ },
+ "2 rules|195|2|standalone": {
+  "answer": {
+   "reason": "One short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 279,
+  "route": "groq"
+ },
+ "2 rules|195|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 329,
+  "completion_tokens": 289,
+  "route": "groq"
+ },
+ "2 rules|195|3|standalone": {
+  "answer": {
+   "reason": "The sentence conveys a clear judgment about service speed and the customer's negative view",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 224,
+  "route": "groq"
+ },
+ "2 rules|195|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement about the 20‑minute wait",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 326,
+  "completion_tokens": 272,
+  "route": "groq"
+ },
+ "2 rules|213|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 112,
+  "route": "groq"
+ },
+ "2 rules|213|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about food being excellent without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 546,
+  "completion_tokens": 211,
+  "route": "groq"
+ },
+ "2 rules|213|2|standalone": {
+  "answer": {
+   "reason": "The sentence clearly states the judged aspect and opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 268,
+  "route": "groq"
+ },
+ "2 rules|213|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about excellent service without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 546,
+  "completion_tokens": 234,
+  "route": "groq"
+ },
+ "2 rules|214|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 254,
+  "completion_tokens": 366,
+  "route": "groq"
+ },
+ "2 rules|214|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's description of the place as exciting without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 554,
+  "completion_tokens": 253,
+  "route": "groq"
+ },
+ "2 rules|214|2|standalone": {
+  "answer": {
+   "reason": "The sentence describes a delay but doesn’t convey a clear judgment or opinion about the restaurant’s quality",
+   "stands_alone": false
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 405,
+  "route": "groq"
+ },
+ "2 rules|214|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 309,
+  "completion_tokens": 283,
+  "route": "groq"
+ },
+ "2 rules|220|1|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the judged object (tables) and conveys a negative opinion about cleanliness",
+   "stands_alone": true
+  },
+  "prompt_tokens": 258,
+  "completion_tokens": 196,
+  "route": "groq"
+ },
+ "2 rules|220|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's factual observation without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 557,
+  "completion_tokens": 218,
+  "route": "groq"
+ },
+ "2 rules|220|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 229,
+  "route": "groq"
+ },
+ "2 rules|220|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review without adding new information and preserves the original meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 305,
+  "completion_tokens": 231,
+  "route": "groq"
+ },
+ "3 rules + examples|6|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 136,
+  "route": "groq"
+ },
+ "3 rules + examples|6|1|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's overall sentiment without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 333,
+  "completion_tokens": 211,
+  "route": "groq"
+ },
+ "3 rules + examples|6|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 140,
+  "route": "groq"
+ },
+ "3 rules + examples|6|2|faithful": {
+  "answer": {
+   "reason": "The opinion directly repeats a claim made in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 333,
+  "completion_tokens": 123,
+  "route": "groq"
+ },
+ "3 rules + examples|6|3|standalone": {
+  "answer": {
+   "reason": "does not express judgment or opinion",
+   "stands_alone": false
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 176,
+  "route": "groq"
+ },
+ "3 rules + examples|6|3|faithful": {
+  "answer": {
+   "reason": "Opinion restates a fact from the review without adding new information",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 339,
+  "completion_tokens": 265,
+  "route": "groq"
+ },
+ "3 rules + examples|6|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 141,
+  "route": "groq"
+ },
+ "3 rules + examples|6|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a detail from the review without altering its meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 333,
+  "completion_tokens": 283,
+  "route": "groq"
+ },
+ "3 rules + examples|6|5|standalone": {
+  "answer": {
+   "reason": "The sentence clearly states the issue and sentiment",
+   "stands_alone": true
+  },
+  "prompt_tokens": 258,
+  "completion_tokens": 212,
+  "route": "groq"
+ },
+ "3 rules + examples|6|5|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact directly mentioned in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 335,
+  "completion_tokens": 236,
+  "route": "groq"
+ },
+ "3 rules + examples|6|6|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 220,
+  "route": "groq"
+ },
+ "3 rules + examples|6|6|faithful": {
+  "answer": {
+   "reason": "The review explicitly says there was no garlic mayo, so the opinion restates that fact",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 334,
+  "completion_tokens": 279,
+  "route": "groq"
+ },
+ "3 rules + examples|6|7|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 171,
+  "route": "groq"
+ },
+ "3 rules + examples|6|7|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact directly stated in the review without altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 339,
+  "completion_tokens": 241,
+  "route": "groq"
+ },
+ "3 rules + examples|13|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 109,
+  "route": "groq"
+ },
+ "3 rules + examples|13|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a statement directly present in the review without altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 272,
+  "route": "groq"
+ },
+ "3 rules + examples|13|2|standalone": {
+  "answer": {
+   "reason": "One short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 204,
+  "route": "groq"
+ },
+ "3 rules + examples|13|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates facts from the review without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 324,
+  "completion_tokens": 392,
+  "route": "groq"
+ },
+ "3 rules + examples|13|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 121,
+  "route": "groq"
+ },
+ "3 rules + examples|13|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's point about insufficient size and outdoor queuing without adding new facts.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 321,
+  "completion_tokens": 519,
+  "route": "groq"
+ },
+ "3 rules + examples|35|1|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the restaurant and conveys the customer's negative opinion clearly.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 273,
+  "completion_tokens": 254,
+  "route": "groq"
+ },
+ "3 rules + examples|35|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review’s statements without adding new information or altering their sense",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 365,
+  "completion_tokens": 330,
+  "route": "groq"
+ },
+ "3 rules + examples|35|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 162,
+  "route": "groq"
+ },
+ "3 rules + examples|35|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats statements directly from the review without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 351,
+  "completion_tokens": 262,
+  "route": "groq"
+ },
+ "3 rules + examples|35|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 196,
+  "route": "groq"
+ },
+ "3 rules + examples|35|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates a claim already made in the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 351,
+  "completion_tokens": 287,
+  "route": "groq"
+ },
+ "3 rules + examples|35|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 203,
+  "route": "groq"
+ },
+ "3 rules + examples|35|4|faithful": {
+  "answer": {
+   "reason": "The opinion restates review details without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 352,
+  "completion_tokens": 315,
+  "route": "groq"
+ },
+ "3 rules + examples|35|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 272,
+  "completion_tokens": 327,
+  "route": "groq"
+ },
+ "3 rules + examples|35|5|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review’s point about the helpful staff being the sole positive without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 364,
+  "completion_tokens": 259,
+  "route": "groq"
+ },
+ "3 rules + examples|43|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 281,
+  "completion_tokens": 173,
+  "route": "groq"
+ },
+ "3 rules + examples|43|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review’s complaint without adding new information or altering its tone",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 358,
+  "completion_tokens": 264,
+  "route": "groq"
+ },
+ "3 rules + examples|43|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 267,
+  "completion_tokens": 256,
+  "route": "groq"
+ },
+ "3 rules + examples|43|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact already stated in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 344,
+  "completion_tokens": 303,
+  "route": "groq"
+ },
+ "3 rules + examples|43|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 261,
+  "completion_tokens": 498,
+  "route": "groq"
+ },
+ "3 rules + examples|43|3|faithful": {
+  "answer": {
+   "reason": "The opinion accurately restates the review's suggestion without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 338,
+  "completion_tokens": 253,
+  "route": "groq"
+ },
+ "3 rules + examples|47|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 261,
+  "completion_tokens": 156,
+  "route": "groq"
+ },
+ "3 rules + examples|47|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's negative assessment and hesitation to return without adding new content.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 338,
+  "completion_tokens": 261,
+  "route": "groq"
+ },
+ "3 rules + examples|47|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 284,
+  "completion_tokens": 259,
+  "route": "groq"
+ },
+ "3 rules + examples|47|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review’s points without adding new information and preserves the sarcastic complaint.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 361,
+  "completion_tokens": 497,
+  "route": "groq"
+ },
+ "3 rules + examples|57|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 275,
+  "completion_tokens": 339,
+  "route": "groq"
+ },
+ "3 rules + examples|57|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's emotions, warning, and intent without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 791,
+  "completion_tokens": 227,
+  "route": "groq"
+ },
+ "3 rules + examples|57|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 290,
+  "completion_tokens": 405,
+  "route": "groq"
+ },
+ "3 rules + examples|57|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's description of the waiting time without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 806,
+  "completion_tokens": 245,
+  "route": "groq"
+ },
+ "3 rules + examples|57|3|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the English menu on the ordering machine as having an error and conveys the customer's negative view that the error messed up everything.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 319,
+  "completion_tokens": 210,
+  "route": "groq"
+ },
+ "3 rules + examples|57|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates facts from the review without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 835,
+  "completion_tokens": 507,
+  "route": "groq"
+ },
+ "3 rules + examples|57|4|standalone": {
+  "answer": {
+   "reason": "The sentence lacks a clear judgment and the customer's opinion",
+   "stands_alone": false
+  },
+  "prompt_tokens": 276,
+  "completion_tokens": 246,
+  "route": "groq"
+ },
+ "3 rules + examples|57|4|faithful": {
+  "answer": {
+   "reason": "The opinion restates a detail directly from the review without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 792,
+  "completion_tokens": 160,
+  "route": "groq"
+ },
+ "3 rules + examples|57|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 304,
+  "completion_tokens": 312,
+  "route": "groq"
+ },
+ "3 rules + examples|57|5|faithful": {
+  "answer": {
+   "reason": "The opinion restates facts from the review without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 820,
+  "completion_tokens": 152,
+  "route": "groq"
+ },
+ "3 rules + examples|57|6|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 276,
+  "completion_tokens": 225,
+  "route": "groq"
+ },
+ "3 rules + examples|57|6|faithful": {
+  "answer": {
+   "reason": "The opinion accurately restates the reviewer's expressed confusion about the price difference without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 792,
+  "completion_tokens": 259,
+  "route": "groq"
+ },
+ "3 rules + examples|57|7|standalone": {
+  "answer": {
+   "reason": "The sentence expresses uncertainty rather than a clear judgment, so the reader cannot tell the customer's opinion.",
+   "stands_alone": false
+  },
+  "prompt_tokens": 266,
+  "completion_tokens": 406,
+  "route": "groq"
+ },
+ "3 rules + examples|57|7|faithful": {
+  "answer": {
+   "reason": "The opinion accurately reflects the review's expressed uncertainty about whether “Hot Wings” are spicy and the desire for spicy wings.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 782,
+  "completion_tokens": 319,
+  "route": "groq"
+ },
+ "3 rules + examples|57|8|standalone": {
+  "answer": {
+   "reason": "The sentence clearly states the judgment and opinion about the KFC opening rush handling.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 300,
+  "completion_tokens": 257,
+  "route": "groq"
+ },
+ "3 rules + examples|57|8|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's points without adding new information and preserves the original meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 816,
+  "completion_tokens": 294,
+  "route": "groq"
+ },
+ "3 rules + examples|57|9|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 282,
+  "completion_tokens": 323,
+  "route": "groq"
+ },
+ "3 rules + examples|57|9|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's points without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 798,
+  "completion_tokens": 279,
+  "route": "groq"
+ },
+ "3 rules + examples|66|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 266,
+  "completion_tokens": 146,
+  "route": "groq"
+ },
+ "3 rules + examples|66|1|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's claim about tasteless chicken and inability to continue eating",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 362,
+  "completion_tokens": 222,
+  "route": "groq"
+ },
+ "3 rules + examples|66|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 261,
+  "completion_tokens": 202,
+  "route": "groq"
+ },
+ "3 rules + examples|66|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates a claim directly made in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 357,
+  "completion_tokens": 269,
+  "route": "groq"
+ },
+ "3 rules + examples|66|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 261,
+  "completion_tokens": 172,
+  "route": "groq"
+ },
+ "3 rules + examples|66|3|faithful": {
+  "answer": {
+   "reason": "The opinion directly repeats a statement from the review without alteration.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 357,
+  "completion_tokens": 199,
+  "route": "groq"
+ },
+ "3 rules + examples|66|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 188,
+  "route": "groq"
+ },
+ "3 rules + examples|66|4|faithful": {
+  "answer": {
+   "reason": "The opinion directly restates the review's statement about the Coca-Cola being good.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 353,
+  "completion_tokens": 163,
+  "route": "groq"
+ },
+ "3 rules + examples|66|5|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the KFC and conveys the customer's judgment that the drinks are worth visiting while the food is not",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 223,
+  "route": "groq"
+ },
+ "3 rules + examples|66|5|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's advice without adding new info and preserves its meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 358,
+  "completion_tokens": 279,
+  "route": "groq"
+ },
+ "3 rules + examples|100|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 269,
+  "completion_tokens": 137,
+  "route": "groq"
+ },
+ "3 rules + examples|100|1|faithful": {
+  "answer": {
+   "reason": "The opinion accurately paraphrases the review without adding new information or altering its tone",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 334,
+  "completion_tokens": 249,
+  "route": "groq"
+ },
+ "3 rules + examples|100|2|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the KFC and expresses a negative judgment",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 129,
+  "route": "groq"
+ },
+ "3 rules + examples|100|2|faithful": {
+  "answer": {
+   "reason": "The opinion simply restates the review’s claim that it is the worst place the customer visited in Helsinki",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 324,
+  "completion_tokens": 232,
+  "route": "groq"
+ },
+ "3 rules + examples|116|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 262,
+  "completion_tokens": 156,
+  "route": "groq"
+ },
+ "3 rules + examples|116|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's disappointment and lack of crispiness without adding new info or altering tone.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 317,
+  "completion_tokens": 319,
+  "route": "groq"
+ },
+ "3 rules + examples|116|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 266,
+  "completion_tokens": 152,
+  "route": "groq"
+ },
+ "3 rules + examples|116|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 321,
+  "completion_tokens": 230,
+  "route": "groq"
+ },
+ "3 rules + examples|120|1|standalone": {
+  "answer": {
+   "reason": "The sentence describes an event but doesn't explicitly state the customer's judgment or opinion",
+   "stands_alone": false
+  },
+  "prompt_tokens": 271,
+  "completion_tokens": 558,
+  "route": "groq"
+ },
+ "3 rules + examples|120|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review without adding new info or altering tone.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 332,
+  "completion_tokens": 337,
+  "route": "groq"
+ },
+ "3 rules + examples|120|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 162,
+  "route": "groq"
+ },
+ "3 rules + examples|120|2|faithful": {
+  "answer": {
+   "reason": "Opinion restates the review's claim without adding new info or altering tone",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 321,
+  "completion_tokens": 231,
+  "route": "groq"
+ },
+ "3 rules + examples|130|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 128,
+  "route": "groq"
+ },
+ "3 rules + examples|130|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a claim already made in the review without altering its sense",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 557,
+  "completion_tokens": 215,
+  "route": "groq"
+ },
+ "3 rules + examples|130|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 116,
+  "route": "groq"
+ },
+ "3 rules + examples|130|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a claim from the review without altering its context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 301,
+  "completion_tokens": 202,
+  "route": "groq"
+ },
+ "3 rules + examples|130|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 141,
+  "route": "groq"
+ },
+ "3 rules + examples|130|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about affordability without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 303,
+  "completion_tokens": 228,
+  "route": "groq"
+ },
+ "3 rules + examples|130|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 142,
+  "route": "groq"
+ },
+ "3 rules + examples|130|4|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement about price without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 559,
+  "completion_tokens": 183,
+  "route": "groq"
+ },
+ "3 rules + examples|132|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 104,
+  "route": "groq"
+ },
+ "3 rules + examples|132|1|faithful": {
+  "answer": {
+   "reason": "The opinion directly repeats the reviewer's statement of a bad experience.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 325,
+  "completion_tokens": 245,
+  "route": "groq"
+ },
+ "3 rules + examples|132|2|standalone": {
+  "answer": {
+   "reason": "The sentence describes a situation but lacks an explicit judgment or opinion about it, so a reader cannot tell what is being judged or the customer's view.",
+   "stands_alone": false
+  },
+  "prompt_tokens": 275,
+  "completion_tokens": 218,
+  "route": "groq"
+ },
+ "3 rules + examples|132|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review without adding new information and preserves the original meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 345,
+  "completion_tokens": 246,
+  "route": "groq"
+ },
+ "3 rules + examples|132|3|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the judged aspect and the opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 255,
+  "completion_tokens": 136,
+  "route": "groq"
+ },
+ "3 rules + examples|132|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's complaint about poor service management without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 325,
+  "completion_tokens": 511,
+  "route": "groq"
+ },
+ "3 rules + examples|134|1|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the issue (ordering machine payment method) and the customer's negative experience",
+   "stands_alone": true
+  },
+  "prompt_tokens": 281,
+  "completion_tokens": 241,
+  "route": "groq"
+ },
+ "3 rules + examples|134|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review accurately without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 359,
+  "completion_tokens": 285,
+  "route": "groq"
+ },
+ "3 rules + examples|144|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 273,
+  "completion_tokens": 211,
+  "route": "groq"
+ },
+ "3 rules + examples|144|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review without adding new information or altering meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 333,
+  "completion_tokens": 281,
+  "route": "groq"
+ },
+ "3 rules + examples|144|2|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the subject and opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 115,
+  "route": "groq"
+ },
+ "3 rules + examples|144|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's comment about the food without adding new info or altering tone.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 313,
+  "completion_tokens": 245,
+  "route": "groq"
+ },
+ "3 rules + examples|145|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 263,
+  "completion_tokens": 280,
+  "route": "groq"
+ },
+ "3 rules + examples|145|1|faithful": {
+  "answer": {
+   "reason": "The opinion adds the interpretation of sarcasm, which isn’t explicit in the review text",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 300,
+  "completion_tokens": 447,
+  "route": "groq"
+ },
+ "3 rules + examples|165|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the food at this KFC as the subject of judgment and conveys the customer's negative opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 271,
+  "completion_tokens": 294,
+  "route": "groq"
+ },
+ "3 rules + examples|165|1|faithful": {
+  "answer": {
+   "reason": "The opinion adds a judgment of exaggeration not in the review, but it preserves the review's meaning",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 311,
+  "completion_tokens": 552,
+  "route": "groq"
+ },
+ "3 rules + examples|168|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 142,
+  "route": "groq"
+ },
+ "3 rules + examples|168|1|faithful": {
+  "answer": {
+   "reason": "The opinion accurately paraphrases the review without adding new information or altering its tone",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 309,
+  "completion_tokens": 197,
+  "route": "groq"
+ },
+ "3 rules + examples|169|1|standalone": {
+  "answer": {
+   "reason": "The sentence states a fact without an explicit judgment, so the opinion is unclear.",
+   "stands_alone": false
+  },
+  "prompt_tokens": 268,
+  "completion_tokens": 232,
+  "route": "groq"
+ },
+ "3 rules + examples|169|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review facts without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 327,
+  "completion_tokens": 232,
+  "route": "groq"
+ },
+ "3 rules + examples|169|2|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the staff and their lack of apology, indicating a negative judgment of service",
+   "stands_alone": true
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 220,
+  "route": "groq"
+ },
+ "3 rules + examples|169|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement about lack of apology",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 319,
+  "completion_tokens": 229,
+  "route": "groq"
+ },
+ "3 rules + examples|176|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 263,
+  "completion_tokens": 266,
+  "route": "groq"
+ },
+ "3 rules + examples|176|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review without adding new information or altering tone.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 308,
+  "completion_tokens": 245,
+  "route": "groq"
+ },
+ "3 rules + examples|177|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the visit to the KFC as the judged item and expresses a negative opinion with a rating.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 206,
+  "route": "groq"
+ },
+ "3 rules + examples|177|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's description without adding new information.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 318,
+  "completion_tokens": 246,
+  "route": "groq"
+ },
+ "3 rules + examples|177|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 134,
+  "route": "groq"
+ },
+ "3 rules + examples|177|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats a claim directly stated in the review without altering its context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 311,
+  "completion_tokens": 234,
+  "route": "groq"
+ },
+ "3 rules + examples|177|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 256,
+  "completion_tokens": 134,
+  "route": "groq"
+ },
+ "3 rules + examples|177|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about the mayo quality without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 314,
+  "completion_tokens": 201,
+  "route": "groq"
+ },
+ "3 rules + examples|177|4|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 259,
+  "completion_tokens": 162,
+  "route": "groq"
+ },
+ "3 rules + examples|177|4|faithful": {
+  "answer": {
+   "reason": "Opinion adds a judgment about excess not explicit in review",
+   "adds_nothing": false,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 317,
+  "completion_tokens": 448,
+  "route": "groq"
+ },
+ "3 rules + examples|177|5|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 254,
+  "completion_tokens": 167,
+  "route": "groq"
+ },
+ "3 rules + examples|177|5|faithful": {
+  "answer": {
+   "reason": "The opinion restates a claim directly made in the review",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 312,
+  "completion_tokens": 182,
+  "route": "groq"
+ },
+ "3 rules + examples|181|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly states the judgment (the long wait) and the opinion (it was worth it)",
+   "stands_alone": true
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 246,
+  "route": "groq"
+ },
+ "3 rules + examples|181|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates facts from the review without altering meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 317,
+  "completion_tokens": 300,
+  "route": "groq"
+ },
+ "3 rules + examples|181|2|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the item and the judgment.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 158,
+  "route": "groq"
+ },
+ "3 rules + examples|181|2|faithful": {
+  "answer": {
+   "reason": "Opinion repeats a statement directly from the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 310,
+  "completion_tokens": 183,
+  "route": "groq"
+ },
+ "3 rules + examples|181|3|standalone": {
+  "answer": {
+   "reason": "The sentence clearly identifies the subject and opinion.",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 120,
+  "route": "groq"
+ },
+ "3 rules + examples|181|3|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's statement about the chicken being nice without alteration",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 310,
+  "completion_tokens": 182,
+  "route": "groq"
+ },
+ "3 rules + examples|195|1|standalone": {
+  "answer": {
+   "reason": "The sentence clearly states the judged aspect and opinion",
+   "stands_alone": true
+  },
+  "prompt_tokens": 257,
+  "completion_tokens": 143,
+  "route": "groq"
+ },
+ "3 rules + examples|195|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about bad food quality without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 321,
+  "completion_tokens": 210,
+  "route": "groq"
+ },
+ "3 rules + examples|195|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 327,
+  "route": "groq"
+ },
+ "3 rules + examples|195|2|faithful": {
+  "answer": {
+   "reason": "The opinion accurately paraphrases the review without adding new information or altering meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 329,
+  "completion_tokens": 323,
+  "route": "groq"
+ },
+ "3 rules + examples|195|3|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": false
+  },
+  "prompt_tokens": 260,
+  "completion_tokens": 225,
+  "route": "groq"
+ },
+ "3 rules + examples|195|3|faithful": {
+  "answer": {
+   "reason": "The opinion restates a fact directly mentioned in the review.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 324,
+  "completion_tokens": 274,
+  "route": "groq"
+ },
+ "3 rules + examples|213|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 103,
+  "route": "groq"
+ },
+ "3 rules + examples|213|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's claim about food being excellent without adding new information or altering context",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 544,
+  "completion_tokens": 202,
+  "route": "groq"
+ },
+ "3 rules + examples|213|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 253,
+  "completion_tokens": 111,
+  "route": "groq"
+ },
+ "3 rules + examples|213|2|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's claim about service without adding new info",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 544,
+  "completion_tokens": 215,
+  "route": "groq"
+ },
+ "3 rules + examples|214|1|standalone": {
+  "answer": {
+   "reason": "The sentence identifies the KFC and expresses a clear opinion that it is exciting",
+   "stands_alone": true
+  },
+  "prompt_tokens": 252,
+  "completion_tokens": 134,
+  "route": "groq"
+ },
+ "3 rules + examples|214|1|faithful": {
+  "answer": {
+   "reason": "The opinion repeats the review's description without adding new info and preserves its meaning.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 296,
+  "completion_tokens": 285,
+  "route": "groq"
+ },
+ "3 rules + examples|214|2|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 264,
+  "completion_tokens": 175,
+  "route": "groq"
+ },
+ "3 rules + examples|214|2|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review's statement about the delay and its cause without adding new information or altering context.",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 308,
+  "completion_tokens": 321,
+  "route": "groq"
+ },
+ "3 rules + examples|220|1|standalone": {
+  "answer": {
+   "reason": "one short sentence",
+   "stands_alone": true
+  },
+  "prompt_tokens": 265,
+  "completion_tokens": 216,
+  "route": "groq"
+ },
+ "3 rules + examples|220|1|faithful": {
+  "answer": {
+   "reason": "The opinion restates the review accurately without adding or altering meaning",
+   "adds_nothing": true,
+   "keeps_meaning": true
+  },
+  "prompt_tokens": 308,
+  "completion_tokens": 198,
+  "route": "groq"
+ }
+}

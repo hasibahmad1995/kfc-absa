@@ -1,0 +1,1358 @@
+{
+ "Cleanliness-0-How clean the restaurant is": {
+  "name": "cleanliness",
+  "description": "Overall cleanliness of the restaurant, including staff hygiene and cleaning speed."
+ },
+ "Cleanliness-1-How clean the tables are": {
+  "name": "table cleanliness",
+  "description": "How clean the tables and seats in the restaurant are."
+ },
+ "Cleanliness-2-How clean the trash cans are": {
+  "name": "trash cans",
+  "description": "Cleanliness of the restaurant's trash cans."
+ },
+ "Cleanliness-3-How clean the restaurant's floor is": {
+  "name": "floor cleanliness",
+  "description": "Opinions about how clean the restaurant's floor is."
+ },
+ "Cleanliness-4-How clean the floors are": {
+  "name": "floor cleanliness",
+  "description": "How clean the restaurant's floors are."
+ },
+ "Cleanliness-5-How hygienic the restaurant is": {
+  "name": "hygiene",
+  "description": "How clean and hygienic the restaurant is."
+ },
+ "Cleanliness-6-How clean the tables and ordering machines are": {
+  "name": "cleanliness",
+  "description": "Judges how clean the tables and ordering machines are."
+ },
+ "Cleanliness-7-Availability of handwashing facilities for customers": {
+  "name": "handwashing facilities",
+  "description": "Availability and presence of handwashing facilities for customers."
+ },
+ "Delivery & takeout-0-How fast the delivery arrives": {
+  "name": "delivery speed",
+  "description": "How quickly the delivered food arrives."
+ },
+ "Delivery & takeout-1-How accurate the order readiness status is for pickup": {
+  "name": "order readiness accuracy",
+  "description": "Whether the stated pickup readiness of the order matches reality."
+ },
+ "Delivery & takeout-2-How warm the delivered food arrives": {
+  "name": "food temperature on arrival",
+  "description": "How warm the delivered food is when it arrives."
+ },
+ "Extras-0-How suitable the size of the sauce container is": {
+  "name": "sauce container",
+  "description": "Opinions about the size of the sauce container given with the food."
+ },
+ "Extras-1-How good the ice cream is overall": {
+  "name": "ice cream",
+  "description": "Opinions about the quality of the ice cream served as an extra."
+ },
+ "Extras-2-Whether cutlery is provided with the order": {
+  "name": "cutlery",
+  "description": "Whether cutlery is provided with the order."
+ },
+ "Extras-3-How adequate the portion size of the sauces is": {
+  "name": "sauce portions",
+  "description": "Whether the amount of sauces provided with the food is adequate."
+ },
+ "Extras-4-Availability of condiments": {
+  "name": "condiments",
+  "description": "Availability of condiments provided with the food."
+ },
+ "Extras-5-Whether sauces are included with orders": {
+  "name": "sauces",
+  "description": "Whether sauces are included with orders as an extra."
+ },
+ "Extras-6-Whether free condiments and dips are provided": {
+  "name": "condiments",
+  "description": "Whether free condiments and dips are provided with the food."
+ },
+ "Extras-7-The availability of ketchup": {
+  "name": "ketchup availability",
+  "description": "Whether ketchup packets are provided or available with the order."
+ },
+ "Extras-8-Whether ketchup is provided with the food": {
+  "name": "condiments",
+  "description": "Whether extras like ketchup are provided with the food."
+ },
+ "Food-0-How tender the tenders are": {
+  "name": "tenders",
+  "description": "How tender and good the tenders are."
+ },
+ "Food-1-How flavorful the chicken is": {
+  "name": "chicken flavor",
+  "description": "Opinions about how flavorful the chicken is."
+ },
+ "Food-2-How good the chicken is overall": {
+  "name": "chicken quality",
+  "description": "How good the chicken is, including its overall quality and taste compared to other places."
+ },
+ "Food-3-How warm the chicken is": {
+  "name": "chicken temperature",
+  "description": "How warm, hot, or cold the chicken is."
+ },
+ "Food-4-How moist and tender the fried chicken is": {
+  "name": "chicken moisture",
+  "description": "How moist or dry the fried chicken is."
+ },
+ "Food-5-How crispy the chicken is": {
+  "name": "chicken crispiness",
+  "description": "How crispy the chicken and its crust are."
+ },
+ "Food-6-How good the burger is overall": {
+  "name": "burgers",
+  "description": "Overall quality and taste of the burgers"
+ },
+ "Food-7-How good the food tastes overall": {
+  "name": "food taste",
+  "description": "Overall taste of the food"
+ },
+ "Food-8-How good the popcorn chicken is": {
+  "name": "popcorn chicken",
+  "description": "Opinions on the taste and quality of the popcorn chicken."
+ },
+ "Food-9-How tasty the food is": {
+  "name": "food taste",
+  "description": "How tasty the food is overall."
+ },
+ "Food-10-How fresh the chicken is": {
+  "name": "chicken freshness",
+  "description": "Opinions about how fresh the chicken is."
+ },
+ "Food-11-How well the chicken is cooked": {
+  "name": "chicken cooking",
+  "description": "How well the fried chicken is cooked."
+ },
+ "Food-12-How good the chicken tastes": {
+  "name": "chicken taste",
+  "description": "How the chicken tastes overall."
+ },
+ "Food-13-How hot or cold the food is when served": {
+  "name": "food temperature",
+  "description": "How hot or cold the food is when served."
+ },
+ "Food-14-How crispy the food is": {
+  "name": "crispiness",
+  "description": "How crispy the food's texture is."
+ },
+ "Food-15-How tender or hard the chicken strips are": {
+  "name": "chicken strips tenderness",
+  "description": "How tender or hard the chicken strips are."
+ },
+ "Food-16-How good the wings taste": {
+  "name": "wings taste",
+  "description": "Opinions on how flavorful and tasty the wings are."
+ },
+ "Food-17-How warm the burger is": {
+  "name": "burger temperature",
+  "description": "How warm the burgers are when served."
+ },
+ "Food-18-How well the dip goes with the food": {
+  "name": "dip pairing",
+  "description": "Opinions on how well the dip complements the food."
+ },
+ "Food-19-How flavourful the food is": {
+  "name": "food flavour",
+  "description": "How flavourful and tasty the food is."
+ },
+ "Food-20-How good the tortillas are": {
+  "name": "tortillas",
+  "description": "Opinions about how good the tortillas are."
+ },
+ "Food-21-How dry or moist the chicken strips are": {
+  "name": "chicken moisture",
+  "description": "How dry or moist the chicken strips are."
+ },
+ "Food-22-How the cheese on the food is": {
+  "name": "cheese",
+  "description": "Opinions about the cheese on the food."
+ },
+ "Food-23-How dry or moist the chicken is": {
+  "name": "chicken moisture",
+  "description": "Opinions on whether the chicken is dry or moist."
+ },
+ "Food-24-How good the food is overall": {
+  "name": "food quality",
+  "description": "Overall taste and quality of the food."
+ },
+ "Food-25-How burnt the food is": {
+  "name": "burnt food",
+  "description": "Opinions about how burnt or overcooked the food is."
+ },
+ "Food-26-How dry or moist the wings are": {
+  "name": "wing moisture",
+  "description": "How dry or moist the wings are."
+ },
+ "Food-27-How fizzy the drinks are": {
+  "name": "drink carbonation",
+  "description": "How fizzy the drinks are."
+ },
+ "Food-28-How good the fries are overall": {
+  "name": "fries",
+  "description": "How good the fries, including chicken fries, taste overall."
+ },
+ "Food-29-How good the wings are overall": {
+  "name": "wings",
+  "description": "Overall quality and taste of the wings."
+ },
+ "Food-30-How salty the food is": {
+  "name": "saltiness",
+  "description": "Opinions about how salty the food is."
+ },
+ "Food-31-How dry or moist the food is": {
+  "name": "dryness",
+  "description": "Opinions on how dry or moist the food is."
+ },
+ "Food-32-How well seasoned the chicken is": {
+  "name": "chicken seasoning",
+  "description": "How well seasoned the chicken is."
+ },
+ "Food-33-How good the mayonnaise is": {
+  "name": "mayonnaise",
+  "description": "Opinions about the quality and taste of the mayonnaise."
+ },
+ "Food-34-How the burger looks": {
+  "name": "burger appearance",
+  "description": "How visually appealing the burger looks."
+ },
+ "Food-35-How fresh the fries are": {
+  "name": "fries freshness",
+  "description": "Opinions about how fresh the fries are."
+ },
+ "Food-36-How spicy the wings are": {
+  "name": "spiciness",
+  "description": "How spicy the wings are."
+ },
+ "Food-37-How well the food is cooked": {
+  "name": "food quality",
+  "description": "Judges how well the food is cooked."
+ },
+ "Food-38-How flavorful the fries are": {
+  "name": "fries",
+  "description": "Opinions about the flavor of the fries."
+ },
+ "Food-39-How juicy the chicken is": {
+  "name": "chicken juiciness",
+  "description": "How juicy the chicken is."
+ },
+ "Food-40-How good the chicken strips are": {
+  "name": "chicken strips",
+  "description": "Opinions about the quality and taste of the chicken strips."
+ },
+ "Food-41-How the drumsticks look and whether the frying oil is fresh": {
+  "name": "frying quality",
+  "description": "Judges how the fried chicken looks and whether the frying oil is fresh."
+ },
+ "Food-42-How spicy the popcorn chicken is": {
+  "name": "spiciness",
+  "description": "How spicy the food is, specifically the popcorn chicken."
+ },
+ "Food-43-How the food tastes compared to expectations": {
+  "name": "taste",
+  "description": "How the food tastes overall, including whether it meets expectations."
+ },
+ "Food-44-How juicy the meat is": {
+  "name": "juiciness",
+  "description": "How juicy and moist the meat is."
+ },
+ "Food-45-How spicy the chicken fillets are": {
+  "name": "spiciness",
+  "description": "How spicy the chicken fillets are."
+ },
+ "Food-46-How good the chicken pieces are overall": {
+  "name": "chicken quality",
+  "description": "Judges the overall quality and taste of the chicken pieces."
+ },
+ "Food-47-How good the wraps are overall": {
+  "name": "wraps",
+  "description": "Opinions about how good the wraps are overall."
+ },
+ "Food-48-How well the fries are cooked": {
+  "name": "fries",
+  "description": "Opinions about the fries and how well they are cooked."
+ },
+ "Food-49-How the burger is prepared and sauced": {
+  "name": "burger preparation",
+  "description": "How the burger is prepared and sauced."
+ },
+ "Food-50-How good the drinks are overall": {
+  "name": "drinks",
+  "description": "How good the drinks are overall"
+ },
+ "Food-51-How carefully the food is prepared": {
+  "name": "food preparation",
+  "description": "How carefully the food is prepared."
+ },
+ "Food-52-How tender the wings are": {
+  "name": "wings tenderness",
+  "description": "How tender the wings are."
+ },
+ "Food-53-How well the meal matches what was advertised": {
+  "name": "food accuracy",
+  "description": "Whether the food received matches what was advertised."
+ },
+ "Food-54-How soggy the drumsticks are": {
+  "name": "soggy chicken",
+  "description": "Opinions about drumsticks being soggy."
+ },
+ "Food-55-How good the street food is overall": {
+  "name": "food quality",
+  "description": "Overall taste and quality of the street food served."
+ },
+ "Food-56-How much the customer likes the drinks": {
+  "name": "drinks",
+  "description": "How much customers like the drinks."
+ },
+ "Food-57-How spicy the food is": {
+  "name": "spiciness",
+  "description": "How spicy the food is."
+ },
+ "Food-58-How juicy the burger is": {
+  "name": "burger juiciness",
+  "description": "How juicy the burger is."
+ },
+ "Food-59-How oily the chicken pieces are": {
+  "name": "chicken oiliness",
+  "description": "How greasy or oily the chicken pieces are."
+ },
+ "Food-60-How crispy or soggy the batter on the chicken is": {
+  "name": "chicken batter",
+  "description": "Crispiness and texture of the batter coating the chicken."
+ },
+ "Food-61-How soft the chicken is": {
+  "name": "chicken tenderness",
+  "description": "How soft the chicken is."
+ },
+ "Food-62-How the drumsticks taste": {
+  "name": "chicken taste",
+  "description": "How the chicken drumsticks taste."
+ },
+ "Food-63-How the nuggets look": {
+  "name": "nuggets",
+  "description": "Opinions about the appearance of the nuggets."
+ },
+ "Food-64-How realistic the vegetarian chicken items taste and feel": {
+  "name": "vegetarian taste",
+  "description": "How realistic the vegetarian chicken items taste and feel"
+ },
+ "Food-65-How fresh the food is": {
+  "name": "food freshness",
+  "description": "How fresh the food is."
+ },
+ "Food-66-How the food compares to food at KFC in other countries": {
+  "name": "food comparison",
+  "description": "How the food compares to KFC food in other countries."
+ },
+ "Food-67-How the drinks taste": {
+  "name": "drink taste",
+  "description": "How the drinks taste."
+ },
+ "Food-68-How good the dessert is": {
+  "name": "dessert",
+  "description": "Opinions about the quality and taste of the dessert."
+ },
+ "Food-69-How good the soft drink tastes": {
+  "name": "drinks",
+  "description": "Opinions about the taste and quality of the restaurant's beverages."
+ },
+ "Food-70-How hard or tender the crispy strips are": {
+  "name": "crispy strips texture",
+  "description": "How hard or tender the crispy strips are."
+ },
+ "Food-71-How authentic the food tastes": {
+  "name": "authenticity",
+  "description": "How authentic the food tastes."
+ },
+ "Food-72-How well the cheese on the burger is prepared": {
+  "name": "cheese preparation",
+  "description": "How well the cheese on the burger is prepared."
+ },
+ "Food-73-How good and hygienic the food is overall": {
+  "name": "food quality",
+  "description": "Overall goodness and hygiene of the food."
+ },
+ "Food-74-How well the wings are cooked": {
+  "name": "wings cooking",
+  "description": "How well the wings are cooked."
+ },
+ "Food-75-Whether the chicken is halal": {
+  "name": "halal",
+  "description": "Whether the chicken served is halal."
+ },
+ "Food-76-How crispy and greasy the chicken skin is": {
+  "name": "chicken skin",
+  "description": "Crispiness and greasiness of the chicken's skin."
+ },
+ "Food-77-How clean and safe the food is": {
+  "name": "food cleanliness",
+  "description": "How clean and safe the food is."
+ },
+ "Food-78-How the chicken strips taste and their quality": {
+  "name": "chicken strips",
+  "description": "Opinions about the taste and quality of the chicken strips."
+ },
+ "Food-79-How good the coleslaw is": {
+  "name": "coleslaw",
+  "description": "Opinions about the quality and taste of the coleslaw."
+ },
+ "Food-80-The temperature of the food": {
+  "name": "food temperature",
+  "description": "Opinions about how hot or cold the food is when served."
+ },
+ "Food-81-How hot or cold the wings are": {
+  "name": "food temperature",
+  "description": "Whether the wings are served hot or cold."
+ },
+ "Food-82-How the chicken tastes compared to expectations": {
+  "name": "chicken taste",
+  "description": "Opinions about the flavor of the chicken and whether it meets expectations."
+ },
+ "Food-83-How authentic the food's taste is compared to other KFCs": {
+  "name": "taste authenticity",
+  "description": "How genuine the food tastes compared to other KFC locations."
+ },
+ "Food-84-How good the burger tastes": {
+  "name": "burger taste",
+  "description": "Opinions about how the burger tastes."
+ },
+ "Food-85-How good the flavour of the strips is": {
+  "name": "strips flavour",
+  "description": "Opinions on how good the flavour of the chicken strips is."
+ },
+ "Food-86-How salty the chicken is": {
+  "name": "chicken saltiness",
+  "description": "How salty the chicken tastes."
+ },
+ "Food-87-How good the spicy strips are overall": {
+  "name": "spicy strips",
+  "description": "Opinions on the overall quality and taste of the spicy strips."
+ },
+ "Food-88-How the crust of the chicken strips is": {
+  "name": "chicken strips crust",
+  "description": "Opinions about the crust or breading of the chicken strips."
+ },
+ "Food-89-How slimy the chicken is": {
+  "name": "chicken texture",
+  "description": "Opinions about the sliminess and texture of the chicken."
+ },
+ "Food-90-How crunchy the batter on the chicken is": {
+  "name": "chicken batter",
+  "description": "Opinions about the crunchiness of the batter coating the chicken."
+ },
+ "Food-91-How well the burger is put together": {
+  "name": "burger assembly",
+  "description": "How well the burger is put together"
+ },
+ "Food-92-How well the cheese is melted on the burger": {
+  "name": "cheese melt",
+  "description": "How well the cheese is melted on the burger."
+ },
+ "Food-93-How the fried chicken tastes": {
+  "name": "chicken taste",
+  "description": "Opinions about the flavor of the fried chicken."
+ },
+ "Food-94-How the chicken smells": {
+  "name": "chicken smell",
+  "description": "Opinions about how the chicken smells."
+ },
+ "Food-95-How thoroughly cooked the chicken is": {
+  "name": "chicken cooking",
+  "description": "Opinions about how thoroughly cooked the chicken is."
+ },
+ "Food-96-How consistent the food's taste is": {
+  "name": "taste consistency",
+  "description": "Whether the food's taste is consistent across visits."
+ },
+ "Food-97-How good the kids meal is overall": {
+  "name": "kids meal",
+  "description": "Opinions on how good the kids meal is overall."
+ },
+ "Food-98-How well cooked the chicken strips are": {
+  "name": "chicken strips cooking",
+  "description": "How well cooked the chicken strips are."
+ },
+ "Food-99-How salty the chicken strips are": {
+  "name": "saltiness",
+  "description": "How salty the chicken strips are."
+ },
+ "Food safety-0-Whether the chicken is properly cooked and safe to eat": {
+  "name": "chicken cooking safety",
+  "description": "Whether the chicken is properly and safely cooked to be safe to eat."
+ },
+ "Food safety-1-How hygienic the food and restaurant are": {
+  "name": "hygiene",
+  "description": "Covers opinions on the cleanliness and hygienic condition of the food and its preparation."
+ },
+ "Food safety-2-Whether the food makes customers sick": {
+  "name": "food safety",
+  "description": "Opinions on whether the food made customers sick or is unsafe to eat."
+ },
+ "Food safety-3-How safe the food is to eat": {
+  "name": "food safety",
+  "description": "Whether the food is safe to eat."
+ },
+ "Food safety-4-Whether the chicken is fully cooked": {
+  "name": "chicken doneness",
+  "description": "Whether the chicken is fully and properly cooked through."
+ },
+ "Food safety-5-How thoroughly cooked the chicken is": {
+  "name": "doneness",
+  "description": "Whether the chicken is thoroughly cooked and safe to eat."
+ },
+ "Food safety-6-How fresh the food is and whether it is kept within safe time limits": {
+  "name": "food freshness",
+  "description": "Opinions on how fresh the food is and whether it is kept within safe time limits."
+ },
+ "Food safety-7-Whether employees handle the food hygienically": {
+  "name": "hygiene handling",
+  "description": "Whether employees handle food in a hygienic way."
+ },
+ "Food safety-8-How fresh the chicken is": {
+  "name": "chicken freshness",
+  "description": "Whether the chicken is fresh and safe to eat."
+ },
+ "Food safety-9-How fresh the oil used to fry the chicken is": {
+  "name": "oil freshness",
+  "description": "Whether the frying oil used for the chicken is fresh and not overused."
+ },
+ "Food safety-10-Whether the food causes illness": {
+  "name": "food illness",
+  "description": "Opinions about whether eating the food made customers sick."
+ },
+ "Food safety-11-How well hygiene rules are followed": {
+  "name": "hygiene",
+  "description": "Compliance with hygiene rules affecting food safety."
+ },
+ "Food safety-12-How thoroughly cooked the chicken strips are": {
+  "name": "chicken doneness",
+  "description": "Whether the chicken strips are thoroughly cooked."
+ },
+ "Food safety-13-How safe the chicken is to eat": {
+  "name": "food safety",
+  "description": "Opinions about whether the chicken is safe to eat."
+ },
+ "Location-0-How easy the restaurant is to reach": {
+  "name": "accessibility",
+  "description": "How easy the restaurant is to reach."
+ },
+ "Management-0-How well the restaurant is managed overall": {
+  "name": "management quality",
+  "description": "Overall judgments of how well the restaurant is run and prepared for demand."
+ },
+ "Management-1-How well equipment issues are handled and communicated": {
+  "name": "equipment handling",
+  "description": "How equipment issues are handled and communicated."
+ },
+ "Management-2-How fairly the staff prioritize customers' orders": {
+  "name": "order prioritization",
+  "description": "How fairly staff prioritize customer orders, including in-person versus delivery orders."
+ },
+ "Management-3-How committed the restaurant is to staying open and operating": {
+  "name": "reliability",
+  "description": "Whether the restaurant stays open and operates consistently."
+ },
+ "Management-4-How fairly orders are handled in the queue": {
+  "name": "queue fairness",
+  "description": "How fairly orders are handled in the queue"
+ },
+ "Management-5-How often staff leave the restaurant": {
+  "name": "staff turnover",
+  "description": "How frequently staff leave the restaurant."
+ },
+ "Management-6-How well the restaurant is staffed": {
+  "name": "staffing",
+  "description": "Opinions on how well the restaurant is staffed."
+ },
+ "Management-7-How accurately the posted opening hours match actual closing time": {
+  "name": "opening hours accuracy",
+  "description": "Whether the posted opening hours match the actual closing time."
+ },
+ "Management-8-How professional the management is": {
+  "name": "management professionalism",
+  "description": "Judges how professionally the restaurant's management is run."
+ },
+ "Management-9-How many staff are on hand at the restaurant": {
+  "name": "staffing levels",
+  "description": "Whether the restaurant has enough staff on hand."
+ },
+ "Management-10-How efficiently the staff is used": {
+  "name": "staffing efficiency",
+  "description": "How efficiently the staff is deployed and used in running the restaurant."
+ },
+ "Management-11-How well the restaurant can fulfill orders": {
+  "name": "order fulfillment",
+  "description": "How well the restaurant is able to complete and deliver customer orders."
+ },
+ "Management-12-How the staff handle order packing": {
+  "name": "order packing",
+  "description": "How well the staff pack customers' orders."
+ },
+ "Management-13-Whether the restaurant follows its posted opening hours": {
+  "name": "opening hours",
+  "description": "Whether the restaurant is open as its posted hours indicate."
+ },
+ "Management-14-How the staff behave at work": {
+  "name": "staff behaviour",
+  "description": "Opinions on how staff conduct themselves at work."
+ },
+ "Management-15-How well the manager fits the local language expectations": {
+  "name": "manager language",
+  "description": "Covers opinions on whether the manager meets local language expectations."
+ },
+ "Management-16-How well the restaurant handles busy periods": {
+  "name": "busy period handling",
+  "description": "How well the restaurant manages operations during busy periods."
+ },
+ "Management-17-How well the manager handles customer issues": {
+  "name": "manager handling",
+  "description": "How effectively the manager resolves customer issues and complaints."
+ },
+ "Management-18-How efficiently the restaurant operates": {
+  "name": "operational efficiency",
+  "description": "How efficiently the restaurant is run and operates day to day."
+ },
+ "Management-19-How well staffed and prepared the staff are to handle customer demand": {
+  "name": "staffing level",
+  "description": "Whether the restaurant has enough staff prepared to handle customer demand."
+ },
+ "Management-20-How the company prioritizes profits over staff and customers": {
+  "name": "business priorities",
+  "description": "Opinions about how the company balances profits against staff and customer interests."
+ },
+ "Management-21-How well the staff perform their work": {
+  "name": "staff performance",
+  "description": "How well the staff carry out their work duties."
+ },
+ "Management-22-How friendly the manager is": {
+  "name": "manager friendliness",
+  "description": "Opinions about how friendly the manager is."
+ },
+ "Management-23-How safe the restaurant's covid-19 precautions are": {
+  "name": "covid safety",
+  "description": "Opinions on how safe the restaurant's covid-19 precautions are."
+ },
+ "Management-24-How well qualified the staff are": {
+  "name": "staff competence",
+  "description": "How well qualified and capable the staff are."
+ },
+ "Management-25-How good the manager is": {
+  "name": "manager",
+  "description": "Opinions about the quality of the manager."
+ },
+ "Management-26-How well the restaurant's operations and systems are organized": {
+  "name": "operations organization",
+  "description": "How well the restaurant's overall operations and systems are organized."
+ },
+ "Management-27-How well staff respond to complaints about undercooked food": {
+  "name": "complaint handling",
+  "description": "How staff respond to customer complaints about food quality issues such as undercooked food."
+ },
+ "Management-28-How well managers maintain order at the restaurant": {
+  "name": "management",
+  "description": "How well managers maintain order at the restaurant."
+ },
+ "Management-29-How well the staff is trained and prepared": {
+  "name": "staff training",
+  "description": "How well the staff is trained and prepared for their roles."
+ },
+ "Menu & portions-0-How accurately the menu represents what the burgers come with": {
+  "name": "menu accuracy",
+  "description": "Whether the menu correctly shows what comes with the burgers."
+ },
+ "Menu & portions-1-How large the burgers are": {
+  "name": "portion size",
+  "description": "How much food customers get, judged here by burger size."
+ },
+ "Menu & portions-2-How good the vegetarian options are": {
+  "name": "vegetarian options",
+  "description": "The quality of the vegetarian items available on the menu."
+ },
+ "Menu & portions-3-How accurately the food matches the menu pictures": {
+  "name": "menu accuracy",
+  "description": "Whether the food served matches the menu pictures."
+ },
+ "Menu & portions-4-How complete the menu selection is": {
+  "name": "menu selection",
+  "description": "How complete the restaurant's menu offering is."
+ },
+ "Menu & portions-5-Whether the food is halal": {
+  "name": "halal food",
+  "description": "Whether the food served is halal."
+ },
+ "Menu & portions-6-How broad the menu selection is": {
+  "name": "menu selection",
+  "description": "How broad the menu selection is."
+ },
+ "Menu & portions-7-How clearly the menu shows what the wings are like": {
+  "name": "menu clarity",
+  "description": "How clearly the menu describes items, here what the wings are like."
+ },
+ "Menu & portions-8-How wide the menu selection is": {
+  "name": "menu selection",
+  "description": "Opinions about how wide the menu selection is."
+ },
+ "Menu & portions-9-Whether gravy is available on the menu": {
+  "name": "gravy availability",
+  "description": "Whether gravy is offered on the menu."
+ },
+ "Menu & portions-10-How good the menu selection is overall": {
+  "name": "menu selection",
+  "description": "Judges how good the overall menu selection is."
+ },
+ "Menu & portions-11-What side dishes come with the meal": {
+  "name": "side dishes",
+  "description": "Which side dishes are included with the meal."
+ },
+ "Menu & portions-12-How well the meal matches what is shown on the menu": {
+  "name": "menu accuracy",
+  "description": "Whether the meal received matches what is shown or described on the menu."
+ },
+ "Menu & portions-13-How many menu options are available for customers with dietary restrictions": {
+  "name": "dietary options",
+  "description": "Availability of menu choices for customers with dietary restrictions."
+ },
+ "Menu & portions-14-Whether items like gravy are included with the meal": {
+  "name": "included items",
+  "description": "Whether items like gravy come included with the meal."
+ },
+ "Menu & portions-15-Whether drink refills are offered": {
+  "name": "drink refills",
+  "description": "Whether the restaurant offers drink refills."
+ },
+ "Menu & portions-16-How much food the bucket contains": {
+  "name": "portion size",
+  "description": "Opinions about how much food the customer gets, such as how much the bucket contains."
+ },
+ "Menu & portions-17-How much drink the customer gets": {
+  "name": "drink portion",
+  "description": "Opinions about the quantity of drink the customer receives."
+ },
+ "Menu & portions-18-How much of the burger the customer gets": {
+  "name": "portion size",
+  "description": "Judges how much of the burger the customer receives."
+ },
+ "Menu & portions-19-How much of the toppings customers get": {
+  "name": "topping portions",
+  "description": "How much of the toppings customers receive."
+ },
+ "Menu & portions-20-How kids portions are sold and what they include": {
+  "name": "kids portions",
+  "description": "How kids portions are sold and what they include."
+ },
+ "Menu & portions-21-How much the customer gets of the fries": {
+  "name": "portion size",
+  "description": "Opinions about the amount of fries the customer receives."
+ },
+ "Menu & portions-22-How much of the drink is actual juice versus ice": {
+  "name": "drink ice amount",
+  "description": "Opinions about how much ice fills the drink relative to the actual juice."
+ },
+ "Menu & portions-23-How varied the menu is": {
+  "name": "menu variety",
+  "description": "How varied and broad the menu options are."
+ },
+ "Menu & portions-24-How complete the menu availability is": {
+  "name": "menu availability",
+  "description": "Whether the restaurant's menu items are fully available and in stock."
+ },
+ "Menu & portions-25-How much the nuggets are in portion size": {
+  "name": "nugget portion size",
+  "description": "Opinions about how many nuggets customers receive in their portion."
+ },
+ "Menu & portions-26-How much drink you get for what you order": {
+  "name": "drink portion",
+  "description": "Opinions about the quantity of drink received relative to the order."
+ },
+ "Menu & portions-27-How limited the menu selection is": {
+  "name": "menu selection",
+  "description": "Opinions about how limited or varied the menu options are."
+ },
+ "Menu & portions-28-How much food the customer gets": {
+  "name": "portion size",
+  "description": "Opinions about how much food the customer gets."
+ },
+ "Menu & portions-29-How available the dessert items are": {
+  "name": "dessert availability",
+  "description": "Whether dessert items are available on the menu."
+ },
+ "Menu & portions-30-How much food the restaurant has available to offer": {
+  "name": "food availability",
+  "description": "Whether the restaurant has enough food in stock to offer customers."
+ },
+ "Order accuracy-0-Whether customers receive the drinks they ordered": {
+  "name": "drink order accuracy",
+  "description": "Whether customers receive the correct drinks they ordered."
+ },
+ "Order accuracy-1-How complete and correct the order is": {
+  "name": "order completeness",
+  "description": "Whether orders are complete and correct as requested."
+ },
+ "Order accuracy-2-Whether the order is complete and correct": {
+  "name": "order completeness",
+  "description": "Whether the customer's order is complete and correct."
+ },
+ "Order accuracy-3-Whether the customer receives the items they ordered": {
+  "name": "order accuracy",
+  "description": "Whether customers receive the exact items they ordered, complete and correct."
+ },
+ "Order accuracy-4-How correctly the order matches what was requested": {
+  "name": "order accuracy",
+  "description": "Whether the order matched exactly what the customer requested."
+ },
+ "Order accuracy-5-How correct the items given to the customer are": {
+  "name": "order accuracy",
+  "description": "Whether customers receive the exact items they ordered, complete and correct."
+ },
+ "Order accuracy-6-Whether the order items match what was ordered": {
+  "name": "order accuracy",
+  "description": "Whether customers receive the items they actually ordered."
+ },
+ "Order accuracy-7-Whether the burger variant matches what was ordered": {
+  "name": "order accuracy",
+  "description": "Whether customers receive the burger variant and items they actually ordered."
+ },
+ "Order accuracy-8-How correctly and completely orders are fulfilled": {
+  "name": "order accuracy",
+  "description": "Whether customers receive their orders complete and correct as placed."
+ },
+ "Order accuracy-9-How careful the staff are with getting orders correct": {
+  "name": "order accuracy",
+  "description": "Whether staff take care to get orders correct."
+ },
+ "Order accuracy-10-How correct the order contents are": {
+  "name": "order accuracy",
+  "description": "Whether customers received the items they ordered, complete and correct."
+ },
+ "Order accuracy-11-How complete and correct the takeaway orders are": {
+  "name": "order accuracy",
+  "description": "Whether takeaway orders are complete and correct as requested."
+ },
+ "Ordering system-0-How easy the ordering machines are to use": {
+  "name": "ordering machines",
+  "description": "Usability and functioning of the self-service ordering kiosks."
+ },
+ "Ordering system-1-How quick the ordering process is": {
+  "name": "ordering speed",
+  "description": "How quickly customers can get through the ordering and payment process."
+ },
+ "Ordering system-2-How reliable the ordering machine is": {
+  "name": "ordering machine reliability",
+  "description": "Opinions on how reliably the ordering machine works when placing orders."
+ },
+ "Ordering system-3-How well the ordering kiosks work for placing orders": {
+  "name": "ordering kiosks",
+  "description": "How well the self-service ordering kiosks work for placing orders."
+ },
+ "Ordering system-4-How the ordering kiosks work and what payment methods they accept": {
+  "name": "ordering kiosks",
+  "description": "How the self-service ordering kiosks work and what payment methods they accept."
+ },
+ "Ordering system-5-How the self-service ordering machines work": {
+  "name": "self-service kiosks",
+  "description": "How the self-service ordering machines work"
+ },
+ "Ordering system-6-Whether the restaurant displays customers' order numbers": {
+  "name": "order number display",
+  "description": "Whether the restaurant shows customers their order numbers."
+ },
+ "Ordering system-7-How well the order display screen works": {
+  "name": "order screen",
+  "description": "How well the order display screen works."
+ },
+ "Ordering system-8-How correct and reliable the receipts are": {
+  "name": "receipt accuracy",
+  "description": "Whether printed receipts are correct and reliable."
+ },
+ "Ordering system-9-How convenient the ordering machine is to use": {
+  "name": "ordering machine",
+  "description": "How convenient and easy to use the self-service ordering machine is."
+ },
+ "Ordering system-10-How accurately the order progress screen displays order numbers": {
+  "name": "order screen accuracy",
+  "description": "How accurately the order progress screen displays order numbers."
+ },
+ "Ordering system-11-How reliably payment and order processing work": {
+  "name": "payment reliability",
+  "description": "Whether payment and order processing work correctly without issues."
+ },
+ "Ordering system-12-How accurate the menu information on the ordering machine is": {
+  "name": "menu accuracy",
+  "description": "Whether the menu information shown on the ordering machines is accurate."
+ },
+ "Ordering system-13-How easy it is to track when your order is ready": {
+  "name": "order tracking",
+  "description": "How easy it is to track when your order is ready"
+ },
+ "Ordering system-14-How ordering works at the restaurant": {
+  "name": "ordering process",
+  "description": "How the ordering and payment process works at the restaurant."
+ },
+ "Ordering system-15-How well receipts print when paying": {
+  "name": "receipt printing",
+  "description": "How well receipts print when paying at the restaurant."
+ },
+ "Ordering system-16-How good the receipt is": {
+  "name": "receipt",
+  "description": "Opinions about the quality of the receipt given when ordering."
+ },
+ "Ordering system-17-How well the ordering system shows item availability": {
+  "name": "ordering system",
+  "description": "How well the ordering system shows item availability."
+ },
+ "Ordering system-18-How easy ordering and paying at the kiosks is": {
+  "name": "kiosk ordering",
+  "description": "Ease of ordering and paying at the self-service kiosks."
+ },
+ "Ordering system-19-How quickly customers can place a takeaway order": {
+  "name": "ordering speed",
+  "description": "How quickly customers can place a takeaway order."
+ },
+ "Overall-0-How good the restaurant is overall": {
+  "name": "overall experience",
+  "description": "General verdicts on the restaurant and visit as a whole, including how it compares to other locations."
+ },
+ "Overall-1-How good the visit is overall": {
+  "name": "overall experience",
+  "description": "General verdict on how good the visit was as a whole."
+ },
+ "Overall-2-Whether customers would return to the restaurant": {
+  "name": "return willingness",
+  "description": "Whether customers would come back to the restaurant overall."
+ },
+ "Overall-3-How good the food is overall": {
+  "name": "overall verdict",
+  "description": "Judgments of the restaurant or visit as a whole, including overall food quality."
+ },
+ "Overall-4-How clean the tables are": {
+  "name": "cleanliness",
+  "description": "Opinions about how clean the restaurant, especially the tables, are."
+ },
+ "Overall-5-How likely the customer is to return": {
+  "name": "return likelihood",
+  "description": "Whether the customer intends to come back to the restaurant."
+ },
+ "Overall-6-How suitable the restaurant is for a quick visit": {
+  "name": "quick visit",
+  "description": "Whether the restaurant works well for a quick stop-in."
+ },
+ "Overall-7-How this restaurant compares to other KFC locations overall": {
+  "name": "overall comparison",
+  "description": "How this location stacks up against other KFC branches overall."
+ },
+ "Overall-8-How clean the food is overall": {
+  "name": "food cleanliness",
+  "description": "Opinions on how clean the food is overall."
+ },
+ "Overall-9-How suitable the restaurant is for halal diets overall": {
+  "name": "halal suitability",
+  "description": "Whether the restaurant overall accommodates halal diets."
+ },
+ "Overall-10-How good the overall visit is, considering the wait for the ordering machine": {
+  "name": "overall visit",
+  "description": "The general verdict on the whole restaurant visit, including ordering machine wait."
+ },
+ "Overall-11-How professional the restaurant and its staff are overall": {
+  "name": "overall professionalism",
+  "description": "The overall professionalism of the restaurant and its staff."
+ },
+ "Overall-12-How good the experience is overall": {
+  "name": "overall experience",
+  "description": "General verdicts on how good the restaurant experience is as a whole."
+ },
+ "Overall-13-How good this KFC is overall": {
+  "name": "overall impression",
+  "description": "General verdict on how good the KFC restaurant is overall."
+ },
+ "Overall-14-How suitable the restaurant is for visiting with kids overall": {
+  "name": "kid friendliness",
+  "description": "Whether the restaurant is suitable for visiting with children overall."
+ },
+ "Overall-15-How long customers wait for their order": {
+  "name": "waiting time",
+  "description": "How long customers have to wait for their order."
+ },
+ "Overall-16-How the visit feels overall as an experience": {
+  "name": "overall experience",
+  "description": "A general verdict on the whole restaurant visit."
+ },
+ "Overall-17-How well the restaurant meets expectations overall": {
+  "name": "overall impression",
+  "description": "A general verdict on the whole restaurant or visit."
+ },
+ "Place-0-How much seating is available": {
+  "name": "seating availability",
+  "description": "How much seating is available in the restaurant."
+ },
+ "Place-1-How crowded and comfortable the space is": {
+  "name": "space comfort",
+  "description": "How crowded and comfortable the restaurant space is for customers."
+ },
+ "Place-2-How pleasant the atmosphere is": {
+  "name": "atmosphere",
+  "description": "How pleasant the overall atmosphere of the restaurant is."
+ },
+ "Place-3-How crowded or noisy the space feels due to other customers": {
+  "name": "crowdedness",
+  "description": "How crowded or noisy the space feels due to other customers."
+ },
+ "Place-4-How crowded the restaurant is": {
+  "name": "crowdedness",
+  "description": "How crowded the restaurant space is."
+ },
+ "Place-5-How pleasant the ambience is": {
+  "name": "ambience",
+  "description": "How pleasant the atmosphere and overall feel of the space is."
+ },
+ "Place-6-How crowded the place is": {
+  "name": "crowdedness",
+  "description": "How crowded or busy the restaurant space is."
+ },
+ "Place-7-How clean the place is": {
+  "name": "cleanliness",
+  "description": "How clean the restaurant space is."
+ },
+ "Place-8-How gloomy the atmosphere feels": {
+  "name": "atmosphere",
+  "description": "The mood and feel of the restaurant space, such as how gloomy or pleasant it is."
+ },
+ "Place-9-How loud the door is when it closes": {
+  "name": "noise level",
+  "description": "Opinions about sounds in the space, such as how loud the door is when it closes."
+ },
+ "Place-10-How crowded the space is": {
+  "name": "crowdedness",
+  "description": "How crowded the restaurant space is."
+ },
+ "Place-11-How good the lighting in the restaurant is": {
+  "name": "lighting",
+  "description": "The quality of the restaurant's lighting."
+ },
+ "Place-12-How easy it is to find a place to sit": {
+  "name": "seating availability",
+  "description": "How easy it is to find a place to sit in the restaurant."
+ },
+ "Place-13-How friendly the atmosphere of the restaurant is": {
+  "name": "atmosphere",
+  "description": "How friendly and welcoming the restaurant's atmosphere feels"
+ },
+ "Place-14-How exciting the place feels overall": {
+  "name": "atmosphere",
+  "description": "The overall excitement and vibe of the place."
+ },
+ "Place-15-How loud or quiet the restaurant is": {
+  "name": "noise level",
+  "description": "How loud or quiet the restaurant space is."
+ },
+ "Place-16-Whether the restaurant has bathrooms": {
+  "name": "bathrooms",
+  "description": "Whether the restaurant has bathrooms available."
+ },
+ "Place-17-How available and convenient the toilets are": {
+  "name": "toilets",
+  "description": "Availability and convenience of the restaurant's toilets."
+ },
+ "Place-18-How spacious the restaurant is": {
+  "name": "spaciousness",
+  "description": "How roomy and spacious the restaurant's interior is."
+ },
+ "Place-19-How sufficient the seating is": {
+  "name": "seating availability",
+  "description": "Whether the restaurant has enough seating for customers."
+ },
+ "Place-20-How spacious the restaurant is for customers to queue": {
+  "name": "queue space",
+  "description": "How much room the restaurant provides for customers to line up."
+ },
+ "Place-21-How luxurious the restaurant is overall": {
+  "name": "restaurant luxury",
+  "description": "Opinions on how upscale or luxurious the restaurant is overall."
+ },
+ "Place-22-How quiet the space is": {
+  "name": "noise level",
+  "description": "Opinions about how quiet or noisy the restaurant's space is."
+ },
+ "Price & value-0-How affordable and worth it the food is": {
+  "name": "value for money",
+  "description": "Opinions on how affordable the food is and whether it is worth the price."
+ },
+ "Price & value-1-Whether the meal is worth the money": {
+  "name": "value for money",
+  "description": "Whether the meal is worth the price compared to alternatives."
+ },
+ "Price & value-2-How expensive the food is": {
+  "name": "food prices",
+  "description": "How expensive the food and meals are."
+ },
+ "Price & value-3-Whether the food is worth the money spent": {
+  "name": "value for money",
+  "description": "Whether the food is worth what it costs."
+ },
+ "Price & value-4-How expensive the sauce is": {
+  "name": "sauce price",
+  "description": "Opinions judging how expensive the sauce is."
+ },
+ "Price & value-5-How high the prices are": {
+  "name": "price level",
+  "description": "How expensive the items are"
+ },
+ "Price & value-6-How expensive the chicken is": {
+  "name": "chicken price",
+  "description": "How expensive the chicken is and whether it is worth the cost."
+ },
+ "Price & value-7-How good the deals and offers are": {
+  "name": "deals and offers",
+  "description": "Opinions about the quality of promotions, discounts, and special offers."
+ },
+ "Price & value-8-How worthwhile the visit is for the money spent": {
+  "name": "value for money",
+  "description": "Whether the visit is worthwhile for the money spent."
+ },
+ "Price & value-9-How the prices of the wings compare": {
+  "name": "wing prices",
+  "description": "Whether the price of the wings is good value."
+ },
+ "Price & value-10-Whether the food is worth the wait": {
+  "name": "value for money",
+  "description": "Whether the food is worth what you pay, including the wait involved."
+ },
+ "Price & value-11-Whether the kids meal is worth its cost": {
+  "name": "kids meal value",
+  "description": "Whether the kids meal is worth its cost."
+ },
+ "Price & value-12-How the burger looks for what it costs": {
+  "name": "price value",
+  "description": "Whether items look worth their cost."
+ },
+ "Price & value-13-How affordable the wraps are": {
+  "name": "wrap price",
+  "description": "How affordable the wraps are."
+ },
+ "Price & value-14-Whether the money spent is worth it": {
+  "name": "value for money",
+  "description": "Whether the food and experience are worth the money spent."
+ },
+ "Price & value-15-How fair the pricing is when items are unavailable": {
+  "name": "pricing fairness",
+  "description": "Opinions on whether prices are fair, especially when some items are unavailable."
+ },
+ "Price & value-16-How reasonable the prices are": {
+  "name": "price reasonableness",
+  "description": "Whether the restaurant's prices are reasonable for what is offered."
+ },
+ "Price & value-17-How affordable the burgers are": {
+  "name": "burger price",
+  "description": "How affordable the burgers are."
+ },
+ "Price & value-18-How good the value for money of the food is": {
+  "name": "value for money",
+  "description": "Whether the food is worth its price."
+ },
+ "Service-0-How attentive the staff are to customers": {
+  "name": "staff attentiveness",
+  "description": "How attentive and engaged the staff are when serving customers."
+ },
+ "Service-1-How the staff handle customer requests and problems": {
+  "name": "problem handling",
+  "description": "How staff deal with customer requests, complaints, and problems."
+ },
+ "Service-2-How long customers wait for their order": {
+  "name": "waiting time",
+  "description": "How long customers wait to order, in line, and to receive their food."
+ },
+ "Service-3-How long customers wait to be served": {
+  "name": "serving speed",
+  "description": "How quickly customers are served and how long they wait."
+ },
+ "Service-4-How competent the staff are at their jobs": {
+  "name": "staff competence",
+  "description": "How skilled and capable the staff are at performing their jobs and handling tasks."
+ },
+ "Service-5-How quickly the staff help customers with their orders": {
+  "name": "staff speed",
+  "description": "How quickly the staff handle and help with customer orders."
+ },
+ "Service-6-How professionally and respectfully the staff behave toward customers": {
+  "name": "staff manner",
+  "description": "How politely and professionally the staff treat and behave toward customers."
+ },
+ "Service-7-How good the service is overall": {
+  "name": "overall service",
+  "description": "General judgments of how good the service and customer service are overall."
+ },
+ "Service-8-How friendly the staff are": {
+  "name": "staff friendliness",
+  "description": "How friendly and positive the staff's manner is toward customers."
+ },
+ "Service-9-How well the staff can communicate with customers": {
+  "name": "staff communication",
+  "description": "How well and clearly the staff communicate with customers."
+ },
+ "Service-10-How attentive the staff are to customers waiting": {
+  "name": "staff attentiveness",
+  "description": "How attentive the staff are to customers waiting, including those waiting in line."
+ },
+ "Service-11-How well the staff serve customers overall": {
+  "name": "overall service",
+  "description": "General judgments of how well the staff serve and handle customers overall."
+ },
+ "Service-12-How well the staff handle their work under high demand": {
+  "name": "handling busy periods",
+  "description": "How well staff cope with high customer demand."
+ },
+ "Service-13-How good the staff's service is overall": {
+  "name": "staff service",
+  "description": "Overall quality of the staff's service to customers."
+ },
+ "Service-14-How actively the staff help with packing orders": {
+  "name": "packing help",
+  "description": "How actively the staff help customers with packing their orders."
+ },
+ "Service-15-How helpful the staff are": {
+  "name": "staff helpfulness",
+  "description": "How helpful the staff are to customers."
+ },
+ "Service-16-How polite and professional the staff are": {
+  "name": "staff politeness",
+  "description": "How polite, courteous, and professional the staff are when serving customers."
+ },
+ "Service-17-How well the staff speak Finnish": {
+  "name": "language skills",
+  "description": "Opinions about the staff's ability to speak Finnish."
+ },
+ "Service-18-How reliably the staff handle problems like refunds": {
+  "name": "problem handling",
+  "description": "How reliably staff handle problems such as refunds."
+ },
+ "Service-19-How accurately the staff follow and communicate the opening hours": {
+  "name": "opening hours",
+  "description": "Whether staff correctly follow and communicate the restaurant's opening hours."
+ },
+ "Service-20-How neatly the order is packed": {
+  "name": "order packing",
+  "description": "How neatly the staff packs the customer's order."
+ },
+ "Service-21-How long customers wait in the queue": {
+  "name": "waiting time",
+  "description": "How long customers wait in the queue to be served."
+ },
+ "Service-22-How well the staff manage seating and queue flow for customers": {
+  "name": "queue and seating management",
+  "description": "How well staff handle customer seating and queue flow"
+ },
+ "Service-23-How well the staff can serve customers in the local language": {
+  "name": "language skills",
+  "description": "How well staff communicate with customers in the local language."
+ },
+ "Service-24-How the staff handle problems and complaints": {
+  "name": "problem handling",
+  "description": "How staff deal with customer complaints and problems."
+ },
+ "Service-25-How well the queue is managed": {
+  "name": "queue management",
+  "description": "How well the staff organise and manage the customer queue"
+ },
+ "Service-26-How clearly the staff announce orders": {
+  "name": "order announcement",
+  "description": "How clearly the staff announce customers' orders."
+ },
+ "Service-27-How the staff handle problems with orders": {
+  "name": "problem handling",
+  "description": "How well staff handle and resolve problems with customers' orders."
+ },
+ "Service-28-How fairly and correctly the staff handle the order sequence": {
+  "name": "order handling",
+  "description": "How fairly and correctly the staff process and serve the order sequence."
+ },
+ "Service-29-How long customers wait to receive their takeaway orders": {
+  "name": "waiting time",
+  "description": "How long customers wait to receive their takeaway orders."
+ },
+ "Service-30-How clearly and understandably the staff call out order numbers": {
+  "name": "order calling",
+  "description": "How clearly staff announce order numbers for pickup."
+ },
+ "Service-31-How the service is expected to change in the future": {
+  "name": "service improvement",
+  "description": "Opinions about expectations for how the service will change going forward."
+ },
+ "Service-32-How welcoming the staff are to customers": {
+  "name": "staff friendliness",
+  "description": "How welcoming and friendly the staff are to customers."
+ },
+ "Service-33-How accurately the staff count items in an order": {
+  "name": "order accuracy",
+  "description": "Whether staff count and include the correct items in an order."
+ },
+ "Service-34-How honest the staff are when serving customers": {
+  "name": "staff honesty",
+  "description": "Whether staff are honest and truthful when serving customers."
+ },
+ "Service-35-How the staff handle customers entering and leaving the restaurant": {
+  "name": "staff handling of customers",
+  "description": "How staff manage customers entering and leaving the restaurant."
+ },
+ "Service-36-How the staff acknowledge and respond to problems": {
+  "name": "problem handling",
+  "description": "How staff acknowledge and respond to customer problems or complaints."
+ },
+ "Service-37-How efficient the staff are": {
+  "name": "staff efficiency",
+  "description": "How quickly and effectively the staff handle serving customers."
+ },
+ "Service-38-How long customers wait for their order to be corrected": {
+  "name": "order correction",
+  "description": "How long customers wait for their order to be corrected."
+ },
+ "Service-39-How hardworking the staff is": {
+  "name": "staff effort",
+  "description": "Opinions on how hardworking the staff is when serving customers."
+ },
+ "Service-40-How well the staff inform customers about wait times and offer alternatives": {
+  "name": "wait communication",
+  "description": "How well staff inform customers about wait times and offer alternatives when delays occur."
+ },
+ "Service-41-How responsive the staff is to customer inquiries": {
+  "name": "staff responsiveness",
+  "description": "How quickly and attentively staff respond to customer inquiries."
+ },
+ "Service-42-How professional the staff's behaviour is": {
+  "name": "staff professionalism",
+  "description": "Opinions on how professional the staff's behaviour is."
+ },
+ "Service-43-How well the staff handle and manage orders": {
+  "name": "order handling",
+  "description": "How well the staff handle and manage customers' orders."
+ },
+ "Service-44-How willingly the staff provide extras like condiments": {
+  "name": "staff helpfulness",
+  "description": "How willingly staff provide extras like condiments to customers."
+ },
+ "Service-45-How respectful and good the staff's manner is": {
+  "name": "staff manner",
+  "description": "How respectful and good the staff behaves toward customers."
+ },
+ "Service-46-How well the staff perform their job": {
+  "name": "staff performance",
+  "description": "How well the staff perform their job overall."
+ },
+ "Service-47-How fairly and consistently the staff handle coupons and orders": {
+  "name": "order handling",
+  "description": "How fairly and consistently staff handle coupons and orders"
+ },
+ "Service-48-How well the staff handle problems with missing orders": {
+  "name": "problem handling",
+  "description": "How well staff resolve problems customers report, such as missing orders."
+ },
+ "Service-49-How politely the staff respond to customer requests": {
+  "name": "staff politeness",
+  "description": "How politely the staff respond to customer requests."
+ },
+ "Unsure-0-How good the restaurant is overall": {
+  "name": "overall impression",
+  "description": "General judgments about the restaurant as a whole without a specific aspect."
+ }
+}

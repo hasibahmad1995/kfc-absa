@@ -1,0 +1,107 @@
+{
+ "merges": [
+  {
+   "name": "Food Quality",
+   "description": "Overall characteristics of the food and drinks, including taste, portion size, variety, and certifications.",
+   "members": [
+    "food quality",
+    "drink quality",
+    "portion size",
+    "menu variety",
+    "menu accuracy",
+    "halal certification"
+   ],
+   "reason": "All opinions evaluate what is served, its size, variety, accuracy, and dietary certifications."
+  },
+  {
+   "name": "Service Speed",
+   "description": "How quickly orders are taken, processed, and delivered.",
+   "members": [
+    "waiting time",
+    "ordering speed",
+    "ordering system",
+    "order accuracy"
+   ],
+   "reason": "These aspects all concern the timeliness and correctness of order handling."
+  },
+  {
+   "name": "Staff Performance",
+   "description": "Behavior, training, numbers, and overall quality of the staff.",
+   "members": [
+    "staff attitude",
+    "staff training",
+    "staffing",
+    "service quality",
+    "management"
+   ],
+   "reason": "They all relate to how staff act, are prepared, and manage service."
+  },
+  {
+   "name": "Cleanliness & Safety",
+   "description": "Hygiene, food safety, health measures, and restroom conditions.",
+   "members": [
+    "cleanliness",
+    "food safety",
+    "health safety",
+    "restroom availability"
+   ],
+   "reason": "Each deals with the sanitary and safety environment of the restaurant."
+  },
+  {
+   "name": "Pricing & Value",
+   "description": "Customer perception of price, promotions, and upscale feel.",
+   "members": [
+    "price perception",
+    "promotions",
+    "luxury"
+   ],
+   "reason": "All focus on cost, perceived value, and premium positioning."
+  },
+  {
+   "name": "Atmosphere",
+   "description": "Overall vibe, lighting, and ambience of the venue.",
+   "members": [
+    "energy",
+    "atmosphere",
+    "lighting"
+   ],
+   "reason": "These aspects describe the mood and visual feel of the space."
+  },
+  {
+   "name": "Extras Availability",
+   "description": "Presence of side items such as condiments and drinks.",
+   "members": [
+    "condiments availability",
+    "beverage availability"
+   ],
+   "reason": "Both address whether additional consumables are provided."
+  },
+  {
+   "name": "Seating & Crowding",
+   "description": "Availability of seats and how crowded the venue feels.",
+   "members": [
+    "seating",
+    "crowding"
+   ],
+   "reason": "Both relate to space for customers and occupancy levels."
+  },
+  {
+   "name": "Payment Issues",
+   "description": "Problems with receipts, refunds, and billing.",
+   "members": [
+    "receipt issue",
+    "refund handling"
+   ],
+   "reason": "Both involve financial transaction problems."
+  },
+  {
+   "name": "Access",
+   "description": "Physical access factors like location and door operation.",
+   "members": [
+    "location proximity",
+    "door operation"
+   ],
+   "reason": "Both concern how easily customers can reach and enter the restaurant."
+  }
+ ]
+}

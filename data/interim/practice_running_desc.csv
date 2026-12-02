@@ -1,0 +1,36 @@
+id,opinion,evidence,aspect,sentiment
+10,There were too many people waiting at the place.,there were too many people waiting at the place,crowding,negative
+10,It took us 2 hours to receive our takeaway orders.,It took us 2 hours to receive our takeaway orders,waiting time,negative
+10,The staff should have been better trained and prepared for situations of overflooding diners.,The staff should have been better trained and prepared for situations of overflooding diners,staff training,negative
+10,They decided to lure everyone inside and close the gate despite covid-19 is still tensed these days.,"they decided to lure everyone inside and close the gate, despite covid-19 is still tensed these days",health safety,negative
+10,The staff seemed rather annoyed and tired.,They also seemed rather annoyed and tired,staff attitude,negative
+10,"There were no seats, so we had to stand throughout those 2 hours.","There were no seats, so we had to stand throughout those 2 hours",seating,negative
+10,Requesting a takeaway order was fast.,Requesting a takeaway order was fast,ordering speed,positive
+10,Waiting to receive a takeaway order takes ages.,waiting to receive one takes ages,waiting time,negative
+10,The progress screen and ordering system had problems because some order numbers were still shown although they were taken already.,The progress screen and perhaps the ordering system also had problems because some order numbers were still shown although they were taken already,ordering system,negative
+10,The food was quite good.,the food was quite good,food quality,positive
+10,They don't offer complimentary ketchup or any dippings.,They don't offer complimentary ketchup or any dippings here,condiments availability,negative
+10,Spending hours waiting isn't worth it here.,I don't think spending hours waiting isn't worth it that much here,overall,negative
+185,The food tastes much better than Bangladesh KFC.,The food tastes much better than Bangladesh KFC,food quality,positive
+121,The KFC was the worst they ever had.,Worst KFC I ever had.,food quality,negative
+121,They consider it the worst KFC they ever had.,Worst KFC I ever had.,overall,negative
+208,They will never come again.,Never come again,overall,negative
+208,It is not like the other country.,not like the other country,overall,negative
+208,The place was not clean.,The place not clean,health safety,negative
+208,It is good for sitting.,good for sit,seating,positive
+149,Childhood memories were relived.,Childhood memories RELIVED,overall,positive
+222,The order was quick.,Quick order,ordering speed,positive
+222,The food was delicious.,delicious food,food quality,positive
+136,It took 30 minutes to get the food.,30 minutes waiting for my food,waiting time,negative
+136,I asked for my money back.,I asked my money back,refund handling,negative
+136,I will never eat at KFC again.,never again I will eat in kfc,overall,negative
+28,The menu was a joke.,this menu was a joke,menu accuracy,negative
+28,The menu has nothing to do with the picture.,has nothing to do with the picture,menu accuracy,negative
+131,The chicken was okay.,Chicken is okay,food quality,neutral
+131,The spicy and non-spicy versions tasted exactly the same.,Spicy and non spicy taste exactly same,food quality,negative
+131,The family bucket was missing fries.,Family bucket that we ordered was missing fries,order accuracy,negative
+131,They waited 45 minutes and still did not receive the correct order.,waited 45min and didnt even get right order,waiting time,negative
+3,The light was blinking.,The light was blinking,lighting,negative
+3,It was a hustle to find a good place to sit down.,it was a hustle to find a good place to sit down,seating,negative
+3,The manager resolved all issues neatly.,the manager resolved all issues neatly,staff attitude,positive
+3,He went above and beyond.,He went above and beyond,staff attitude,positive

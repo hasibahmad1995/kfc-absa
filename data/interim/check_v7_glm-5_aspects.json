@@ -1,0 +1,70 @@
+[
+ {
+  "name": "crowd",
+  "description": "The number of people at the restaurant and how crowded it feels."
+ },
+ {
+  "name": "waiting time",
+  "description": "How long the customer waited, to order or to get the food."
+ },
+ {
+  "name": "staff training",
+  "description": "How well trained and prepared the staff are."
+ },
+ {
+  "name": "safety",
+  "description": "Safety measures and conditions at the restaurant, including COVID-19 precautions."
+ },
+ {
+  "name": "staff attitude",
+  "description": "The mood, behavior and attitude of the staff."
+ },
+ {
+  "name": "seating",
+  "description": "The availability of seats and seating area."
+ },
+ {
+  "name": "ordering system",
+  "description": "The functionality and reliability of the ordering system and screens."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Sauces, ketchup and dips, and whether they are available."
+ },
+ {
+  "name": "branch comparison",
+  "description": "How the restaurant compares to other branches of the same chain."
+ },
+ {
+  "name": "cleanliness",
+  "description": "How clean the restaurant and its facilities are."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order was complete and correct."
+ },
+ {
+  "name": "access",
+  "description": "How easy it is to get into the restaurant."
+ },
+ {
+  "name": "staff performance",
+  "description": "How well the staff and security perform their jobs."
+ },
+ {
+  "name": "opening hours",
+  "description": "The restaurant's operating hours and whether they match what is advertised."
+ },
+ {
+  "name": "parking",
+  "description": "Parking availability, conditions and issues at or near the restaurant."
+ },
+ {
+  "name": "service quality",
+  "description": "How well the restaurant handles customer service operations in general."
+ }
+]

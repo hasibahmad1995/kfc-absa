@@ -1,0 +1,58 @@
+[
+ {
+  "name": "crowding",
+  "description": "How busy the restaurant is, number of customers present and perceived crowding."
+ },
+ {
+  "name": "waiting time",
+  "description": "Duration the customer waits for ordering, service, or receiving food."
+ },
+ {
+  "name": "staff competence",
+  "description": "Skill level, training and preparedness of staff to handle situations."
+ },
+ {
+  "name": "health safety",
+  "description": "Adherence to health and safety guidelines, such as COVID-19 measures."
+ },
+ {
+  "name": "staff attitude",
+  "description": "Staff demeanor, friendliness, and emotional state towards customers."
+ },
+ {
+  "name": "seating availability",
+  "description": "Availability of seats for customers, whether they have to stand."
+ },
+ {
+  "name": "order system reliability",
+  "description": "Accuracy and functionality of ordering system, such as display of order numbers."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and overall quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Availability of sauces, ketchup, dips and other condiments."
+ },
+ {
+  "name": "authenticity",
+  "description": "How the restaurant compares to its counterparts in other countries, including consistency and authenticity."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order is complete, correct, and matches what was requested."
+ },
+ {
+  "name": "operating hours",
+  "description": "Actual opening and closing times of the restaurant compared to advertised hours."
+ },
+ {
+  "name": "parking",
+  "description": "Issues related to parking availability, tickets, and ability to leave or enter the restaurant."
+ },
+ {
+  "name": "brand perception",
+  "description": "How the restaurant's reputation, image, or brand identity is perceived by customers."
+ }
+]

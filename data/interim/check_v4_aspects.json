@@ -1,0 +1,66 @@
+[
+ {
+  "name": "crowding",
+  "description": "Number of customers present and how crowded the restaurant feels."
+ },
+ {
+  "name": "waiting time",
+  "description": "Duration customers wait for service or food."
+ },
+ {
+  "name": "staff competence",
+  "description": "Skill level and preparedness of staff to handle situations."
+ },
+ {
+  "name": "health safety",
+  "description": "Adherence to health guidelines and safety measures."
+ },
+ {
+  "name": "staff attitude",
+  "description": "Staff demeanor, friendliness and overall attitude."
+ },
+ {
+  "name": "seating",
+  "description": "Availability of seats for customers."
+ },
+ {
+  "name": "ordering speed",
+  "description": "How quickly customers can place an order."
+ },
+ {
+  "name": "order system",
+  "description": "Functionality and reliability of the ordering and progress display system."
+ },
+ {
+  "name": "food quality",
+  "description": "Taste, freshness, texture and overall quality of the food."
+ },
+ {
+  "name": "condiments",
+  "description": "Availability of sauces, ketchup and other dips."
+ },
+ {
+  "name": "ambiance",
+  "description": "Overall atmosphere, decor and emotional feel of the restaurant."
+ },
+ {
+  "name": "refund",
+  "description": "Requests for money back or compensation due to dissatisfaction."
+ },
+ {
+  "name": "menu",
+  "description": "Content, accuracy and relevance of the menu items and their presentation."
+ },
+ {
+  "name": "order accuracy",
+  "description": "Whether the order was complete, correct, and included all items requested."
+ },
+ {
+  "name": "operating hours",
+  "description": "The stated opening and closing times versus the actual operating hours of the restaurant."
+ },
+ {
+  "name": "parking",
+  "description": "Issues related to parking availability, access, and tickets at the restaurant."
+ }
+]
