@@ -2,6 +2,7 @@
 
 What I built, what failed, how I fixed it, and what is still open.
 Every number here comes from a saved notebook (named in brackets), so it can be checked.
+"Notebook 02" is one of the six main notebooks in `notebooks/`. "History notebook 17" is in `notebooks/history/`, under its original number.
 
 ---
 
@@ -53,10 +54,10 @@ This code is in `src/kfc_absa/` with tests. The cleaning rules come from standar
 
 I tried two ways on 10 practice reviews:
 
-- **Method A:** the AI keeps a running list of topics. For each review, it reuses a topic or adds a new one. [notebook 02]
-- **Method B:** the AI names each opinion freely. Then similar names are grouped by meaning (embeddings and clustering). [notebooks 03, 05]
+- **Method A:** the AI keeps a running list of topics. For each review, it reuses a topic or adds a new one. [history notebook 02]
+- **Method B:** the AI names each opinion freely. Then similar names are grouped by meaning (embeddings and clustering). [history notebooks 03, 05]
 
-**A first check on the 25 test reviews** [notebook 04]:
+**A first check on the 25 test reviews** [history notebook 04]:
 
 | | Method A | Method B | Person |
 |---|---|---|---|
@@ -67,14 +68,14 @@ I tried two ways on 10 practice reviews:
 - The AI made many narrow names, so the same thing had different names.
 - Clustering joined names because they shared a word, not because they meant the same thing.
 
-**Second try: topics with a one-line description** [notebooks 06, 07].
+**Second try: topics with a one-line description** [history notebooks 06, 07].
 Each topic got a name and a description, and the AI filed each opinion by the description.
-I ran this on all 225 reviews: 887 opinions under 32 topics plus "overall" [notebook 07].
+I ran this on all 225 reviews: 887 opinions under 32 topics plus "overall" [history notebook 07].
 
 **What went wrong.**
 - The opinions lost their context. "Calling this fast food is inaccurate" no longer said that the order was slow.
 - "Overall" became a place for anything that did not fit.
-- Invented examples in the prompt did not fix this [notebook 08].
+- Invented examples in the prompt did not fix this [history notebook 08].
 
 **What I learned.** Topic names made by the AI are not stable. A person must own the topic list.
 
@@ -96,15 +97,15 @@ My main rules ([`labelling-rules.md`](labelling-rules.md)):
 
 | Problem | Fix | Where |
 |---|---|---|
-| Opinions lost their context, so the topic step had to guess | Two steps: first break the review down with the whole review in view, then file each opinion | notebook 09 |
-| Two opinions kept in one sentence, meaning added ("indicating very slow service"), "The customer says" in front of every opinion | My breakdown steps written out, each with an example from my own breakdowns; add nothing; mention the customer only for what they did or felt | notebooks 10-12 |
-| One call never finished and used most of the money of its run ($0.60 for 16 reviews) | A cap on the answer length, a retry, and a log of failures | notebook 13 |
-| A rule with a list of things to keep ("numbers, items, times") was read as "keep every word" | Rules by meaning, never lists. A list reads as the only things that count | notebook 14 |
-| Real reviews were used as examples in the prompt | Made-up reviews in the same style. I broke each one down by hand | notebook 19 |
-| The model invented topics again | My fixed list of 15 topics. One opinion can have more than one topic (raw chicken = Food and Food safety) | notebook 19 |
-| A phrase was judged out of its context | The whole review is the context for every split and every rewrite (prompt v14) | notebooks 21, 22 |
+| Opinions lost their context, so the topic step had to guess | Two steps: first break the review down with the whole review in view, then file each opinion | history notebook 09 |
+| Two opinions kept in one sentence, meaning added ("indicating very slow service"), "The customer says" in front of every opinion | My breakdown steps written out, each with an example from my own breakdowns; add nothing; mention the customer only for what they did or felt | history notebooks 10-12 |
+| One call never finished and used most of the money of its run ($0.60 for 16 reviews) | A cap on the answer length, a retry, and a log of failures | history notebook 13 |
+| A rule with a list of things to keep ("numbers, items, times") was read as "keep every word" | Rules by meaning, never lists. A list reads as the only things that count | history notebook 14 |
+| Real reviews were used as examples in the prompt | Made-up reviews in the same style. I broke each one down by hand | history notebook 19 |
+| The model invented topics again | My fixed list of 15 topics. One opinion can have more than one topic (raw chicken = Food and Food safety) | history notebook 19 |
+| A phrase was judged out of its context | The whole review is the context for every split and every rewrite (prompt v14) | history notebooks 21, 22 |
 
-**Choosing the model** [notebook 17, same prompt, 16 check reviews]:
+**Choosing the model** [history notebook 17, same prompt, 16 check reviews]:
 
 | Model | Exact quotes | Cost per review | Note |
 |---|---|---|---|
@@ -114,7 +115,7 @@ My main rules ([`labelling-rules.md`](labelling-rules.md)):
 
 I chose GLM-5.3-Flash.
 
-**Final run, prompt v14 on all 225 reviews** [notebook 23]:
+**Final run, prompt v14 on all 225 reviews** [notebook 02]:
 - 225 of 225 reviews answered.
 - 792 opinions (3.5 per review), 6 wishes, 50 parts left out with a reason.
 - Every quote is word for word in the review.
@@ -128,13 +129,13 @@ I chose GLM-5.3-Flash.
 
 **Goal.** "Food, negative" is too broad. I want "Food, chicken, doneness, negative".
 
-**Try 1: merge the model's free sub-topic names by their description** [notebooks 24, 25].
+**Try 1: merge the model's free sub-topic names by their description** [history notebooks 24, 25].
 457 names became 190 groups. But Food mixed things (wings) with qualities (temperature). Failed.
 
-**Try 2: let a score pick how many groups** [notebook 26].
+**Try 2: let a score pick how many groups** [history notebook 26].
 The score (silhouette) picked the finest cut: 339 groups. Far too many. Failed.
 
-**Try 3, my idea: build the detail from the opinion's own adjective** [notebooks 27, 28].
+**Try 3, my idea: build the detail from the opinion's own adjective** [history notebook 27, notebook 03].
 "The wings were very dry": the thing is *wings*, the word is *dry*, the quality is *moisture*.
 This is close to a known method (aspect-sentiment triplets). The model reads the opinion together with the review.
 Result: Food has 23 things and 17 qualities. Cost: $0.10.
@@ -147,11 +148,11 @@ Result: Food has 23 things and 17 qualities. Cost: $0.10.
 
 ## Chapter 5. Is it any good? (evaluation)
 
-**Score on the 22 blind test reviews** [notebook 29].
+**Score on the 22 blind test reviews** [notebook 04].
 I labelled 25 test reviews by hand. 3 of them shaped the rules, so only 22 are scored.
 Topic + feeling: F1 0.89. The range is 0.81 to 0.95 (bootstrap, 2,000 draws).
 
-**But a score alone means little. So I compared with a plain prompt** (no rules, no examples) [notebooks 30, 31].
+**But a score alone means little. So I compared with a plain prompt** (no rules, no examples) [history notebook 30, notebook 05].
 Each set-up ran three times:
 
 | | Plain prompt | Rules only | Rules + examples |
@@ -163,7 +164,7 @@ Each set-up ran three times:
 - Rules without examples did not help, and cost the most.
 - The model is not fully repeatable. All three runs agreed on only 13-15 of 25 reviews.
 
-**What the rules are really for** [notebooks 32, 33]:
+**What the rules are really for** [history notebook 32, notebook 06]:
 
 | | Plain prompt | Rules + examples |
 |---|---|---|

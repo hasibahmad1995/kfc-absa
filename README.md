@@ -58,7 +58,7 @@ SerpApi ──> reviews.csv ──> LLM extraction (prompt v14) ──> opinions
 
 ```
 docs/               project story, evaluation report, labelling rules, references
-notebooks/          33 numbered notebooks, in the order the work was done (guide: notebooks/README.md)
+notebooks/          6 main notebooks, one per step; history/ keeps the 27 earlier attempts (guide: notebooks/README.md)
 src/kfc_absa/       reusable code: scraping, cleaning, language detection, counting (with tests)
 scripts/            run_scrape.py, run_clean.py, make_rules_eval_report.py
 tests/              pytest tests for src/
@@ -95,7 +95,7 @@ python scripts/make_rules_eval_report.py  # rebuild the evaluation report from s
 - [x] Data collection and cleaning
 - [x] Opinion extraction on all 225 reviews (prompt v14)
 - [x] Evaluation against a baseline, with a checked AI judge
-- [ ] Finer detail below each topic (thing + quality, e.g. chicken > doneness): built in notebook 28, not yet checked by a person
+- [ ] Finer detail below each topic (thing + quality, e.g. chicken > doneness): built in notebook 03, not yet checked by a person
 - [ ] SQLite database of reviews, opinions and topics
 - [ ] Text-to-SQL for counting questions and RAG for "why" questions, with a router that picks one or both
 - [ ] A small app to ask questions

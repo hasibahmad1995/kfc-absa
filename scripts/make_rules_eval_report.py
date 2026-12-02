@@ -1,6 +1,6 @@
 """Build the rules evaluation report: charts (docs/img/rules-eval-*.png), docs/rules-eval.md and docs/rules-eval.pdf.
 
-All numbers are read from the result files saved by notebooks 31, 32 and 33; nothing is typed in by hand except the text.
+All numbers are read from the result files saved by notebooks 05 and 06 (and history notebook 32); nothing is typed in by hand except the text.
 Run from the repo root:
     python scripts/make_rules_eval_report.py
 """
@@ -31,11 +31,11 @@ runs = {r[0]: r[1:] for r in read_rows("data/interim/ladder_runs_v1_summary.csv"
 KEYS = runs[""]                                   # ['1 baseline', '2 rules', '3 rules + examples']
 NAMES = {"1 baseline": "Baseline", "2 rules": "Rules only", "3 rules + examples": "Rules + examples"}
 diffs = {r[0]: r[1:] for r in read_rows("data/interim/ladder_runs_v1_differences.csv")[1:]}
-qrows = read_rows("data/interim/opinion_quality_v2_summary.csv")      # notebook 33: Haiku 5.5 as judge
+qrows = read_rows("data/interim/opinion_quality_v2_summary.csv")      # notebook 06: Haiku 5.5 as judge
 quality = {r[0]: dict(zip(qrows[0][1:], r[1:])) for r in qrows[1:]}
-vrows = read_rows("data/interim/judge_vs_author_v1.csv")               # notebook 33: each judge against the author
+vrows = read_rows("data/interim/judge_vs_author_v1.csv")               # notebook 06: each judge against the author
 vs_author = {(r[0], r[1]): dict(zip(vrows[0], r)) for r in vrows[1:]}
-arows = read_rows("data/interim/judge_agreement_v2.csv")              # notebook 33: the two judges against each other
+arows = read_rows("data/interim/judge_agreement_v2.csv")              # notebook 06: the two judges against each other
 judges_agree = {r[0]: dict(zip(arows[0], r)) for r in arows[1:]}
 
 def value_range(s):
@@ -145,7 +145,7 @@ def pct(k, check):
 B, R, E = KEYS
 T = []   # blocks: (kind, content)
 T += [("title", "Do the rules help? An evaluation of the extraction prompt"),
-      ("sub", "KFC Itis reviews, aspect-based sentiment analysis. Date: 2026-12-02. Evidence: notebooks 30, 31, 32 and 33."),
+      ("sub", "KFC Itis reviews, aspect-based sentiment analysis. Date: 2026-12-02. Evidence: notebooks 05 and 06, history notebooks 30 and 32."),
       ("h", "1. What the experiment is about"),
       ("p", "An AI model reads each restaurant review. It breaks the review into separate opinions. For each opinion it says what the "
             "opinion is about (a topic from a fixed list, such as Food or Service) and whether it is positive, negative or neutral."),
@@ -262,7 +262,7 @@ T += [("title", "Do the rules help? An evaluation of the extraction prompt"),
             "where the author was unsure."),
       ("p", "Kappa against the author cannot be computed: it needs both sides to say \"no\" at least once. Haiku agrees with the "
             "author a little more on adds nothing (two opinions), so Haiku is used."),
-      ("p", "Cost of the whole experiment: notebook 30 $0.12, notebook 31 $0.20, notebook 32 $0 (free judge), notebook 33 $0.06 "
+      ("p", "Cost of the whole experiment: history notebook 30 $0.12, notebook 05 $0.20, history notebook 32 $0 (free judge), notebook 06 $0.06 "
             "(both judges). Total $0.38."),
       ("h", "5. What the results mean"),
       ("list", ["<b>On topic and feeling, rules + examples score a little higher (0.90 against 0.86), but this is not proven.</b> "
@@ -310,10 +310,10 @@ T += [("title", "Do the rules help? An evaluation of the extraction prompt"),
                 "<b>Review 57</b> ran out of answer space in run 1 of rules only and counts as all missed."]),
       ("h", "7. Files"),
       ("table", [["What", "Where"],
-                 ["Run 1 of each set-up", "notebooks/30_baseline_ladder.ipynb, data/interim/ladder_v1.json"],
-                 ["Runs 2 and 3, averages, differences", "notebooks/31_three_runs_each.ipynb, data/interim/ladder_runs_v1*.csv/json"],
-                 ["Exact words, first judge", "notebooks/32_opinion_quality.ipynb, data/interim/judge_v1.json, opinion_quality_v1*.csv"],
-                 ["Two judges, judge check", "notebooks/33_judge_check.ipynb, data/interim/judge_v2.json, opinion_quality_v2*.csv, judge_vs_author_v1.csv"],
+                 ["Run 1 of each set-up", "notebooks/history/30_baseline_ladder.ipynb, data/interim/ladder_v1.json"],
+                 ["Runs 2 and 3, averages, differences", "notebooks/05_baseline_comparison.ipynb, data/interim/ladder_runs_v1*.csv/json"],
+                 ["Exact words, first judge", "notebooks/history/32_opinion_quality.ipynb, data/interim/judge_v1.json, opinion_quality_v1*.csv"],
+                 ["Two judges, judge check", "notebooks/06_judge_check.ipynb, data/interim/judge_v2.json, opinion_quality_v2*.csv, judge_vs_author_v1.csv"],
                  ["The author's answers and notes", "data/labels/judge_human_labels_v1.csv, judge_human_labels_v1_notes.md"],
                  ["Test labels", "data/labels/test_set_25.csv"],
                  ["Scoring code (each pair once per review)", "src/kfc_absa/counts.py, tests/test_counts.py"]])]

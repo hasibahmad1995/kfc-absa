@@ -43,8 +43,8 @@ The prompt and the examples follow this file. When the author's breakdown differ
 ### Never out of context (from test review 116)
 - Never judge a phrase or comment alone. Look at what comes before and after it.
 - A vague word or feeling next to more text takes its meaning from that text: "Really disappointed. Not crispy at all. Looks like the chicken made at least 7 days ago" = disappointed with the chicken (Food quality), not Overall and not skipped.
-- "Always keep in mind that they cannot take something out of context" (author, after notebook 20). So: read in what the sentence makes clear even when a word is left out; keep the customer's own judgment words ("lazy"); a rhetorical line (sarcasm, an image such as "Colonel would be ashamed") stays with the point it supports; never guess a tone the words do not show.
-- "Decomposition should take context into consideration. We have to look at the whole review as context for splitting them. In Rewriting, we don't add or remove info but we can write independent sense having the context into consideration" (author, after notebook 21). So the context is the **whole review**, not only the nearby words, both when splitting and when rewriting.
+- "Always keep in mind that they cannot take something out of context" (author, after history notebook 20). So: read in what the sentence makes clear even when a word is left out; keep the customer's own judgment words ("lazy"); a rhetorical line (sarcasm, an image such as "Colonel would be ashamed") stays with the point it supports; never guess a tone the words do not show.
+- "Decomposition should take context into consideration. We have to look at the whole review as context for splitting them. In Rewriting, we don't add or remove info but we can write independent sense having the context into consideration" (author, after history notebook 21). So the context is the **whole review**, not only the nearby words, both when splitting and when rewriting.
 - This replaces "a vague word next to more text is skipped". Unsure is only for a comment whose context does not tell what it is about (w2: the whole review is "Ihan ok").
 - Test review 120: the refused campaign code + "Scam service. 0 customer service." = one opinion, Service, negative (confirmed).
 - Test review 134 (card-only kiosk, could not order): proposed Ordering system, negative (not a price policy: the setup stopped the customer ordering).
@@ -150,7 +150,7 @@ Rules these confirm:
 - w10–w14: "mostly right"; the fix was that opinions must stand alone (see Writing the opinion).
 - w15–w23: right, except: w15 raw chicken → Food quality/taste + Food safety; w16 popcorn chicken → wish, no sentiment; w21 napkins and straws → extras, not Order accuracy, negative.
 
-### Decisions after notebook 19 (prompt v11 on the 16 check reviews)
+### Decisions after history notebook 19 (prompt v11 on the 16 check reviews)
 - Waiting for a takeaway order is **Service** (how fast the staff work), not Delivery & takeout. Delivery & takeout = how delivered food arrives.
 - No free ketchup or dips, so the customer brings their own (check review 10) = **Extras, negative**, not a policy to skip. (The difference from free refills: refills only ask the restaurant to work like another brand; missing sauces leave the customer without something that comes with the meal.)
 - Fixes agreed: never leave out a comparison given as background (review 9); do not join different problems because they share a sentence or a feeling (reviews 12, 81); an action caused by a problem goes with that problem (review 136).

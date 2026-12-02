@@ -1,4 +1,4 @@
-# Test-set check of prompt v14 (notebook 23 output)
+# Test-set check of prompt v14 (notebook 02 output)
 
 Date: 2026-11-29. Data: `data/interim/opinions_v14.csv` vs `data/labels/test_set_25.csv`.
 Counting: each review counts once per (master aspect, sentiment) (`kfc_absa.counts`). No API calls.
@@ -6,7 +6,7 @@ Caveat: the test set is small (22 blind reviews), and the dataset itself is smal
 
 ## Scores
 
-Brackets: 95% bootstrap range (2,000 resamples of the reviews; notebooks/29_test_score_range.ipynb).
+Brackets: 95% bootstrap range (2,000 resamples of the reviews; notebooks/04_test_score.ipynb).
 
 
 | Test reviews | Precision | Recall | F1 |
@@ -23,7 +23,7 @@ Aspect + sentiment on the 22 blind reviews: 49 match, 9 extra (Flash only), 3 mi
 
 ## Rule check of 5 differences picked at random by code
 
-Evidence: `notebooks/29_test_score_range.ipynb`, sections "The differences, side by side" (all 12) and "Five differences picked at
+Evidence: `notebooks/04_test_score.ipynb`, sections "The differences, side by side" (all 12) and "Five differences picked at
 random" (`random.Random(7)` over the 12 rows). Each is judged against [`labelling-rules.md`](labelling-rules.md) and the prompt.
 
 | Review | Difference | Rule | Result |
@@ -36,4 +36,4 @@ random" (`random.Random(7)` over the 12 rows). Each is judged against [`labellin
 Result: of the 5 picked rows, 4 rows (3 mistakes: 35, 57, 145) are Flash's; 1 (review 6) points to the test label, at least in part.
 
 Earlier check (2026-11-29, ad-hoc script, not kept as code): 168, 181, 220, 35 judged as Flash's mistakes and review 6's nuggets
-as supporting Flash. Those four Flash mistakes are visible in the side-by-side table of notebook 29.
+as supporting Flash. Those four Flash mistakes are visible in the side-by-side table of notebook 04.

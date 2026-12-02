@@ -1,6 +1,6 @@
 # Do the rules help? An evaluation of the extraction prompt
 
-_KFC Itis reviews, aspect-based sentiment analysis. Date: 2026-12-02. Evidence: notebooks 30, 31, 32 and 33._
+_KFC Itis reviews, aspect-based sentiment analysis. Date: 2026-12-02. Evidence: notebooks 05 and 06, history notebooks 30 and 32._
 
 ## 1. What the experiment is about
 
@@ -146,7 +146,7 @@ The author answered "no" to none of the 30 opinions. "Unsure" answers (left out 
 
 Kappa against the author cannot be computed: it needs both sides to say "no" at least once. Haiku agrees with the author a little more on adds nothing (two opinions), so Haiku is used.
 
-Cost of the whole experiment: notebook 30 $0.12, notebook 31 $0.20, notebook 32 $0 (free judge), notebook 33 $0.06 (both judges). Total $0.38.
+Cost of the whole experiment: history notebook 30 $0.12, notebook 05 $0.20, history notebook 32 $0 (free judge), notebook 06 $0.06 (both judges). Total $0.38.
 
 ## 5. What the results mean
 
@@ -184,10 +184,10 @@ We do not know. This test cannot show it. These are the reasons:
 
 | What | Where |
 |---|---|
-| Run 1 of each set-up | notebooks/30_baseline_ladder.ipynb, data/interim/ladder_v1.json |
-| Runs 2 and 3, averages, differences | notebooks/31_three_runs_each.ipynb, data/interim/ladder_runs_v1*.csv/json |
-| Exact words, first judge | notebooks/32_opinion_quality.ipynb, data/interim/judge_v1.json, opinion_quality_v1*.csv |
-| Two judges, judge check | notebooks/33_judge_check.ipynb, data/interim/judge_v2.json, opinion_quality_v2*.csv, judge_vs_author_v1.csv |
+| Run 1 of each set-up | notebooks/history/30_baseline_ladder.ipynb, data/interim/ladder_v1.json |
+| Runs 2 and 3, averages, differences | notebooks/05_baseline_comparison.ipynb, data/interim/ladder_runs_v1*.csv/json |
+| Exact words, first judge | notebooks/history/32_opinion_quality.ipynb, data/interim/judge_v1.json, opinion_quality_v1*.csv |
+| Two judges, judge check | notebooks/06_judge_check.ipynb, data/interim/judge_v2.json, opinion_quality_v2*.csv, judge_vs_author_v1.csv |
 | The author's answers and notes | data/labels/judge_human_labels_v1.csv, judge_human_labels_v1_notes.md |
 | Test labels | data/labels/test_set_25.csv |
 | Scoring code (each pair once per review) | src/kfc_absa/counts.py, tests/test_counts.py |

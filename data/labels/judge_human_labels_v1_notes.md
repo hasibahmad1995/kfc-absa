@@ -1,6 +1,6 @@
 # Notes on the author's labels for the judge check
 
-Sheet: `judge_human_labels_v1.csv` (30 opinions, made by `notebooks/33_judge_check.ipynb`). The key that links each item to its
+Sheet: `judge_human_labels_v1.csv` (30 opinions, made by `notebooks/06_judge_check.ipynb`). The key that links each item to its
 set-up is kept apart in `data/interim/judge_human_key_v1.csv`, so the author does not see which set-up wrote an opinion, or what
 the judges said.
 
@@ -56,7 +56,7 @@ Remarks that matter for the report:
 - **Item 28**: the author answered A, B and C in one message (the review was already known from item 25). **Item 30**: same review and
   same opinion in other words as item 28, so the author gave the same answers.
 
-Result (notebook 33, `data/interim/judge_vs_author_v1.csv`): the judges agree with the author on 90-100% of items, and every
+Result (notebook 06, `data/interim/judge_vs_author_v1.csv`): the judges agree with the author on 90-100% of items, and every
 disagreement is a judge saying "no" where the author said "yes". Kappa cannot be computed, because the author never answered "no".
 
 ## What the author's round 1 remarks show
