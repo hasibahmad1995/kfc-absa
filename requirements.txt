@@ -1,11 +1,15 @@
 pandas
+numpy
 python-dotenv
 serpapi
 lingua-language-detector
-groq
+httpx
 openai
+groq
 sentence-transformers
 scikit-learn
+matplotlib
+reportlab
 jupyterlab
 -e .
 pytest
