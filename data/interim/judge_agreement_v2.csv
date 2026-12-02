@@ -1,0 +1,4 @@
+question,opinions,agreement,kappa,Haiku says no,gpt-oss says no
+stands_alone,228,93%,0.76,35,38
+adds_nothing,228,97%,0.35,3,8
+keeps_meaning,228,100%,0.0,0,1
