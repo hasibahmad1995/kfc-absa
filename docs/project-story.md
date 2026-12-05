@@ -2,7 +2,7 @@
 
 What I built, what failed, how I fixed it, and what is still open.
 Every number here comes from a saved notebook (named in brackets), so it can be checked.
-"Notebook 02" is one of the six main notebooks in `notebooks/`. "History notebook 17" is in `notebooks/history/`, under its original number.
+"Notebook 02" is one of the eight main notebooks in `notebooks/`. "History notebook 17" is on the [`history` branch](https://github.com/hasibahmad1995/kfc-absa/tree/history/notebooks/history), under its original number.
 
 ---
 
@@ -125,7 +125,7 @@ I chose GLM-5.3-Flash.
 
 ---
 
-## Chapter 4. More detail below the topic (partly solved)
+## Chapter 4. More detail below the topic (set aside)
 
 **Goal.** "Food, negative" is too broad. I want "Food, chicken, doneness, negative".
 
@@ -135,7 +135,7 @@ I chose GLM-5.3-Flash.
 **Try 2: let a score pick how many groups** [history notebook 26].
 The score (silhouette) picked the finest cut: 339 groups. Far too many. Failed.
 
-**Try 3, my idea: build the detail from the opinion's own adjective** [history notebook 27, notebook 03].
+**Try 3, my idea: build the detail from the opinion's own adjective** [history notebooks 27, 28].
 "The wings were very dry": the thing is *wings*, the word is *dry*, the quality is *moisture*.
 This is close to a known method (aspect-sentiment triplets). The model reads the opinion together with the review.
 Result: Food has 23 things and 17 qualities. Cost: $0.10.
@@ -144,15 +144,18 @@ Result: Food has 23 things and 17 qualities. Cost: $0.10.
 - No person has checked these labels.
 - A few look wrong. In review 7 (pink chicken, and the manager blamed the marinade), the Management row got chicken > "doneness". Doneness is about the food, not about management.
 
+**Decision.** I keep the analysis at the topic level for now. Later tries below the topic are in history notebooks 34-40.
+Sub-aspects can come back as an extra table if the search tests show a need.
+
 ---
 
 ## Chapter 5. Is it any good? (evaluation)
 
-**Score on the 22 blind test reviews** [notebook 04].
+**Score on the 22 blind test reviews** [notebook 03].
 I labelled 25 test reviews by hand. 3 of them shaped the rules, so only 22 are scored.
 Topic + feeling: F1 0.89. The range is 0.81 to 0.95 (bootstrap, 2,000 draws).
 
-**But a score alone means little. So I compared with a plain prompt** (no rules, no examples) [history notebook 30, notebook 05].
+**But a score alone means little. So I compared with a plain prompt** (no rules, no examples) [history notebook 30, notebook 04].
 Each set-up ran three times:
 
 | | Plain prompt | Rules only | Rules + examples |
@@ -164,7 +167,7 @@ Each set-up ran three times:
 - Rules without examples did not help, and cost the most.
 - The model is not fully repeatable. All three runs agreed on only 13-15 of 25 reviews.
 
-**What the rules are really for** [history notebook 32, notebook 06]:
+**What the rules are really for** [history notebook 32, notebook 05]:
 
 | | Plain prompt | Rules + examples |
 |---|---|---|
@@ -189,10 +192,11 @@ The full write-up: [`rules-eval.md`](rules-eval.md) ([PDF](rules-eval.pdf)). Cos
 | Data collection, and why the free way does not work | The rules' gain on topic + feeling is not proven (test too small) |
 | Opinions with exact quotes, 100% | The model gives different answers run to run |
 | Opinions that make sense alone (99%) | Did the model find *every* opinion in a review? Not checked |
-| A fixed topic list, with more than one topic per opinion | The detail below the topic is not checked by a person |
+| A fixed topic list, with more than one topic per opinion | No detail below the topic (set aside, chapter 4) |
 | A cheap model ($0.32 for 225 reviews) | The judge check had no bad items, so kappa cannot be computed |
 | An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
-| | Database, text-to-SQL, RAG and the router are not built yet |
+| A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL is built but not yet tested with the model [notebook 07] |
+| | RAG: only keyword search is built so far [notebook 08]; the router is not built |
 
 ---
 

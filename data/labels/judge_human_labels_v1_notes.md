@@ -1,6 +1,6 @@
 # Notes on the author's labels for the judge check
 
-Sheet: `judge_human_labels_v1.csv` (30 opinions, made by `notebooks/06_judge_check.ipynb`). The key that links each item to its
+Sheet: `judge_human_labels_v1.csv` (30 opinions, made by `notebooks/05_judge_opinions.ipynb`). The key that links each item to its
 set-up is kept apart in `data/interim/judge_human_key_v1.csv`, so the author does not see which set-up wrote an opinion, or what
 the judges said.
 
