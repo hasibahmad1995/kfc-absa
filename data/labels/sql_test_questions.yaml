@@ -1,0 +1,75 @@
+# Text-to-SQL test set. Each question has the correct SQL, written by hand. Running it gives the correct answer.
+# ordered: true means the order of the rows is part of the answer.
+# sql: null means the data cannot answer the question; the right response is to say so.
+
+- id: 1
+  question: How many opinions are about Food?
+  sql: SELECT COUNT(*) FROM opinion_topics WHERE topic = 'Food'
+
+- id: 2
+  question: Which topic has the most negative opinions?
+  sql: |
+    SELECT t.topic FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id
+    WHERE o.sentiment = 'negative' GROUP BY t.topic ORDER BY COUNT(*) DESC LIMIT 1
+
+- id: 3
+  question: What share of Service opinions are negative?
+  sql: |
+    SELECT ROUND(100.0 * SUM(o.sentiment = 'negative') / COUNT(*), 1)
+    FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE t.topic = 'Service'
+
+- id: 4
+  question: Which topic do people praise most?
+  sql: |
+    SELECT t.topic FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id
+    WHERE o.sentiment = 'positive' GROUP BY t.topic ORDER BY COUNT(*) DESC LIMIT 1
+
+- id: 5
+  question: How many reviews have at least one negative Food opinion?
+  sql: |
+    SELECT COUNT(DISTINCT o.review_id) FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id
+    WHERE t.topic = 'Food' AND o.sentiment = 'negative'
+
+- id: 6
+  question: What are the 3 most common problems, counted by the number of reviews?
+  ordered: true
+  sql: |
+    SELECT t.topic, COUNT(DISTINCT o.review_id) FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id
+    WHERE o.sentiment = 'negative' GROUP BY t.topic ORDER BY COUNT(DISTINCT o.review_id) DESC LIMIT 3
+
+- id: 7
+  question: What percentage of reviews had a bad food experience?
+  sql: |
+    SELECT ROUND(100.0 * (SELECT COUNT(DISTINCT o.review_id) FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id
+                          WHERE t.topic = 'Food' AND o.sentiment = 'negative') / (SELECT COUNT(*) FROM reviews), 1)
+
+- id: 8
+  question: What is the average star rating per year?
+  sql: SELECT substr(date, 1, 4), ROUND(AVG(stars), 2) FROM reviews GROUP BY substr(date, 1, 4)
+
+- id: 9
+  question: What is the average star rating of reviews with a negative Order accuracy opinion?
+  sql: |
+    SELECT ROUND(AVG(stars), 2) FROM reviews WHERE review_id IN (
+      SELECT o.review_id FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id
+      WHERE t.topic = 'Order accuracy' AND o.sentiment = 'negative')
+
+- id: 10
+  question: How many 1-star reviews mention Cleanliness?
+  sql: |
+    SELECT COUNT(DISTINCT r.review_id) FROM reviews r JOIN opinions o ON o.review_id = r.review_id
+    JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE r.stars = 1 AND t.topic = 'Cleanliness'
+
+- id: 11
+  question: How many opinions are filed under both Food and Food safety?
+  sql: |
+    SELECT COUNT(*) FROM (SELECT opinion_id FROM opinion_topics WHERE topic IN ('Food', 'Food safety')
+                          GROUP BY opinion_id HAVING COUNT(DISTINCT topic) = 2)
+
+- id: 12
+  question: How much money does this KFC make?
+  sql: null
+
+- id: 13
+  question: How many reviewers gave the food 5 stars on Google?
+  sql: SELECT COUNT(*) FROM reviews WHERE food_stars = 5

@@ -8,7 +8,7 @@ interim/      saved model answers and results, so notebooks re-run without API c
 ```
 
 A version number in a file name (`v4` ... `v14`) is the prompt version that made it.
-"Notebook 02" means `notebooks/02_*.ipynb`; "history 18" means `notebooks/history/18_*.ipynb`.
+"Notebook 02" means `notebooks/02_*.ipynb`; "history 18" means `notebooks/history/18_*.ipynb` on the [`history` branch](https://github.com/hasibahmad1995/kfc-absa/tree/history/notebooks/history).
 
 ## The files that matter most
 
@@ -17,7 +17,8 @@ A version number in a file name (`v4` ... `v14`) is the prompt version that made
 | `processed/reviews.csv` | 225 reviews: stars, date, text, the reviewer's own food/service/atmosphere scores when given | `scripts/run_clean.py` |
 | `interim/opinions_v14.csv` | **The final output:** 792 opinions with evidence quotes, topics and sentiment | notebook 02 |
 | `interim/opinions_v14_wishes.csv`, `opinions_v14_skipped.csv` | Wishes (no sentiment) and the parts of reviews left out, each with a reason | notebook 02 |
-| `interim/opinion_items_v2.csv` | Thing + quality below each topic (e.g. chicken > doneness), not yet checked by a person | notebook 03 |
+| `processed/kfc_absa.db` | **The database:** reviews, opinions, topics, opinion vectors and a keyword index. Not in the repo: notebook 06 builds it | notebook 06 |
+| `labels/sql_test_questions.yaml` | Text-to-SQL test: 13 questions, each with correct SQL written by hand | notebook 07 |
 | `labels/test_set_25.csv` | Hand labels for the 25 test reviews | the author (AI draft, corrected by the author) |
 | `labels/fewshot_v14.json` | The 25 made-up example reviews used in the final prompt | the author |
 
@@ -29,7 +30,7 @@ A version number in a file name (`v4` ... `v14`) is the prompt version that made
 | `fewshot_v14.json` | Final prompt examples (made-up reviews); `fewshot_v11-13.json` are earlier versions |
 | `fewshot_v10.json`, `fewshot_examples.csv` | Earlier examples built from real reviews (history notebooks 09-18); replaced by made-up ones |
 | `merge_tuning_pairs.csv` | Pairs used to tune the merge cut-off in history notebook 25 |
-| `judge_human_labels_v1.csv` (+ `_notes.md`) | The author's blind answers for the judge check (notebook 06) |
+| `judge_human_labels_v1.csv` (+ `_notes.md`) | The author's blind answers for the judge check (notebook 05) |
 | `judge_check_sample_v1.csv` | The first judge-check sheet (history notebook 32), replaced by the one above |
 
 ## interim/, by prefix
@@ -43,6 +44,6 @@ A version number in a file name (`v4` ... `v14`) is the prompt version that made
 | `all_v10_*`, `opinions_v10*` | history 18 | Full run with prompt v10 (replaced by v14) |
 | `all_v14_*`, `opinions_v14*` | 02 | Final full run with prompt v14 |
 | `sub_aspect*` | history 24-26 | Sub-topic descriptions and merge groups |
-| `opinion_words_*`, `word_categories_*`, `opinion_items_*`, `opinion_sub_aspects_v1.csv`, `opinion_judged_v1.json` | history 26-27, 03 | Thing, opinion word and quality per opinion |
-| `ladder_*` | history 30, 05 | Baseline ladder runs and their scores |
-| `judge_*`, `opinion_quality_*` | history 32, 06 | AI judge answers, agreement and the judge-vs-person check |
+| `opinion_words_*`, `word_categories_*`, `opinion_items_*`, `opinion_sub_aspects_v1.csv`, `opinion_judged_v1.json` | history 26-28 | Thing, opinion word and quality per opinion |
+| `ladder_*` | history 30, 04 | Baseline ladder runs and their scores |
+| `judge_*`, `opinion_quality_*` | history 32, 05 | AI judge answers, agreement and the judge-vs-person check |

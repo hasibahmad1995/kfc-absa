@@ -1,0 +1,58 @@
+# The semantic layer: what the tables mean and how the business terms are counted.
+# The text-to-SQL prompt is built from this file and from the database itself (columns and the topic list are read from it).
+
+about: >
+  Google Maps reviews of one KFC restaurant. An AI model broke each review into opinions. Each opinion has a sentiment and
+  one or more topics.
+
+tables:
+  reviews:
+    description: One row per Google Maps review.
+    columns:
+      review_id: The review's id.
+      stars: The review's overall star rating, 1 to 5.
+      date: When the review was posted, ISO text such as 2026-05-16T10:29:04Z.
+      text: The review's text.
+      food_stars: The food score the reviewer gave on Google, 1 to 5. Often empty (NULL).
+      service_stars: The service score the reviewer gave on Google, 1 to 5. Often empty (NULL).
+      atmosphere_stars: The atmosphere score the reviewer gave on Google, 1 to 5. Often empty (NULL).
+  opinions:
+    description: One row per opinion taken from a review.
+    columns:
+      opinion_id: The opinion's id.
+      review_id: The review it comes from.
+      n: Its number inside the review.
+      opinion: The opinion as one sentence that makes sense on its own.
+      quotes: The exact words from the review it is based on (a JSON list).
+      sentiment: positive, negative or neutral.
+  opinion_topics:
+    description: The topics of each opinion. One opinion can have more than one topic, so it can appear in more than one row.
+    columns:
+      opinion_id: The opinion.
+      topic: One of its topics.
+  topics:
+    description: The list of topics, each with a description.
+    columns:
+      topic: The topic's name.
+      description: What the topic covers.
+
+rules:
+  - The food_stars, service_stars and atmosphere_stars columns are the reviewer's own Google scores. Never use them to answer
+    questions about topics or sentiment, and never use topics to answer questions about these scores.
+  - Count reviews with COUNT(DISTINCT review_id). One review can hold several opinions on the same topic.
+  - When a question is about reviews with some kind of opinion (for example their average stars), first find the distinct reviews,
+    then compute over them, so a review is not counted twice.
+  - Use topic names exactly as they are written in the topic list.
+  - Get the year of a review with substr(date, 1, 4).
+  - Round averages to 2 decimals. Give shares as percentages from 0 to 100, rounded to 1 decimal.
+
+terms:
+  opinion count for a topic: The number of rows in opinion_topics with that topic.
+  praise, liked, good: A positive opinion.
+  complaint, problem, bad: A negative opinion.
+  a review mentions a topic: The review has at least one opinion with that topic, of any sentiment.
+  a review had a bad experience with a topic: The review has at least one negative opinion with that topic.
+  share of reviews with a bad experience with a topic: >
+    Reviews with at least one negative opinion on that topic, divided by all reviews, as a percentage.
+  share of a topic's opinions with a sentiment: >
+    Opinions with that topic and sentiment, divided by all opinions with that topic, as a percentage.

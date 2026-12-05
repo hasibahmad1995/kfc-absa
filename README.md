@@ -58,8 +58,10 @@ SerpApi ──> reviews.csv ──> LLM extraction (prompt v14) ──> opinions
 
 ```
 docs/               project story, evaluation report, labelling rules, references
-notebooks/          6 main notebooks, one per step; history/ keeps the 27 earlier attempts (guide: notebooks/README.md)
-src/kfc_absa/       reusable code: scraping, cleaning, language detection, counting (with tests)
+notebooks/          8 main notebooks, one per step (guide: notebooks/README.md); earlier attempts are on the history branch
+src/kfc_absa/       the pipeline as tested modules: scraping, cleaning, language, prompts, llm (model calls, cost, offline mode),
+                    extraction, review_counts, scoring, judge, database, text_to_sql, rag_search
+semantic/           the text-to-SQL guide (semantic layer) and checked example queries
 scripts/            run_scrape.py, run_clean.py, make_rules_eval_report.py
 tests/              pytest tests for src/
 data/               processed reviews, labels, and saved model answers (guide: data/README.md)
@@ -67,6 +69,7 @@ experiments/        the browser-scraper test, kept as evidence
 ```
 
 Every number in the docs comes from a saved notebook with its outputs. Model answers are cached in `data/interim/`, so the notebooks re-run without new API calls.
+Set `KFC_ABSA_OFFLINE=1` to re-run them with no model calls at all: a missing answer then stops the run instead of spending money.
 
 ## Setup
 
@@ -95,9 +98,11 @@ python scripts/make_rules_eval_report.py  # rebuild the evaluation report from s
 - [x] Data collection and cleaning
 - [x] Opinion extraction on all 225 reviews (prompt v14)
 - [x] Evaluation against a baseline, with a checked AI judge
-- [ ] Finer detail below each topic (thing + quality, e.g. chicken > doneness): built in notebook 03, not yet checked by a person
-- [ ] SQLite database of reviews, opinions and topics
-- [ ] Text-to-SQL for counting questions and RAG for "why" questions, with a router that picks one or both
+- [x] Analysis kept at the topic level (attempts at finer detail are on the history branch)
+- [x] SQLite database: reviews, opinions, topics, opinion vectors and a keyword index (notebook 06)
+- [ ] Text-to-SQL for counting questions: built and unit-tested, not yet tested with the model (notebook 07)
+- [ ] RAG for "what do people say" questions: keyword search built, more steps to come (notebook 08)
+- [ ] A router that picks text-to-SQL, RAG or both
 - [ ] A small app to ask questions
 
 Papers and docs behind the design choices: [`docs/references.md`](docs/references.md).

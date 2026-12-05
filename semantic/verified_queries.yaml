@@ -1,0 +1,29 @@
+# Verified examples: questions with SQL checked by a person. The closest ones are put into the prompt for each question.
+# None of them is a question from the test set (data/labels/sql_test_questions.yaml).
+
+- question: How many reviews are there?
+  sql: SELECT COUNT(*) AS reviews FROM reviews
+
+- question: How many reviews mention Place?
+  sql: |
+    SELECT COUNT(DISTINCT o.review_id) AS reviews
+    FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id
+    WHERE t.topic = 'Place'
+
+- question: How many neutral opinions does each topic have?
+  sql: |
+    SELECT t.topic, COUNT(*) AS opinions
+    FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id
+    WHERE o.sentiment = 'neutral'
+    GROUP BY t.topic ORDER BY opinions DESC
+
+- question: Show the negative Cleanliness opinions with the stars of their review.
+  sql: |
+    SELECT o.opinion, r.stars
+    FROM opinions o
+    JOIN opinion_topics t ON t.opinion_id = o.opinion_id
+    JOIN reviews r ON r.review_id = o.review_id
+    WHERE t.topic = 'Cleanliness' AND o.sentiment = 'negative'
+
+- question: What is the average atmosphere score reviewers gave on Google?
+  sql: SELECT ROUND(AVG(atmosphere_stars), 2) AS avg_atmosphere_stars FROM reviews

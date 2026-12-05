@@ -13,3 +13,5 @@ reportlab
 jupyterlab
 -e .
 pytest
+sqlglot
+pyyaml
