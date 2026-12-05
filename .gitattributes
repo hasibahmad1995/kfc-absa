@@ -1,4 +1,4 @@
 *.pdf binary
 *.png binary
 *.jpg binary
-*.csv -text
+*.csv text eol=lf
