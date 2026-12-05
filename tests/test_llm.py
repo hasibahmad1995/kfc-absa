@@ -12,6 +12,12 @@ def reply(content, finish="stop"):
     return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content=content), finish_reason=finish)], usage=usage)
 
 
+@pytest.fixture(autouse=True)
+def online(monkeypatch):
+    """These tests use a fake client, so they run the same whether or not offline mode is set outside."""
+    monkeypatch.delenv("KFC_ABSA_OFFLINE", raising=False)
+
+
 class FakeClient:
     def __init__(self, contents):
         self.contents, self.calls = iter(contents), []
