@@ -17,7 +17,7 @@ A version number in a file name (`v4` ... `v14`) is the prompt version that made
 | `processed/reviews.csv` | 225 reviews: stars, date, text, the reviewer's own food/service/atmosphere scores when given | `scripts/run_clean.py` |
 | `interim/opinions_v14.csv` | **The final output:** 792 opinions with evidence quotes, topics and sentiment | notebook 02 |
 | `interim/opinions_v14_wishes.csv`, `opinions_v14_skipped.csv` | Wishes (no sentiment) and the parts of reviews left out, each with a reason | notebook 02 |
-| `processed/kfc_absa.db` | **The database:** reviews, opinions, topics, opinion vectors and a keyword index. Not in the repo: notebook 06 builds it | notebook 06 |
+| `processed/kfc_absa.db` | **The database:** reviews, opinions, topics, opinion vectors and a keyword index. Notebook 06 rebuilds it | notebook 06 |
 | `labels/sql_test_questions.yaml` | Text-to-SQL test: 13 questions, each with correct SQL written by hand | notebook 07 |
 | `labels/test_set_25.csv` | Hand labels for the 25 test reviews | the author (AI draft, corrected by the author) |
 | `labels/fewshot_v14.json` | The 25 made-up example reviews used in the final prompt | the author |

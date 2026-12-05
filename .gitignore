@@ -10,5 +10,3 @@ learning/
 papers/
 dev/
 
-# built by notebook 06 (06_build_database)
-data/processed/*.db
