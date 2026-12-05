@@ -1,0 +1,127 @@
+aspect,sub_aspect,opinions,description
+Cleanliness,tables,8,Opinions about dirty tables and seats in the dining area.
+Cleanliness,floors,4,Opinions about dirty floors or food left lying on the floor.
+Cleanliness,cleaning,1,Complaints about the cleaning work itself being bad or slow.
+Cleanliness,employee hygiene,1,"Hygiene habits of the staff, such as wearing masks incorrectly."
+Cleanliness,food safety,1,Worries about getting sick or health problems after eating there.
+Cleanliness,hand washing facilities,1,Availability of a place for customers to wash their hands.
+Cleanliness,trash cans,1,Opinions about trash cans being full or overflowing.
+Delivery & takeout,delivery speed,2,Opinions about how quickly the delivery arrived.
+Delivery & takeout,food temperature,1,Opinions about how hot or cold the food was when it arrived.
+Delivery & takeout,order communication,1,"Opinions about how well the restaurant communicates order status, such as pickup readiness in the app."
+Extras,missing sauces,5,Opinions that ketchup or other sauces are not provided or available with the order.
+Extras,sauce size,2,Opinions that sauce cups or containers are too small.
+Extras,cutlery,1,Opinions about cutlery missing from the order.
+Extras,ice cream,1,Opinions about the ice cream given at the restaurant.
+Food,taste and quality,70,General opinions on how the food as a whole tastes and its overall quality.
+Food,chicken,40,"Opinions on the taste, flavour, and quality of the chicken itself, including whether it tastes like KFC abroad."
+Food,texture,20,"How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+Food,temperature,19,"Opinions about food being served cold, lukewarm, or not hot."
+Food,strips,17,"Opinions on the chicken strips and tenders, including the spicy versions and chicken fries."
+Food,wings,16,"Opinions on the wings, including the hot, spicy, and crispy varieties."
+Food,fries,10,Opinions on the french fries.
+Food,burgers,9,"Opinions on the burgers, their taste, and what goes into them."
+Food,sauces and toppings,6,"Opinions on the sauces and toppings, such as cheese, mayonnaise, ketchup, and dip."
+Food,spiciness,6,Opinions about how spicy the food and its seasoning are.
+Food,appearance,5,"How the food looks and is put together, including whether it matches the menu pictures."
+Food,cooking,5,"How well the food is cooked and prepared, including doneness and burnt or overcooked items."
+Food,saltiness,5,Opinions about the food being too salty.
+Food,drinks,4,"Opinions on the drinks, such as Pepsi, Coca-Cola, and lemonade."
+Food,drumsticks,3,Opinions on the drumsticks.
+Food,freshness,2,"Opinions about whether the food, especially the chicken, is fresh."
+Food,hygiene,2,Concerns about cleanliness and how employees handle the food.
+Food,popcorn chicken,2,Opinions on the popcorn chicken.
+Food,wraps,2,Opinions on the wraps and their tortillas.
+Food,apple pie,1,Opinions on the apple pie.
+Food,child meal,1,Opinions on the child meal.
+Food,coleslaw,1,Opinions on the coleslaw.
+Food,consistency,1,Opinions about the taste being inconsistent from visit to visit.
+Food,halal certification,1,Opinions about the halal certification of the chicken.
+Food,portions,1,Opinions about the portion size of the meals.
+Food safety,undercooked chicken,9,"Opinions that the chicken was raw, pink, or not fully cooked."
+Food safety,food poisoning,6,"Customers report getting sick after eating here, with diarrhea, vomiting, or stomach pain."
+Food safety,hygiene,5,Opinions about poor cleanliness or unsafe staff food-handling practices at the restaurant.
+Food safety,freshness,4,"Opinions that the chicken or food was old or spoiled, such as slimy, rotten, or kept past its time limit."
+Food safety,old oil,1,Opinions that the chicken was fried in old or reused oil.
+Food safety,toxins and chemicals,1,Claims that the food contains toxins or harmful chemicals.
+Location,metro proximity,1,Opinions about how close the restaurant is to a metro station.
+Management,staffing,8,Opinions about how many staff the restaurant has and whether it hires and keeps enough people.
+Management,management quality,5,"Opinions on how well the restaurant is run and organized overall, including professionalism."
+Management,manager,5,"Opinions about the manager, such as their competence, friendliness, language skills, and how they handle complaints."
+Management,efficiency,4,Opinions on how quickly and productively staff work and handle the customer load.
+Management,order handling,4,Opinions on how orders and queues are prioritized and served in turn.
+Management,staff competence,3,"Opinions on whether staff are adequately trained, prepared, and qualified for the job."
+Management,opening hours,2,Opinions about the restaurant keeping to its posted opening and closing times.
+Management,communication,1,"Opinions about customers not being told about problems, such as a broken machine, while they wait."
+Management,crowd control,1,Opinions about how the restaurant manages the number of people inside during busy times.
+Management,equipment maintenance,1,Opinions about machines breaking down and preventing orders from being made.
+Management,staff roles,1,"Opinions about the tasks staff are given, such as shouting out ready order numbers for pickup."
+Menu & portions,portion size,9,"How much food customers actually get, such as tiny burgers, nuggets, chicken pieces, fries portions, buckets, or barely any toppings."
+Menu & portions,menu variety,7,"The menu offering fewer items than KFCs elsewhere, with things like cookies, gravy, or mash potato varieties missing."
+Menu & portions,dietary options,4,"Options for special diets, such as vegetarian items, gluten-free choices, and halal food."
+Menu & portions,drink quantity,3,"How much actual drink customers get, like cups filled below the marked volume or drinks that are mostly ice."
+Menu & portions,item availability,2,"Menu items being out of stock or unavailable when ordered, like no fries or being told there is nothing to sell."
+Menu & portions,meal contents,2,"Meals that come without expected accompaniments, like no gravy or no side dishes included."
+Menu & portions,menu accuracy,2,"The menu not clearly or truthfully presenting items, like spice levels not being stated or food not matching the pictures."
+Menu & portions,drink refills,1,"Whether customers can get their drinks refilled, such as this branch having no refill machine."
+Menu & portions,kids portions,1,"How kids portions are sold, such as only being available as part of a meal."
+Order accuracy,missing items,17,"Opinions that part of the order was left out entirely, such as a missing drink, fries, or chicken, so customers had to ask for it or only discovered it later, especially with takeaway."
+Order accuracy,wrong items,10,"Opinions that the customer received something different from what they ordered, like another product, the wrong drink, or the wrong spiciness level, including duplicates caused by kiosk stock issues."
+Order accuracy,order mix-ups,5,"General remarks that orders at this KFC come out wrong or get mixed up, often blaming staff who do not confirm orders when taking them, plus one report of an order coming out right."
+Order accuracy,wrong ingredients,3,"Opinions that the ordered item was prepared with the wrong filling or chicken piece inside it, such as nuggets or strips instead of the proper fillet or Zinger."
+Ordering system,kiosks,8,"Opinions about the self-service ordering machines themselves, covering how easy they are to use, how many there are, and how reliably they work."
+Ordering system,order status screens,4,"Opinions about the screens that display customers' order numbers and progress, including ones that are missing or not working."
+Ordering system,receipts,3,Opinions about problems with the receipts this KFC gives or prints.
+Ordering system,menu information,2,"Opinions about wrong or missing menu details shown on the ordering screens, such as incorrect item names or no indication that items are out of stock."
+Ordering system,ordering speed,2,Opinions about how fast placing an order at this KFC is.
+Ordering system,payment,2,"Opinions about paying, including a payment machine that took money for a rejected order and the limited payment methods the kiosks accept."
+Overall,overall verdict,100,"Opinions giving a general judgment of the whole restaurant or visit, good or bad."
+Overall,return visit,4,Opinions about whether or when the customer plans to come back to this KFC.
+Overall,waiting time,4,Opinions about how long customers had to wait at this KFC.
+Overall,management,3,Opinions about how the restaurant is run and how professional the staff are.
+Overall,alternatives,2,Opinions recommending or preferring other restaurants instead of this KFC.
+Overall,food quality,2,Opinions on how good or bad the food itself is.
+Overall,cleanliness,1,Opinions about how clean and hygienic this KFC is.
+Overall,food vs drinks,1,"Opinions advising what this KFC is worth coming for, such as drinks rather than food."
+Overall,halal certificate,1,Opinions about this KFC having halal-certified chicken.
+Overall,nostalgia,1,Opinions about personal memories evoked by visiting this KFC.
+Overall,toilets,1,Opinions about toilet availability at or near this KFC.
+Overall,value,1,Opinions on whether visiting this KFC is worth the customer's time or money.
+Place,crowdedness,8,How busy or packed with people the restaurant is.
+Place,atmosphere,6,"The overall mood or feel of the place, such as energetic, gloomy, or friendly."
+Place,seating,5,Availability of seats and how easy it is to find a place to sit.
+Place,noise level,2,How loud or quiet the restaurant is.
+Place,size,2,Whether the restaurant itself is big enough for its customers.
+Place,toilets,2,Whether the restaurant has its own toilets or bathrooms for visitors.
+Place,cleanliness,1,How clean the place is.
+Place,customers,1,"The presence of certain other customers, such as too many small children."
+Place,door,1,"How the door behaves, such as slamming instead of closing softly."
+Place,interior,1,The interior design or luxury of the restaurant's space.
+Place,lighting,1,The condition of the lights in the restaurant.
+Price & value,prices,9,General opinions about how expensive or reasonable this KFC's food and prices are.
+Price & value,value for money,8,Opinions on whether the money spent at this KFC was worth it or wasted.
+Price & value,burger prices,2,Opinions about what burgers cost and whether they are worth their price.
+Price & value,wait time,2,Opinions that waiting in the queue at this KFC was not worth the time or money.
+Price & value,adult portion cost,1,"Opinions about how much adult portions cost, such as when bought instead of cheaper meals."
+Price & value,bucket price,1,Opinions about what a bucket costs and whether it is good value.
+Price & value,fried chicken price,1,Opinions about the price of the fried chicken.
+Price & value,kids meal price,1,Opinions about what the kids meal costs and whether it is worth paying.
+Price & value,offers,1,Mentions of deals or promotions this KFC runs.
+Price & value,price differences,1,Opinions questioning why similar items cost noticeably different prices.
+Price & value,sauce price,1,Opinions about what sauces cost at this KFC.
+Price & value,wraps price,1,Opinions about what wraps cost at this KFC.
+Service,waiting time,100,"How long customers have to wait to order, get their food, or be served."
+Service,staff attitude,39,"How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+Service,overall service,21,"Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+Service,problem handling,7,"How staff deal with complaints and mistakes, including missing items, refunds, promises and apologies."
+Service,staff competence,7,"How capable and efficient the staff are at doing their jobs, including their effort and need for training."
+Service,queues,5,"Queues and lines at the restaurant and how staff manage them, including the order in which waiting customers are served."
+Service,staff helpfulness,5,"Staff actively helping customers, for example with choosing food or fixing a receipt problem."
+Service,staff language skills,5,"Whether staff can serve customers in the customer's own language, especially Finnish."
+Service,cutlery and condiments,3,Staff providing or refusing requested extras such as forks and ketchup.
+Service,coupon acceptance,2,Staff accepting or refusing customers' coupons and campaign codes.
+Service,order updates,2,"How staff keep customers informed, from quoting expected wait times to calling out order numbers."
+Service,opening hours,1,Customers being turned away or misled about the restaurant's closing time.
+Service,packing,1,"How the food is packed for the customer, for example a burger thrown into the box."
+Service,security staff,1,Opinions about the security guards at this KFC.
+Service,social media response,1,Customer service replies on social media such as Facebook.

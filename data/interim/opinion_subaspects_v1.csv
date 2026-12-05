@@ -1,0 +1,820 @@
+id,n,key,aspect,sub_aspect,opinion,sentiment
+1,1,1-1-Order accuracy,Order accuracy,burger,"The customer's takeaway order from this KFC was missing the cheeseburger, which they discovered only after getting home and found disappointing.",negative
+1,2,1-2-Food,Food,,The rest of the food in the customer's takeaway order from this KFC was okay.,neutral
+1,3,1-3-Order accuracy,Order accuracy,staff,The staff at this KFC are not careful enough with orders.,negative
+2,1,2-1-Order accuracy,Order accuracy,order,"Takeaway orders at this KFC are incomplete, so customers have to check their items before leaving, which defeats the convenience the customer wanted when they ordered takeaway and were in a hurry to get home.",negative
+2,2,2-2-Ordering system,Ordering system,receipts,The customer is outraged by the kind of receipt this KFC gives.,negative
+2,3,2-3-Overall,Overall,restaurant,This KFC is the worst of all KFC branches in Finland.,negative
+3,1,3-1-Place,Place,lighting,The light at this KFC was blinking.,negative
+3,2,3-2-Place,Place,seating,It was a hassle for the customer to find a good place to sit down at this KFC.,negative
+3,3,3-3-Management,Management,,The manager at this KFC resolved the customer's issues neatly and went above and beyond.,positive
+4,1,4-1-Food,Food,,The food at this KFC tastes just like KFC.,neutral
+4,2,4-2-Food safety,Food safety,chicken,The customer's chicken at this KFC was not raw.,positive
+4,3,4-3-Overall,Overall,restaurant,The customer rates this KFC 5 stars.,positive
+5,1,5-1-Food,Food,chicken,The chicken at this KFC was tasty.,positive
+5,2,5-2-Food,Food,strips,The chicken strips at this KFC were a bit dry.,neutral
+5,3,5-3-Extras,Extras,sauces,"No sauces come with an order at this KFC, so the customer has to order them separately.",negative
+5,4,5-4-Ordering system,Ordering system,ordering kiosks,The ordering machines at this KFC are simple.,positive
+5,5,5-5-Service,Service,waiting time,The wait for food inside this KFC was not too bad.,neutral
+5,6,5-6-Service,Service,waiting time,"In the week after this KFC opened, the lines were two and a half hours long.",negative
+6,1,6-1-Overall,Overall,restaurant,The customer had a very bad experience at this KFC.,negative
+6,2,6-2-Food,Food,chicken,The chicken at this KFC was raw.,negative
+6,2,6-2-Food safety,Food safety,chicken,The chicken at this KFC was raw.,negative
+6,3,6-3-Order accuracy,Order accuracy,burger,The customer's burger at this KFC was made with nuggets instead of breast fillet.,negative
+6,4,6-4-Menu & portions,Menu & portions,nuggets,The nuggets at this KFC were tiny.,negative
+6,5,6-5-Food,Food,nuggets,The nuggets at this KFC looked strange.,negative
+6,6,6-6-Order accuracy,Order accuracy,order,The customer's order at this KFC was missing the 7up.,negative
+6,7,6-7-Order accuracy,Order accuracy,order,The customer's order at this KFC was missing the garlic mayo.,negative
+6,8,6-8-Ordering system,Ordering system,,"The customer's order was rejected, but the machine still withdrew their money.",negative
+7,1,7-1-Food,Food,chicken,"The customer's chicken was pink; the manager said it was the marinade, but the customer does not believe the marinade can go that deep into the chicken.",negative
+7,1,7-1-Food safety,Food safety,chicken,"The customer's chicken was pink; the manager said it was the marinade, but the customer does not believe the marinade can go that deep into the chicken.",negative
+7,1,7-1-Management,Management,chicken,"The customer's chicken was pink; the manager said it was the marinade, but the customer does not believe the marinade can go that deep into the chicken.",negative
+7,2,7-2-Food,Food,chicken,The customer has gotten pink chicken at this KFC more than once.,negative
+7,2,7-2-Food safety,Food safety,chicken,The customer has gotten pink chicken at this KFC more than once.,negative
+8,1,8-1-Food,Food,vegetarian chicken,"The vegetarian chicken items at this KFC taste and feel so close to the real thing that the customer has never tried anything more realistic, and everyone in their friend group was impressed.",positive
+9,1,9-1-Food,Food,chicken,"The customer, who has had KFC in Denmark, Thailand, Poland and the US, was extremely satisfied with the chicken at this KFC.",positive
+9,2,9-2-Food,Food,chicken,The Original chicken at this KFC was great.,positive
+9,3,9-3-Food,Food,strips,The Spicy Strips at this KFC were great.,positive
+9,4,9-4-Food,Food,wings,The Hot Wings at this KFC were great.,positive
+9,5,9-5-Food,Food,coleslaw,The coleslaw at this KFC was great.,positive
+9,6,9-6-Service,Service,staff,The staff at this KFC are doing an amazing job given how high the demand is.,positive
+9,7,9-7-Service,Service,staff,The security at this KFC are doing an amazing job given how high the demand is.,positive
+10,1,10-1-Place,Place,space,"Nearly a month after the grand opening, there were still too many people waiting at this KFC.",negative
+10,2,10-2-Service,Service,waiting time,"The customer waited 2 hours to receive their takeaway orders from this KFC, and waiting to receive a takeaway order there takes ages.",negative
+10,3,10-3-Management,Management,staff,The staff at this KFC were not trained and prepared enough for situations with too many diners.,negative
+10,4,10-4-Management,Management,crowd control,This KFC let everyone inside and closed the gate although the customer thinks covid-19 was still tense.,negative
+10,5,10-5-Service,Service,staff,The staff at this KFC seemed annoyed and tired.,negative
+10,6,10-6-Place,Place,seating,"There were no seats at this KFC, so the customer had to stand for the whole 2 hours.",negative
+10,7,10-7-Ordering system,Ordering system,,Requesting a takeaway order at this KFC was fast.,positive
+10,8,10-8-Ordering system,Ordering system,order display screens,"The order progress screen at this KFC showed order numbers that had already been taken, which the customer says needs improving.",negative
+10,9,10-9-Food,Food,,The food at this KFC was quite good.,positive
+10,10,10-10-Extras,Extras,sauces,"This KFC does not offer complimentary ketchup or any dippings, so the customer used their own.",negative
+10,11,10-11-Overall,Overall,restaurant,The customer recommends waiting a few more months before trying this KFC because spending hours waiting there is not worth it.,negative
+11,1,11-1-Food,Food,,The food at this KFC was very good.,positive
+11,2,11-2-Service,Service,,The customer service at this KFC was very good.,positive
+12,1,12-1-Food,Food,chicken,"The fried chicken at this KFC does not taste like the fried chicken the customer has eaten abroad, and the customer thinks it is fried in a different way.",negative
+12,2,12-2-Food,Food,,The food at this KFC is of very poor quality.,negative
+12,3,12-3-Overall,Overall,restaurant,"The customer had waited to eat KFC for the first time in Finland, but because of the poor quality they will skip this KFC next time and eat somewhere else, and they are so disappointed there will be no more KFC in Finland for them.",negative
+12,4,12-4-Food,Food,batter,"The crust of the customer's Original XL chicken at this KFC was not crispy at all, not the good crust the customer says other places know how to make.",negative
+12,5,12-5-Service,Service,waiting time,The customer waited 15 minutes to order at this KFC.,negative
+12,6,12-6-Service,Service,waiting time,The customer waited 1 hour to get their food at this KFC.,negative
+12,7,12-7-Food,Food,chicken,The chicken in the customer's Original XL at this KFC was not juicy.,negative
+12,8,12-8-Menu & portions,Menu & portions,fries,"The fries at this KFC come in a very small bag, the smallest the customer has ever seen.",negative
+12,9,12-9-Food,Food,wings,The spicy wings at this KFC were very dry.,negative
+13,1,13-1-Food,Food,chicken,The chicken at this KFC is good.,positive
+13,2,13-2-Service,Service,waiting time,The line at this KFC was really long.,negative
+13,3,13-3-Place,Place,space,"Customers queue outside this KFC, which the customer found bad in the cold weather, and they think the restaurant is too small for indoor queuing.",negative
+14,1,14-1-Service,Service,waiting time,The customer waited an hour for their food at this KFC and got coupons as an apology for the wait.,negative
+14,2,14-2-Food,Food,,The food at this KFC tasted good.,positive
+14,3,14-3-Food,Food,,The texture of the food at this KFC was not as crispy as the customer expected.,negative
+14,4,14-4-Place,Place,space,The customer thinks this KFC should be a little bit bigger.,neutral
+15,1,15-1-Overall,Overall,restaurant,This KFC is the worst KFC branch in Helsinki.,negative
+15,2,15-2-Food,Food,burgers,The Crunch burger at this KFC was just 2 nuggets in a bun.,negative
+15,3,15-3-Food,Food,burgers,"The Crunch burger at this KFC is worse than the one at the KFC in Tripla mall, which had actual fillet in it.",negative
+15,4,15-4-Food,Food,fries,The fries at this KFC are awful.,negative
+15,5,15-5-Menu & portions,Menu & portions,drinks,The drinks at this KFC have more ice than actual drink.,negative
+15,6,15-6-Overall,Overall,restaurant,The customer does not recommend this KFC at all.,negative
+16,1,16-1-Food,Food,,"The customer's food at this KFC was super salty, like they killed the salt dealer.",negative
+16,2,16-2-Overall,Overall,restaurant,The customer does not recommend this KFC.,negative
+16,3,16-3-Order accuracy,Order accuracy,fries,The customer's bucket from this KFC did not come with the French fries it was supposed to have.,negative
+16,4,16-4-Food safety,Food safety,food,The customer got food poisoning in the evening after eating at this KFC and had to go to the toilet six times.,negative
+16,5,16-5-Overall,Overall,restaurant,The customer will really not go back to this KFC again.,negative
+17,1,17-1-Price & value,Price & value,food,The customer's meal at this KFC was a total waste of money.,negative
+17,2,17-2-Food,Food,,"The food at this KFC was worthless, and the customer believes they could make better food themselves.",negative
+17,3,17-3-Food,Food,,"The food the customer ordered at this KFC had too much salt, and the customer does not know how they put that much salt in the item.",negative
+17,4,17-4-Overall,Overall,restaurant,The customer recommends not eating at this KFC or any KFC in Finland.,negative
+18,1,18-1-Overall,Overall,restaurant,This KFC is so bad that the customer struggled to give it any stars and decided on 2 instead of 1.,negative
+18,2,18-2-Food,Food,,"The food at this KFC was not hot, at best warm.",negative
+18,3,18-3-Food,Food,drumsticks,The chicken drumsticks at this KFC were soft.,negative
+18,4,18-4-Food,Food,batter,The batter on the chicken at this KFC was no longer crunchy.,negative
+18,5,18-5-Menu & portions,Menu & portions,drinks,"The customer's big cola at this KFC was filled visibly less than the 0.5L mark, which they found disappointing.",negative
+18,6,18-6-Menu & portions,Menu & portions,drinks,"This KFC has no drink refill machine while the KFC in Espoo has one, and the customer wonders if KFC does not use the same policy for all of its branches.",negative
+18,7,18-7-Food,Food,fries,The french fries at this KFC were terrible: soggy and without any flavor.,negative
+18,8,18-8-Cleanliness,Cleanliness,tables,"The tables at this KFC were dirty, and the customer could hardly find a clean table.",negative
+18,9,18-9-Cleanliness,Cleanliness,floor,The floor at this KFC was dirty.,negative
+18,10,18-10-Ordering system,Ordering system,,This KFC has no screen showing order numbers.,negative
+18,11,18-11-Service,Service,staff,"The staff at this KFC shout the order numbers, which is really difficult to hear.",negative
+19,1,19-1-Food,Food,chicken,"This KFC has a halal certificate for its chicken, so the customer recommends it to people who eat halal.",positive
+19,1,19-1-Overall,Overall,restaurant,"This KFC has a halal certificate for its chicken, so the customer recommends it to people who eat halal.",positive
+20,1,20-1-Overall,Overall,food,"The food at this KFC is the worst the customer has ever had at KFC anywhere, like trashcan chicken.",negative
+20,2,20-2-Food,Food,chicken,"The chicken at this KFC was slimy, and the customer still cannot get over the sliminess.",negative
+20,2,20-2-Food safety,Food safety,chicken,"The chicken at this KFC was slimy, and the customer still cannot get over the sliminess.",negative
+20,3,20-3-Food,Food,chicken,The chicken at this KFC did not taste great at all.,negative
+20,4,20-4-Food,Food,strips,The chicken strips at this KFC were so dry.,negative
+20,5,20-5-Food,Food,wings,The wings at this KFC were a major disappointment.,negative
+20,6,20-6-Delivery & takeout,Delivery & takeout,communication,"The customer ordered from this KFC via Wolt for pickup on their way to Itis, and the communication was so bad that the order showed as ready to collect soon for about 20 minutes.",negative
+20,7,20-7-Overall,Overall,restaurant,The customer will never order KFC in Finland again because alternatives like Chitir are way better than this KFC.,negative
+21,1,21-1-Food,Food,,The food at this KFC is fresh.,positive
+21,2,21-2-Menu & portions,Menu & portions,menu variety,"This KFC even offers a veggie twister, which the customer was glad about.",positive
+21,3,21-3-Service,Service,,The service at this KFC is friendly.,positive
+21,4,21-4-Cleanliness,Cleanliness,restaurant,This KFC is very clean.,positive
+21,5,21-5-Food,Food,drinks,The kiwi lemonade at this KFC is the customer's favorite.,positive
+22,1,22-1-Service,Service,,"The customer visited this KFC at 14:30 and received their food at 15:15, a 45-minute wait.",negative
+22,2,22-2-Service,Service,,"The customer says that with 5 people working and only 6 orders to make, it can't take 45 minutes to receive food at this KFC, so it is too slow to be called fast food and should rebrand if it can't keep quick.",negative
+22,3,22-3-Management,Management,staff,"The staff at this KFC need retraining, in the customer's view.",negative
+23,1,23-1-Place,Place,space,This KFC has a very friendly environment.,positive
+23,2,23-2-Service,Service,,The customer got great service from Abiral at this KFC.,positive
+23,3,23-3-Overall,Overall,restaurant,The customer will definitely come back to this KFC.,positive
+24,1,24-1-Food,Food,,The food at this KFC was good.,positive
+24,2,24-2-Cleanliness,Cleanliness,tables,"The table the customer sat at was dirty, and the customer had to clean it by themselves.",negative
+24,3,24-3-Place,Place,toilet,"This KFC has no toilet of its own and the one in the mall is far away, so the customer says it is not a good place to visit with kids.",negative
+24,3,24-3-Overall,Overall,restaurant,"This KFC has no toilet of its own and the one in the mall is far away, so the customer says it is not a good place to visit with kids.",negative
+25,1,25-1-Service,Service,staff,"The customer wrote their review in English so the staff would understand, because this KFC provides no customer service in Finnish, which they have never seen anywhere else in Finland, and they believe there should always be at least one fluent Finnish speaker working at the front.",negative
+25,2,25-2-Management,Management,,"The customer was told that the manager at this KFC cannot speak Finnish either, which they find outrageous for a manager in Finland.",negative
+25,3,25-3-Overall,Overall,restaurant,The customer really does not recommend this KFC at all.,negative
+25,4,25-4-Service,Service,,The service at this KFC is super slow.,negative
+25,5,25-5-Management,Management,staff,"The staff at this KFC are not qualified for the job, and the customer questions who hires people there.",negative
+26,1,26-1-Food,Food,,The food at this KFC was very good.,positive
+26,2,26-2-Service,Service,,The service from the staff member Elle at this KFC was very good and respectful.,positive
+27,1,27-1-Service,Service,staff,"A staff member at this KFC told the customers their order would take 12-20 minutes because the chicken was being prepared, and offered them different meals.",positive
+27,2,27-2-Service,Service,,"The young woman who served the customers at this KFC gave amazing service: she was super polite, sweet and apologized many times for the wait.",positive
+27,3,27-3-Food,Food,burgers,The customers loved their burgers at this KFC.,positive
+27,4,27-4-Service,Service,waiting time,The customer found the wait for their order at this KFC worth it.,positive
+28,1,28-1-Food,Food,meals,The meal the customer ordered at this KFC was a joke and had nothing to do with the picture.,negative
+28,1,28-1-Menu & portions,Menu & portions,food,The meal the customer ordered at this KFC was a joke and had nothing to do with the picture.,negative
+29,1,29-1-Food,Food,chicken fries,The chicken fries at this KFC are among the worst the customer has ever had.,negative
+29,2,29-2-Food,Food,,"The food at this KFC has no flavour, like a knockoff version of KFC.",negative
+29,3,29-3-Food,Food,chicken,The chicken at Chitir Chicken is far better than the chicken at this KFC.,negative
+30,1,30-1-Food,Food,,The food at this KFC is good.,positive
+30,2,30-2-Service,Service,,The service at this KFC is good.,positive
+30,3,30-3-Cleanliness,Cleanliness,staff,A staff member at this KFC wiped the tables and the ordering machines with the same towel he had used on the trash bin.,negative
+31,1,31-1-Place,Place,atmosphere,"The customer loves the energy at this KFC, which comes from the young staff, who are very real human beings and all enjoy working there.",positive
+31,1,31-1-Service,Service,staff,"The customer loves the energy at this KFC, which comes from the young staff, who are very real human beings and all enjoy working there.",positive
+32,1,32-1-Food,Food,burgers,The customer's 6.55 euro burger at this KFC looked just soooo sad.,negative
+32,1,32-1-Price & value,Price & value,burgers,The customer's 6.55 euro burger at this KFC looked just soooo sad.,negative
+32,2,32-2-Food,Food,burgers,The burger the customer got at this KFC did not taste bad.,neutral
+32,3,32-3-Extras,Extras,sauces,"There was no ketchup available at all at this KFC for the customer's fries, and the customer tells it to step it up.",negative
+33,1,33-1-Order accuracy,Order accuracy,order,"For the second time, the customer's takeaway order from this KFC was missing items, which they only noticed after going home without checking, so they warn others to always check their order before leaving.",negative
+33,2,33-2-Order accuracy,Order accuracy,order,"For the second time, the customer got items they had not ordered at this KFC, once ordering spicy chicken and getting normal.",negative
+34,1,34-1-Overall,Overall,restaurant,"This KFC gave the customer their worst food experience ever, and they will never come back.",negative
+35,1,35-1-Overall,Overall,restaurant,The customer thinks KFC in Finland seriously needs an overhaul and is not surprised that its restaurants average 2.9 stars or less.,negative
+35,2,35-2-Management,Management,operations,The system at this KFC is chaotic.,negative
+35,3,35-3-Ordering system,Ordering system,ordering kiosks,The ordering machines at this KFC don't work.,negative
+35,4,35-4-Order accuracy,Order accuracy,order,Orders get mixed up at this KFC.,negative
+35,5,35-5-Ordering system,Ordering system,receipts,Receipts don't print properly at this KFC.,negative
+35,6,35-6-Service,Service,staff,The Nepali staff at this KFC are helpful and go above and beyond despite the mess there.,positive
+36,1,36-1-Cleanliness,Cleanliness,floor,"The customer saw food lying on the floor at this KFC and asked a worker to take it away; the worker blamed a rush and promised to clean it soon, but after the customer had eaten their meal there for 30 minutes the floor had still not been cleaned — the customer does not believe the rush excuse, since there were only a couple of orders and 4 to 6 workers, and says they have never seen hygiene this low anywhere before.",negative
+36,2,36-2-Service,Service,staff,"When the workers at this KFC noticed that the customer had been taking pictures, they started talking and laughing among themselves.",negative
+36,3,36-3-Food,Food,,"The customer's conclusion is that the workers at this KFC do not care about quality, hygiene, or how they treat customers.",negative
+36,3,36-3-Cleanliness,Cleanliness,restaurant,"The customer's conclusion is that the workers at this KFC do not care about quality, hygiene, or how they treat customers.",negative
+36,3,36-3-Service,Service,staff,"The customer's conclusion is that the workers at this KFC do not care about quality, hygiene, or how they treat customers.",negative
+37,1,37-1-Food,Food,,"The food at this KFC does not have the original KFC taste that the customer knows from KFCs in 7 countries, where it is their favourite.",negative
+37,2,37-2-Price & value,Price & value,restaurant,This KFC is too expensive.,negative
+38,1,38-1-Service,Service,,The service at this KFC is less distinguished than at KFC branches in other countries.,negative
+38,2,38-2-Service,Service,,The customer believes the service at this KFC will improve over time as more branches open in Finland.,neutral
+39,1,39-1-Service,Service,staff,"The staff at this KFC are extremely dishonest, in the customer's view.",negative
+39,2,39-2-Order accuracy,Order accuracy,order,"The customer's takeaway orders from this KFC have been wrong several times in the past, with wrong items or incorrect ingredients, and they never complained because they did not want to go all the way back from home to file a complaint.",negative
+39,3,39-3-Order accuracy,Order accuracy,burger,"This KFC made the customer's Grand Texas burger (hot & spicy) with chicken strips instead of the full Zinger piece without their consent, saying the Zinger would take another 6 minutes to come out of the frier.",negative
+39,4,39-4-Service,Service,staff,"When the customer asked about the burger, the staff did not even check it in the box, because the customer believes they knew what they had done.",negative
+39,5,39-5-Service,Service,staff,The customer found the staff's behaviour at this KFC highly unprofessional.,negative
+39,6,39-6-Food,Food,burgers,"The bun and the inside of the customer's Grand Texas burger from this KFC did not look the same and appealing as it used to be, based on eating it after a month.",negative
+39,7,39-7-Menu & portions,Menu & portions,burgers,The customer's Grand Texas burger from this KFC was smaller in size than it used to be.,negative
+39,8,39-8-Food,Food,burgers,"The customer had not eaten the burger yet when posting the review, but was pretty sure it would not taste as good as it should have.",negative
+39,9,39-9-Menu & portions,Menu & portions,burgers,The Zinger piece in the customer's Grand Texas burger from this KFC was pretty small.,negative
+39,10,39-10-Order accuracy,Order accuracy,burger,The customer doubts that this KFC added the correct hot & spicy Zinger variant to their burger.,negative
+40,1,40-1-Food,Food,,The food at this KFC is awesome.,positive
+40,2,40-2-Menu & portions,Menu & portions,bucket,The bucket at this KFC is huge.,positive
+40,3,40-3-Price & value,Price & value,bucket,"The bucket at this KFC costs only 15 €, which the customer finds good value.",positive
+40,4,40-4-Ordering system,Ordering system,ordering kiosks,The ordering machine at this KFC is handy.,positive
+41,1,41-1-Overall,Overall,restaurant,The customer found this KFC amazing and loved it.,positive
+41,2,41-2-Service,Service,,The service at this KFC is at 5-star restaurant level.,positive
+41,3,41-3-Service,Service,staff,The people at this KFC are extraordinarily nice.,positive
+41,4,41-4-Overall,Overall,restaurant,Visiting this KFC was a unique experience for the customer.,positive
+42,1,42-1-Management,Management,,The customer finds the manager at this KFC excellent.,positive
+42,2,42-2-Management,Management,,The manager at this KFC was really nice.,positive
+42,3,42-3-Food,Food,,The food at this KFC is very tasty.,positive
+42,4,42-4-Food,Food,,The food at this KFC is crispy.,positive
+42,5,42-5-Management,Management,staff,This KFC managed to serve hundreds of people even though it was one of its first days.,positive
+42,6,42-6-Service,Service,staff,The staff at this KFC are nice.,positive
+42,7,42-7-Service,Service,staff,The staff at this KFC are hardworking.,positive
+42,8,42-8-Service,Service,staff,"Considering that this is the first KFC in Finland and the staff had to be trained, the customer thinks they are doing one hell of a job.",positive
+43,1,43-1-Food,Food,burgers,"The customer's burger at this KFC was cold, as if they had only warmed the chicken for a minute and taken everything else from the fridge, and even the cheese had not melted.",negative
+43,2,43-2-Service,Service,waiting time,The customer waited a very long time for their food at this KFC even though only one person was ahead of them.,negative
+43,3,43-3-Overall,Overall,restaurant,The customer recommends going to Kotburger across the street instead of this KFC.,negative
+44,1,44-1-Ordering system,Ordering system,ordering kiosks,Ordering and paying at this KFC's self-ordering kiosks was very easy.,positive
+44,2,44-2-Service,Service,staff,This KFC prepared the customer's meal in around 5 minutes.,positive
+44,3,44-3-Food,Food,,The customer's food at this KFC was hot.,positive
+44,4,44-4-Food,Food,,The food at this KFC was delicious.,positive
+44,5,44-5-Food,Food,wings,The chicken wings at this KFC were very tender.,positive
+44,6,44-6-Food,Food,wings,The chicken wings at this KFC tasted so good.,positive
+44,7,44-7-Food,Food,strips,The tenders at this KFC were very tender.,positive
+44,8,44-8-Food,Food,strips,The tenders at this KFC tasted so good.,positive
+44,9,44-9-Overall,Overall,restaurant,The customer will easily go back to this KFC.,positive
+44,10,44-10-Overall,Overall,restaurant,The customer recommends this KFC to everyone.,positive
+45,1,45-1-Service,Service,,The customer waited half an hour outside and then over half an hour inside this KFC and still did not get their food.,negative
+45,2,45-2-Service,Service,staff,The staff at this KFC had no idea what they were doing: they were overwhelmed with orders and could not handle them.,negative
+46,1,46-1-Service,Service,waiting time,"The customer was amazed by the very long queue at this KFC, the first KFC in Finland, and waited many hours to get in.",positive
+47,1,47-1-Overall,Overall,restaurant,The customer finds this KFC bad and thinks twice about visiting it again.,negative
+47,2,47-2-Cleanliness,Cleanliness,restaurant,"There is literally no place to wash your hands at this KFC, so customers cannot wash their hands after eating, even though Finland has plenty of water.",negative
+48,1,48-1-Food,Food,,The food at this KFC was okay.,neutral
+48,2,48-2-Service,Service,,The customer found the service at this KFC bad.,negative
+48,3,48-3-Service,Service,staff,The staff at this KFC did not speak Finnish.,negative
+48,4,48-4-Service,Service,staff,"The staff at this KFC would not take the customer's coupons, saying it was ""due to high demand in orders"", although only 5 orders were pending at the time and few of them big, and they took a first coupon with over 6 orders in it but did not want to take the others.",negative
+49,1,49-1-Food,Food,cheese,The cheese on the customer's cheese burgers at this KFC was not melted.,negative
+49,2,49-2-Food,Food,,The customer's food at this KFC was cold as ice.,negative
+49,3,49-3-Food,Food,burgers,"The chicken on the customer's burger at this KFC was dropping off because it was not placed right, and the burger was hard to even eat.",negative
+49,4,49-4-Service,Service,staff,"The workers at this KFC were speaking, even shouting, in their own mother language in front of customers.",negative
+49,5,49-5-Service,Service,staff,The girl at the cashier was the only staff member at this KFC who was actually nice.,positive
+49,6,49-6-Service,Service,staff,The girl at the cashier was the only staff member at this KFC who knew how to do her job.,positive
+49,7,49-7-Overall,Overall,restaurant,"The customer, who works in the restaurant field themselves, was very disappointed with this KFC.",negative
+49,8,49-8-Overall,Overall,restaurant,The customer is never coming back to this KFC.,negative
+50,1,50-1-Service,Service,,"The service at this KFC is extremely slow and inefficient: every time the customer buys takeaway, the order takes more than 10-15 minutes, and the customer laughs at the idea of calling this fast food.",negative
+51,1,51-1-Service,Service,staff,The staff at this KFC do not pay attention to the queue of people standing outside the outlet.,negative
+51,2,51-2-Service,Service,waiting time,The customer waited more than 15 minutes at this KFC.,negative
+51,3,51-3-Service,Service,staff,The staff at this KFC did not let the people standing in the queue in even though half of the seats were vacant.,negative
+51,4,51-4-Service,Service,waiting time,The queue problem at this KFC did not happen on the customer's last visit.,negative
+51,5,51-5-Management,Management,,This KFC needs better management.,negative
+51,6,51-6-Overall,Overall,restaurant,"Despite loving KFC, the customer is now heading to a different place instead of this KFC.",negative
+52,1,52-1-Overall,Overall,restaurant,"This KFC is disappointing, and the customer finds it a shame that the Itis restaurant does not live up to the KFC brand promise.",negative
+52,2,52-2-Ordering system,Ordering system,menu,At this KFC the menu is only available at the self-service screens.,negative
+52,3,52-3-Service,Service,staff,The staff at the desk at this KFC was not really helpful.,negative
+52,4,52-4-Price & value,Price & value,food,The food at this KFC is expensive for its quality.,negative
+52,5,52-5-Service,Service,,The customer finds the service the worst thing about this KFC and thinks the restaurant should invest in customer service.,negative
+52,6,52-6-Service,Service,staff,The staff at this KFC did not greet the customer or say thank you.,negative
+52,7,52-7-Service,Service,staff,"When the customer asked for someone to come clean the tables, the staff's reply at this KFC was ""isn't there any clean ones"".",negative
+52,8,52-8-Cleanliness,Cleanliness,tables,"Nobody checked the tables at this KFC for 30 minutes, so the customer cleaned a table themselves to be able to eat there, and the customer thinks the restaurant should invest in cleanliness.",negative
+52,9,52-9-Menu & portions,Menu & portions,menu variety,"The menu at this KFC is limited compared to other KFCs around the world, with no coleslaw or mashed potatoes.",negative
+53,1,53-1-Food,Food,,The customer never got hot food served at this KFC.,negative
+53,2,53-2-Food,Food,fries,The fries at this KFC were soggy.,negative
+53,3,53-3-Food,Food,,The food at this KFC tastes average.,neutral
+53,4,53-4-Service,Service,staff,The staff at this KFC were rude.,negative
+53,5,53-5-Ordering system,Ordering system,order display screens,The order display screen at this KFC does not work.,negative
+53,6,53-6-Service,Service,staff,"Staff at this KFC scream for order numbers, which is hard for non-Finnish speakers to understand.",negative
+53,7,53-7-Cleanliness,Cleanliness,floor,The floors at this KFC are dirty.,negative
+53,8,53-8-Place,Place,atmosphere,The ambience at this KFC is below average.,negative
+53,9,53-9-Overall,Overall,restaurant,The customer sees no reason to return to this KFC.,negative
+54,1,54-1-Food,Food,strips,The chicken strips at this KFC were undercooked.,negative
+54,1,54-1-Food safety,Food safety,chicken strips,The chicken strips at this KFC were undercooked.,negative
+54,2,54-2-Food,Food,strips,The chicken strips at this KFC were extremely salty.,negative
+54,3,54-3-Menu & portions,Menu & portions,drinks,The kiwi juice the customer ordered at this KFC was 80% ice and only 20% juice.,negative
+54,4,54-4-Overall,Overall,restaurant,The customer will never go to KFC in Finland again after this visit.,negative
+54,5,54-5-Overall,Overall,restaurant,This KFC gives the KFC brand a very bad reputation.,negative
+54,6,54-6-Price & value,Price & value,restaurant,The customer says their money spent at this KFC was wasted.,negative
+55,1,55-1-Food,Food,,The customer has been way more disappointed by the flavour at KFC in other countries than at this KFC.,positive
+55,2,55-2-Food,Food,,"Although the food at this KFC will never taste like KFC in the US, the customer found it still good.",positive
+55,3,55-3-Food,Food,,The customer's son loved the food at this KFC.,positive
+55,4,55-4-Management,Management,staff,"This KFC's one big issue is that it lacks staff to deal with the demand, and the customer says it needs to hire more people.",negative
+55,5,55-5-Service,Service,waiting time,"The customer had to wait 30 minutes for their meal of 2 legs, fries and soda at this KFC.",negative
+55,6,55-6-Management,Management,staff,"The customer is not surprised by the lack of staff at this KFC because they believe the American company only cares about profits and not at all about its staff or customers, and supposes the company brought its values along with the secret recipe.",negative
+56,1,56-1-Overall,Overall,restaurant,The customer had a bad experience at this KFC and will never come back.,negative
+57,1,57-1-Service,Service,waiting time,"The customer and their pregnant wife queued for 3 hours at this newly opened KFC, 1 hour in the cold wind outside, 1.5 hours in the building and half an hour in the shop for pickup, much longer than they expected.",negative
+57,2,57-2-Order accuracy,Order accuracy,order,"The customer ordered Hot and Spicy Wings at this KFC but was given Crispy Strips, which are not wings; even the printed ticket showed the wrong item, and the customer puts it down to an error in the ordering machine.",negative
+57,3,57-3-Ordering system,Ordering system,ordering kiosks,"The ordering machine at this KFC wrongly shows Hot and Spicy Strips as 'Hot and Spicy Wings' on its English menu, and the customer saw 'Wings' on the order summary too, while the online menu lists only Hot and Spicy Strips; the customer thinks no one has noticed because the English menu is used less than the Finnish one.",negative
+57,4,57-4-Ordering system,Ordering system,ordering kiosks,"The ordering machine at this KFC warned the customer that it would cancel the order if they did not act quickly, so they picked the Hot and Spicy Wings.",negative
+57,5,57-5-Menu & portions,Menu & portions,menu variety,The customer wanted spicy wings but could not tell from the menu whether the 'Hot Wings' at this KFC are spicy.,neutral
+57,6,57-6-Price & value,Price & value,wings,"The customer wondered why 'Hot and Spicy Wings' cost about €18 at this KFC while 'Hot Wings' cost €13, as the two only differ in flavour.",neutral
+57,7,57-7-Management,Management,staff,"The staff at this newly opened KFC worked at a peaceful pace and were not fast enough to handle the customer load compared with McDonald's or Burger King, even though more staff were working than at McDonald's; the customer thinks the staff and management are not prepared for the opening rush, which KFC should have experience with.",negative
+57,7,57-7-Service,Service,staff,"The staff at this newly opened KFC worked at a peaceful pace and were not fast enough to handle the customer load compared with McDonald's or Burger King, even though more staff were working than at McDonald's; the customer thinks the staff and management are not prepared for the opening rush, which KFC should have experience with.",negative
+57,8,57-8-Overall,Overall,restaurant,"The visit to this KFC left the customer angry, frustrated and disappointed.",negative
+57,9,57-9-Overall,Overall,restaurant,The customer warns other customers to be aware of the problems at this KFC.,negative
+57,10,57-10-Overall,Overall,restaurant,The customer will not go back to this KFC until the opening rush is over.,negative
+58,1,58-1-Food,Food,wings,The wings at this KFC are very good.,positive
+58,2,58-2-Food,Food,drumsticks,The drums at this KFC were a bit soggy.,neutral
+58,3,58-3-Food,Food,strips,The strips at this KFC were a bit dry.,neutral
+58,4,58-4-Food,Food,,The taste of the food at this KFC was very good anyway.,positive
+58,5,58-5-Food,Food,,The customer found the food at this KFC decent.,neutral
+58,6,58-6-Place,Place,space,"This KFC is far too crowded for anyone to have a comfortable time there, and the customer wonders why this first KFC in Finland did not choose a bigger property.",negative
+59,1,59-1-Service,Service,waiting time,There was a long queue at this KFC.,negative
+59,2,59-2-Service,Service,,Customer service via social media at this KFC is basically non-existent: the customer tried to contact them on Facebook and got no answer.,negative
+59,3,59-3-Order accuracy,Order accuracy,bucket,The customer's family bucket at this KFC did not match the description and had 5 pieces missing.,negative
+59,4,59-4-Food,Food,fillets,The customer questions whether the fillets at this KFC are supposed to be spicy.,neutral
+59,5,59-5-Food,Food,,The food at this KFC was decent.,neutral
+60,1,60-1-Service,Service,,"The customer waited 50 minutes for their order at this KFC, and they found the wait unjustified because the place did not seem crowded.",negative
+60,2,60-2-Food,Food,strips,"The chicken strips at this KFC taste nothing like the ones at other KFC locations (e.g. Poland, Lithuania, Slovakia, Thailand), and the customer believes they are not even made with the same batter.",negative
+60,3,60-3-Food,Food,strips,The chicken strips at this KFC were way too hard.,negative
+60,4,60-4-Food,Food,strips,The chicken strips at this KFC were way too salty.,negative
+60,5,60-5-Food,Food,fries,The fries at this KFC were fresh.,positive
+60,6,60-6-Food,Food,fries,The fries at this KFC were tasty.,positive
+60,7,60-7-Food,Food,wings,The chicken wings at this KFC were fine.,neutral
+60,8,60-8-Price & value,Price & value,restaurant,The customer found this KFC really not worth the wait.,negative
+61,1,61-1-Food,Food,food handling,"The customer saw an employee at this KFC playing with a burger on the food counter, thinks it might have been dirty, and questions whether the staff want to make customers sick or even spit on the food.",negative
+61,1,61-1-Food safety,Food safety,food,"The customer saw an employee at this KFC playing with a burger on the food counter, thinks it might have been dirty, and questions whether the staff want to make customers sick or even spit on the food.",negative
+61,2,61-2-Food safety,Food safety,,"The customer thinks this KFC's food safety practices fall short, because following hygiene rules means more than washing hands only.",negative
+61,3,61-3-Service,Service,staff,"When the customer raised the problem with the burger, other employees at this KFC corrected the situation and gave the customer a new burger.",positive
+61,4,61-4-Service,Service,staff,The staff gave the customer no apology when they corrected the situation with the burger.,negative
+61,5,61-5-Overall,Overall,restaurant,"The customer is really disappointed with this KFC, Finland's first KFC, and does not recommend the place.",negative
+61,6,61-6-Food,Food,burgers,The chicken burger the customer got at this KFC was cold.,negative
+61,7,61-7-Food,Food,chicken,The chicken in the customer's chicken burger at this KFC was raw.,negative
+61,7,61-7-Food safety,Food safety,chicken,The chicken in the customer's chicken burger at this KFC was raw.,negative
+61,8,61-8-Food,Food,fries,The fries the customer got at this KFC were tasteless.,negative
+61,9,61-9-Service,Service,,"The customer service at this KFC was ok, though the customer thinks it could be improved.",neutral
+61,10,61-10-Cleanliness,Cleanliness,restaurant,This KFC is sometimes clean and sometimes not clean.,negative
+62,1,62-1-Food safety,Food safety,wings,"The customer loves hot wings but has been vomiting and feeling sick after eating the chicken wings at this KFC, which has happened after every 3 visits, and since they have no food allergies they believe there is definitely something in the food.",negative
+62,2,62-2-Food,Food,wings,"Despite making them sick, the customer finds the chicken wings at this KFC tasty.",positive
+63,1,63-1-Food,Food,,"The food at this KFC tastes different every visit, sometimes very salty and sometimes very spicy, even though the customer does not order chilli.",negative
+63,2,63-2-Cleanliness,Cleanliness,restaurant,This KFC is dirty.,negative
+63,3,63-3-Food,Food,,The customer does not enjoy the food at this KFC.,negative
+63,4,63-4-Overall,Overall,restaurant,"Although the customer has to visit this KFC because of their son, they do not think they will go there anymore.",negative
+64,1,64-1-Cleanliness,Cleanliness,tables,The tables at this KFC are not clean.,negative
+64,2,64-2-Cleanliness,Cleanliness,floor,The floor at this KFC is not clean.,negative
+65,1,65-1-Overall,Overall,restaurant,"The customer would give this KFC zero stars, would not recommend anyone to visit KFC Finland, and has definitely lost their taste for KFC Finland.",negative
+65,2,65-2-Food,Food,chicken,"On the customer's last visit, the fried chicken at this KFC was soft and juicy, which the customer puts down to the place being quite crowded.",positive
+65,3,65-3-Food,Food,chicken,The chicken in the bucket the customer ordered at this KFC today tasted terrible.,negative
+65,4,65-4-Food safety,Food safety,chicken,"The customer, who has worked many years in fast food, believes this KFC kept the fried chicken in their bucket over its time limit and did not throw it away.",negative
+65,5,65-5-Food,Food,chicken,The fried chicken in the customer's bucket was not even warm.,negative
+65,6,65-6-Food,Food,chicken,"The fried chicken in the customer's bucket was terribly dry, like old chewing gum.",negative
+65,7,65-7-Food,Food,chicken,"The fried chicken in the customer's bucket was dark, which the customer believes is because it was fried in old oil.",negative
+65,7,65-7-Food safety,Food safety,chicken,"The fried chicken in the customer's bucket was dark, which the customer believes is because it was fried in old oil.",negative
+66,1,66-1-Food,Food,chicken,The chicken at this KFC was so tasteless that the customer took one bite and could not take another.,negative
+66,2,66-2-Food,Food,chicken skin,"The skin of the chicken at this KFC, which is supposed to be crispy, was soaking in oil.",negative
+66,3,66-3-Food,Food,fries,The fries at this KFC were so thick that the inside was raw potato mush.,negative
+66,4,66-4-Food,Food,drinks,The Coca-Cola at this KFC was good.,positive
+66,5,66-5-Overall,Overall,restaurant,"The customer says to come to this KFC for the drinks, not for the food.",negative
+67,1,67-1-Overall,Overall,restaurant,This KFC is horrible and the customer would not recommend it.,negative
+67,2,67-2-Food,Food,chicken,"The chicken at this KFC was very low quality, lower than the customer expected.",negative
+67,3,67-3-Price & value,Price & value,restaurant,This KFC is very expensive.,negative
+67,4,67-4-Food,Food,drumsticks,The drumsticks at this KFC tasted like old fish.,negative
+67,5,67-5-Food,Food,strips,The chicken strips at this KFC were dry.,negative
+67,6,67-6-Food,Food,strips,The crust of the chicken strips at this KFC was hard.,negative
+67,7,67-7-Extras,Extras,sauces,"This KFC does not have a ketchup dispenser, which is standard in almost all Finnish fast food restaurants.",negative
+67,8,67-8-Overall,Overall,restaurant,KFC in Spain is much better than this KFC.,negative
+68,1,68-1-Service,Service,,"The service at this KFC is quite slow: food takes a long time to make, slower than at KFCs the customer has visited around the world, and on their Saturday visit almost no table in the restaurant had its food yet, everyone was waiting.",negative
+69,1,69-1-Overall,Overall,restaurant,The customer's visit to this KFC was a very bad experience and left them very disappointed.,negative
+69,2,69-2-Service,Service,waiting time,"The customer waited an hour and a half for their food on a Monday night, which they found tolerable.",neutral
+69,3,69-3-Order accuracy,Order accuracy,fries,"The customer's family bucket order from this KFC was missing the french fries, which they only found after getting home.",negative
+69,4,69-4-Cleanliness,Cleanliness,restaurant,"The customer is most worried about the hygiene at this KFC because they and their friend had to go to the toilet repeatedly after eating there, and other reviews show they are not the only ones.",negative
+69,4,69-4-Food safety,Food safety,food,"The customer is most worried about the hygiene at this KFC because they and their friend had to go to the toilet repeatedly after eating there, and other reviews show they are not the only ones.",negative
+70,1,70-1-Service,Service,,The customer service at this KFC was awful and unprofessional.,negative
+70,2,70-2-Service,Service,staff,The staff at this KFC insisted on talking Finnish even though they knew the language the customer speaks.,negative
+70,3,70-3-Extras,Extras,sauces,"This KFC had no ketchup at all, so the customer's fries came with none, which the customer calls a total mess for a fast food restaurant like KFC.",negative
+70,4,70-4-Service,Service,staff,"The customer had to insist to get a tiny ketchup at this KFC, and the staff would not give any more.",negative
+70,5,70-5-Overall,Overall,restaurant,"The customer's experience at this KFC was awful, a total mess.",negative
+71,1,71-1-Food,Food,,The food at this KFC was dry.,negative
+71,2,71-2-Menu & portions,Menu & portions,missing items,"This KFC had no cookies at all, unlike KFC in Germany, whose cookies the customer found the best they have ever had.",negative
+71,3,71-3-Menu & portions,Menu & portions,dietary options,The only gluten-free option at this KFC is fries.,negative
+72,1,72-1-Food,Food,,The food at this KFC tastes good.,positive
+72,2,72-2-Service,Service,waiting time,The waiting time at this KFC can be 1 hour or more during rush hours.,negative
+73,1,73-1-Service,Service,waiting time,"At the beginning the queues at this KFC were very long and customers had to wait a while for their orders, which the customer found understandable because the staff were working as fast as humanly possible.",neutral
+73,2,73-2-Service,Service,waiting time,Nowadays the long queues at this KFC are gone.,positive
+73,3,73-3-Service,Service,staff,Nowadays the staff at this KFC have become beyond slow.,negative
+73,4,73-4-Management,Management,staff,"Only one person packs the orders at this KFC, and only from time to time.",negative
+73,5,73-5-Service,Service,staff,Another staff member at this KFC mostly hangs around doing nothing instead of helping to pack the orders.,negative
+73,6,73-6-Service,Service,waiting time,"The customer has been waiting almost 40 minutes for their order at this KFC, with 8 orders ahead of them, and still has not received it.",negative
+74,1,74-1-Service,Service,staff,"The customer made a 1-hour commute to try this KFC and was turned away at 21:35 because the staff said it closes at 21:30, even though the website and the door say it is open until 22:00, and the customer thinks either the company should correct the closing time on the door and website or the staff want to go home early.",negative
+74,1,74-1-Management,Management,staff,"The customer made a 1-hour commute to try this KFC and was turned away at 21:35 because the staff said it closes at 21:30, even though the website and the door say it is open until 22:00, and the customer thinks either the company should correct the closing time on the door and website or the staff want to go home early.",negative
+74,2,74-2-Service,Service,staff,The customer saw two lazy staff members standing in a corner talking at this KFC while they were turned away.,negative
+75,1,75-1-Overall,Overall,restaurant,The customer had a bad experience at this KFC and will not return.,negative
+75,2,75-2-Order accuracy,Order accuracy,order,The customer received a different product than the one they ordered at this KFC.,negative
+75,3,75-3-Food,Food,strips,The flavour of the strips at this KFC was not proper compared with KFC in other countries.,negative
+75,4,75-4-Management,Management,staff,"This KFC has too many kitchen staff but low efficiency compared with its competition: one girl stood at the payment counter with nothing to do because everyone paid at the vending machines, and the customer thinks she could be given more tasks.",negative
+75,5,75-5-Management,Management,staff,"A staff member at this KFC shouts the ready order numbers for pickup, which the customer thinks is bad for her health.",negative
+76,1,76-1-Overall,Overall,restaurant,This KFC was generally disappointing and the visit one of the customer's worst experiences.,negative
+76,2,76-2-Food,Food,chicken,"The chickens at this KFC are uncooked, which the customer found out after first being surprised at how fast the food is served.",negative
+76,2,76-2-Food safety,Food safety,chicken,"The chickens at this KFC are uncooked, which the customer found out after first being surprised at how fast the food is served.",negative
+76,3,76-3-Food,Food,burgers,The burgers at this KFC taste a little better than the chicken there.,neutral
+76,4,76-4-Food,Food,,The food at this KFC is very different from what the customer has tried at KFC in other countries.,negative
+76,5,76-5-Price & value,Price & value,restaurant,The customer considers the money spent at this KFC wasted.,negative
+77,1,77-1-Service,Service,staff,The customer is always served quickly at this KFC.,positive
+77,2,77-2-Food,Food,,The food at this KFC was good.,positive
+77,3,77-3-Food,Food,apple pie,The apple pie at this KFC was especially good.,positive
+78,1,78-1-Service,Service,waiting time,"On the customer's first visit, 2 weeks after this KFC opened, they waited around 40 minutes for their order, which they found totally acceptable and understandable because the place had just opened.",neutral
+78,2,78-2-Food,Food,,The food the customer had on their first visit at this KFC tasted good.,positive
+78,3,78-3-Food safety,Food safety,food,"The customer got an upset stomach after eating at this KFC, for the first time in their life from a fast food restaurant.",negative
+78,4,78-4-Service,Service,,"On the customer's second visit, well over a month after opening, it still took 40 minutes after placing the order to get their food even though the queue was much shorter, which the customer found most infuriating.",negative
+78,5,78-5-Management,Management,operations,This KFC seems inefficient and still has not learned to do things quickly.,negative
+78,6,78-6-Service,Service,staff,The employees at this KFC often just joke with one another.,negative
+78,7,78-7-Cleanliness,Cleanliness,staff,The employees at this KFC wear their masks under their noses.,negative
+78,8,78-8-Service,Service,staff,At times the employees at this KFC do not take care of the people waiting in line to let them in.,negative
+78,9,78-9-Management,Management,,The management at this KFC is embarrassingly unprofessional compared with how other fast food chains are managed.,negative
+78,10,78-10-Food,Food,,The food at this KFC tastes pretty authentic to KFC abroad.,positive
+78,11,78-11-Overall,Overall,restaurant,"The customer is sad that the food at this KFC, which tastes pretty authentic to KFC abroad, is let down by how badly the restaurant is run.",negative
+79,1,79-1-Service,Service,waiting time,The customer waited over 2 hours for their takeaway at this KFC.,negative
+79,2,79-2-Service,Service,staff,"The customer got a parking ticket because the staff would not let them back into this KFC, so they could not get out.",negative
+79,3,79-3-Overall,Overall,restaurant,"The customer tells others not to come to this KFC for the next few months until it sorts out how to handle basic customer service, and says the Colonel would be ashamed.",negative
+79,4,79-4-Management,Management,staff,"The staff at this KFC do not know how to prioritize customers and pick easy orders first over others, as the customer saw during their 2-hour wait.",negative
+80,1,80-1-Service,Service,staff,The staff at this KFC were not being active: the customer had to ask again and again about their missing food.,negative
+80,2,80-2-Order accuracy,Order accuracy,fries,One of the customer's fries was missing at this KFC and they had to ask for it.,negative
+80,3,80-3-Order accuracy,Order accuracy,chicken,The customer's chicken was missing at this KFC and they had to ask for it.,negative
+80,4,80-4-Order accuracy,Order accuracy,drink,The customer got plain water instead of the apricot water they ordered and had to ask about it.,negative
+80,5,80-5-Food,Food,chicken,"The customer's chicken at this KFC was cold, which they think is because it had been on the shelf for quite a long time.",negative
+80,6,80-6-Service,Service,staff,"The staff at this KFC did not even apologize, even though the customer had to ask again and again about their missing food.",negative
+80,7,80-7-Overall,Overall,restaurant,The customer's visit to this KFC was not really good.,negative
+81,1,81-1-Place,Place,space,"This KFC is too crowded, with people in one row and no clear queue especially near the entrance, and the messy queuing order squeezes customers closely together, which the customer found very uncomfortable, especially at this special period.",negative
+81,2,81-2-Management,Management,,There are no managers at this KFC to maintain the queuing order.,negative
+81,3,81-3-Overall,Overall,restaurant,The customer will never go to this KFC again.,negative
+82,1,82-1-Service,Service,waiting time,The customer waited 2 hours for their order at this KFC.,negative
+82,2,82-2-Management,Management,equipment,"An employee announced that the only machine that can prepare chicken at this KFC was broken, so the restaurant could not fulfill orders.",negative
+82,3,82-3-Service,Service,waiting time,"The customer paid at this KFC and, after waiting 2 hours, left home without getting any food.",negative
+83,1,83-1-Overall,Overall,restaurant,"This KFC is by far the worst the customer has ever had, and they are absolutely disappointed.",negative
+83,2,83-2-Food,Food,chicken,The chicken at this KFC is mostly fried batter instead of actual chicken.,negative
+83,3,83-3-Food,Food,wings,"The customer was served cold wings inside this KFC, which they find impossible to explain since the wings should come out of a warmer or at least the pressure frier.",negative
+84,1,84-1-Service,Service,,The service at this KFC was too long.,negative
+84,2,84-2-Food,Food,,"The food at this KFC was made unchecked, without anyone checking it.",negative
+84,3,84-3-Menu & portions,Menu & portions,toppings,The customer's food from this KFC had barely any toppings.,negative
+84,4,84-4-Food,Food,,The customer's food from this KFC was a bit burnt on the side.,neutral
+84,5,84-5-Service,Service,staff,The customer calls the workers at this KFC stupid.,negative
+84,6,84-6-Price & value,Price & value,prices,The customer calls the prices at this KFC stupid.,negative
+85,1,85-1-Order accuracy,Order accuracy,order,"The customer's to-go order of 3 drumsticks from this KFC had only 2 drumsticks in the container when they opened it, so they recommend checking the food on site before leaving.",negative
+85,2,85-2-Service,Service,staff,"The customer believes this KFC's staff should not have miscounted such a small order when all the staff looked free, and doubts they can even give customers the correct number of strips or wings in a bucket.",negative
+85,3,85-3-Food,Food,drumsticks,"The customer's drumsticks at this KFC looked much darker than the picture on the menu, and they suspect the cooking oil may have been overused.",negative
+86,1,86-1-Food safety,Food safety,chicken,The customer got a severe stomach problem after eating at this KFC.,negative
+86,2,86-2-Overall,Overall,restaurant,This KFC is the worst of all the KFCs the customer has tried in Europe.,negative
+86,3,86-3-Food,Food,chicken,"The chicken at this KFC is not fresh: the drumsticks tasted like rotten chicken prepared centuries before and refried after ordering, and the customer asks for fresh chicken, which they would wait even another hour for, because they don't want to spend the rest of their days in the toilet from eating it.",negative
+86,3,86-3-Food safety,Food safety,chicken,"The chicken at this KFC is not fresh: the drumsticks tasted like rotten chicken prepared centuries before and refried after ordering, and the customer asks for fresh chicken, which they would wait even another hour for, because they don't want to spend the rest of their days in the toilet from eating it.",negative
+86,4,86-4-Food,Food,strips,The strips at this KFC were dry.,negative
+86,5,86-5-Food,Food,wings,The wings at this KFC were okay.,neutral
+86,6,86-6-Management,Management,operations,"The customer thinks this KFC, the first in the country, should have been prepared for the hype of a new restaurant.",negative
+86,7,86-7-Food safety,Food safety,,The food hygiene at this KFC is poor.,negative
+86,8,86-8-Service,Service,,The customer has to wait 1 hour after ordering at this KFC.,negative
+87,1,87-1-Service,Service,staff,The customer was served quickly at this KFC.,positive
+87,2,87-2-Service,Service,staff,The staff at this KFC are nice and friendly.,positive
+88,1,88-1-Food,Food,wings,"The spicy chicken wings at this KFC are not spicy at all, just like normal chicken wings.",negative
+88,2,88-2-Order accuracy,Order accuracy,dips,"The customer ordered two different dips through this KFC's kiosk but got two of the same dip, because the dip they ordered was not available.",negative
+88,3,88-3-Ordering system,Ordering system,ordering kiosks,This KFC's ordering kiosk does not show when items are out of stock.,negative
+89,1,89-1-Food,Food,chicken,The chicken at this KFC was stale.,negative
+89,2,89-2-Food,Food,chicken,The chicken at this KFC was cold.,negative
+89,3,89-3-Food,Food,chicken,The chicken at this KFC was dry.,negative
+89,4,89-4-Price & value,Price & value,food,The food at this KFC is not worth the price.,negative
+89,5,89-5-Order accuracy,Order accuracy,drink,"The customer's Pepsi at this KFC tasted like Pepsi Max, and a new drink they got had the same issue.",negative
+89,6,89-6-Service,Service,packing,The customer's Zinger Deluxe burger looked like it had been just thrown into the box.,negative
+89,7,89-7-Price & value,Price & value,food,"For the same price, one can get a better and nicer meal at other places than at this KFC.",negative
+90,1,90-1-Food,Food,,The quality at this KFC is a little better than at the KFC in Sello.,neutral
+90,2,90-2-Cleanliness,Cleanliness,restaurant,"This KFC, like the KFC in Sello, felt a little unhygienic.",neutral
+90,3,90-3-Place,Place,space,"This KFC, like the KFC in Sello, feels gloomy, as if people went there for funeral food.",negative
+91,1,91-1-Service,Service,waiting time,"The customer waited 30 minutes to order at this KFC even though all ordering was on automated machines that no one was using, which they believe is deliberate forced queuing to make the place look busy and generate interest.",negative
+91,2,91-2-Service,Service,waiting time,"The customer waited 45 minutes for their food after ordering, even though the visit was at 3.30pm, and cannot imagine how much worse it would be at an actual eating time.",negative
+91,3,91-3-Order accuracy,Order accuracy,order,"The customer's takeaway order from this KFC was missing a burger, which they found when they opened it at home.",negative
+91,4,91-4-Management,Management,staff,This KFC has low staffing levels.,negative
+91,5,91-5-Overall,Overall,restaurant,"The customer found their whole experience at this KFC horrendous and the worst they have ever had, calling it the most incompetent, amateurish KFC setup they have experienced.",negative
+91,6,91-6-Overall,Overall,restaurant,The customer tells others not to go to this KFC unless they have an entire day to waste and want to test how stressed they can get.,negative
+91,7,91-7-Food,Food,,The food at this KFC was ok.,neutral
+91,8,91-8-Overall,Overall,restaurant,The customer will never go back to this KFC.,negative
+92,1,92-1-Service,Service,,The service at this KFC is very slow and it took the customer a very long time to get their food ready.,negative
+92,2,92-2-Place,Place,seating,This KFC does not have enough seating for people to enjoy their meals.,negative
+92,3,92-3-Cleanliness,Cleanliness,staff,The cleaning at this KFC is very bad and slow.,negative
+92,4,92-4-Cleanliness,Cleanliness,trash cans,The trash cans at this KFC are always full.,negative
+92,5,92-5-Food,Food,drumsticks,The drumsticks at this KFC absorbed a lot of oil.,negative
+92,6,92-6-Food,Food,strips,The strips at this KFC were good.,positive
+92,7,92-7-Food,Food,wings,The wings at this KFC were good.,positive
+93,1,93-1-Food,Food,,"As an American who grew up eating KFC, the customer is very disappointed that the food at this KFC tastes literally nothing like the KFC they grew up with.",negative
+93,2,93-2-Food,Food,strips,The crispy strips at this KFC were so hard the customer could have broken a tooth on them.,negative
+93,3,93-3-Food,Food,,The food at this KFC tastes worse than most fried chicken the customer has tasted in Finland.,negative
+93,4,93-4-Price & value,Price & value,sauce,"A sauce costs 70 cents at this KFC, which the customer would never pay in America.",negative
+94,1,94-1-Management,Management,operations,This KFC did not open at its posted Easter holiday time of 11:00: at 11:25 the staff were still casually wiping the tables.,negative
+95,1,95-1-Service,Service,,The customer was really disappointed with the service at this KFC.,negative
+95,2,95-2-Extras,Extras,cutlery,The customer's Caesar salad from this KFC came without cutlery.,negative
+95,3,95-3-Service,Service,staff,"When the customer asked for cutlery, the staff at this KFC said they had no fork and told them to eat however they could.",negative
+96,1,96-1-Overall,Overall,restaurant,The customer's two visits to this KFC were both not good.,negative
+96,2,96-2-Menu & portions,Menu & portions,fries,"On the customer's first visit, shortly after this KFC opened, they wanted to order meals but there were no fries.",negative
+96,3,96-3-Menu & portions,Menu & portions,kids portions,"Because kids portions at this KFC are only sold as part of a meal and there were no fries, the customer had to buy adult portions for their son.",negative
+96,4,96-4-Price & value,Price & value,portions,"Buying adult portions instead of the unavailable meals cost the customer way more, and they do not understand why this KFC could not just charge the meal price and leave out the fries.",negative
+96,5,96-5-Order accuracy,Order accuracy,order,"On the customer's first visit to this KFC, the order was wrong.",negative
+96,6,96-6-Service,Service,waiting time,The customer was told it would take over 30 minutes to replace their wrong order at this KFC.,negative
+96,7,96-7-Order accuracy,Order accuracy,order,"On the customer's second visit to this KFC, the order was right.",neutral
+96,8,96-8-Food,Food,,The food on the customer's second visit to this KFC was cold.,negative
+96,9,96-9-Food safety,Food safety,kitchen worker,"A kitchen worker at this KFC played on her phone the whole time while wearing her food-making gloves, before going back to making food.",negative
+96,10,96-10-Overall,Overall,restaurant,The customer had high hopes for this KFC but is not sure whether they will give this location a third chance.,negative
+97,1,97-1-Overall,Overall,restaurant,"The customer had been looking forward to trying the original KFC at this place, but the visit did not live up to it.",negative
+97,2,97-2-Service,Service,,"The service at this KFC was very poor, with no warm welcome at the kiosk.",negative
+97,3,97-3-Cleanliness,Cleanliness,restaurant,This KFC was not clean at all.,negative
+97,4,97-4-Food,Food,chicken,The chicken at this KFC was not cooked properly and was drenched in oil.,negative
+97,5,97-5-Food,Food,fries,"The fries at this KFC were not cooked properly, smelling and tasting of plain potato.",negative
+97,6,97-6-Overall,Overall,restaurant,"The customer would recommend other fast food places such as Burger King, McDonald's and Hesburger, which they have seen swarming with people, instead of this KFC.",negative
+97,7,97-7-Overall,Overall,restaurant,The customer will not visit this KFC in Itäkeskus again.,negative
+98,1,98-1-Service,Service,,"The customer had been waiting 54 minutes for their order at this KFC, which they call possibly the slowest KFC in the universe.",negative
+98,2,98-2-Service,Service,staff,"The customer believes the kitchen staff at this KFC are much slower than KFC's service in the UK, and that waiting times and queues would be shorter if the kitchen staff sped up.",negative
+98,3,98-3-Cleanliness,Cleanliness,tables,"No one came out to wipe the tables at this KFC for a whole hour, even in Corona times.",negative
+99,1,99-1-Delivery & takeout,Delivery & takeout,delivery time,"The customer's delivery from this KFC came really fast, within 10 minutes.",positive
+99,2,99-2-Delivery & takeout,Delivery & takeout,food condition,The food in the customer's delivery from this KFC was cold.,negative
+99,3,99-3-Food,Food,,The food in the customer's delivery from this KFC was not tasty at all.,negative
+99,4,99-4-Overall,Overall,restaurant,"The customer was really disappointed with this KFC, although they had been so excited to try KFC in Finland, and they will never go back.",negative
+100,1,100-1-Service,Service,staff,"The staff at this KFC have a very bad attitude and talk to customers rudely, giving very bad customer service.",negative
+100,2,100-2-Overall,Overall,restaurant,This KFC is the worst place the customer has visited in Helsinki.,negative
+101,1,101-1-Food,Food,,Everything the customer ate at this KFC was delicious.,positive
+101,2,101-2-Service,Service,staff,"Manager Ajay Sharma at this KFC helped the customer understand their food choice, and the customer is happy with such staff.",positive
+102,1,102-1-Food,Food,chicken,The chicken at this KFC is tasty.,positive
+102,2,102-2-Food,Food,burgers,The burgers at this KFC are tasty.,positive
+102,3,102-3-Place,Place,space,"This KFC gets quite crowded, which the customer thinks is because there are so few locations in Finland.",negative
+102,4,102-4-Service,Service,waiting time,"Orders at this KFC take a while to complete, which the customer thinks is because there are so few locations in Finland.",negative
+102,5,102-5-Overall,Overall,restaurant,The customer recommends visiting this KFC if you have time to wait.,positive
+103,1,103-1-Service,Service,,The customer waited 15 minutes at this KFC.,negative
+103,2,103-2-Menu & portions,Menu & portions,menu variety,"After waiting, the customer was told at the counter that this KFC had nothing to sell, which the customer found very disappointing and could not believe.",negative
+103,3,103-3-Management,Management,operations,The customer believes this KFC is not intending to keep running the place.,negative
+104,1,104-1-Service,Service,waiting time,The customer had to wait over an hour for their food at this KFC.,negative
+104,2,104-2-Service,Service,waiting time,"The customer, who was first in the queue, kept seeing people who ordered after them get their food first, which they found unfair since their order was just 2 burgers and a wrap.",negative
+104,3,104-3-Overall,Overall,restaurant,The customer will sadly not eat at this KFC again.,negative
+104,4,104-4-Place,Place,seating,This KFC does not have enough chairs.,negative
+105,1,105-1-Food,Food,chicken,"The customer got massive amounts of dry, hard chicken at this KFC.",negative
+105,2,105-2-Food,Food,chicken,The chicken at this KFC just tasted like ordinary chicken.,negative
+105,3,105-3-Overall,Overall,restaurant,The customer calls this KFC the biggest overhype fail since Cyberpunk 2077.,negative
+105,4,105-4-Overall,Overall,restaurant,The customer does not believe anyone would queue for this KFC twice.,negative
+106,1,106-1-Food,Food,chicken,"The customer was not satisfied at all with this KFC: the chicken tastes just like normal chicken, and in their opinion it is all about the brand.",negative
+106,2,106-2-Menu & portions,Menu & portions,missing items,"This KFC does not include gravy with the meal, unlike KFC in other countries where gravy is included as standard.",negative
+106,3,106-3-Menu & portions,Menu & portions,menu variety,The selection of mash potato at this KFC is limited.,negative
+106,4,106-4-Overall,Overall,restaurant,"KFC in New Zealand, Australia and the Philippines is a bit more satisfying than this KFC in Finland.",neutral
+106,5,106-5-Service,Service,staff,The staff at this KFC are not efficient and need more training.,negative
+107,1,107-1-Food,Food,chicken,The chicken at this KFC was okay.,neutral
+107,2,107-2-Food,Food,chicken,The chicken at this KFC seemed undercooked and could have been cooked more.,negative
+107,2,107-2-Food safety,Food safety,chicken,The chicken at this KFC seemed undercooked and could have been cooked more.,negative
+107,3,107-3-Food,Food,drinks,The Jaffa soft drink at this KFC was a bit tasteless.,neutral
+107,4,107-4-Food,Food,drinks,The Pepsi at this KFC was a bit better than the Jaffa.,neutral
+107,5,107-5-Place,Place,space,This KFC was fairly busy when the customer visited.,neutral
+107,6,107-6-Place,Place,space,This KFC was fairly loud when the customer visited.,neutral
+107,7,107-7-Service,Service,,The customer waited about 20 minutes to get their food at this KFC.,negative
+108,1,108-1-Food,Food,,The food at this KFC was not good.,negative
+108,2,108-2-Food,Food,drumsticks,The drumsticks at this KFC were not cooked well.,negative
+108,2,108-2-Food safety,Food safety,drumsticks,The drumsticks at this KFC were not cooked well.,negative
+108,3,108-3-Food,Food,drumsticks,The drumsticks at this KFC smelled bad.,negative
+109,1,109-1-Service,Service,waiting time,The line at this KFC was long.,negative
+109,2,109-2-Service,Service,,It took the customer 40 minutes to get their food at this KFC.,negative
+109,3,109-3-Food,Food,,"The customer's food got a bit cold because this KFC served it 20 minutes before the rest of their group's food, even though they had ordered at almost the same time.",neutral
+109,4,109-4-Price & value,Price & value,food,The food at this KFC was expensive.,negative
+109,5,109-5-Food,Food,,The food at this KFC tasted good.,positive
+109,6,109-6-Overall,Overall,restaurant,"For the customer, visiting this KFC was worth it for the experience.",positive
+109,7,109-7-Overall,Overall,restaurant,The customer would not go to this KFC often.,negative
+110,1,110-1-Ordering system,Ordering system,receipts,The customer had a problem with their receipt at this KFC.,negative
+110,2,110-2-Service,Service,staff,A staff member named Alisha at this KFC was quick to help with the customer's receipt problem.,positive
+110,3,110-3-Service,Service,staff,"Thanks to Alisha's help, the customer got their food fast at this KFC.",positive
+110,4,110-4-Food,Food,,The food at this KFC was really good.,positive
+110,5,110-5-Overall,Overall,restaurant,The customer will definitely visit this KFC again.,positive
+111,1,111-1-Service,Service,waiting time,The customer waited an hour for their order of 4 drinks and ice cream at this KFC.,negative
+111,2,111-2-Service,Service,staff,"A staff member at this KFC promised the customer a refund but never came to give it, and the customer calls the promise fake.",negative
+111,3,111-3-Service,Service,staff,"A staff member at this KFC promised the customer a café as well as the refund, but the customer got nothing.",negative
+112,1,112-1-Food,Food,wings,"The hot wings at this KFC are not really spicy, which the customer notes makes them child-friendly.",neutral
+112,2,112-2-Food,Food,,The customer's order at this KFC was overcooked in general.,negative
+112,3,112-3-Food,Food,wings,"The wings in the customer's order at this KFC were super dry, like chewing wood.",negative
+112,4,112-4-Food,Food,strips,"The strips in the customer's order at this KFC were super dry, like chewing wood.",negative
+112,5,112-5-Service,Service,waiting time,"The customer does not recommend visiting this KFC during rush hours between 16:00 and 18:00, because it takes around 50-60 minutes to get food.",negative
+113,1,113-1-Service,Service,waiting time,This KFC is the slowest fast-food place the customer knows of.,negative
+113,2,113-2-Service,Service,staff,The staff at this KFC just stood around looking confused.,negative
+113,3,113-3-Management,Management,operations,This KFC fulfils orders randomly instead of according to the queue.,negative
+113,4,113-4-Overall,Overall,restaurant,This KFC does not live up to the standards of other European KFCs.,negative
+114,1,114-1-Food,Food,,The food at this KFC is good.,positive
+114,2,114-2-Service,Service,,The customer service at this KFC is good.,positive
+114,3,114-3-Service,Service,waiting time,"The customer would rate this KFC higher, but they believe that because of high demand one has to wait a very long time for the order.",negative
+114,4,114-4-Food,Food,,The food at this KFC is already a bit cold by the time the customer gets it after the long wait.,neutral
+114,5,114-5-Food,Food,,The food at this KFC is not that crispy by the time the customer gets it.,neutral
+115,1,115-1-Ordering system,Ordering system,order display screens,This KFC has no display showing the numbers of customers' orders.,negative
+115,2,115-2-Food,Food,meals,The child meal at this KFC is not good.,negative
+115,3,115-3-Price & value,Price & value,portions,"The child meal at this KFC costs 4 euro, which the customer felt was paying just for a paper toy.",negative
+116,1,116-1-Food,Food,chicken,The customer was really disappointed that the chicken was not crispy at all.,negative
+116,2,116-2-Food,Food,chicken,The chicken at this KFC looked like it had been made at least 7 days ago.,negative
+117,1,117-1-Overall,Overall,restaurant,The customer had a very bad experience at this KFC.,negative
+117,2,117-2-Food,Food,,The food at this KFC was so very salty that the customer could not eat it.,negative
+118,1,118-1-Food,Food,chicken,The chicken at this KFC was pretty good.,positive
+118,2,118-2-Service,Service,waiting time,"The waiting times at this KFC are quite long, which the customer finds kind of understandable.",neutral
+118,3,118-3-Overall,Overall,restaurant,"The customer recommends this KFC, but not if you are in a hurry.",positive
+119,1,119-1-Overall,Overall,restaurant,This KFC will disappoint anyone who knows KFC overseas.,negative
+119,2,119-2-Food,Food,chicken,The customer found the meat at this KFC not juicy and disappointing.,negative
+119,3,119-3-Service,Service,,The customer waited 20 to 30 minutes for their food at this KFC.,negative
+119,4,119-4-Service,Service,,The service is the only good thing at this KFC.,positive
+120,1,120-1-Service,Service,staff,"This KFC refused to accept the customer's campaign code, claiming it was already used, although the customer had just received it.",negative
+120,2,120-2-Service,Service,,The customer calls the service at this KFC a scam with zero customer service.,negative
+121,1,121-1-Overall,Overall,restaurant,This KFC is the worst the customer has ever had.,negative
+122,1,122-1-Service,Service,,"The service at this KFC was extremely slow: the chicken wings of the customer's combo meal arrived 26 minutes after ordering, when the customer had already finished the rest of the meal.",negative
+122,2,122-2-Service,Service,,The customer found the service at this KFC extremely poor.,negative
+122,3,122-3-Cleanliness,Cleanliness,restaurant,The cleanliness at this KFC is poor.,negative
+122,4,122-4-Overall,Overall,restaurant,The customer was very disappointed with their visit to this KFC.,negative
+123,1,123-1-Service,Service,staff,The staff at this KFC mostly stood around and chatted instead of working.,negative
+123,2,123-2-Service,Service,,The customer waited an hour to get their order at this KFC.,negative
+123,3,123-3-Management,Management,service,The customer got the impression that Wolt delivery orders were dealt with much faster than customers ordering in person at this KFC.,negative
+124,1,124-1-Food,Food,,The food at this KFC is really average.,neutral
+124,2,124-2-Food,Food,,The food at this KFC does not meet the standard of KFC elsewhere.,negative
+124,3,124-3-Management,Management,staff,This KFC seriously needs more staff working.,negative
+124,4,124-4-Service,Service,waiting time,"The customer had to wait over 45 minutes after ordering at this KFC, which they find unacceptable.",negative
+125,1,125-1-Food,Food,,The food at this KFC is fairly good.,positive
+125,2,125-2-Service,Service,,The service at this KFC is extremely slow.,negative
+125,3,125-3-Service,Service,,"This KFC can only serve about 10 meals per hour, which the customer finds inefficient and entirely unacceptable.",negative
+126,1,126-1-Food safety,Food safety,food,The customer and their wife got diarrhea and felt sick for two days after eating at this KFC.,negative
+126,2,126-2-Food safety,Food safety,food,The customer believes the food at this KFC poisoned them.,negative
+126,3,126-3-Service,Service,,"The customer says the service at this KFC is good, but that it does not make up for the food making them sick.",positive
+127,1,127-1-Overall,Overall,restaurant,The customer's visit to this KFC was a waste because they waited 10-20 minutes for the ordering machine to work.,negative
+127,1,127-1-Ordering system,Ordering system,ordering kiosks,The customer's visit to this KFC was a waste because they waited 10-20 minutes for the ordering machine to work.,negative
+128,1,128-1-Overall,Overall,restaurant,"This KFC was total garbage, the worst fast food the customer has ever had and even crappier than Taco Bell, and they would not recommend it to anyone.",negative
+128,2,128-2-Menu & portions,Menu & portions,food,"The customer's meal at this KFC had no side dishes, just chicken.",negative
+128,3,128-3-Extras,Extras,sauces,The sauces at this KFC come in super small plastic boxes.,negative
+129,1,129-1-Food,Food,popcorn chicken,The popcorn chicken at this KFC is perfect and worth 10 points.,positive
+129,2,129-2-Food,Food,popcorn chicken,This is the first KFC in Europe where the customer got popcorn chicken with real taste.,positive
+129,3,129-3-Food,Food,popcorn chicken,"The popcorn chicken at this KFC is a bit spicy, as it should be.",positive
+130,1,130-1-Food,Food,burgers,The burgers at this KFC are good.,positive
+130,2,130-2-Food,Food,wraps,The wraps at this KFC are good.,positive
+130,3,130-3-Price & value,Price & value,burgers,The burgers at this KFC are affordable.,positive
+130,4,130-4-Price & value,Price & value,wraps,The wraps at this KFC are affordable.,positive
+130,5,130-5-Price & value,Price & value,fried chicken,The fried chicken at this KFC is too expensive.,negative
+131,1,131-1-Food,Food,chicken,The chicken at this KFC is okay.,neutral
+131,2,131-2-Food,Food,chicken,The spicy and non-spicy chicken at this KFC taste exactly the same.,negative
+131,3,131-3-Order accuracy,Order accuracy,order,"The customer's family bucket from this KFC was missing the fries, so they did not even get the right order.",negative
+131,4,131-4-Service,Service,waiting time,The customer waited 45 minutes for their order at this KFC.,negative
+132,1,132-1-Overall,Overall,restaurant,The customer's experience at this KFC was very bad.,negative
+132,2,132-2-Service,Service,waiting time,"The customer had to wait in a queue outside before they could order at this KFC, even for takeaway, although there were not many orders going on inside.",negative
+132,3,132-3-Management,Management,service,The service at this KFC is not managed well.,negative
+133,1,133-1-Overall,Overall,restaurant,"This KFC is exactly the KFC experience one would expect, and the customer calls it perfect.",positive
+133,2,133-2-Menu & portions,Menu & portions,menu variety,The selection at this KFC is smaller than at the KFCs in England.,neutral
+133,3,133-3-Menu & portions,Menu & portions,menu variety,The selection at this KFC is still good.,positive
+133,4,133-4-Overall,Overall,restaurant,The customer recommends this KFC.,positive
+134,1,134-1-Ordering system,Ordering system,ordering kiosks,"The customer could not order at this KFC because the ordering kiosk only accepts card payment, unlike other similar establishments where you order on a screen and pay at the cash register.",negative
+135,1,135-1-Food,Food,chicken,The chicken at this KFC tastes amazing.,positive
+135,2,135-2-Price & value,Price & value,prices,The prices at this KFC are reasonable.,positive
+135,3,135-3-Price & value,Price & value,restaurant,This KFC offers top value for money among fast food places.,positive
+135,4,135-4-Service,Service,waiting time,The customer's order came quickly.,positive
+135,5,135-5-Overall,Overall,restaurant,Everything was well at this KFC.,positive
+136,1,136-1-Service,Service,,The customer waited 30 minutes for their food at this KFC and asked for their money back because of it.,negative
+136,2,136-2-Overall,Overall,restaurant,The customer will never eat at this KFC again.,negative
+137,1,137-1-Service,Service,staff,The customer waited 30 minutes for their food at this KFC.,negative
+137,2,137-2-Management,Management,staff,Staff quit this KFC a lot.,negative
+138,1,138-1-Overall,Overall,restaurant,This KFC did not meet what the customer expected.,negative
+138,2,138-2-Service,Service,,The customer ordered a drumstick meal with no queue at this KFC and still had to wait 15 minutes.,negative
+138,3,138-3-Food,Food,meals,The drumstick meal the customer got at this KFC was limp.,negative
+138,4,138-4-Food,Food,meals,The drumstick meal the customer got at this KFC was tasteless.,negative
+139,1,139-1-Service,Service,waiting time,This KFC took 20 minutes to prepare the customer's order.,negative
+139,2,139-2-Order accuracy,Order accuracy,burger,The customer's burger was missing from their order at this KFC.,negative
+139,3,139-3-Overall,Overall,restaurant,The customer tells everyone to avoid this KFC at all costs.,negative
+140,1,140-1-Overall,Overall,restaurant,"This KFC is standard KFC, so the customer knows what to expect.",neutral
+140,2,140-2-Food,Food,,The food at this KFC was ok.,neutral
+140,3,140-3-Price & value,Price & value,offers,This KFC often has offers.,positive
+140,4,140-4-Ordering system,Ordering system,ordering kiosks,"It is good that this KFC has 5 ordering kiosks, which the customer likes to use.",positive
+141,1,141-1-Service,Service,staff,"The staff at this KFC could not serve the customer in Finnish, and the customer sarcastically asks whether they now cannot buy food in Finland without knowing English.",negative
+142,1,142-1-Order accuracy,Order accuracy,fries,"The customer's parcel from this KFC was missing the potato chips they had ordered, so they ask everyone to check and open their food before leaving.",negative
+142,2,142-2-Overall,Overall,restaurant,The customer's first day at this KFC was a bad experience.,negative
+142,3,142-3-Service,Service,waiting time,There is a big line at this KFC and the customer does not want to wait two hours again.,negative
+143,1,143-1-Service,Service,,The service at this KFC took so long that the customer waited 30 minutes even for a small order.,negative
+144,1,144-1-Service,Service,waiting time,"The customer waited in a queue that barely moved for 1 hour at this KFC, which they find ridiculous, especially since not many people were ordering inside.",negative
+144,2,144-2-Food,Food,,The food at this KFC was nice.,positive
+145,1,145-1-Extras,Extras,ice cream,The customer thanks this KFC for the ice cream they got there.,positive
+146,1,146-1-Food,Food,chicken,The chicken at this KFC is the juiciest the customer had during many days in Finland.,positive
+147,1,147-1-Order accuracy,Order accuracy,bucket,"This KFC gave the customer a spicy bucket instead of the normal bucket they ordered for their children, and nobody in their family eats spicy food.",negative
+147,2,147-2-Service,Service,,The customer service at this KFC is very poor.,negative
+148,1,148-1-Service,Service,,The service at this KFC is terrible.,negative
+148,2,148-2-Place,Place,space,This KFC is always packed.,negative
+148,3,148-3-Service,Service,waiting time,Orders at this KFC take forever.,negative
+148,4,148-4-Service,Service,staff,The staff at this KFC are now rude and unprofessional.,negative
+148,5,148-5-Overall,Overall,restaurant,The customer says not to waste time or money at this KFC.,negative
+149,1,149-1-Overall,Overall,restaurant,Visiting this KFC brought back the customer's childhood memories.,positive
+150,1,150-1-Service,Service,waiting time,The customer says this KFC is not worth the wait.,negative
+150,2,150-2-Service,Service,waiting time,"The customer says this KFC is worth a try when there is no line, and advises others to check the latest number being served before ordering.",neutral
+151,1,151-1-Service,Service,,The customer waited 2 hours for food at this KFC.,negative
+151,2,151-2-Service,Service,waiting time,"Standing in this KFC's queue, which stretched outdoors in the cold, was not worth the customer's time and money.",negative
+151,2,151-2-Price & value,Price & value,food,"Standing in this KFC's queue, which stretched outdoors in the cold, was not worth the customer's time and money.",negative
+151,3,151-3-Food,Food,chicken,The chicken at this KFC was dry.,negative
+151,4,151-4-Food,Food,chicken,The chicken at this KFC had no spice at all.,negative
+151,5,151-5-Food,Food,chicken,The chicken at this KFC tastes nothing like what the customer has tasted at KFC in other countries.,negative
+152,1,152-1-Service,Service,,"The customer, who usually finds KFC meh, gave this KFC 5 stars for its lightning fast service and thinks even Hesburger should take notes.",positive
+153,1,153-1-Food,Food,,The food at this KFC is very good.,positive
+153,2,153-2-Service,Service,,Manager Ajay Sharma gave the customer excellent service at this KFC.,positive
+154,1,154-1-Overall,Overall,restaurant,This KFC was the worst KFC the customer has ever had and a terrible experience.,negative
+154,2,154-2-Food,Food,wings,The wings at this KFC were overcooked.,negative
+154,3,154-3-Food,Food,wings,The wings at this KFC were tasteless.,negative
+155,1,155-1-Food,Food,wings,The wings at this KFC are worth trying.,positive
+155,2,155-2-Food,Food,wings,The spice at this KFC is something Desi customers will love.,positive
+155,3,155-3-Menu & portions,Menu & portions,food,The food at this KFC is halal.,positive
+155,4,155-4-Food,Food,,The food at this KFC is good.,positive
+156,1,156-1-Food,Food,,The food at this KFC was too cold.,negative
+156,2,156-2-Cleanliness,Cleanliness,restaurant,This KFC was too dirty.,negative
+156,3,156-3-Overall,Overall,restaurant,The customer's visit to this KFC was a bad experience and their first and last time there.,negative
+156,4,156-4-Overall,Overall,restaurant,The customer warns people looking for clean food not to go to this KFC.,negative
+157,1,157-1-Service,Service,,The service at this KFC was slow.,negative
+157,2,157-2-Service,Service,,The service at this KFC was bad.,negative
+157,3,157-3-Food,Food,,The food at this KFC is mediocre.,negative
+157,4,157-4-Overall,Overall,restaurant,The customer recommends going somewhere else instead of this KFC.,negative
+158,1,158-1-Overall,Overall,restaurant,This KFC is great.,positive
+158,2,158-2-Food,Food,wings,The customer recommends the crispy wings at this KFC.,positive
+158,3,158-3-Food,Food,drumsticks,The original drumsticks at this KFC were not crispy enough.,negative
+159,1,159-1-Order accuracy,Order accuracy,order,Last Friday the customer ordered a normal item at this KFC but was given an ultra spicy one instead.,negative
+159,2,159-2-Food safety,Food safety,food,The customer had stomach pain for days after eating the ultra spicy item this KFC gave them instead of their normal order.,negative
+160,1,160-1-Food,Food,,The customer's food at this KFC was cold.,negative
+160,2,160-2-Food,Food,,The customer's food at this KFC tasted awful.,negative
+160,3,160-3-Food,Food,cheese,The cheese on the customer's food at this KFC was cold and not even melted.,negative
+160,4,160-4-Price & value,Price & value,food,The customer's meal at this KFC was very expensive.,negative
+161,1,161-1-Overall,Overall,restaurant,This KFC is very bad and the customer does not recommend it.,negative
+161,2,161-2-Service,Service,,The service at this KFC is bad.,negative
+161,3,161-3-Order accuracy,Order accuracy,order,Orders at this KFC come out wrong because the staff do not make sure of them when taking an order.,negative
+161,4,161-4-Overall,Overall,restaurant,The customer prefers going to Chitir Chicken instead of this KFC.,negative
+162,1,162-1-Overall,Overall,restaurant,This KFC is pretty good.,positive
+162,2,162-2-Cleanliness,Cleanliness,restaurant,This KFC was a bit dirty.,neutral
+163,1,163-1-Service,Service,,The service at this KFC is really poor.,negative
+163,2,163-2-Service,Service,staff,"The workers at this KFC were so lazy that they had no interest in customer service, which shocked the customer.",negative
+163,3,163-3-Overall,Overall,restaurant,The customer was very disappointed with this KFC and asks whether this is the standard of KFC.,negative
+164,1,164-1-Delivery & takeout,Delivery & takeout,delivery time,Delivery from this KFC is as fast as the speed of light.,positive
+165,1,165-1-Food safety,Food safety,food,The customer claims the food at this KFC is full of toxins and chemicals and exaggerates that they always 'die' from it.,negative
+166,1,166-1-Place,Place,space,This KFC has one of the most luxurious restaurants.,positive
+166,2,166-2-Food,Food,street food,The customer liked the street food at this KFC.,positive
+166,3,166-3-Service,Service,waiting time,Ordering at this KFC was quick.,positive
+167,1,167-1-Food,Food,,"The food at this KFC tasted really bad, which the customer calls a shame for the KFC brand.",negative
+167,1,167-1-Overall,Overall,food,"The food at this KFC tasted really bad, which the customer calls a shame for the KFC brand.",negative
+167,2,167-2-Service,Service,staff,The customer waited ages for their order at this KFC.,negative
+167,3,167-3-Order accuracy,Order accuracy,order,The customer's order at this KFC was incomplete.,negative
+167,4,167-4-Overall,Overall,restaurant,The customer will never come back to this KFC.,negative
+168,1,168-1-Overall,Overall,restaurant,This KFC is very good.,positive
+168,2,168-2-Service,Service,,The service at this KFC is excellent.,positive
+168,3,168-3-Service,Service,staff,All the staff at this KFC were very helpful.,positive
+169,1,169-1-Service,Service,waiting time,The customer waited 45 minutes for their order of 15 chicken strips and 2 sodas at this KFC.,negative
+169,2,169-2-Service,Service,staff,The staff at this KFC gave no apology or acknowledgment of the poor service.,negative
+170,1,170-1-Price & value,Price & value,restaurant,This KFC is too expensive.,negative
+170,2,170-2-Order accuracy,Order accuracy,order,Orders get mixed up at this KFC.,negative
+170,3,170-3-Food,Food,burgers,The customer's Zinger burger was cold.,negative
+170,4,170-4-Food,Food,batter,The batter on the drumsticks at this KFC was soggy.,negative
+170,5,170-5-Overall,Overall,restaurant,The customer was very disappointed with this KFC.,negative
+172,1,172-1-Place,Place,door,The door at this KFC always slams instead of closing softly.,negative
+172,2,172-2-Food,Food,,The food at this KFC is excellent.,positive
+173,1,173-1-Food,Food,,The food at this KFC is finger licking good.,positive
+174,1,174-1-Service,Service,,The customer service at this KFC is worth zero.,negative
+175,1,175-1-Unsure,Unsure,,"The customer left only the unclear word ""Mami"" as their review of this KFC, with a 5-star rating.",positive
+176,1,176-1-Service,Service,,Oona at this KFC gave the customer wonderful service.,positive
+177,1,177-1-Overall,Overall,restaurant,The customer's experience at this KFC was horrible.,negative
+177,2,177-2-Food,Food,burgers,The burgers at this KFC were cold.,negative
+177,3,177-3-Food,Food,sauces,The mayonnaise on the customer's food at this KFC was of very bad quality.,negative
+177,4,177-4-Food,Food,burgers,The customer's burger at this KFC was covered in a shower of ketchup.,negative
+177,5,177-5-Food,Food,cheese,The cheese on the customer's burger at this KFC was not melted.,negative
+178,1,178-1-Service,Service,,"The customer waited more than an hour at this KFC without being served, which made them not happy and really annoyed.",negative
+178,2,178-2-Service,Service,,People who came after the customer got their orders before them at this KFC.,negative
+179,1,179-1-Place,Place,space,This KFC is quite busy most of the time.,neutral
+179,2,179-2-Overall,Overall,restaurant,This KFC is a good place to eat.,positive
+180,1,180-1-Service,Service,staff,The service at this KFC is poor and the staff do not speak Finnish.,negative
+180,2,180-2-Place,Place,space,This KFC has no bathrooms.,negative
+181,1,181-1-Service,Service,,The customer waited 2 hours at this KFC but found it was worth it.,positive
+181,2,181-2-Food,Food,burgers,The burger at this KFC was juicy.,positive
+181,3,181-3-Food,Food,chicken,The chicken at this KFC was nice.,positive
+182,1,182-1-Place,Place,seating,There was no place to sit at this KFC.,negative
+182,2,182-2-Service,Service,waiting time,Customers have to wait a long time at this KFC.,negative
+182,3,182-3-Service,Service,waiting time,The customer also had to wait a long time for their food at this KFC.,negative
+182,4,182-4-Food,Food,,The customer did not like the food at this KFC because it was not what they expected.,negative
+183,1,183-1-Cleanliness,Cleanliness,tables,The tables and seats at this KFC were filthy.,negative
+183,2,183-2-Food,Food,wings,The chicken wings at this KFC are not good.,negative
+183,3,183-3-Food,Food,wraps,The tortillas were the only good thing at this KFC.,positive
+184,1,184-1-Food,Food,strips,The chicken strips at this KFC were hard as rock.,negative
+184,2,184-2-Price & value,Price & value,prices,The prices at this KFC are insane.,negative
+184,3,184-3-Food,Food,fries,The fries at this KFC are good.,positive
+185,1,185-1-Food,Food,,The food at this KFC tastes much better than at KFC in Bangladesh.,positive
+186,1,186-1-Overall,Overall,restaurant,This KFC is a very nice place.,positive
+186,2,186-2-Service,Service,,The service at this KFC is fast: the customer got their meal in less than 5 minutes.,positive
+187,1,187-1-Order accuracy,Order accuracy,chicken,"The customer ordered crispy chicken at this KFC but got regular chicken instead, and asked for their money back for it.",negative
+188,1,188-1-Menu & portions,Menu & portions,food,The food at this KFC does not look like the pictures on the menu.,negative
+189,1,189-1-Service,Service,waiting time,The customer waited almost an hour for their food at this fast food restaurant.,negative
+189,2,189-2-Service,Service,staff,"The staff in this KFC's kitchen move like snails, very slowly.",negative
+190,1,190-1-Overall,Overall,restaurant,This KFC was disappointing.,negative
+190,2,190-2-Food,Food,chicken,The chicken at this KFC was bland.,negative
+190,3,190-3-Extras,Extras,sauces,The sauce cup at this KFC was too small to dip the chicken in.,negative
+190,4,190-4-Overall,Overall,restaurant,The customer does not think this KFC is worth trying again.,negative
+191,1,191-1-Food,Food,burgers,The staff at this KFC cannot even make burgers properly.,negative
+192,1,192-1-Service,Service,,The service at this KFC seems really slow: everyone ended up waiting over 20 minutes for their orders.,negative
+192,2,192-2-Food,Food,,The food at this KFC was okay.,neutral
+193,1,193-1-Food,Food,,The food at this KFC is the worst in quality and taste that the customer has tasted anywhere.,negative
+194,1,194-1-Service,Service,,The customer waited 2 hours at this KFC.,negative
+194,2,194-2-Management,Management,,"The crispy machine at this KFC was broken, and the customer only found this out after waiting 2 hours.",negative
+194,3,194-3-Overall,Overall,restaurant,The customer finds this KFC very unprofessional.,negative
+195,1,195-1-Food,Food,,The quality of the food at this KFC is quite bad.,negative
+195,2,195-2-Overall,Overall,restaurant,"Of the many KFCs the customer has visited around the world, this one is the worst.",negative
+195,3,195-3-Service,Service,waiting time,The customer waited 20 minutes for their takeout order at this KFC.,negative
+196,1,196-1-Food,Food,,The food at this KFC was very good.,positive
+196,2,196-2-Place,Place,space,The customer liked that this KFC was quiet.,positive
+196,3,196-3-Service,Service,,The service at this KFC was good.,positive
+197,1,197-1-Menu & portions,Menu & portions,missing items,"This KFC does not offer gravy, which the customer says goes against KFC's global brand book.",negative
+197,2,197-2-Menu & portions,Menu & portions,missing items,"This KFC does not offer popcorn chicken, which the customer says goes against KFC's global brand book.",negative
+198,1,198-1-Food,Food,strips,The spicy chicken strips at this KFC are really good.,positive
+198,2,198-2-Service,Service,,The service at this KFC is good.,positive
+199,1,199-1-Overall,Overall,restaurant,This KFC is probably the best KFC in Finland.,positive
+200,1,200-1-Price & value,Price & value,food,The food at this KFC is worth the money the customer spends.,positive
+200,2,200-2-Food,Food,,The food at this KFC tastes good.,positive
+201,1,201-1-Overall,Overall,restaurant,"The customer finds this KFC pretty good, considering it is the only KFC in Finland.",positive
+202,1,202-1-Menu & portions,Menu & portions,dietary options,The vegetarian menu at this KFC is not good.,negative
+202,2,202-2-Price & value,Price & value,restaurant,This KFC is quite expensive.,negative
+202,3,202-3-Service,Service,,The service at this KFC is slow.,negative
+203,1,203-1-Overall,Overall,restaurant,The customer found this KFC very good.,positive
+203,2,203-2-Food,Food,sauces,The dip at this KFC was wonderful with the fried chicken.,positive
+204,1,204-1-Food,Food,,The food the customer got at this KFC was cold.,negative
+204,2,204-2-Food,Food,fries,The fries at this KFC were extremely stale because the customer believes they had been sitting out for a long time.,negative
+204,3,204-3-Overall,Overall,restaurant,The customer will not go to this KFC again.,negative
+205,1,205-1-Service,Service,,The service at this KFC is worse than at the KFCs in Sello and Iso Omena.,negative
+205,2,205-2-Food,Food,,The food at this KFC is worse than at the KFCs in Sello and Iso Omena.,negative
+206,1,206-1-Food,Food,chicken,The quality of the chicken at this KFC is not suitable at all.,negative
+207,1,207-1-Food,Food,,The quality at this KFC is worse than at other KFCs the customer has been to.,negative
+207,2,207-2-Management,Management,,This KFC had very bad management in the opening days.,negative
+208,1,208-1-Overall,Overall,restaurant,The customer will never come to this KFC again.,negative
+208,2,208-2-Overall,Overall,restaurant,This KFC is not like the KFC in other countries.,negative
+208,3,208-3-Cleanliness,Cleanliness,restaurant,"The place at this KFC is not clean, and the customer mockingly calls it good for sitting.",negative
+208,3,208-3-Place,Place,space,"The place at this KFC is not clean, and the customer mockingly calls it good for sitting.",negative
+209,1,209-1-Food,Food,chicken,"The chicken at this KFC is great, especially the hot wings.",positive
+209,2,209-2-Place,Place,space,This KFC is too crowded.,negative
+210,1,210-1-Food,Food,,The food at this KFC is of average quality.,neutral
+210,2,210-2-Place,Place,atmosphere,The atmosphere at this KFC is average and not impressive.,neutral
+211,1,211-1-Food,Food,,The food at this KFC was really amazing.,positive
+211,2,211-2-Service,Service,,The service at this KFC was really amazing.,positive
+212,1,212-1-Overall,Overall,restaurant,Everything at this KFC was good.,positive
+212,2,212-2-Food,Food,,The food at this KFC was especially good.,positive
+212,3,212-3-Service,Service,staff,The workers at this KFC were especially good.,positive
+213,1,213-1-Food,Food,,The food at this KFC is excellent.,positive
+213,2,213-2-Service,Service,,The service at this KFC is excellent.,positive
+214,1,214-1-Place,Place,space,The customer finds this KFC an exciting place.,positive
+214,2,214-2-Service,Service,waiting time,Collecting the customer's order at this KFC was delayed because of high demand.,negative
+215,1,215-1-Menu & portions,Menu & portions,burgers,The burgers at this KFC are terribly small.,negative
+215,2,215-2-Menu & portions,Menu & portions,burgers,The burgers at this KFC are misleading about what one gets.,negative
+216,1,216-1-Overall,Overall,restaurant,The customer found this KFC lovely and likes it.,positive
+217,1,217-1-Overall,Overall,restaurant,This KFC is nice.,positive
+217,2,217-2-Food,Food,,The food at this KFC is good.,positive
+217,3,217-3-Location,Location,,This KFC is near a metro station.,positive
+218,1,218-1-Service,Service,waiting time,The wait times at this KFC are insane.,negative
+218,2,218-2-Food,Food,chicken,"The chicken at this KFC was fine, once the customer finally got it.",neutral
+219,1,219-1-Service,Service,,The service at this KFC was slow because the staff barely moved.,negative
+219,2,219-2-Service,Service,staff,The staff at this KFC filled orders in random order: people who ordered after the customer got their food first.,negative
+220,1,220-1-Cleanliness,Cleanliness,tables,The tables at this KFC had some crumbs on them.,neutral
+220,2,220-2-Overall,Overall,restaurant,"Despite the crumbs on the tables, the customer's visit to this KFC was okay.",neutral
+221,1,221-1-Overall,Overall,restaurant,The customer found this KFC just amazing.,positive
+222,1,222-1-Ordering system,Ordering system,,Ordering at this KFC was quick.,positive
+222,2,222-2-Food,Food,,The food at this KFC was delicious.,positive
+223,1,223-1-Service,Service,waiting time,"The customer had to wait one hour for a few pieces of chicken at this KFC, which they found ridiculous.",negative
+223,2,223-2-Overall,Overall,restaurant,The customer will never come back to this KFC.,negative
+224,1,224-1-Place,Place,space,There are too many small children at this KFC.,negative
+224,2,224-2-Food,Food,,The food at this KFC is good.,positive
+225,1,225-1-Food,Food,burgers,"The customer's burgers at this KFC were served cold, which made the food yucky.",negative
+225,2,225-2-Food,Food,drinks,The customer's drinks at this KFC had run out of fizz.,negative
+225,3,225-3-Service,Service,,The customer service at this KFC is the worst.,negative

@@ -1,0 +1,91 @@
+aspect,sub_aspect,opinions,description
+Cleanliness,restaurant,12,Overall cleanliness and hygiene of the restaurant as a whole.
+Cleanliness,tables,7,Cleanliness of the dining tables and seats.
+Cleanliness,floor,4,Cleanliness of the floors.
+Cleanliness,staff,3,"Cleanliness behavior of the staff, such as how they clean and wear masks."
+Cleanliness,trash cans,1,State of the trash cans.
+Delivery & takeout,delivery time,2,How quickly the delivery from this KFC arrives.
+Delivery & takeout,communication,1,How well this KFC keeps the customer informed about order status.
+Delivery & takeout,food condition,1,"The state of the food when it arrives, such as temperature."
+Extras,sauces,7,"Availability, portioning and containers of ketchup and other sauces given with orders."
+Extras,cutlery,1,Utensils provided with the food.
+Extras,ice cream,1,Ice cream given at the restaurant.
+Food,chicken,51,"The chicken itself, including fried chicken and its meat."
+Food,strips,20,"Chicken strips, tenders, and their flavored variants."
+Food,wings,20,Chicken wings of any kind.
+Food,burgers,19,"Burgers of all kinds, such as Zinger or Crunch burgers."
+Food,fries,10,The french fries.
+Food,drumsticks,8,Drumsticks and drum pieces of chicken.
+Food,drinks,5,"Beverages such as Coca-Cola, Pepsi, Jaffa, and kiwi lemonade."
+Food,meals,4,"Combo meals, including child and drumstick meals."
+Food,batter,3,"The fried coating on the chicken, such as batter or crust."
+Food,cheese,3,The cheese used on the food.
+Food,popcorn chicken,3,Bite-sized popcorn chicken.
+Food,sauces,2,Sauces such as mayonnaise and dips.
+Food,wraps,2,Wraps and their tortilla shells.
+Food,apple pie,1,The apple pie dessert.
+Food,chicken fries,1,"Chicken fries, the fry-shaped chicken product."
+Food,chicken skin,1,The skin of the fried chicken.
+Food,coleslaw,1,The coleslaw side.
+Food,fillets,1,Chicken fillet pieces.
+Food,food handling,1,How staff handle the food and its cleanliness.
+Food,nuggets,1,Chicken nuggets.
+Food,street food,1,Street-food-style menu items.
+Food,vegetarian chicken,1,Meat-free vegetarian chicken items.
+Food safety,chicken,12,"The chicken itself, judged on being raw or undercooked."
+Food safety,food,8,"Food in general, judged on poisoning and contamination risks."
+Food safety,chicken strips,1,Chicken strips judged on being undercooked.
+Food safety,drumsticks,1,Drumsticks judged on how well they are cooked.
+Food safety,kitchen worker,1,Kitchen staff judged on hygiene behavior such as glove use.
+Food safety,wings,1,Chicken wings that customers believe made them sick.
+Management,staff,15,"Staff training, preparedness, and staffing levels."
+Management,operations,6,How efficiently and smoothly the restaurant and its systems run day to day.
+Management,service,2,"How customers are served, including fairness between in-person and delivery orders."
+Management,chicken,1,"Disputes over the chicken itself, such as pink chicken, raised with management."
+Management,crowd control,1,Handling of crowds and entry into the restaurant.
+Management,equipment,1,The working condition of machines and equipment used to prepare orders.
+Menu & portions,menu variety,7,The range and variety of items the menu offers.
+Menu & portions,burgers,4,The burgers and how large they are.
+Menu & portions,drinks,4,"Beverages and drink service, including fill level, ice, and refills."
+Menu & portions,food,4,The food or meal received and how it compares to what was advertised.
+Menu & portions,missing items,4,Menu items customers expected that the restaurant does not offer or does not have.
+Menu & portions,dietary options,2,"Offerings for customers with special dietary needs, such as vegetarian or gluten-free."
+Menu & portions,fries,2,"The fries, their portion size and whether they are available."
+Menu & portions,bucket,1,The bucket and how much it holds.
+Menu & portions,kids portions,1,Portions for children and how they are sold.
+Menu & portions,nuggets,1,The nuggets and how much you get.
+Menu & portions,toppings,1,The amount of toppings on the food.
+Order accuracy,order,18,"The customer's overall order being incomplete, mixed up, or different from what was ordered."
+Order accuracy,burger,5,Burgers that were missing or made with the wrong ingredients or patty.
+Order accuracy,fries,4,Potato fries or chips that were missing from the order.
+Order accuracy,bucket,2,Buckets that did not match the description or were the wrong variety.
+Order accuracy,chicken,2,Chicken items that were missing or the wrong type.
+Order accuracy,drink,2,"Drinks that were missing, substituted, or the wrong variety."
+Order accuracy,dips,1,Dips that were wrong or not as ordered.
+Order accuracy,staff,1,Staff carelessness as the cause of order mistakes.
+Ordering system,ordering kiosks,10,The self-service machines customers use to place and pay for their orders.
+Ordering system,order display screens,3,The screens that show customers which orders are ready or being prepared.
+Ordering system,receipts,3,The printed receipts given to customers after paying.
+Ordering system,menu,1,The availability and presentation of the menu for customers to browse.
+Overall,restaurant,119,"Judgments of the KFC location, the visit, or the overall experience as a whole."
+Overall,food,2,Judgments of the food itself rather than the place or visit.
+Place,space,19,The size of the restaurant and how crowded or packed it feels.
+Place,seating,5,Availability and sufficiency of places to sit down.
+Place,atmosphere,3,The overall feel and energy of the place.
+Place,door,1,The entrance door and how it behaves.
+Place,lighting,1,The light fixtures inside the restaurant.
+Place,toilet,1,Availability and accessibility of restrooms.
+Price & value,food,8,The general cost and value of the food and meals served.
+Price & value,restaurant,8,The overall cost and value of the restaurant itself.
+Price & value,prices,3,Pricing at the restaurant in general.
+Price & value,burgers,2,The price and value of burgers.
+Price & value,portions,2,The pricing of adult portions and child meal options.
+Price & value,bucket,1,The cost and value of the bucket deal.
+Price & value,fried chicken,1,The price of the fried chicken.
+Price & value,offers,1,Deals and promotions the restaurant runs.
+Price & value,sauce,1,The price charged for sauce.
+Price & value,wings,1,The pricing of the different wings.
+Price & value,wraps,1,The price and affordability of wraps.
+Service,staff,73,The people working at the restaurant and how they behave towards customers.
+Service,waiting time,56,How long customers have to wait to order and receive their food.
+Service,packing,1,How the food is packed and presented in its packaging.

@@ -1,0 +1,31 @@
+sample_no,key,target_ok,attribute_ok,adds_detail,note
+1,204-1-Food,yes,yes,yes,
+2,52-8-Cleanliness,yes,yes,no,attribute only repeats the topic
+3,92-1-Service,yes,yes,yes,
+4,70-3-Extras,yes,yes,yes,
+5,225-3-Service,yes,yes,yes,overall = the service judged as a whole
+6,3-1-Place,yes,yes,yes,
+7,54-3-Menu & portions,yes,yes,yes,80% ice = less drink than expected
+8,25-2-Management,yes,yes,yes,
+9,11-2-Service,yes,yes,yes,overall = the service judged as a whole
+10,196-1-Food,yes,yes,yes,
+11,59-5-Food,yes,yes,yes,
+12,45-2-Service,yes,yes,yes,
+13,20-6-Delivery & takeout,yes,no,yes,"the app showed the order as ready soon for 20 minutes: a status/timing problem, not order accuracy"
+14,40-2-Menu & portions,yes,yes,yes,
+15,107-5-Place,yes,yes,yes,
+16,106-5-Service,yes,yes,yes,"raw word efficiency, grouped under competence"
+17,195-2-Overall,yes,yes,no,Overall topic: restaurant > overall repeats the topic
+18,91-6-Overall,yes,yes,no,Overall topic: restaurant > overall repeats the topic
+19,151-4-Food,yes,yes,yes,no spice = taste
+20,15-6-Overall,yes,yes,no,Overall topic: restaurant > overall repeats the topic
+21,76-2-Food,yes,yes,yes,
+22,51-1-Service,yes,yes,yes,
+23,142-1-Order accuracy,yes,yes,no,attribute only repeats the topic
+24,128-2-Menu & portions,yes,unsure,yes,"no side dishes in the meal: what the meal includes, not clearly portion size"
+25,208-1-Overall,yes,yes,no,Overall topic: restaurant > overall repeats the topic
+26,25-4-Service,yes,yes,yes,
+27,151-1-Service,yes,yes,yes,
+28,118-1-Food,yes,yes,yes,
+29,106-1-Food,yes,yes,yes,
+30,78-1-Service,unsure,yes,no,target and attribute are both waiting time

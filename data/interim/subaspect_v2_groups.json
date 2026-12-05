@@ -1,0 +1,1378 @@
+{
+ "Overall": {
+  "overall experience": [
+   "overall verdict",
+   "Opinions giving a general judgment of the whole restaurant or visit, good or bad."
+  ],
+  "restaurant": [
+   "overall verdict",
+   "Opinions giving a general judgment of the whole restaurant or visit, good or bad."
+  ],
+  "kfc branch": [
+   "overall verdict",
+   "Opinions giving a general judgment of the whole restaurant or visit, good or bad."
+  ],
+  "experience": [
+   "overall verdict",
+   "Opinions giving a general judgment of the whole restaurant or visit, good or bad."
+  ],
+  "restaurant overall": [
+   "overall verdict",
+   "Opinions giving a general judgment of the whole restaurant or visit, good or bad."
+  ],
+  "waiting time": [
+   "waiting time",
+   "Opinions about how long customers had to wait at this KFC."
+  ],
+  "wait time": [
+   "waiting time",
+   "Opinions about how long customers had to wait at this KFC."
+  ],
+  "return visit": [
+   "return visit",
+   "Opinions about whether or when the customer plans to come back to this KFC."
+  ],
+  "crowding": [
+   "return visit",
+   "Opinions about whether or when the customer plans to come back to this KFC."
+  ],
+  "handling of the opening rush": [
+   "return visit",
+   "Opinions about whether or when the customer plans to come back to this KFC."
+  ],
+  "management": [
+   "management",
+   "Opinions about how the restaurant is run and how professional the staff are."
+  ],
+  "staff professionalism": [
+   "management",
+   "Opinions about how the restaurant is run and how professional the staff are."
+  ],
+  "food quality": [
+   "food quality",
+   "Opinions on how good or bad the food itself is."
+  ],
+  "food taste": [
+   "food quality",
+   "Opinions on how good or bad the food itself is."
+  ],
+  "recommendation": [
+   "alternatives",
+   "Opinions recommending or preferring other restaurants instead of this KFC."
+  ],
+  "service": [
+   "alternatives",
+   "Opinions recommending or preferring other restaurants instead of this KFC."
+  ],
+  "value": [
+   "value",
+   "Opinions on whether visiting this KFC is worth the customer's time or money."
+  ],
+  "food vs drinks": [
+   "food vs drinks",
+   "Opinions advising what this KFC is worth coming for, such as drinks rather than food."
+  ],
+  "halal certificate": [
+   "halal certificate",
+   "Opinions about this KFC having halal-certified chicken."
+  ],
+  "toilets": [
+   "toilets",
+   "Opinions about toilet availability at or near this KFC."
+  ],
+  "cleanliness": [
+   "cleanliness",
+   "Opinions about how clean and hygienic this KFC is."
+  ],
+  "nostalgia": [
+   "nostalgia",
+   "Opinions about personal memories evoked by visiting this KFC."
+  ]
+ },
+ "Management": {
+  "staffing": [
+   "staffing",
+   "Opinions about how many staff the restaurant has and whether it hires and keeps enough people."
+  ],
+  "staffing levels": [
+   "staffing",
+   "Opinions about how many staff the restaurant has and whether it hires and keeps enough people."
+  ],
+  "staff turnover": [
+   "staffing",
+   "Opinions about how many staff the restaurant has and whether it hires and keeps enough people."
+  ],
+  "manager": [
+   "manager",
+   "Opinions about the manager, such as their competence, friendliness, language skills, and how they handle complaints."
+  ],
+  "manager friendliness": [
+   "manager",
+   "Opinions about the manager, such as their competence, friendliness, language skills, and how they handle complaints."
+  ],
+  "manager's language skills": [
+   "manager",
+   "Opinions about the manager, such as their competence, friendliness, language skills, and how they handle complaints."
+  ],
+  "handling of complaint": [
+   "manager",
+   "Opinions about the manager, such as their competence, friendliness, language skills, and how they handle complaints."
+  ],
+  "staff training": [
+   "staff competence",
+   "Opinions on whether staff are adequately trained, prepared, and qualified for the job."
+  ],
+  "staff qualifications": [
+   "staff competence",
+   "Opinions on whether staff are adequately trained, prepared, and qualified for the job."
+  ],
+  "opening hours": [
+   "opening hours",
+   "Opinions about the restaurant keeping to its posted opening and closing times."
+  ],
+  "order prioritization": [
+   "order handling",
+   "Opinions on how orders and queues are prioritized and served in turn."
+  ],
+  "order fulfilment": [
+   "order handling",
+   "Opinions on how orders and queues are prioritized and served in turn."
+  ],
+  "queue management": [
+   "order handling",
+   "Opinions on how orders and queues are prioritized and served in turn."
+  ],
+  "staff speed": [
+   "efficiency",
+   "Opinions on how quickly and productively staff work and handle the customer load."
+  ],
+  "staff efficiency": [
+   "efficiency",
+   "Opinions on how quickly and productively staff work and handle the customer load."
+  ],
+  "efficiency": [
+   "efficiency",
+   "Opinions on how quickly and productively staff work and handle the customer load."
+  ],
+  "staff performance": [
+   "efficiency",
+   "Opinions on how quickly and productively staff work and handle the customer load."
+  ],
+  "management quality": [
+   "management quality",
+   "Opinions on how well the restaurant is run and organized overall, including professionalism."
+  ],
+  "service management": [
+   "management quality",
+   "Opinions on how well the restaurant is run and organized overall, including professionalism."
+  ],
+  "staff professionalism": [
+   "management quality",
+   "Opinions on how well the restaurant is run and organized overall, including professionalism."
+  ],
+  "staff attention": [
+   "management quality",
+   "Opinions on how well the restaurant is run and organized overall, including professionalism."
+  ],
+  "system": [
+   "management quality",
+   "Opinions on how well the restaurant is run and organized overall, including professionalism."
+  ],
+  "equipment maintenance": [
+   "equipment maintenance",
+   "Opinions about machines breaking down and preventing orders from being made."
+  ],
+  "communication": [
+   "communication",
+   "Opinions about customers not being told about problems, such as a broken machine, while they wait."
+  ],
+  "crowd control during busy times": [
+   "crowd control",
+   "Opinions about how the restaurant manages the number of people inside during busy times."
+  ],
+  "staff roles": [
+   "staff roles",
+   "Opinions about the tasks staff are given, such as shouting out ready order numbers for pickup."
+  ]
+ },
+ "Order accuracy": {
+  "missing items": [
+   "missing items",
+   "Opinions that part of the order was left out entirely, such as a missing drink, fries, or chicken, so customers had to ask for it or only discovered it later, especially with takeaway."
+  ],
+  "missing item": [
+   "missing items",
+   "Opinions that part of the order was left out entirely, such as a missing drink, fries, or chicken, so customers had to ask for it or only discovered it later, especially with takeaway."
+  ],
+  "missing drink": [
+   "missing items",
+   "Opinions that part of the order was left out entirely, such as a missing drink, fries, or chicken, so customers had to ask for it or only discovered it later, especially with takeaway."
+  ],
+  "missing fries": [
+   "missing items",
+   "Opinions that part of the order was left out entirely, such as a missing drink, fries, or chicken, so customers had to ask for it or only discovered it later, especially with takeaway."
+  ],
+  "missing chicken": [
+   "missing items",
+   "Opinions that part of the order was left out entirely, such as a missing drink, fries, or chicken, so customers had to ask for it or only discovered it later, especially with takeaway."
+  ],
+  "completeness of takeaway orders": [
+   "missing items",
+   "Opinions that part of the order was left out entirely, such as a missing drink, fries, or chicken, so customers had to ask for it or only discovered it later, especially with takeaway."
+  ],
+  "wrong item received": [
+   "wrong items",
+   "Opinions that the customer received something different from what they ordered, like another product, the wrong drink, or the wrong spiciness level, including duplicates caused by kiosk stock issues."
+  ],
+  "wrong items": [
+   "wrong items",
+   "Opinions that the customer received something different from what they ordered, like another product, the wrong drink, or the wrong spiciness level, including duplicates caused by kiosk stock issues."
+  ],
+  "wrong item": [
+   "wrong items",
+   "Opinions that the customer received something different from what they ordered, like another product, the wrong drink, or the wrong spiciness level, including duplicates caused by kiosk stock issues."
+  ],
+  "drink order": [
+   "wrong items",
+   "Opinions that the customer received something different from what they ordered, like another product, the wrong drink, or the wrong spiciness level, including duplicates caused by kiosk stock issues."
+  ],
+  "wrong items in takeaway order": [
+   "wrong items",
+   "Opinions that the customer received something different from what they ordered, like another product, the wrong drink, or the wrong spiciness level, including duplicates caused by kiosk stock issues."
+  ],
+  "kiosk out of stock updates": [
+   "wrong items",
+   "Opinions that the customer received something different from what they ordered, like another product, the wrong drink, or the wrong spiciness level, including duplicates caused by kiosk stock issues."
+  ],
+  "burger filling": [
+   "wrong ingredients",
+   "Opinions that the ordered item was prepared with the wrong filling or chicken piece inside it, such as nuggets or strips instead of the proper fillet or Zinger."
+  ],
+  "wrong ingredients": [
+   "wrong ingredients",
+   "Opinions that the ordered item was prepared with the wrong filling or chicken piece inside it, such as nuggets or strips instead of the proper fillet or Zinger."
+  ],
+  "zinger variant": [
+   "wrong ingredients",
+   "Opinions that the ordered item was prepared with the wrong filling or chicken piece inside it, such as nuggets or strips instead of the proper fillet or Zinger."
+  ],
+  "order mix-ups": [
+   "order mix-ups",
+   "General remarks that orders at this KFC come out wrong or get mixed up, often blaming staff who do not confirm orders when taking them, plus one report of an order coming out right."
+  ],
+  "order accuracy": [
+   "order mix-ups",
+   "General remarks that orders at this KFC come out wrong or get mixed up, often blaming staff who do not confirm orders when taking them, plus one report of an order coming out right."
+  ],
+  "wrong order": [
+   "order mix-ups",
+   "General remarks that orders at this KFC come out wrong or get mixed up, often blaming staff who do not confirm orders when taking them, plus one report of an order coming out right."
+  ],
+  "order taking": [
+   "order mix-ups",
+   "General remarks that orders at this KFC come out wrong or get mixed up, often blaming staff who do not confirm orders when taking them, plus one report of an order coming out right."
+  ],
+  "correct order": [
+   "order mix-ups",
+   "General remarks that orders at this KFC come out wrong or get mixed up, often blaming staff who do not confirm orders when taking them, plus one report of an order coming out right."
+  ]
+ },
+ "Place": {
+  "crowdedness": [
+   "crowdedness",
+   "How busy or packed with people the restaurant is."
+  ],
+  "crowding": [
+   "crowdedness",
+   "How busy or packed with people the restaurant is."
+  ],
+  "crowd": [
+   "crowdedness",
+   "How busy or packed with people the restaurant is."
+  ],
+  "seating": [
+   "seating",
+   "Availability of seats and how easy it is to find a place to sit."
+  ],
+  "atmosphere": [
+   "atmosphere",
+   "The overall mood or feel of the place, such as energetic, gloomy, or friendly."
+  ],
+  "environment": [
+   "atmosphere",
+   "The overall mood or feel of the place, such as energetic, gloomy, or friendly."
+  ],
+  "ambience": [
+   "atmosphere",
+   "The overall mood or feel of the place, such as energetic, gloomy, or friendly."
+  ],
+  "size": [
+   "size",
+   "Whether the restaurant itself is big enough for its customers."
+  ],
+  "lighting": [
+   "lighting",
+   "The condition of the lights in the restaurant."
+  ],
+  "toilet": [
+   "toilets",
+   "Whether the restaurant has its own toilets or bathrooms for visitors."
+  ],
+  "bathrooms": [
+   "toilets",
+   "Whether the restaurant has its own toilets or bathrooms for visitors."
+  ],
+  "noise level": [
+   "noise level",
+   "How loud or quiet the restaurant is."
+  ],
+  "quietness": [
+   "noise level",
+   "How loud or quiet the restaurant is."
+  ],
+  "interior": [
+   "interior",
+   "The interior design or luxury of the restaurant's space."
+  ],
+  "the door": [
+   "door",
+   "How the door behaves, such as slamming instead of closing softly."
+  ],
+  "cleanliness": [
+   "cleanliness",
+   "How clean the place is."
+  ],
+  "customers": [
+   "customers",
+   "The presence of certain other customers, such as too many small children."
+  ]
+ },
+ "Price & value": {
+  "price": [
+   "prices",
+   "General opinions about how expensive or reasonable this KFC's food and prices are."
+  ],
+  "prices": [
+   "prices",
+   "General opinions about how expensive or reasonable this KFC's food and prices are."
+  ],
+  "cost of food": [
+   "prices",
+   "General opinions about how expensive or reasonable this KFC's food and prices are."
+  ],
+  "food cost": [
+   "prices",
+   "General opinions about how expensive or reasonable this KFC's food and prices are."
+  ],
+  "meal price": [
+   "prices",
+   "General opinions about how expensive or reasonable this KFC's food and prices are."
+  ],
+  "value for money": [
+   "value for money",
+   "Opinions on whether the money spent at this KFC was worth it or wasted."
+  ],
+  "waste of money": [
+   "value for money",
+   "Opinions on whether the money spent at this KFC was worth it or wasted."
+  ],
+  "burger": [
+   "burger prices",
+   "Opinions about what burgers cost and whether they are worth their price."
+  ],
+  "burger prices": [
+   "burger prices",
+   "Opinions about what burgers cost and whether they are worth their price."
+  ],
+  "bucket price": [
+   "bucket price",
+   "Opinions about what a bucket costs and whether it is good value."
+  ],
+  "sauce price": [
+   "sauce price",
+   "Opinions about what sauces cost at this KFC."
+  ],
+  "kids meal": [
+   "kids meal price",
+   "Opinions about what the kids meal costs and whether it is worth paying."
+  ],
+  "wraps price": [
+   "wraps price",
+   "Opinions about what wraps cost at this KFC."
+  ],
+  "fried chicken": [
+   "fried chicken price",
+   "Opinions about the price of the fried chicken."
+  ],
+  "price difference between items": [
+   "price differences",
+   "Opinions questioning why similar items cost noticeably different prices."
+  ],
+  "cost of adult portions": [
+   "adult portion cost",
+   "Opinions about how much adult portions cost, such as when bought instead of cheaper meals."
+  ],
+  "offers": [
+   "offers",
+   "Mentions of deals or promotions this KFC runs."
+  ],
+  "wait time": [
+   "wait time",
+   "Opinions that waiting in the queue at this KFC was not worth the time or money."
+  ],
+  "waiting time": [
+   "wait time",
+   "Opinions that waiting in the queue at this KFC was not worth the time or money."
+  ]
+ },
+ "Menu & portions": {
+  "menu variety": [
+   "menu variety",
+   "The menu offering fewer items than KFCs elsewhere, with things like cookies, gravy, or mash potato varieties missing."
+  ],
+  "selection": [
+   "menu variety",
+   "The menu offering fewer items than KFCs elsewhere, with things like cookies, gravy, or mash potato varieties missing."
+  ],
+  "mash potato options": [
+   "menu variety",
+   "The menu offering fewer items than KFCs elsewhere, with things like cookies, gravy, or mash potato varieties missing."
+  ],
+  "cookies": [
+   "menu variety",
+   "The menu offering fewer items than KFCs elsewhere, with things like cookies, gravy, or mash potato varieties missing."
+  ],
+  "gravy availability": [
+   "menu variety",
+   "The menu offering fewer items than KFCs elsewhere, with things like cookies, gravy, or mash potato varieties missing."
+  ],
+  "item availability": [
+   "item availability",
+   "Menu items being out of stock or unavailable when ordered, like no fries or being told there is nothing to sell."
+  ],
+  "portion size": [
+   "portion size",
+   "How much food customers actually get, such as tiny burgers, nuggets, chicken pieces, fries portions, buckets, or barely any toppings."
+  ],
+  "burger size": [
+   "portion size",
+   "How much food customers actually get, such as tiny burgers, nuggets, chicken pieces, fries portions, buckets, or barely any toppings."
+  ],
+  "nugget size": [
+   "portion size",
+   "How much food customers actually get, such as tiny burgers, nuggets, chicken pieces, fries portions, buckets, or barely any toppings."
+  ],
+  "chicken piece size": [
+   "portion size",
+   "How much food customers actually get, such as tiny burgers, nuggets, chicken pieces, fries portions, buckets, or barely any toppings."
+  ],
+  "fries portion size": [
+   "portion size",
+   "How much food customers actually get, such as tiny burgers, nuggets, chicken pieces, fries portions, buckets, or barely any toppings."
+  ],
+  "bucket size": [
+   "portion size",
+   "How much food customers actually get, such as tiny burgers, nuggets, chicken pieces, fries portions, buckets, or barely any toppings."
+  ],
+  "toppings": [
+   "portion size",
+   "How much food customers actually get, such as tiny burgers, nuggets, chicken pieces, fries portions, buckets, or barely any toppings."
+  ],
+  "drink quantity": [
+   "drink quantity",
+   "How much actual drink customers get, like cups filled below the marked volume or drinks that are mostly ice."
+  ],
+  "drinks": [
+   "drink quantity",
+   "How much actual drink customers get, like cups filled below the marked volume or drinks that are mostly ice."
+  ],
+  "drink refill": [
+   "drink refills",
+   "Whether customers can get their drinks refilled, such as this branch having no refill machine."
+  ],
+  "vegetarian options": [
+   "dietary options",
+   "Options for special diets, such as vegetarian items, gluten-free choices, and halal food."
+  ],
+  "vegetarian menu": [
+   "dietary options",
+   "Options for special diets, such as vegetarian items, gluten-free choices, and halal food."
+  ],
+  "gluten free options": [
+   "dietary options",
+   "Options for special diets, such as vegetarian items, gluten-free choices, and halal food."
+  ],
+  "halal": [
+   "dietary options",
+   "Options for special diets, such as vegetarian items, gluten-free choices, and halal food."
+  ],
+  "kids portions options": [
+   "kids portions",
+   "How kids portions are sold, such as only being available as part of a meal."
+  ],
+  "what comes with the meal": [
+   "meal contents",
+   "Meals that come without expected accompaniments, like no gravy or no side dishes included."
+  ],
+  "side dishes": [
+   "meal contents",
+   "Meals that come without expected accompaniments, like no gravy or no side dishes included."
+  ],
+  "menu descriptions": [
+   "menu accuracy",
+   "The menu not clearly or truthfully presenting items, like spice levels not being stated or food not matching the pictures."
+  ],
+  "food appearance": [
+   "menu accuracy",
+   "The menu not clearly or truthfully presenting items, like spice levels not being stated or food not matching the pictures."
+  ]
+ },
+ "Cleanliness": {
+  "cleanliness": [
+   "cleanliness",
+   "Overall judgments of how clean or hygienic the restaurant is in general."
+  ],
+  "hygiene": [
+   "cleanliness",
+   "Overall judgments of how clean or hygienic the restaurant is in general."
+  ],
+  "cleanliness of the place": [
+   "cleanliness",
+   "Overall judgments of how clean or hygienic the restaurant is in general."
+  ],
+  "restaurant cleanliness": [
+   "cleanliness",
+   "Overall judgments of how clean or hygienic the restaurant is in general."
+  ],
+  "premises": [
+   "cleanliness",
+   "Overall judgments of how clean or hygienic the restaurant is in general."
+  ],
+  "overall cleanliness": [
+   "cleanliness",
+   "Overall judgments of how clean or hygienic the restaurant is in general."
+  ],
+  "restaurant": [
+   "cleanliness",
+   "Overall judgments of how clean or hygienic the restaurant is in general."
+  ],
+  "place": [
+   "cleanliness",
+   "Overall judgments of how clean or hygienic the restaurant is in general."
+  ],
+  "tables": [
+   "tables",
+   "Opinions about dirty tables and seats in the dining area."
+  ],
+  "tables and seats": [
+   "tables",
+   "Opinions about dirty tables and seats in the dining area."
+  ],
+  "floor": [
+   "floors",
+   "Opinions about dirty floors or food left lying on the floor."
+  ],
+  "floors": [
+   "floors",
+   "Opinions about dirty floors or food left lying on the floor."
+  ],
+  "cleaning": [
+   "cleaning",
+   "Complaints about the cleaning work itself being bad or slow."
+  ],
+  "trash cans": [
+   "trash cans",
+   "Opinions about trash cans being full or overflowing."
+  ],
+  "employee hygiene": [
+   "employee hygiene",
+   "Hygiene habits of the staff, such as wearing masks incorrectly."
+  ],
+  "hand washing facilities": [
+   "hand washing facilities",
+   "Availability of a place for customers to wash their hands."
+  ],
+  "food safety": [
+   "food safety",
+   "Worries about getting sick or health problems after eating there."
+  ]
+ },
+ "Ordering system": {
+  "ordering machine": [
+   "kiosks",
+   "Opinions about the self-service ordering machines themselves, covering how easy they are to use, how many there are, and how reliably they work."
+  ],
+  "ordering machines": [
+   "kiosks",
+   "Opinions about the self-service ordering machines themselves, covering how easy they are to use, how many there are, and how reliably they work."
+  ],
+  "self-service kiosks": [
+   "kiosks",
+   "Opinions about the self-service ordering machines themselves, covering how easy they are to use, how many there are, and how reliably they work."
+  ],
+  "self ordering kiosks": [
+   "kiosks",
+   "Opinions about the self-service ordering machines themselves, covering how easy they are to use, how many there are, and how reliably they work."
+  ],
+  "ordering kiosks": [
+   "kiosks",
+   "Opinions about the self-service ordering machines themselves, covering how easy they are to use, how many there are, and how reliably they work."
+  ],
+  "self-service screens": [
+   "kiosks",
+   "Opinions about the self-service ordering machines themselves, covering how easy they are to use, how many there are, and how reliably they work."
+  ],
+  "kiosk error message": [
+   "kiosks",
+   "Opinions about the self-service ordering machines themselves, covering how easy they are to use, how many there are, and how reliably they work."
+  ],
+  "english menu accuracy": [
+   "menu information",
+   "Opinions about wrong or missing menu details shown on the ordering screens, such as incorrect item names or no indication that items are out of stock."
+  ],
+  "out of stock updates": [
+   "menu information",
+   "Opinions about wrong or missing menu details shown on the ordering screens, such as incorrect item names or no indication that items are out of stock."
+  ],
+  "order progress screen": [
+   "order status screens",
+   "Opinions about the screens that display customers' order numbers and progress, including ones that are missing or not working."
+  ],
+  "order number screen": [
+   "order status screens",
+   "Opinions about the screens that display customers' order numbers and progress, including ones that are missing or not working."
+  ],
+  "order display screen": [
+   "order status screens",
+   "Opinions about the screens that display customers' order numbers and progress, including ones that are missing or not working."
+  ],
+  "order number display": [
+   "order status screens",
+   "Opinions about the screens that display customers' order numbers and progress, including ones that are missing or not working."
+  ],
+  "payment machine": [
+   "payment",
+   "Opinions about paying, including a payment machine that took money for a rejected order and the limited payment methods the kiosks accept."
+  ],
+  "payment options": [
+   "payment",
+   "Opinions about paying, including a payment machine that took money for a rejected order and the limited payment methods the kiosks accept."
+  ],
+  "receipt": [
+   "receipts",
+   "Opinions about problems with the receipts this KFC gives or prints."
+  ],
+  "receipts": [
+   "receipts",
+   "Opinions about problems with the receipts this KFC gives or prints."
+  ],
+  "speed of ordering": [
+   "ordering speed",
+   "Opinions about how fast placing an order at this KFC is."
+  ]
+ },
+ "Extras": {
+  "ketchup": [
+   "missing sauces",
+   "Opinions that ketchup or other sauces are not provided or available with the order."
+  ],
+  "sauces": [
+   "missing sauces",
+   "Opinions that ketchup or other sauces are not provided or available with the order."
+  ],
+  "ketchup and dipping sauces": [
+   "missing sauces",
+   "Opinions that ketchup or other sauces are not provided or available with the order."
+  ],
+  "ketchup dispenser": [
+   "missing sauces",
+   "Opinions that ketchup or other sauces are not provided or available with the order."
+  ],
+  "sauce portion size": [
+   "sauce size",
+   "Opinions that sauce cups or containers are too small."
+  ],
+  "sauce cup size": [
+   "sauce size",
+   "Opinions that sauce cups or containers are too small."
+  ],
+  "cutlery": [
+   "cutlery",
+   "Opinions about cutlery missing from the order."
+  ],
+  "ice cream": [
+   "ice cream",
+   "Opinions about the ice cream given at the restaurant."
+  ]
+ },
+ "Food safety": {
+  "chicken": [
+   "undercooked chicken",
+   "Opinions that the chicken was raw, pink, or not fully cooked."
+  ],
+  "raw chicken": [
+   "undercooked chicken",
+   "Opinions that the chicken was raw, pink, or not fully cooked."
+  ],
+  "undercooked chicken": [
+   "undercooked chicken",
+   "Opinions that the chicken was raw, pink, or not fully cooked."
+  ],
+  "chicken doneness": [
+   "undercooked chicken",
+   "Opinions that the chicken was raw, pink, or not fully cooked."
+  ],
+  "cooking": [
+   "undercooked chicken",
+   "Opinions that the chicken was raw, pink, or not fully cooked."
+  ],
+  "food poisoning": [
+   "food poisoning",
+   "Customers report getting sick after eating here, with diarrhea, vomiting, or stomach pain."
+  ],
+  "chicken wings": [
+   "food poisoning",
+   "Customers report getting sick after eating here, with diarrhea, vomiting, or stomach pain."
+  ],
+  "stomach upset": [
+   "food poisoning",
+   "Customers report getting sick after eating here, with diarrhea, vomiting, or stomach pain."
+  ],
+  "stomach pain": [
+   "food poisoning",
+   "Customers report getting sick after eating here, with diarrhea, vomiting, or stomach pain."
+  ],
+  "food freshness": [
+   "freshness",
+   "Opinions that the chicken or food was old or spoiled, such as slimy, rotten, or kept past its time limit."
+  ],
+  "freshness of the chicken": [
+   "freshness",
+   "Opinions that the chicken or food was old or spoiled, such as slimy, rotten, or kept past its time limit."
+  ],
+  "chicken texture": [
+   "freshness",
+   "Opinions that the chicken or food was old or spoiled, such as slimy, rotten, or kept past its time limit."
+  ],
+  "employee hygiene": [
+   "hygiene",
+   "Opinions about poor cleanliness or unsafe staff food-handling practices at the restaurant."
+  ],
+  "food handling": [
+   "hygiene",
+   "Opinions about poor cleanliness or unsafe staff food-handling practices at the restaurant."
+  ],
+  "hygiene": [
+   "hygiene",
+   "Opinions about poor cleanliness or unsafe staff food-handling practices at the restaurant."
+  ],
+  "food hygiene": [
+   "hygiene",
+   "Opinions about poor cleanliness or unsafe staff food-handling practices at the restaurant."
+  ],
+  "hygiene practices": [
+   "hygiene",
+   "Opinions about poor cleanliness or unsafe staff food-handling practices at the restaurant."
+  ],
+  "oil": [
+   "old oil",
+   "Opinions that the chicken was fried in old or reused oil."
+  ],
+  "food quality": [
+   "toxins and chemicals",
+   "Claims that the food contains toxins or harmful chemicals."
+  ]
+ },
+ "Location": {
+  "proximity to metro": [
+   "metro proximity",
+   "Opinions about how close the restaurant is to a metro station."
+  ]
+ },
+ "Delivery & takeout": {
+  "delivery time": [
+   "delivery speed",
+   "Opinions about how quickly the delivery arrived."
+  ],
+  "delivery speed": [
+   "delivery speed",
+   "Opinions about how quickly the delivery arrived."
+  ],
+  "food temperature": [
+   "food temperature",
+   "Opinions about how hot or cold the food was when it arrived."
+  ],
+  "order communication": [
+   "order communication",
+   "Opinions about how well the restaurant communicates order status, such as pickup readiness in the app."
+  ]
+ },
+ "Service": {
+  "waiting time": [
+   "waiting time",
+   "How long customers have to wait to order, get their food, or be served."
+  ],
+  "wait time": [
+   "waiting time",
+   "How long customers have to wait to order, get their food, or be served."
+  ],
+  "speed": [
+   "waiting time",
+   "How long customers have to wait to order, get their food, or be served."
+  ],
+  "speed of service": [
+   "waiting time",
+   "How long customers have to wait to order, get their food, or be served."
+  ],
+  "staff speed": [
+   "waiting time",
+   "How long customers have to wait to order, get their food, or be served."
+  ],
+  "kitchen speed": [
+   "waiting time",
+   "How long customers have to wait to order, get their food, or be served."
+  ],
+  "speed of ordering": [
+   "waiting time",
+   "How long customers have to wait to order, get their food, or be served."
+  ],
+  "wait time to order": [
+   "waiting time",
+   "How long customers have to wait to order, get their food, or be served."
+  ],
+  "queue management": [
+   "queues",
+   "Queues and lines at the restaurant and how staff manage them, including the order in which waiting customers are served."
+  ],
+  "queue": [
+   "queues",
+   "Queues and lines at the restaurant and how staff manage them, including the order in which waiting customers are served."
+  ],
+  "staff attention": [
+   "queues",
+   "Queues and lines at the restaurant and how staff manage them, including the order in which waiting customers are served."
+  ],
+  "order speed": [
+   "queues",
+   "Queues and lines at the restaurant and how staff manage them, including the order in which waiting customers are served."
+  ],
+  "staff attitude": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "staff manner": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "staff friendliness": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "staff manners": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "staff behaviour": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "staff behavior": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "staff politeness": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "order accuracy": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "welcome at kiosk": [
+   "staff attitude",
+   "How staff behave towards customers: friendliness, politeness, greetings and professional conduct."
+  ],
+  "staff competence": [
+   "staff competence",
+   "How capable and efficient the staff are at doing their jobs, including their effort and need for training."
+  ],
+  "staff effort": [
+   "staff competence",
+   "How capable and efficient the staff are at doing their jobs, including their effort and need for training."
+  ],
+  "staff efficiency": [
+   "staff competence",
+   "How capable and efficient the staff are at doing their jobs, including their effort and need for training."
+  ],
+  "staff performance": [
+   "staff competence",
+   "How capable and efficient the staff are at doing their jobs, including their effort and need for training."
+  ],
+  "handling of orders": [
+   "staff competence",
+   "How capable and efficient the staff are at doing their jobs, including their effort and need for training."
+  ],
+  "cashier": [
+   "staff competence",
+   "How capable and efficient the staff are at doing their jobs, including their effort and need for training."
+  ],
+  "staff helpfulness": [
+   "staff helpfulness",
+   "Staff actively helping customers, for example with choosing food or fixing a receipt problem."
+  ],
+  "helpfulness of desk staff": [
+   "staff helpfulness",
+   "Staff actively helping customers, for example with choosing food or fixing a receipt problem."
+  ],
+  "customer service": [
+   "overall service",
+   "Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+  ],
+  "overall service": [
+   "overall service",
+   "Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+  ],
+  "service": [
+   "overall service",
+   "Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+  ],
+  "service quality": [
+   "overall service",
+   "Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+  ],
+  "staff": [
+   "overall service",
+   "Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+  ],
+  "cleanliness": [
+   "overall service",
+   "Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+  ],
+  "coupon handling": [
+   "overall service",
+   "Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+  ],
+  "problem handling": [
+   "overall service",
+   "Overall judgements of how good or bad the service and staff are, not tied to one specific aspect."
+  ],
+  "staff language skills": [
+   "staff language skills",
+   "Whether staff can serve customers in the customer's own language, especially Finnish."
+  ],
+  "language": [
+   "staff language skills",
+   "Whether staff can serve customers in the customer's own language, especially Finnish."
+  ],
+  "language skills": [
+   "staff language skills",
+   "Whether staff can serve customers in the customer's own language, especially Finnish."
+  ],
+  "handling of coupons": [
+   "coupon acceptance",
+   "Staff accepting or refusing customers' coupons and campaign codes."
+  ],
+  "coupon acceptance": [
+   "coupon acceptance",
+   "Staff accepting or refusing customers' coupons and campaign codes."
+  ],
+  "cutlery": [
+   "cutlery and condiments",
+   "Staff providing or refusing requested extras such as forks and ketchup."
+  ],
+  "condiments": [
+   "cutlery and condiments",
+   "Staff providing or refusing requested extras such as forks and ketchup."
+  ],
+  "handling of complaints": [
+   "problem handling",
+   "How staff deal with complaints and mistakes, including missing items, refunds, promises and apologies."
+  ],
+  "apology for mistake": [
+   "problem handling",
+   "How staff deal with complaints and mistakes, including missing items, refunds, promises and apologies."
+  ],
+  "staff apology": [
+   "problem handling",
+   "How staff deal with complaints and mistakes, including missing items, refunds, promises and apologies."
+  ],
+  "refund handling": [
+   "problem handling",
+   "How staff deal with complaints and mistakes, including missing items, refunds, promises and apologies."
+  ],
+  "promise handling": [
+   "problem handling",
+   "How staff deal with complaints and mistakes, including missing items, refunds, promises and apologies."
+  ],
+  "missing items": [
+   "problem handling",
+   "How staff deal with complaints and mistakes, including missing items, refunds, promises and apologies."
+  ],
+  "order replacement time": [
+   "problem handling",
+   "How staff deal with complaints and mistakes, including missing items, refunds, promises and apologies."
+  ],
+  "wait time communication": [
+   "order updates",
+   "How staff keep customers informed, from quoting expected wait times to calling out order numbers."
+  ],
+  "calling order numbers": [
+   "order updates",
+   "How staff keep customers informed, from quoting expected wait times to calling out order numbers."
+  ],
+  "security staff": [
+   "security staff",
+   "Opinions about the security guards at this KFC."
+  ],
+  "social media response": [
+   "social media response",
+   "Customer service replies on social media such as Facebook."
+  ],
+  "opening hours": [
+   "opening hours",
+   "Customers being turned away or misled about the restaurant's closing time."
+  ],
+  "packing": [
+   "packing",
+   "How the food is packed for the customer, for example a burger thrown into the box."
+  ]
+ },
+ "Food": {
+  "taste": [
+   "taste and quality",
+   "General opinions on how the food as a whole tastes and its overall quality."
+  ],
+  "food quality": [
+   "taste and quality",
+   "General opinions on how the food as a whole tastes and its overall quality."
+  ],
+  "food taste": [
+   "taste and quality",
+   "General opinions on how the food as a whole tastes and its overall quality."
+  ],
+  "food": [
+   "taste and quality",
+   "General opinions on how the food as a whole tastes and its overall quality."
+  ],
+  "quality of the food": [
+   "taste and quality",
+   "General opinions on how the food as a whole tastes and its overall quality."
+  ],
+  "quality": [
+   "taste and quality",
+   "General opinions on how the food as a whole tastes and its overall quality."
+  ],
+  "food quality and taste": [
+   "taste and quality",
+   "General opinions on how the food as a whole tastes and its overall quality."
+  ],
+  "salt": [
+   "taste and quality",
+   "General opinions on how the food as a whole tastes and its overall quality."
+  ],
+  "chicken": [
+   "chicken",
+   "Opinions on the taste, flavour, and quality of the chicken itself, including whether it tastes like KFC abroad."
+  ],
+  "fried chicken": [
+   "chicken",
+   "Opinions on the taste, flavour, and quality of the chicken itself, including whether it tastes like KFC abroad."
+  ],
+  "chicken flavor": [
+   "chicken",
+   "Opinions on the taste, flavour, and quality of the chicken itself, including whether it tastes like KFC abroad."
+  ],
+  "chicken taste": [
+   "chicken",
+   "Opinions on the taste, flavour, and quality of the chicken itself, including whether it tastes like KFC abroad."
+  ],
+  "taste of the chicken": [
+   "chicken",
+   "Opinions on the taste, flavour, and quality of the chicken itself, including whether it tastes like KFC abroad."
+  ],
+  "chicken quality": [
+   "chicken",
+   "Opinions on the taste, flavour, and quality of the chicken itself, including whether it tastes like KFC abroad."
+  ],
+  "original chicken": [
+   "chicken",
+   "Opinions on the taste, flavour, and quality of the chicken itself, including whether it tastes like KFC abroad."
+  ],
+  "wings": [
+   "wings",
+   "Opinions on the wings, including the hot, spicy, and crispy varieties."
+  ],
+  "chicken wings": [
+   "wings",
+   "Opinions on the wings, including the hot, spicy, and crispy varieties."
+  ],
+  "hot wings": [
+   "wings",
+   "Opinions on the wings, including the hot, spicy, and crispy varieties."
+  ],
+  "spicy wings": [
+   "wings",
+   "Opinions on the wings, including the hot, spicy, and crispy varieties."
+  ],
+  "crispy wings": [
+   "wings",
+   "Opinions on the wings, including the hot, spicy, and crispy varieties."
+  ],
+  "chicken strips": [
+   "strips",
+   "Opinions on the chicken strips and tenders, including the spicy versions and chicken fries."
+  ],
+  "strips": [
+   "strips",
+   "Opinions on the chicken strips and tenders, including the spicy versions and chicken fries."
+  ],
+  "chicken tenders": [
+   "strips",
+   "Opinions on the chicken strips and tenders, including the spicy versions and chicken fries."
+  ],
+  "spicy strips": [
+   "strips",
+   "Opinions on the chicken strips and tenders, including the spicy versions and chicken fries."
+  ],
+  "spicy chicken strips": [
+   "strips",
+   "Opinions on the chicken strips and tenders, including the spicy versions and chicken fries."
+  ],
+  "flavour of the strips": [
+   "strips",
+   "Opinions on the chicken strips and tenders, including the spicy versions and chicken fries."
+  ],
+  "chicken fries": [
+   "strips",
+   "Opinions on the chicken strips and tenders, including the spicy versions and chicken fries."
+  ],
+  "burgers": [
+   "burgers",
+   "Opinions on the burgers, their taste, and what goes into them."
+  ],
+  "burger": [
+   "burgers",
+   "Opinions on the burgers, their taste, and what goes into them."
+  ],
+  "burger taste": [
+   "burgers",
+   "Opinions on the burgers, their taste, and what goes into them."
+  ],
+  "burger fillet": [
+   "burgers",
+   "Opinions on the burgers, their taste, and what goes into them."
+  ],
+  "fries": [
+   "fries",
+   "Opinions on the french fries."
+  ],
+  "french fries": [
+   "fries",
+   "Opinions on the french fries."
+  ],
+  "drumsticks": [
+   "drumsticks",
+   "Opinions on the drumsticks."
+  ],
+  "chicken drums": [
+   "drumsticks",
+   "Opinions on the drumsticks."
+  ],
+  "popcorn chicken": [
+   "popcorn chicken",
+   "Opinions on the popcorn chicken."
+  ],
+  "wraps": [
+   "wraps",
+   "Opinions on the wraps and their tortillas."
+  ],
+  "tortillas": [
+   "wraps",
+   "Opinions on the wraps and their tortillas."
+  ],
+  "coleslaw": [
+   "coleslaw",
+   "Opinions on the coleslaw."
+  ],
+  "apple pie": [
+   "apple pie",
+   "Opinions on the apple pie."
+  ],
+  "child meal": [
+   "child meal",
+   "Opinions on the child meal."
+  ],
+  "drinks": [
+   "drinks",
+   "Opinions on the drinks, such as Pepsi, Coca-Cola, and lemonade."
+  ],
+  "coca cola": [
+   "drinks",
+   "Opinions on the drinks, such as Pepsi, Coca-Cola, and lemonade."
+  ],
+  "kiwi lemonade": [
+   "drinks",
+   "Opinions on the drinks, such as Pepsi, Coca-Cola, and lemonade."
+  ],
+  "cheese": [
+   "sauces and toppings",
+   "Opinions on the sauces and toppings, such as cheese, mayonnaise, ketchup, and dip."
+  ],
+  "mayonnaise": [
+   "sauces and toppings",
+   "Opinions on the sauces and toppings, such as cheese, mayonnaise, ketchup, and dip."
+  ],
+  "ketchup amount": [
+   "sauces and toppings",
+   "Opinions on the sauces and toppings, such as cheese, mayonnaise, ketchup, and dip."
+  ],
+  "dip": [
+   "sauces and toppings",
+   "Opinions on the sauces and toppings, such as cheese, mayonnaise, ketchup, and dip."
+  ],
+  "temperature": [
+   "temperature",
+   "Opinions about food being served cold, lukewarm, or not hot."
+  ],
+  "food temperature": [
+   "temperature",
+   "Opinions about food being served cold, lukewarm, or not hot."
+  ],
+  "chicken temperature": [
+   "temperature",
+   "Opinions about food being served cold, lukewarm, or not hot."
+  ],
+  "chicken burger temperature": [
+   "temperature",
+   "Opinions about food being served cold, lukewarm, or not hot."
+  ],
+  "temperature of the wings": [
+   "temperature",
+   "Opinions about food being served cold, lukewarm, or not hot."
+  ],
+  "texture": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "crispiness": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "crust": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "batter": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "greasiness": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "chicken texture": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "chicken juiciness": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "juiciness of the chicken": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "juiciness of the meat": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "food dryness": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "dryness": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "taste and texture": [
+   "texture",
+   "How the food feels to eat, such as crispiness, sogginess, dryness, juiciness, and greasiness."
+  ],
+  "saltiness": [
+   "saltiness",
+   "Opinions about the food being too salty."
+  ],
+  "spiciness": [
+   "spiciness",
+   "Opinions about how spicy the food and its seasoning are."
+  ],
+  "spice": [
+   "spiciness",
+   "Opinions about how spicy the food and its seasoning are."
+  ],
+  "chicken seasoning": [
+   "spiciness",
+   "Opinions about how spicy the food and its seasoning are."
+  ],
+  "food freshness": [
+   "freshness",
+   "Opinions about whether the food, especially the chicken, is fresh."
+  ],
+  "freshness of the chicken": [
+   "freshness",
+   "Opinions about whether the food, especially the chicken, is fresh."
+  ],
+  "cooking": [
+   "cooking",
+   "How well the food is cooked and prepared, including doneness and burnt or overcooked items."
+  ],
+  "chicken doneness": [
+   "cooking",
+   "How well the food is cooked and prepared, including doneness and burnt or overcooked items."
+  ],
+  "burnt": [
+   "cooking",
+   "How well the food is cooked and prepared, including doneness and burnt or overcooked items."
+  ],
+  "burger preparation": [
+   "cooking",
+   "How well the food is cooked and prepared, including doneness and burnt or overcooked items."
+  ],
+  "burger appearance": [
+   "appearance",
+   "How the food looks and is put together, including whether it matches the menu pictures."
+  ],
+  "burger assembly": [
+   "appearance",
+   "How the food looks and is put together, including whether it matches the menu pictures."
+  ],
+  "nuggets appearance": [
+   "appearance",
+   "How the food looks and is put together, including whether it matches the menu pictures."
+  ],
+  "chicken appearance": [
+   "appearance",
+   "How the food looks and is put together, including whether it matches the menu pictures."
+  ],
+  "hygiene": [
+   "hygiene",
+   "Concerns about cleanliness and how employees handle the food."
+  ],
+  "food handling": [
+   "hygiene",
+   "Concerns about cleanliness and how employees handle the food."
+  ],
+  "food portion": [
+   "portions",
+   "Opinions about the portion size of the meals."
+  ],
+  "halal certification": [
+   "halal certification",
+   "Opinions about the halal certification of the chicken."
+  ],
+  "taste consistency": [
+   "consistency",
+   "Opinions about the taste being inconsistent from visit to visit."
+  ]
+ }
+}

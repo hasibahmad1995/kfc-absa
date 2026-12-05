@@ -1,0 +1,424 @@
+{
+ "Overall": [
+  {
+   "name": "waiting time",
+   "description": "Verdicts that hinge on how long customers had to wait, such as long queues, the opening rush, or advice to come only when there is time to spare.",
+   "examples": [
+    "10-11-Overall",
+    "102-5-Overall",
+    "118-3-Overall"
+   ]
+  },
+  {
+   "name": "comparisons",
+   "description": "Verdicts that rank this branch against other KFC restaurants in Finland or abroad, or against rival chains such as Chitir or Burger King.",
+   "examples": [
+    "2-3-Overall",
+    "67-8-Overall",
+    "161-4-Overall"
+   ]
+  },
+  {
+   "name": "return visits",
+   "description": "Verdicts about the customer's own future plans, whether they will come back, give the place another chance, or never return.",
+   "examples": [
+    "16-5-Overall",
+    "23-3-Overall",
+    "96-10-Overall"
+   ]
+  },
+  {
+   "name": "recommendation",
+   "description": "Verdicts where the customer advises others to visit this place, to avoid it, or to go somewhere else instead.",
+   "examples": [
+    "15-6-Overall",
+    "44-10-Overall",
+    "139-3-Overall"
+   ]
+  },
+  {
+   "name": "expectations",
+   "description": "Verdicts on whether the visit lived up to the KFC brand, the hype around it, or what the customer had expected beforehand.",
+   "examples": [
+    "97-1-Overall",
+    "105-3-Overall",
+    "138-1-Overall"
+   ]
+  }
+ ],
+ "Order accuracy": [
+  {
+   "name": "missing items",
+   "description": "Ordered items that were left out of the order entirely, such as a missing burger, fries, sauce, drink, or fewer pieces than were paid for.",
+   "examples": [
+    "1-1-Order accuracy",
+    "16-3-Order accuracy",
+    "139-2-Order accuracy"
+   ]
+  },
+  {
+   "name": "wrong items",
+   "description": "The customer received something different from what they ordered, such as a different product, variant, ingredient, or drink, including substitutions made without asking.",
+   "examples": [
+    "6-3-Order accuracy",
+    "39-3-Order accuracy",
+    "147-1-Order accuracy"
+   ]
+  },
+  {
+   "name": "staff care",
+   "description": "Complaints that the staff are careless or fail to make sure of orders when taking them, together with general remarks that orders get mixed up.",
+   "examples": [
+    "1-3-Order accuracy",
+    "35-4-Order accuracy",
+    "161-3-Order accuracy"
+   ]
+  }
+ ],
+ "Management": [
+  {
+   "name": "manager",
+   "description": "Opinions about the manager(s) themselves: their competence, friendliness, complaint handling, language skills, or presence on the floor.",
+   "examples": [
+    "3-3-Management",
+    "7-1-Management",
+    "42-1-Management"
+   ]
+  },
+  {
+   "name": "staffing",
+   "description": "How many staff the restaurant has and how they are hired, qualified, trained, and retained, including complaints about understaffing, retraining needs, and staff quitting.",
+   "examples": [
+    "55-4-Management",
+    "91-4-Management",
+    "25-5-Management"
+   ]
+  },
+  {
+   "name": "operations",
+   "description": "How the day-to-day work is organised: speed, efficiency, task allocation, and how queues and orders are handled.",
+   "examples": [
+    "79-4-Management",
+    "113-3-Management",
+    "75-4-Management"
+   ]
+  },
+  {
+   "name": "opening preparedness",
+   "description": "Whether the restaurant was ready and properly organised for the rush of its first days after opening.",
+   "examples": [
+    "86-6-Management",
+    "207-2-Management",
+    "57-7-Management"
+   ]
+  }
+ ],
+ "Service": [
+  {
+   "name": "wait times",
+   "description": "How long customers wait to order and to receive their food, including judgements that the service is fast or slow.",
+   "examples": [
+    "12-6-Service",
+    "44-2-Service",
+    "112-5-Service"
+   ]
+  },
+  {
+   "name": "queues",
+   "description": "The length and movement of the lines, waiting outside, and how staff manage the queue and let waiting customers in.",
+   "examples": [
+    "13-2-Service",
+    "51-3-Service",
+    "132-2-Service"
+   ]
+  },
+  {
+   "name": "staff manner",
+   "description": "How staff behave towards customers: friendliness, politeness or rudeness, greetings, helpfulness and attitude.",
+   "examples": [
+    "27-2-Service",
+    "53-4-Service",
+    "168-3-Service"
+   ]
+  },
+  {
+   "name": "staff efficiency",
+   "description": "How hard and how well the staff work: their pace, standing around, chatting among themselves, laziness, confusion, being overwhelmed and need for training.",
+   "examples": [
+    "73-5-Service",
+    "113-2-Service",
+    "189-2-Service"
+   ]
+  },
+  {
+   "name": "problem handling",
+   "description": "How staff deal with things going wrong and with customer requests: apologies, refunds, replacements, coupons and refused requests.",
+   "examples": [
+    "61-3-Service",
+    "95-3-Service",
+    "111-2-Service"
+   ]
+  },
+  {
+   "name": "language",
+   "description": "Whether staff can or will speak Finnish with customers and which languages they use when serving.",
+   "examples": [
+    "25-1-Service",
+    "48-3-Service",
+    "70-2-Service"
+   ]
+  },
+  {
+   "name": "order sequence",
+   "description": "The order in which orders are prepared and handed out, and how ready orders are called out to customers.",
+   "examples": [
+    "104-2-Service",
+    "178-2-Service",
+    "219-2-Service"
+   ]
+  }
+ ],
+ "Price & value": [
+  {
+   "name": "overall prices",
+   "description": "Opinions judging how expensive, cheap, or reasonable this KFC's prices are in general, without naming a specific menu item.",
+   "examples": [
+    "37-2-Price & value",
+    "135-2-Price & value",
+    "184-2-Price & value"
+   ]
+  },
+  {
+   "name": "value for money",
+   "description": "Opinions on whether the food or the visit is worth what it costs, including money being wasted, price versus quality, and comparisons with what other places offer for the same price.",
+   "examples": [
+    "17-1-Price & value",
+    "89-4-Price & value",
+    "200-1-Price & value"
+   ]
+  },
+  {
+   "name": "menu item prices",
+   "description": "Opinions about the price, cost, or affordability of specific menu items, such as burgers, wraps, fried chicken, buckets, wings, sauces, and kids meals.",
+   "examples": [
+    "40-3-Price & value",
+    "57-6-Price & value",
+    "93-4-Price & value"
+   ]
+  }
+ ],
+ "Menu & portions": [
+  {
+   "name": "portion size",
+   "description": "How much food customers get: the size of items like nuggets, fries, burgers and buckets, and whether meals come with enough toppings or sides.",
+   "examples": [
+    "6-4-Menu & portions",
+    "39-7-Menu & portions",
+    "40-2-Menu & portions"
+   ]
+  },
+  {
+   "name": "drinks",
+   "description": "How drinks are served and filled: the ice-to-drink ratio, the fill level of cups and the availability of refills.",
+   "examples": [
+    "15-5-Menu & portions",
+    "18-5-Menu & portions",
+    "54-3-Menu & portions"
+   ]
+  },
+  {
+   "name": "menu selection",
+   "description": "Which regular menu items are offered or missing compared with other KFC branches, such as sides like gravy, coleslaw or mashed potatoes, cookies, popcorn chicken, and the overall range.",
+   "examples": [
+    "52-9-Menu & portions",
+    "71-2-Menu & portions",
+    "133-3-Menu & portions"
+   ]
+  },
+  {
+   "name": "dietary options",
+   "description": "Offerings for special diets, such as vegetarian, halal and gluten-free choices.",
+   "examples": [
+    "21-2-Menu & portions",
+    "71-3-Menu & portions",
+    "155-3-Menu & portions"
+   ]
+  },
+  {
+   "name": "menu accuracy",
+   "description": "How well the menu represents the food: whether pictures and descriptions match or mislead about what is actually served, and how clearly items are described, e.g. spice level.",
+   "examples": [
+    "28-1-Menu & portions",
+    "57-5-Menu & portions",
+    "188-1-Menu & portions"
+   ]
+  },
+  {
+   "name": "availability",
+   "description": "Items being out of stock or unavailable at the time of the visit, so customers could not order what they wanted.",
+   "examples": [
+    "96-2-Menu & portions",
+    "96-3-Menu & portions",
+    "103-2-Menu & portions"
+   ]
+  }
+ ],
+ "Place": [
+  {
+   "name": "seating",
+   "description": "Availability of chairs and tables to sit at, and whether customers can actually find a place to sit down.",
+   "examples": [
+    "3-2-Place",
+    "10-6-Place",
+    "104-4-Place"
+   ]
+  },
+  {
+   "name": "crowdedness",
+   "description": "How busy, packed or cramped the restaurant is, including queuing and whether the space is big enough for the number of customers.",
+   "examples": [
+    "209-2-Place",
+    "81-1-Place",
+    "14-4-Place"
+   ]
+  },
+  {
+   "name": "atmosphere",
+   "description": "The overall mood and vibe of the place: ambience, decor, staff energy, noise level, and the feel created by the people there.",
+   "examples": [
+    "53-8-Place",
+    "90-3-Place",
+    "107-6-Place"
+   ]
+  },
+  {
+   "name": "facilities",
+   "description": "Physical fixtures and amenities of the premises, such as toilets, lights and doors, and whether they exist or work properly.",
+   "examples": [
+    "24-3-Place",
+    "180-2-Place",
+    "172-1-Place"
+   ]
+  }
+ ],
+ "Food safety": [
+  {
+   "name": "undercooked chicken",
+   "description": "Claims that the meat was raw, pink, or not cooked through, covering chicken pieces, strips, and burgers.",
+   "examples": [
+    "6-2-Food safety",
+    "7-1-Food safety",
+    "54-1-Food safety"
+   ]
+  },
+  {
+   "name": "getting sick",
+   "description": "Reports of vomiting, diarrhea, stomach pain, food poisoning, or feeling poisoned after eating the food.",
+   "examples": [
+    "16-4-Food safety",
+    "62-1-Food safety",
+    "126-1-Food safety"
+   ]
+  },
+  {
+   "name": "freshness",
+   "description": "Complaints that the chicken was spoiled, slimy, rotten-tasting, dark from old oil, or kept beyond its holding time.",
+   "examples": [
+    "20-2-Food safety",
+    "65-7-Food safety",
+    "86-3-Food safety"
+   ]
+  },
+  {
+   "name": "hygiene practices",
+   "description": "Judgments about hygiene standards and staff food-handling behavior, such as touching food, phone use while gloved, hand-washing, and overall poor hygiene.",
+   "examples": [
+    "61-1-Food safety",
+    "61-2-Food safety",
+    "96-9-Food safety"
+   ]
+  }
+ ],
+ "Cleanliness": [
+  {
+   "name": "tables and seats",
+   "description": "Dirt, crumbs, or filth on the dining tables and seats, including tables left unwiped or that customers had to clean themselves.",
+   "examples": [
+    "18-8-Cleanliness",
+    "52-8-Cleanliness",
+    "183-1-Cleanliness"
+   ]
+  },
+  {
+   "name": "floor",
+   "description": "Dirt, litter, or dropped food lying on the restaurant floor and not being cleaned up.",
+   "examples": [
+    "18-9-Cleanliness",
+    "36-1-Cleanliness",
+    "53-7-Cleanliness"
+   ]
+  }
+ ],
+ "Extras": [
+  {
+   "name": "sauces",
+   "description": "Anything about sauces, dips, and ketchup: whether they come with the order or are available at the restaurant, and the size or containers of the sauce portions.",
+   "examples": [
+    "5-3-Extras",
+    "70-3-Extras",
+    "190-3-Extras"
+   ]
+  }
+ ],
+ "Unsure": [],
+ "Location": [],
+ "Delivery & takeout": [
+  {
+   "name": "delivery time",
+   "description": "How long customers wait for their food, covering fast or slow delivery arrival times and how quickly pickup orders become ready.",
+   "examples": [
+    "20-6-Delivery & takeout",
+    "99-1-Delivery & takeout",
+    "164-1-Delivery & takeout"
+   ]
+  }
+ ],
+ "Ordering system": [
+  {
+   "name": "kiosks",
+   "description": "The self-service ordering machines as tools: how simple and handy they are to use, whether they work properly, and how many are available.",
+   "examples": [
+    "5-4-Ordering system",
+    "44-1-Ordering system",
+    "127-1-Ordering system"
+   ]
+  },
+  {
+   "name": "kiosk menu info",
+   "description": "The menu and item details shown on the self-service screens, such as item names and translations, whether sold-out items are indicated, and that the menu is only available there.",
+   "examples": [
+    "52-2-Ordering system",
+    "57-3-Ordering system",
+    "88-3-Ordering system"
+   ]
+  },
+  {
+   "name": "order display",
+   "description": "The screen that shows customers their order numbers or progress, covering whether it exists, works, and shows correct numbers.",
+   "examples": [
+    "10-8-Ordering system",
+    "18-10-Ordering system",
+    "115-1-Ordering system"
+   ]
+  },
+  {
+   "name": "receipts",
+   "description": "The receipts customers receive, covering their content or format and whether they print properly.",
+   "examples": [
+    "2-2-Ordering system",
+    "35-5-Ordering system",
+    "110-1-Ordering system"
+   ]
+  }
+ ]
+}

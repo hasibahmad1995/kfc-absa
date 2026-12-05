@@ -1,0 +1,41 @@
+pair_no,aspect,a,b,score
+1,Food,burger taste,burgers,0.96365976
+2,Cleanliness,cleanliness,cleanliness of the place,0.45214087
+3,Food,chicken juiciness,juiciness of the meat,0.2929359
+4,Order accuracy,order accuracy,order mix-ups,0.53546304
+5,Food,chicken strips,strips,0.37609193
+6,Food,chicken,taste of the chicken,0.6509305
+7,Menu & portions,gravy availability,what comes with the meal,0.95275277
+8,Menu & portions,burger size,fries portion size,0.79715765
+9,Service,cleanliness,service quality,0.2729534
+10,Food,hot wings,wings,0.5263991
+11,Menu & portions,gluten free options,selection,0.29791272
+12,Overall,cleanliness,halal certificate,0.2699437
+13,Overall,food quality,kfc branch,0.45078757
+14,Order accuracy,burger filling,wrong ingredients,0.6806425
+15,Place,crowd,crowdedness,0.5334998
+16,Food,dip,food freshness,0.00024676617
+17,Food,burger preparation,food freshness,0.00025200026
+18,Overall,recommendation,service,0.96022785
+19,Menu & portions,vegetarian menu,vegetarian options,0.54135054
+20,Ordering system,order number display,order number screen,0.941802
+21,Service,service quality,staff,0.53714913
+22,Food,taste,taste of the chicken,0.21892737
+23,Overall,kfc branch,restaurant overall,0.61885357
+24,Place,crowd,noise level,0.81907284
+25,Food,chicken drums,wraps,0.0002490077
+26,Food safety,chicken,chicken doneness,0.6938253
+27,Food,burgers,drinks,0.000503721
+28,Food,food quality,quality of the food,0.9874076
+29,Order accuracy,missing drink,missing item,0.5135062
+30,Service,service,staff speed,0.0002366387
+31,Food,food taste,taste of the chicken,0.9710016
+32,Food,food quality,food quality and taste,0.25489068
+33,Menu & portions,drink quantity,halal,0.00024502724
+34,Food safety,food hygiene,hygiene,0.7869687
+35,Cleanliness,tables,tables and seats,0.65167004
+36,Food,chicken taste,taste of the chicken,0.95774025
+37,Service,wait time,waiting time,0.26017186
+38,Service,language,staff language skills,0.79866326
+39,Food,coleslaw,crispy wings,0.00025174854
+40,Food,fries,strips,0.00023895604
