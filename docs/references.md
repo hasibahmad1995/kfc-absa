@@ -103,3 +103,21 @@ Tong Chen, Hongwei Wang, Sihao Chen, Wenhao Yu, Kaixin Ma, Xinran Zhao, Hongming
 **Anthropic: Introducing Contextual Retrieval** (Sept 2024). [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval) · Read: blog (search summary)
 - Add short chunk-specific context, written by an LLM from the whole document, to each chunk before indexing.
 - Reported: top-20 retrieval failures down 49% (contextual embeddings + contextual BM25), 67% with reranking. A later independent study reports smaller gains, so treat the numbers as the vendor's own.
+
+## Search (RAG)
+
+**Reciprocal Rank Fusion outperforms Condorcet and Individual Rank Learning Methods**
+Gordon V. Cormack, Charles L. A. Clarke, Stefan Büttcher. SIGIR 2009. [doi:10.1145/1571941.1572114](https://doi.org/10.1145/1571941.1572114) · Read: not read
+- The merge rule of hybrid search (step 3 in notebook 08): each result gets 1 / (k + rank) from every list it is in, and the parts are added.
+- k = 60 is the constant from this paper. Only ranks are used, so scores on different scales (BM25 and cosine) need no rescaling.
+
+**all-MiniLM-L6-v2** (sentence-transformers model card). [huggingface.co/sentence-transformers/all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) · Read: docs
+- The embedding model for the opinion vectors (notebook 06) and the question in vector search (notebook 08): 384 numbers per sentence, English.
+
+**BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation**
+Jianlv Chen et al. 2024. [arXiv:2402.03216](https://arxiv.org/abs/2402.03216) · Read: not read
+- A larger embedding model to compare with all-MiniLM-L6-v2 once the RAG test questions exist; the one that finds more right opinions is kept.
+
+**bge-reranker-v2-m3** (BAAI model card). [huggingface.co/BAAI/bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) · Read: docs
+- The reranker of step 4 in notebook 08: it reads the question and one opinion together and scores how well the opinion answers it.
+  Chosen over the smaller `cross-encoder/ms-marco-MiniLM-L6-v2`, which still ranked a nice cashier 1st for "rude cashier" (notebook 08).
