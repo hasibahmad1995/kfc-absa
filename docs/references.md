@@ -121,3 +121,53 @@ Jianlv Chen et al. 2024. [arXiv:2402.03216](https://arxiv.org/abs/2402.03216) ·
 **bge-reranker-v2-m3** (BAAI model card). [huggingface.co/BAAI/bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) · Read: docs
 - The reranker of step 4 in notebook 08: it reads the question and one opinion together and scores how well the opinion answers it.
   Chosen over the smaller `cross-encoder/ms-marco-MiniLM-L6-v2`, which still ranked a nice cashier 1st for "rude cashier" (notebook 08).
+
+**Elasticsearch documentation: dense_vector, kNN search, BM25 similarity.** [dense_vector](https://www.elastic.co/docs/reference/elasticsearch/mapping-reference/dense-vector) · [kNN search](https://www.elastic.co/docs/solutions/search/vector/knn) · Read: docs
+- The search engine for steps 1 and 2 of RAG (notebook 08, `src/kfc_absa/elastic.py`): BM25 over the opinion and its quotes with the English analyzer, and an HNSW index on the stored vectors, with filters inside the kNN request.
+- Vectors are kept as full floats (index type `hnsw`), not compressed, because the index is small. Elasticsearch's built-in RRF needs a paid license, so the merge stays in our own code (step 3).
+
+## Question handling before search (planned)
+
+The planned order, a design choice of this project and not taken from one source: (1) rewrite the question so it stands alone, (2) one planner call splits it into parts and marks each part SQL or RAG, (3) rewrite only the RAG parts into review-style words for search. The sources below agree that all three happen before search but disagree on the order of rewriting and routing.
+
+**Retrieval-Augmented Generation for Large Language Models: A Survey**
+Yunfan Gao et al. 2023. [arXiv:2312.10997](https://arxiv.org/abs/2312.10997) · Read: search summary
+- Query rewriting is a pre-retrieval step. Routing is its own module that picks the data source for a query.
+
+**A survey of query optimization for RAG.** [arXiv:2412.17558](https://arxiv.org/abs/2412.17558) · Read: search summary
+- Four query operations: expansion, decomposition, disambiguation, abstraction. Decomposition splits a complex question into simpler sub-questions.
+
+**Build an Advanced RAG Application (From Scratch)**, chapter 7 (Manning, preview). [manning.com](https://www.manning.com/preview/build-an-advanced-rag-application-from-scratch/chapter-7) · Read: search summary
+- Order there: cache check, time filter, LLM routing, rewriting, optional decomposition, then search. Routing comes before rewriting.
+
+**DoTA-RAG: Dynamic of Thought Aggregation RAG.** [arXiv:2506.12571](https://arxiv.org/abs/2506.12571) · Read: search summary
+- The opposite order: rewrite noisy or misspelled queries first, then route to sub-indexes.
+
+**A Library of LLM Intrinsics for Retrieval-Augmented Generation** (IBM). [arXiv:2504.11704](https://arxiv.org/abs/2504.11704) · Read: search summary
+- A query-rewrite model turns the last chat turn into a standalone question, skips it when the turn is already clear, and is also meant for questions sent to databases or tools. Basis for step (1) going first.
+
+**Dissecting Agentic RAG: A Component Ablation for Multi-Hop QA with a Local 7B Model.** [arXiv:2606.21553](https://arxiv.org/abs/2606.21553) · Read: search summary
+- The question is split once at the start; the parts then run in order, each using what earlier parts found. Basis for passing SQL results (review ids) on to the RAG part.
+
+
+## Counting opinions for percentages (planned, text-to-SQL)
+
+The rule, decided by the author: count each (review, aspect, sentiment) once. A review with 2 negative staff opinions counts as 1 negative; a review with 1 positive and 1 negative staff opinion counts as 1 positive and 1 negative. "% negative" for an aspect = negative counts / all counts of that aspect, so the parts add up to 100%. The sources below report per-topic sentiment and how often a topic comes up as two separate numbers; none of them states the once-per-review rule.
+
+**Oracle Social: The Dashboards Tab.** [docs.oracle.com](https://docs.oracle.com/cloud/social/doc.1/srm/vitrue-analytics/listen-dashboards-tab.html) · Read: search summary
+- Share of voice = each topic's share of all conversations. Sentiment = the negative / neutral / positive split inside each topic. Two separate views.
+
+**Mentionlytics: Share of Voice dashboard.** [intercom.help/mentionlytics](https://intercom.help/mentionlytics/en/articles/985265-share-of-voice-sov-dashboard) · Read: search summary
+- One view switches between share of mentions and share of sentiment (positive, negative, neutral).
+
+**Texta: Sentiment dashboard.** [texta.ai](https://www.texta.ai/blog/sentiment-dashboard) · Read: search summary
+- Topic tables should show the mention count next to the sentiment split, and low-volume topics need care. Basis for always showing the count beside the %.
+
+## Asking back when a question is unclear (planned)
+
+The rule, decided by the author: no silent defaults. When something in a question is open (for example, "complained about staff" could mean any complaint or mostly complaints), the planner asks the user first and runs only after the answer. Clear questions run directly.
+
+**Asking Clarifying Questions in Open-Domain Information-Seeking Conversations**
+Mohammad Aliannejadi, Hamed Zamani, Fabio Crestani, W. Bruce Croft. SIGIR 2019, pp. 475–484. [doi:10.1145/3331184.3331265](https://doi.org/10.1145/3331184.3331265) · [arXiv:1907.06554](https://arxiv.org/abs/1907.06554) · Read: search summary
+- A search system asks the user a clarifying question when the request is unclear, then searches with the answer.
+- In their tests with an ideal question picked by hand, one good clarifying question raised top-1 precision (P@1) by over 170%. That is an upper bound, not what a real system gets.

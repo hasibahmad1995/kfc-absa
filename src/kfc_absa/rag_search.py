@@ -4,6 +4,9 @@ Step 1, keyword search: BM25 ranking on the opinion_search index (SQLite FTS5) o
 Step 2, vector search: the question is embedded with the same model as the opinions, and compared with every stored opinion vector.
 Step 3, hybrid search: both result lists are merged by reciprocal rank fusion (RRF).
 Step 4, rerank: a cross-encoder reads the question and each of the top hybrid results together, and puts the best answers first.
+
+Steps 1 and 2 have two versions: SQLite (this file: FTS5 and a comparison with every stored vector) and Elasticsearch
+(elastic.py: BM25 and an HNSW index). hybrid() and full_search() take either pair of searches.
 """
 import re
 
@@ -64,20 +67,33 @@ def rrf_merge(ranked_lists, rrf_k=RRF_K):
     return dict(sorted(scores.items(), key=lambda kv: -kv[1]))
 
 
-def hybrid_search(con, question, embed, k=10, depth=DEPTH, rrf_k=RRF_K):
-    """Keyword search and vector search, DEPTH results each, merged by RRF. The k best, best first.
+def hybrid(question, keyword, vector, k=10, depth=DEPTH, rrf_k=RRF_K):
+    """Keyword search and vector search, `depth` results each, merged by RRF. The k best, best first.
+    keyword(question, n) and vector(question, n) return opinion_id and opinion, best first: the SQLite searches in this file,
+    or the Elasticsearch ones (elastic.searchers).
     keyword_rank / vector_rank show where each opinion was in the two lists (empty if that method did not find it)."""
-    kw = keyword_search(con, question, depth)["opinion_id"].tolist()
-    vec = vector_search(con, question, embed, depth)["opinion_id"].tolist()
+    kw_found, vec_found = keyword(question, depth), vector(question, depth)
+    kw, vec = kw_found["opinion_id"].tolist(), vec_found["opinion_id"].tolist()
+    texts = dict(zip(kw_found["opinion_id"], kw_found["opinion"])) | dict(zip(vec_found["opinion_id"], vec_found["opinion"]))
     merged = list(rrf_merge([kw, vec], rrf_k).items())[:k]
-    found = pd.DataFrame({
+    return pd.DataFrame({
         "opinion_id": [i for i, _ in merged],
+        "opinion": [texts[i] for i, _ in merged],
         "score": [s for _, s in merged],
         "keyword_rank": pd.array([kw.index(i) + 1 if i in kw else None for i, _ in merged], dtype="Int64"),
         "vector_rank": pd.array([vec.index(i) + 1 if i in vec else None for i, _ in merged], dtype="Int64"),
     })
-    texts = pd.read_sql_query("SELECT opinion_id, opinion FROM opinions", con)
-    return found.merge(texts, on="opinion_id", how="left")[["opinion_id", "opinion", "score", "keyword_rank", "vector_rank"]]
+
+
+def sqlite_searchers(con, embed):
+    """The two SQLite searches as functions of (question, n), for hybrid() and full_search()."""
+    return (lambda question, n: keyword_search(con, question, n),
+            lambda question, n: vector_search(con, question, embed, n))
+
+
+def hybrid_search(con, question, embed, k=10, depth=DEPTH, rrf_k=RRF_K):
+    """hybrid() over the SQLite searches."""
+    return hybrid(question, *sqlite_searchers(con, embed), k=k, depth=depth, rrf_k=rrf_k)
 
 
 RERANK_MODEL = "BAAI/bge-reranker-v2-m3"
@@ -93,6 +109,11 @@ def rerank(question, found, score_pairs, k=10):
     return out.sort_values("score", ascending=False, kind="stable").head(k).reset_index(drop=True)
 
 
-def search(con, question, embed, score_pairs, k=10, candidates=CANDIDATES):
+def full_search(question, keyword, vector, score_pairs, k=10, candidates=CANDIDATES):
     """Steps 1 to 4: hybrid search finds `candidates` opinions, then the reranker keeps the k best."""
-    return rerank(question, hybrid_search(con, question, embed, k=candidates), score_pairs, k)
+    return rerank(question, hybrid(question, keyword, vector, k=candidates), score_pairs, k)
+
+
+def search(con, question, embed, score_pairs, k=10, candidates=CANDIDATES):
+    """full_search() over the SQLite searches."""
+    return full_search(question, *sqlite_searchers(con, embed), score_pairs, k, candidates)
