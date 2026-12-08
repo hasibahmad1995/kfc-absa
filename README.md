@@ -60,12 +60,13 @@ SerpApi ──> reviews.csv ──> LLM extraction (prompt v14) ──> opinions
 docs/               project story, evaluation report, labelling rules, references
 notebooks/          8 main notebooks, one per step (guide: notebooks/README.md); earlier attempts are on the history branch
 src/kfc_absa/       the pipeline as tested modules: scraping, cleaning, language, prompts, llm (model calls, cost, offline mode),
-                    extraction, review_counts, scoring, judge, database, text_to_sql, rag_search
+                    extraction, review_counts, scoring, judge, database, text_to_sql, rag_search, elastic
 semantic/           the text-to-SQL guide (semantic layer) and checked example queries
 scripts/            run_scrape.py, run_clean.py, make_rules_eval_report.py
 tests/              pytest tests for src/
 data/               processed reviews, labels, and saved model answers (guide: data/README.md)
 experiments/        the browser-scraper test, kept as evidence
+docker-compose.yml  Elasticsearch, the search engine for RAG
 ```
 
 Every number in the docs comes from a saved notebook with its outputs. Model answers are cached in `data/interim/`, so the notebooks re-run without new API calls.
@@ -77,7 +78,8 @@ Set `KFC_ABSA_OFFLINE=1` to re-run them with no model calls at all: a missing an
 python -m venv .venv
 .venv\Scripts\activate          # Windows; on macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-pytest
+docker compose up -d            # Elasticsearch on localhost:9200, for RAG (notebook 08); needs Docker
+pytest                          # the Elasticsearch tests are skipped when it is not running
 ```
 
 API keys go in a `.env` file (never committed): `SERP_API_KEY` (scraping), `OPENROUTER_API_KEY` (models), `GROQ_API_KEY` (older notebooks).
@@ -101,7 +103,8 @@ python scripts/make_rules_eval_report.py  # rebuild the evaluation report from s
 - [x] Analysis kept at the topic level (attempts at finer detail are on the history branch)
 - [x] SQLite database: reviews, opinions, topics, opinion vectors and a keyword index (notebook 06)
 - [ ] Text-to-SQL for counting questions: built and unit-tested, not yet tested with the model (notebook 07)
-- [ ] RAG for "what do people say" questions: keyword search built, more steps to come (notebook 08)
+- [ ] RAG for "what do people say" questions: hybrid search on Elasticsearch (BM25 + HNSW vectors), merged by RRF, then a reranker;
+      filters and answers with citations to come (notebook 08)
 - [ ] A router that picks text-to-SQL, RAG or both
 - [ ] A small app to ask questions
 

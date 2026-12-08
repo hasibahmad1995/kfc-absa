@@ -1,0 +1,22 @@
+# Elasticsearch for RAG search (notebook 08, src/kfc_absa/elastic.py).
+# Start: docker compose up -d     Stop: docker compose down     Check: http://localhost:9200
+# Local development only: security is off, and the port is open on this computer only (127.0.0.1).
+services:
+  elasticsearch:
+    image: elasticsearch:9.5.7
+    container_name: kfc-absa-elasticsearch
+    environment:
+      - discovery.type=single-node          # one node, no cluster
+      - xpack.security.enabled=false        # no password or TLS, because it is reachable from this computer only
+      - ES_JAVA_OPTS=-Xms1g -Xmx1g          # 1 GB memory for Elasticsearch
+    ports:
+      - "127.0.0.1:9200:9200"
+    volumes:
+      - esdata:/usr/share/elasticsearch/data   # the index survives a restart
+    healthcheck:
+      test: ["CMD-SHELL", "curl -s http://localhost:9200/_cluster/health | grep -qE '\"status\":\"(green|yellow)\"'"]
+      interval: 10s
+      retries: 30
+
+volumes:
+  esdata:
