@@ -2,7 +2,9 @@
 
 The first tests need no server: they check the documents and the requests with a fake client.
 The last tests use the real Elasticsearch from docker-compose.yml, on a throw-away index, and are skipped when it is not running.
+On GitHub (CI=true) they fail instead of being skipped, because the workflow starts Elasticsearch.
 """
+import os
 import uuid
 
 import numpy as np
@@ -90,6 +92,8 @@ def _server():
 def es_index(con):
     es = _server()
     if es is None:
+        if os.environ.get("CI") == "true":
+            pytest.fail("Elasticsearch should be running in CI (see .github/workflows/tests.yml)")
         pytest.skip("Elasticsearch is not running (docker compose up -d)")
     name = f"test-opinions-{uuid.uuid4().hex[:8]}"
     count = elastic.build_index(es, con, index=name)

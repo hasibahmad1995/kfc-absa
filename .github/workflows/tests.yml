@@ -1,0 +1,48 @@
+# Runs all tests on GitHub on every push to master and on every pull request.
+# Elasticsearch runs next to the tests as a service container, so the search tests run too (they fail here instead of skipping).
+# No API keys are needed: the tests use made-up data and fake model answers.
+name: tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    services:
+      elasticsearch:
+        image: elasticsearch:9.5.7          # same version as docker-compose.yml
+        env:
+          discovery.type: single-node
+          xpack.security.enabled: "false"
+          ES_JAVA_OPTS: -Xms1g -Xmx1g
+        ports:
+          - 9200:9200
+        options: >-
+          --health-cmd "curl -fs 'http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=5s'"
+          --health-interval 10s
+          --health-timeout 10s
+          --health-retries 30
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+          cache: pip
+
+      # The tests do not use torch, but sentence-transformers installs it. The CPU-only build is much smaller
+      # than the default GPU build, so the install is faster.
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest -q
