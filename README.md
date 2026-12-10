@@ -1,5 +1,7 @@
 # KFC ABSA: what customers really say about one restaurant
 
+[![tests](https://github.com/hasibahmad1995/kfc-absa/actions/workflows/tests.yml/badge.svg)](https://github.com/hasibahmad1995/kfc-absa/actions/workflows/tests.yml)
+
 Aspect-based sentiment analysis (ABSA) of 225 Google Maps reviews of KFC Itis, Helsinki.
 A star rating says *how* happy a customer was. This project finds *what* they praise or complain about: the food, the waiting time, wrong orders, cleanliness, and so on.
 
@@ -81,6 +83,8 @@ pip install -r requirements.txt
 docker compose up -d            # Elasticsearch on localhost:9200, for RAG (notebook 08); needs Docker
 pytest                          # the Elasticsearch tests are skipped when it is not running
 ```
+
+On GitHub, every push to master and every pull request runs all tests, with Elasticsearch started next to them (`.github/workflows/tests.yml`).
 
 API keys go in a `.env` file (never committed): `SERP_API_KEY` (scraping), `OPENROUTER_API_KEY` (models), `GROQ_API_KEY` (older notebooks).
 
