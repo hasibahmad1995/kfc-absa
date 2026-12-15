@@ -30,7 +30,7 @@ The full run on 225 reviews cost $0.32.
 Then I put the opinions into a database and built two ways to ask questions:
 text-to-SQL for counting questions, and RAG search for "what do people say" questions.
 Search runs in Elasticsearch, with keyword search, vector search, a merge and a reranker.
-Every change on GitHub runs all tests automatically.
+All code has tests that run with one command.
 
 ---
 
@@ -267,9 +267,10 @@ Four questions cannot decide it, so MMR stays off until the test questions can m
 ## Chapter 9. Automatic tests
 
 The code in `src/kfc_absa/` has tests that run on small made-up data, with no paid model calls.
-On GitHub, every pull request and every change to the main version runs all tests automatically.
-Elasticsearch is started next to them, so the search tests run there too.
-The badge at the top of the README shows the result.
+They run with one command, `pytest`. The search tests also run against Elasticsearch when it is running.
+I also set up GitHub to run all tests on every change, and it passed.
+Later, a billing lock on my GitHub account stopped every run before it started, so I removed that setup.
+It is saved in the project history and can come back when the lock is fixed.
 
 ---
 
@@ -285,7 +286,7 @@ The badge at the top of the README shows the result.
 | An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
 | A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL is built but not yet tested with the model [notebook 07] |
 | Search in Elasticsearch: keyword, vector (HNSW), merge, reranker [notebook 08] | RAG: no filters, no written answers, no test questions yet |
-| Automatic tests on GitHub | The router (SQL, RAG or both) is not built |
+| Tests for all code, run with one command | The router (SQL, RAG or both) is not built |
 
 ---
 
