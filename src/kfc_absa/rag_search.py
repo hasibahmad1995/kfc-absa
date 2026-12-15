@@ -4,6 +4,8 @@ Step 1, keyword search: BM25 ranking on the opinion_search index (SQLite FTS5) o
 Step 2, vector search: the question is embedded with the same model as the opinions, and compared with every stored opinion vector.
 Step 3, hybrid search: both result lists are merged by reciprocal rank fusion (RRF).
 Step 4, rerank: a cross-encoder reads the question and each of the top hybrid results together, and puts the best answers first.
+Step 4b, MMR: from the reranked results, pick the final k one by one, each relevant but unlike the ones already picked, so the answer
+step sees different points instead of one point many times.
 
 Steps 1 and 2 have two versions: SQLite (this file: FTS5 and a comparison with every stored vector) and Elasticsearch
 (elastic.py: BM25 and an HNSW index). hybrid() and full_search() take either pair of searches.
@@ -109,11 +111,63 @@ def rerank(question, found, score_pairs, k=10):
     return out.sort_values("score", ascending=False, kind="stable").head(k).reset_index(drop=True)
 
 
-def full_search(question, keyword, vector, score_pairs, k=10, candidates=CANDIDATES):
-    """Steps 1 to 4: hybrid search finds `candidates` opinions, then the reranker keeps the k best."""
-    return rerank(question, hybrid(question, keyword, vector, k=candidates), score_pairs, k)
+MMR_LAMBDA = 0.7    # balance in MMR: 1 = relevance only (no MMR), 0 = difference only. Provisional: the RAG eval decides.
 
 
-def search(con, question, embed, score_pairs, k=10, candidates=CANDIDATES):
-    """full_search() over the SQLite searches."""
-    return full_search(question, *sqlite_searchers(con, embed), score_pairs, k, candidates)
+def stretch(scores):
+    """Rescale scores so the best is 1 and the worst is 0, keeping their order: (score - lowest) / (highest - lowest).
+    The reranker's best score changes a lot from question to question (notebook 08), so MMR uses the stretched scores.
+    If all scores are equal, all become 1."""
+    scores = np.asarray(scores, dtype=float)
+    spread = scores.max() - scores.min() if len(scores) else 0.0
+    return (scores - scores.min()) / spread if spread > 0 else np.ones(len(scores))
+
+
+def mmr(found, vectors, k=10, lam=MMR_LAMBDA, stretched=True):
+    """Maximal marginal relevance (Carbonell & Goldstein 1998). Pick k of the found opinions one by one; each pick is the opinion with
+    the highest  lam * relevance - (1 - lam) * (its highest cosine similarity to an opinion already picked).
+    found: the reranked opinions, best first, with `score` = relevance between 0 and 1 (the reranker's score).
+    vectors: one unit-length vector per row of found, in the same order (the stored opinion vectors).
+    stretched: use stretch(score) as the relevance (default). False uses the scores as they are.
+    The returned `score` is the reranker's own score. rerank_rank is the opinion's place before MMR; similar_to_picked is its
+    highest similarity to an earlier pick."""
+    relevance = found["score"].to_numpy(dtype=float)
+    if ((relevance < 0) | (relevance > 1)).any():
+        raise ValueError("MMR needs relevance scores between 0 and 1")
+    if stretched:
+        relevance = stretch(relevance)
+    similarity = np.asarray(vectors, dtype=float) @ np.asarray(vectors, dtype=float).T
+    picked, closest, left = [], [], list(range(len(found)))
+    while left and len(picked) < k:
+        penalty = similarity[np.ix_(left, picked)].max(axis=1) if picked else np.zeros(len(left))
+        best = int(np.argmax(lam * relevance[left] - (1 - lam) * penalty))      # ties: the higher-ranked one
+        picked.append(left[best])
+        closest.append(float(penalty[best]) if len(picked) > 1 else None)
+        left.pop(best)
+    out = found.iloc[picked].reset_index(drop=True)
+    out["rerank_rank"] = [i + 1 for i in picked]
+    out["similar_to_picked"] = pd.array(closest, dtype="Float64")
+    return out
+
+
+def sqlite_vectors(con):
+    """vectors(opinion_ids) -> the stored vectors of those opinions, in that order, from SQLite."""
+    ids, matrix = load_vectors(con)
+    row = {opinion_id: i for i, opinion_id in enumerate(ids)}
+    return lambda opinion_ids: matrix[[row[i] for i in opinion_ids]]
+
+
+def full_search(question, keyword, vector, score_pairs, k=10, candidates=CANDIDATES, vectors=None, lam=MMR_LAMBDA):
+    """Steps 1 to 4: hybrid search finds `candidates` opinions, then the reranker keeps the k best.
+    With vectors (a function: opinion ids -> their stored vectors), step 4b: the reranker orders all candidates and MMR picks k."""
+    found = hybrid(question, keyword, vector, k=candidates)
+    if vectors is None:
+        return rerank(question, found, score_pairs, k)
+    reranked = rerank(question, found, score_pairs, k=candidates)
+    return mmr(reranked, vectors(reranked["opinion_id"].tolist()), k, lam)
+
+
+def search(con, question, embed, score_pairs, k=10, candidates=CANDIDATES, diverse=False, lam=MMR_LAMBDA):
+    """full_search() over the SQLite searches; diverse=True adds MMR (step 4b)."""
+    return full_search(question, *sqlite_searchers(con, embed), score_pairs, k, candidates,
+                       vectors=sqlite_vectors(con) if diverse else None, lam=lam)

@@ -27,6 +27,11 @@ a database that can be searched by questions.
 
 The full run on 225 reviews cost $0.32.
 
+Then I put the opinions into a database and built two ways to ask questions:
+text-to-SQL for counting questions, and RAG search for "what do people say" questions.
+Search runs in Elasticsearch, with keyword search, vector search, a merge and a reranker.
+Every change on GitHub runs all tests automatically.
+
 ---
 
 ## Chapter 1. Getting the data
@@ -185,6 +190,89 @@ The full write-up: [`rules-eval.md`](rules-eval.md) ([PDF](rules-eval.pdf)). Cos
 
 ---
 
+## Chapter 6. One database for everything
+
+**Goal.** One file that both counting questions and search can read.
+
+**What is in it** (SQLite, `data/processed/kfc_absa.db`) [notebook 06]:
+- 225 reviews, 792 opinions, 15 topics, 819 opinion-topic links (an opinion can have more than one topic);
+- one vector per opinion (384 numbers from a small embedding model, `all-MiniLM-L6-v2`, run on my computer for $0);
+- a keyword index of each opinion and its quotes.
+
+**Checks in code.** Every count in the database equals the same count in the source files. The vectors read back unchanged.
+One review (171) has no opinions; it is shown in the notebook.
+
+**What I left out.** Google also gives extra fields, such as order type, price and meal type.
+Most reviews leave them empty (order type: 70 of 225), so groups would be too small to compare [notebook 01].
+
+**Counting rule.** A review is counted once per topic and feeling. Two negative staff opinions in one review count as 1 negative.
+One positive and one negative staff opinion count as 1 positive and 1 negative, so no complaint is hidden.
+This rule is in code with tests (`src/kfc_absa/review_counts.py`).
+
+**Solved.**
+
+---
+
+## Chapter 7. Counting questions: text-to-SQL (built, not yet run)
+
+**Goal.** "How many reviews complain about waiting?" must get an exact number. An AI reading text cannot count reliably; a database can.
+
+**How it works** [notebook 07]:
+1. The model gets the tables, what each column means (a "semantic layer"), and the topic list.
+2. It also gets the 3 checked example questions closest in meaning to the new question, each with its correct SQL.
+3. It writes a SQL query. Code checks it before it runs: only reading is allowed (no DELETE, DROP, UPDATE), only known tables,
+   and a row limit is added.
+4. If the query fails, the model gets one chance to repair it.
+
+**Test questions.** 13 questions, each with SQL I checked by hand. None of them is also an example in the prompt.
+
+**Not done yet.** The model has not answered the test questions yet (no paid run).
+
+---
+
+## Chapter 8. "What do people say?" questions: RAG search
+
+**Goal.** For a question like "Were the fries cold?", find the opinions that answer it. Later, a model writes the answer from them.
+The opinions are already small, standalone pieces with exact quotes, so they need no further cutting ("chunking").
+
+I built search one step at a time and checked each step on the same four questions before adding the next [notebook 08].
+
+| Step | What it does | What it fixed | What stayed wrong |
+|---|---|---|---|
+| 1. Keyword search (BM25) | Finds opinions with the question's words; "waiting" also matches "waited" | | Misses the same idea in other words |
+| 2. Vector search | Finds opinions with a similar meaning | Found "waited almost an hour" and "soggy" fries | Put a **nice** cashier 1st for "rude cashier" |
+| 3. Merge (reciprocal rank fusion) | Joins both lists by rank | Keeps the best of both lists | Cannot fix what both get wrong |
+| 4. Reranker | A model reads the question and each opinion together | The nice cashier and the cold burgers are gone | "The fries were fresh" is still 4th for cold fries |
+
+**Choosing the reranker.** A smaller common reranker still ranked the nice cashier 1st, so I chose `bge-reranker-v2-m3`.
+
+**Moving search into Elasticsearch.** First, steps 1 and 2 ran inside SQLite, comparing the question with every stored vector.
+Then I moved them into Elasticsearch, a search engine used in production, with an HNSW index for vectors.
+HNSW finds the closest vectors without checking every one, so it stays fast with millions of opinions.
+I compared both versions on the four questions:
+- vector search: the same 10 opinions in the same order;
+- keyword search: 6 to 9 of the same 10 (the two engines clean words differently);
+- after the merge and the reranker: the same top 5.
+
+**Diverse results (MMR).** Many opinions repeat the same point. MMR picks results that are relevant but different from each other.
+It is built and tested [notebook 08].
+On the first trial it let in off-topic opinions, such as "the wings were tasteless" for "Were the fries cold?".
+The reranker's best score ranged from 0.12 to 0.97 across the four questions, so I rescaled it per question; that kept the results mostly on topic.
+Four questions cannot decide it, so MMR stays off until the test questions can measure it.
+
+**Not done yet.** Filters (topic, stars, date), the written answer with citations, and test questions with known right opinions.
+
+---
+
+## Chapter 9. Automatic tests
+
+The code in `src/kfc_absa/` has tests that run on small made-up data, with no paid model calls.
+On GitHub, every pull request and every change to the main version runs all tests automatically.
+Elasticsearch is started next to them, so the search tests run there too.
+The badge at the top of the README shows the result.
+
+---
+
 ## What is solved, what is not
 
 | Solved | Not solved yet |
@@ -196,7 +284,8 @@ The full write-up: [`rules-eval.md`](rules-eval.md) ([PDF](rules-eval.pdf)). Cos
 | A cheap model ($0.32 for 225 reviews) | The judge check had no bad items, so kappa cannot be computed |
 | An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
 | A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL is built but not yet tested with the model [notebook 07] |
-| | RAG: only keyword search is built so far [notebook 08]; the router is not built |
+| Search in Elasticsearch: keyword, vector (HNSW), merge, reranker [notebook 08] | RAG: no filters, no written answers, no test questions yet |
+| Automatic tests on GitHub | The router (SQL, RAG or both) is not built |
 
 ---
 
@@ -210,13 +299,15 @@ The full write-up: [`rules-eval.md`](rules-eval.md) ([PDF](rules-eval.pdf)). Cos
 6. **Run more than once, and give every score a range.**
 7. **Check the AI judge against a person.** And put weak items in the sample, or the check proves little.
 8. **Control the cost.** A cheap model, answer caching, length caps and a spend limit per run.
+9. **Build the standard parts, then compare them with the simple version.** Elasticsearch gave the same results as SQLite, so the move is safe and ready for more data.
+10. **Look at the numbers before combining them.** The reranker's scores and the similarity scores were on different scales, and that is why MMR failed at first.
 
 ---
 
 ## Next
 
-1. A SQLite database: reviews, opinions, topics, and a search index of the opinions.
-2. Text-to-SQL for counting questions ("How many reviews complain about waiting?").
-3. RAG for "why" questions (find the most similar opinions and answer from them).
-4. A router that sends each question to SQL, to RAG, or to both.
-5. Each part gets its own test questions with answers written by me.
+1. RAG step 5: filters (topic, feeling, stars, date).
+2. RAG step 6: a written answer with citations, which says "not found" when nothing fits.
+3. A planner that splits a question into SQL and RAG parts, and asks me back when the question is unclear.
+4. Test questions with answers written by me, for text-to-SQL and RAG. They decide open choices such as MMR and the embedding model.
+5. A pipeline that takes in new reviews, and an API to ask questions.
