@@ -126,6 +126,11 @@ Jianlv Chen et al. 2024. [arXiv:2402.03216](https://arxiv.org/abs/2402.03216) ·
 - The search engine for steps 1 and 2 of RAG (notebook 08, `src/kfc_absa/elastic.py`): BM25 over the opinion and its quotes with the English analyzer, and an HNSW index on the stored vectors, with filters inside the kNN request.
 - Vectors are kept as full floats (index type `hnsw`), not compressed, because the index is small. Elasticsearch's built-in RRF needs a paid license, so the merge stays in our own code (step 3).
 
+**The Use of MMR, Diversity-Based Reranking for Reordering Documents and Producing Summaries**
+Jaime Carbonell, Jade Goldstein. SIGIR 1998. [doi:10.1145/290941.291025](https://doi.org/10.1145/290941.291025) · Read: not read
+- Step 4b in notebook 08: pick results one by one, each scored as λ · relevance − (1 − λ) · highest similarity to the results already picked.
+- Our relevance is the reranker's score, stretched per question to 0-1 (our own choice, because its range changed from 0.12 to 0.97 across questions), and the similarity is the cosine of the stored opinion vectors. Off until the RAG test questions decide.
+
 ## Question handling before search (planned)
 
 The planned order, a design choice of this project and not taken from one source: (1) rewrite the question so it stands alone, (2) one planner call splits it into parts and marks each part SQL or RAG, (3) rewrite only the RAG parts into review-style words for search. The sources below agree that all three happen before search but disagree on the order of rewriting and routing.

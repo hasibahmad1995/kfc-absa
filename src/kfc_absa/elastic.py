@@ -115,6 +115,17 @@ def vector_search(es, question, embed, k=10, num_candidates=None, index=INDEX):
     return found
 
 
+def vectors(es, index=INDEX):
+    """vectors(opinion_ids) -> the stored vectors of those opinions, in that order, for MMR (rag_search.mmr).
+    Elasticsearch 9 leaves vectors out of returned documents unless asked (source_exclude_vectors=False)."""
+    def get(opinion_ids):
+        hits = es.search(index=index, query={"ids": {"values": [str(i) for i in opinion_ids]}}, size=len(opinion_ids),
+                         source=["vector"], source_exclude_vectors=False)["hits"]["hits"]
+        found = {int(h["_id"]): h["_source"]["vector"] for h in hits}
+        return np.array([found[i] for i in opinion_ids], dtype=np.float32)
+    return get
+
+
 def searchers(es, embed, index=INDEX):
     """The two searches as functions of (question, n), for rag_search.hybrid() and rag_search.full_search()."""
     return (lambda question, n: keyword_search(es, question, n, index),

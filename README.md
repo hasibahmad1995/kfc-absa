@@ -108,7 +108,7 @@ python scripts/make_rules_eval_report.py  # rebuild the evaluation report from s
 - [x] SQLite database: reviews, opinions, topics, opinion vectors and a keyword index (notebook 06)
 - [ ] Text-to-SQL for counting questions: built and unit-tested, not yet tested with the model (notebook 07)
 - [ ] RAG for "what do people say" questions: hybrid search on Elasticsearch (BM25 + HNSW vectors), merged by RRF, then a reranker;
-      filters and answers with citations to come (notebook 08)
+      MMR for diverse results is built but off until the test questions decide; filters and answers with citations to come (notebook 08)
 - [ ] A router that picks text-to-SQL, RAG or both
 - [ ] A small app to ask questions
 

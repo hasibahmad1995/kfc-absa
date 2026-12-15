@@ -127,3 +127,9 @@ def test_hybrid_runs_on_elasticsearch(es_index):
     es, name, _ = es_index
     found = hybrid("burger", *elastic.searchers(es, FAKE_EMBED, index=name))
     assert found["opinion_id"].tolist()[0] == 2                         # found by both searches
+
+
+def test_vectors_come_back_in_the_asked_order(es_index):
+    es, name, _ = es_index
+    got = elastic.vectors(es, index=name)([3, 1])
+    assert got.tolist() == np.eye(3, dtype=np.float32)[[2, 0]].tolist()
