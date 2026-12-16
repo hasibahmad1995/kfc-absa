@@ -5,14 +5,14 @@ Read this file and [plan.md](plan.md) first when work starts again.
 Update both after every step.
 The full story with numbers is in [project-story.md](project-story.md).
 
-Last update: 2026-12-16.
+Last update: 2026-12-16 (filters built).
 
 ## Where things stand now
 
 - Master has everything. All 5 pull requests are merged. No branch has work waiting.
 - The branch `history` holds old notebooks from early attempts. It is kept apart on purpose and is never merged.
-- 107 tests pass on my computer (`pytest`; start Elasticsearch first with `docker compose up -d`).
-- **Next step:** RAG step 5, filters. See [plan.md](plan.md).
+- 134 tests pass on my computer (`pytest`; start Elasticsearch first with `docker compose up -d`).
+- **Next step:** RAG step 6, the written answer. See [plan.md](plan.md).
 
 ## Done
 
@@ -28,6 +28,7 @@ Last update: 2026-12-16.
 | PR #4, 2026-12-10 | Tests ran on GitHub for every change | Chapter 9 |
 | PR #5, 2026-12-16 | RAG step 4b, MMR (more varied results): built and tested, off by default. λ = 0.7 with scores rescaled per question stayed mostly on topic; λ = 0.5 drifted off topic | Chapter 8, notebook 08 |
 | 2026-12-16 | GitHub test runs removed: a billing lock on the account stopped every run before it started | Chapter 9 |
+| 2026-12-16 | RAG step 5, filters: topic, feeling, stars, date, review ids. The filter runs inside both searches (inside kNN for vectors). SQLite and Elasticsearch keep the same opinions for all 8 filters tried. 134 tests | Chapter 8, notebook 08 |
 
 ## Decisions
 
@@ -44,6 +45,8 @@ Last update: 2026-12-16.
 | 2026-12-09 | **Unclear questions.** Ask the user back. No silent defaults. Clear questions run directly | Aliannejadi et al. 2019 |
 | 2026-12-15 | MMR stays off until the test questions decide between off, 0.7 and 0.5 | 4 questions are too few to decide |
 | 2026-12-16 | GitHub test runs removed; tests run locally | Account billing lock |
+| 2026-12-16 | Filters run inside the search, not after it. For now code sets them; the planner sets them later | Filtering after a top-10 search left 0 of 2 matching opinions (notebook 08) |
+| 2026-12-16 | "Complaints" means the feeling filter (negative), not low stars | A 1-2 star review can still praise the staff (notebook 08) |
 
 ## Open
 

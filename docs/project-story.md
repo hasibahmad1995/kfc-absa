@@ -260,7 +260,14 @@ On the first trial it let in off-topic opinions, such as "the wings were tastele
 The reranker's best score ranged from 0.12 to 0.97 across the four questions, so I rescaled it per question; that kept the results mostly on topic.
 Four questions cannot decide it, so MMR stays off until the test questions can measure it.
 
-**Not done yet.** Filters (topic, stars, date), the written answer with citations, and test questions with known right opinions.
+**Filters.** A filter limits search to a group: topic, feeling, stars, date, or review ids found by SQL [notebook 08].
+The filter runs inside both searches, before ranking. This matters for vector search:
+with the filter "delivery, positive", filtering the top 10 afterwards left 0 opinions, while the filter inside the search found both that exist.
+SQLite and Elasticsearch kept exactly the same opinions for all 8 filters I tried.
+One finding: stars are not feelings. A 1-2 star review can still praise the staff,
+so "complaints" needs the feeling filter, and a question like "what do unhappy customers say?" needs asking back.
+
+**Not done yet.** The written answer with citations, the planner that sets filters from the question, and test questions with known right opinions.
 
 ---
 
@@ -285,7 +292,7 @@ It is saved in the project history and can come back when the lock is fixed.
 | A cheap model ($0.32 for 225 reviews) | The judge check had no bad items, so kappa cannot be computed |
 | An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
 | A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL is built but not yet tested with the model [notebook 07] |
-| Search in Elasticsearch: keyword, vector (HNSW), merge, reranker [notebook 08] | RAG: no filters, no written answers, no test questions yet |
+| Search in Elasticsearch: keyword, vector (HNSW), merge, reranker [notebook 08] | RAG: no written answers and no test questions yet |
 | Tests for all code, run with one command | The router (SQL, RAG or both) is not built |
 
 ---
@@ -307,8 +314,7 @@ It is saved in the project history and can come back when the lock is fixed.
 
 ## Next
 
-1. RAG step 5: filters (topic, feeling, stars, date).
-2. RAG step 6: a written answer with citations, which says "not found" when nothing fits.
-3. A planner that splits a question into SQL and RAG parts, and asks me back when the question is unclear.
-4. Test questions with answers written by me, for text-to-SQL and RAG. They decide open choices such as MMR and the embedding model.
-5. A pipeline that takes in new reviews, and an API to ask questions.
+1. RAG step 6: a written answer with citations, which says "not found" when nothing fits.
+2. A planner that splits a question into SQL and RAG parts, sets the filters, and asks me back when the question is unclear.
+3. Test questions with answers written by me, for text-to-SQL and RAG. They decide open choices such as MMR and the embedding model.
+4. A pipeline that takes in new reviews, and an API to ask questions.
