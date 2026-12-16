@@ -125,6 +125,7 @@ Jianlv Chen et al. 2024. [arXiv:2402.03216](https://arxiv.org/abs/2402.03216) ·
 **Elasticsearch documentation: dense_vector, kNN search, BM25 similarity.** [dense_vector](https://www.elastic.co/docs/reference/elasticsearch/mapping-reference/dense-vector) · [kNN search](https://www.elastic.co/docs/solutions/search/vector/knn) · Read: docs
 - The search engine for steps 1 and 2 of RAG (notebook 08, `src/kfc_absa/elastic.py`): BM25 over the opinion and its quotes with the English analyzer, and an HNSW index on the stored vectors, with filters inside the kNN request.
 - Vectors are kept as full floats (index type `hnsw`), not compressed, because the index is small. Elasticsearch's built-in RRF needs a paid license, so the merge stays in our own code (step 3).
+- Step 5 (filters, `src/kfc_absa/search_filters.py`): keyword search puts the filter in a bool query's `filter`; vector search puts it in the kNN request's `filter`, so the graph walk only returns opinions that pass (the kNN search page, "filtered kNN search").
 
 **The Use of MMR, Diversity-Based Reranking for Reordering Documents and Producing Summaries**
 Jaime Carbonell, Jade Goldstein. SIGIR 1998. [doi:10.1145/290941.291025](https://doi.org/10.1145/290941.291025) · Read: not read

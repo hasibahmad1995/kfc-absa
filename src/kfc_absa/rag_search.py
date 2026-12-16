@@ -6,6 +6,8 @@ Step 3, hybrid search: both result lists are merged by reciprocal rank fusion (R
 Step 4, rerank: a cross-encoder reads the question and each of the top hybrid results together, and puts the best answers first.
 Step 4b, MMR: from the reranked results, pick the final k one by one, each relevant but unlike the ones already picked, so the answer
 step sees different points instead of one point many times.
+Step 5, filters: both searches look only at the opinions that pass a filter (topic, feeling, stars, date, review ids; see
+search_filters.py). The filter runs inside each search, before ranking, so each search still returns its best `n` of the opinions left.
 
 Steps 1 and 2 have two versions: SQLite (this file: FTS5 and a comparison with every stored vector) and Elasticsearch
 (elastic.py: BM25 and an HNSW index). hybrid() and full_search() take either pair of searches.
@@ -15,6 +17,7 @@ import re
 import numpy as np
 import pandas as pd
 
+from kfc_absa import search_filters
 from kfc_absa.database import load_vectors
 
 
@@ -24,17 +27,26 @@ def keyword_query(question):
     return " OR ".join(f'"{w}"' for w in dict.fromkeys(words))
 
 
-def keyword_search(con, question, k=10):
+def keyword_search(con, question, k=10, filters=None):
     """The k opinions whose sentence or quotes best match the question's words, best first.
-    score is FTS5's bm25(): lower (more negative) means a better match."""
+    score is FTS5's bm25(): lower (more negative) means a better match. filters: see search_filters.py."""
     query = keyword_query(question)
     if not query:
         return pd.DataFrame(columns=["opinion_id", "opinion", "score"])
+    condition, params = search_filters.to_sql(filters)
     return pd.read_sql_query(
-        """SELECT o.opinion_id, o.opinion, bm25(opinion_search) AS score
-           FROM opinion_search JOIN opinions o ON o.opinion_id = opinion_search.rowid
-           WHERE opinion_search MATCH ? ORDER BY score LIMIT ?""",
-        con, params=(query, k))
+        f"""SELECT o.opinion_id, o.opinion, bm25(opinion_search) AS score
+            FROM opinion_search JOIN opinions o ON o.opinion_id = opinion_search.rowid JOIN reviews r ON r.review_id = o.review_id
+            WHERE opinion_search MATCH ? AND {condition} ORDER BY score LIMIT ?""",
+        con, params=(query, *params, k))
+
+
+def filtered_ids(con, filters):
+    """The ids of the opinions that pass the filter, in opinion_id order."""
+    condition, params = search_filters.to_sql(filters)
+    return [i for (i,) in con.execute(
+        f"SELECT o.opinion_id FROM opinions o JOIN reviews r ON r.review_id = o.review_id WHERE {condition} ORDER BY o.opinion_id",
+        params)]
 
 
 def embedding_model(con):
@@ -42,12 +54,17 @@ def embedding_model(con):
     return con.execute("SELECT value FROM info WHERE key = 'embedding_model'").fetchone()[0]
 
 
-def vector_search(con, question, embed, k=10):
+def vector_search(con, question, embed, k=10, filters=None):
     """The k opinions closest in meaning to the question, best first.
     embed(texts) returns one unit-length vector per text, made by embedding_model(con).
     score is the cosine similarity (the dot product of two unit vectors): higher means closer in meaning, at most 1.
-    Every opinion is compared (exact search); 792 vectors need no approximate index."""
+    Every opinion is compared (exact search); 792 vectors need no approximate index.
+    filters: only opinions that pass are compared (see search_filters.py)."""
     ids, matrix = load_vectors(con)
+    if search_filters.check(filters):
+        keep = set(filtered_ids(con, filters))
+        rows = [i for i, opinion_id in enumerate(ids) if opinion_id in keep]
+        ids, matrix = [ids[i] for i in rows], matrix[rows]
     scores = matrix @ np.asarray(embed([question]), dtype=np.float32)[0]
     top = np.argsort(-scores, kind="stable")[:k]
     found = pd.DataFrame({"opinion_id": [ids[i] for i in top], "score": scores[top].astype(float)})
@@ -87,15 +104,15 @@ def hybrid(question, keyword, vector, k=10, depth=DEPTH, rrf_k=RRF_K):
     })
 
 
-def sqlite_searchers(con, embed):
-    """The two SQLite searches as functions of (question, n), for hybrid() and full_search()."""
-    return (lambda question, n: keyword_search(con, question, n),
-            lambda question, n: vector_search(con, question, embed, n))
+def sqlite_searchers(con, embed, filters=None):
+    """The two SQLite searches as functions of (question, n), for hybrid() and full_search(). Both use the same filters."""
+    return (lambda question, n: keyword_search(con, question, n, filters),
+            lambda question, n: vector_search(con, question, embed, n, filters))
 
 
-def hybrid_search(con, question, embed, k=10, depth=DEPTH, rrf_k=RRF_K):
+def hybrid_search(con, question, embed, k=10, depth=DEPTH, rrf_k=RRF_K, filters=None):
     """hybrid() over the SQLite searches."""
-    return hybrid(question, *sqlite_searchers(con, embed), k=k, depth=depth, rrf_k=rrf_k)
+    return hybrid(question, *sqlite_searchers(con, embed, filters), k=k, depth=depth, rrf_k=rrf_k)
 
 
 RERANK_MODEL = "BAAI/bge-reranker-v2-m3"
@@ -106,6 +123,8 @@ def rerank(question, found, score_pairs, k=10):
     """Reorder found opinions by a reranker, best first, and keep k.
     score_pairs(question, texts) returns one score per text: higher means the text answers the question better.
     hybrid_rank is the opinion's place before reranking."""
+    if found.empty:                     # a filter can leave nothing to rerank
+        return pd.DataFrame(columns=["opinion_id", "opinion", "score", "hybrid_rank"])
     scores = np.asarray(score_pairs(question, found["opinion"].tolist()), dtype=float)
     out = found[["opinion_id", "opinion"]].assign(score=scores, hybrid_rank=range(1, len(found) + 1))
     return out.sort_values("score", ascending=False, kind="stable").head(k).reset_index(drop=True)
@@ -164,10 +183,12 @@ def full_search(question, keyword, vector, score_pairs, k=10, candidates=CANDIDA
     if vectors is None:
         return rerank(question, found, score_pairs, k)
     reranked = rerank(question, found, score_pairs, k=candidates)
+    if reranked.empty:
+        return reranked
     return mmr(reranked, vectors(reranked["opinion_id"].tolist()), k, lam)
 
 
-def search(con, question, embed, score_pairs, k=10, candidates=CANDIDATES, diverse=False, lam=MMR_LAMBDA):
-    """full_search() over the SQLite searches; diverse=True adds MMR (step 4b)."""
-    return full_search(question, *sqlite_searchers(con, embed), score_pairs, k, candidates,
+def search(con, question, embed, score_pairs, k=10, candidates=CANDIDATES, diverse=False, lam=MMR_LAMBDA, filters=None):
+    """full_search() over the SQLite searches; diverse=True adds MMR (step 4b); filters limit both searches (step 5)."""
+    return full_search(question, *sqlite_searchers(con, embed, filters), score_pairs, k, candidates,
                        vectors=sqlite_vectors(con) if diverse else None, lam=lam)

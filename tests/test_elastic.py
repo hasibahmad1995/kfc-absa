@@ -13,7 +13,7 @@ import pytest
 
 from kfc_absa import elastic
 from kfc_absa.database import build_database, connect
-from kfc_absa.rag_search import hybrid
+from kfc_absa.rag_search import filtered_ids, hybrid
 
 REVIEWS = pd.DataFrame([
     {"id": 1, "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "x", "food": None, "service": None, "atmosphere": None},
@@ -133,3 +133,29 @@ def test_vectors_come_back_in_the_asked_order(es_index):
     es, name, _ = es_index
     got = elastic.vectors(es, index=name)([3, 1])
     assert got.tolist() == np.eye(3, dtype=np.float32)[[2, 0]].tolist()
+
+
+# Filters (step 5): Elasticsearch must keep the same opinions as SQLite. The cases are worked out by hand in test_search_filters.py.
+FILTERS = [{"stars": (None, 2)}, {"topics": ["Service"]}, {"date": (None, "2026-01-05")}, {"review_ids": [2]},
+           {"topics": ["Service"], "stars": (None, 2)}, {"sentiment": ["positive"]}]
+
+
+@pytest.mark.parametrize("filters", FILTERS)
+def test_filters_keep_the_same_opinions_as_sqlite(es_index, con, filters):
+    es, name, _ = es_index
+    expected = filtered_ids(con, filters)
+    found = elastic.vector_search(es, "q", FAKE_EMBED, k=10, index=name, filters=filters)
+    assert sorted(found["opinion_id"]) == expected                     # vector search returns every opinion that passes
+
+
+def test_keyword_filter_on_elasticsearch(es_index):
+    es, name, _ = es_index
+    assert sorted(elastic.keyword_search(es, "late waited", index=name)["opinion_id"]) == [1, 3]
+    assert elastic.keyword_search(es, "late waited", index=name, filters={"stars": (None, 2)})["opinion_id"].tolist() == [1]
+
+
+def test_vector_filter_runs_inside_the_knn_search(es_index):
+    # Best without a filter is opinion 3. Filtering after a top-1 search would leave nothing; inside the search it gives opinion 2.
+    es, name, _ = es_index
+    found = elastic.vector_search(es, "q", FAKE_EMBED, k=1, index=name, filters={"stars": (None, 2)})
+    assert found["opinion_id"].tolist() == [2]

@@ -11,6 +11,8 @@ The parts:
 - build_index():    delete the old index, create it with the mapping, and load every document.
 - keyword_search(): BM25 over the opinion sentence and its quotes.
 - vector_search():  the k nearest opinion vectors, found through the HNSW graph.
+Both searches take filters (step 5, see search_filters.py). In vector search the filter goes inside the kNN request, so the graph
+walk skips opinions that fail it and still returns k; filtering after the search could leave fewer than k, or none.
 """
 import json
 
@@ -18,6 +20,7 @@ import numpy as np
 import pandas as pd
 from elasticsearch import Elasticsearch, helpers
 
+from kfc_absa import search_filters
 from kfc_absa.database import load_vectors
 
 URL = "http://localhost:9200"
@@ -97,19 +100,25 @@ def _frame(response):
                          "score": [float(h["_score"]) for h in hits]})
 
 
-def keyword_search(es, question, k=10, index=INDEX):
+def keyword_search(es, question, k=10, index=INDEX, filters=None):
     """The k opinions whose sentence or quotes best match the question's words, best first.
-    score is BM25, summed over the two fields: higher is better."""
+    score is BM25, summed over the two fields: higher is better. Filters only remove opinions; they do not change scores."""
     query = {"multi_match": {"query": question, "fields": ["opinion", "quotes"], "type": "most_fields"}}
+    clauses = search_filters.to_elastic(filters)
+    if clauses:
+        query = {"bool": {"must": query, "filter": clauses}}
     return _frame(es.search(index=index, query=query, size=k, source=["opinion"]))
 
 
-def vector_search(es, question, embed, k=10, num_candidates=None, index=INDEX):
+def vector_search(es, question, embed, k=10, num_candidates=None, index=INDEX, filters=None):
     """The k opinions closest in meaning to the question, found through the HNSW graph, best first.
     num_candidates: how many candidates the graph walk keeps (more = more accurate, slower).
     score is the cosine similarity, as in rag_search.vector_search. (Elasticsearch returns (1 + cosine) / 2; it is turned back.)"""
     query_vector = np.asarray(embed([question]), dtype=np.float32)[0].tolist()
     knn = {"field": "vector", "query_vector": query_vector, "k": k, "num_candidates": num_candidates or max(100, 2 * k)}
+    clauses = search_filters.to_elastic(filters)
+    if clauses:
+        knn["filter"] = clauses
     found = _frame(es.search(index=index, knn=knn, size=k, source=["opinion"]))
     found["score"] = 2 * found["score"] - 1
     return found
@@ -126,7 +135,7 @@ def vectors(es, index=INDEX):
     return get
 
 
-def searchers(es, embed, index=INDEX):
-    """The two searches as functions of (question, n), for rag_search.hybrid() and rag_search.full_search()."""
-    return (lambda question, n: keyword_search(es, question, n, index),
-            lambda question, n: vector_search(es, question, embed, n, index=index))
+def searchers(es, embed, index=INDEX, filters=None):
+    """The two searches as functions of (question, n), for rag_search.hybrid() and rag_search.full_search(). Both use the same filters."""
+    return (lambda question, n: keyword_search(es, question, n, index, filters),
+            lambda question, n: vector_search(es, question, embed, n, index=index, filters=filters))
