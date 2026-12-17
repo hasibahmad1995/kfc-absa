@@ -5,14 +5,24 @@ Read this file and [plan.md](plan.md) first when work starts again.
 Update both after every step.
 The full story with numbers is in [project-story.md](project-story.md).
 
-Last update: 2026-12-16 (filters built).
+Last update: 2026-12-17 (answer step built; test questions next).
+
+## Where the story is kept
+
+| File | What it holds | Public? |
+|---|---|---|
+| [project-story.md](project-story.md) | The full story, chapter by chapter: what I built, what failed, how I fixed it, with numbers | yes |
+| This file, "Problems and fixes" below | One row per failure: what failed, how it was found, the fix, where the full story is | yes |
+| The notebooks' "Findings" cells | The evidence: every number comes from a saved notebook output | yes |
+| `learning/mistakes-and-detours.md` | Claude's own mistakes and wasted detours | no (private) |
+| `learning/to-learn.md` | What I still need to learn | no (private) |
 
 ## Where things stand now
 
-- Master has everything. All 5 pull requests are merged. No branch has work waiting.
+- All 6 pull requests are merged. RAG step 6 (the written answer) is built but not committed yet.
 - The branch `history` holds old notebooks from early attempts. It is kept apart on purpose and is never merged.
-- 134 tests pass on my computer (`pytest`; start Elasticsearch first with `docker compose up -d`).
-- **Next step:** RAG step 6, the written answer. See [plan.md](plan.md).
+- 161 tests pass on my computer (`pytest`; start Elasticsearch first with `docker compose up -d`).
+- **Next step:** test questions for RAG. See [plan.md](plan.md).
 
 ## Done
 
@@ -28,7 +38,29 @@ Last update: 2026-12-16 (filters built).
 | PR #4, 2026-12-10 | Tests ran on GitHub for every change | Chapter 9 |
 | PR #5, 2026-12-16 | RAG step 4b, MMR (more varied results): built and tested, off by default. λ = 0.7 with scores rescaled per question stayed mostly on topic; λ = 0.5 drifted off topic | Chapter 8, notebook 08 |
 | 2026-12-16 | GitHub test runs removed: a billing lock on the account stopped every run before it started | Chapter 9 |
-| 2026-12-16 | RAG step 5, filters: topic, feeling, stars, date, review ids. The filter runs inside both searches (inside kNN for vectors). SQLite and Elasticsearch keep the same opinions for all 8 filters tried. 134 tests | Chapter 8, notebook 08 |
+| PR #6, 2026-12-16 | RAG step 5, filters: topic, feeling, stars, date, review ids. The filter runs inside both searches (inside kNN for vectors). SQLite and Elasticsearch keep the same opinions for all 8 filters tried. 134 tests | Chapter 8, notebook 08 |
+| 2026-12-17 | RAG step 6, the written answer: GLM-5.3-Flash answers from the top 10 opinions and cites each point by id; code checks every cited id; no sources means "not found" with no call. First prompt (v1) on 6 questions, $0.0011: 2 problems (a "No" from a missing opinion; a filtered search answered as if it covered all reviews). Fixed prompt (v2) built, not run yet. 161 tests | Chapter 8, notebook 08 |
+
+## Problems and fixes
+
+Every failure gets a row here, as it happens. Earlier details are in the story's chapters.
+
+| When | What failed | How it was found | Fix | Where |
+|---|---|---|---|---|
+| 2026-11 | A free browser scraper (Playwright) saw only 5 of 1,439 reviews, then asked to sign in | Test run with screenshots | Paid API (SerpApi): 225 reviews | Chapter 1 |
+| 2026-11 | The AI made its own topic names: too many, too narrow; clustering joined names that only shared a word | Check on the 25 test reviews (21 and 33 names against my 15) | My fixed list of 15 topics | Chapter 2 |
+| 2026-11 | Opinions lost their context; "overall" became a catch-all | Reading the full run (887 opinions) | My rules: the whole review is the context; 14 prompt versions | Chapters 2-3 |
+| 2026-11 | One call never finished and used most of the money of its run ($0.60 for 16 reviews) | Cost of the run | Cap on answer length, a retry, a failure log | Chapter 3 |
+| 2026-11 | A rule with a list of things to keep was read as "keep every word" | Reading outputs | Rules by meaning, never lists | Chapter 3 |
+| 2026-11 | Real reviews were used as examples in the prompt | I spotted it | Made-up reviews in the same style | Chapter 3 |
+| 2026-11 to 12 | Detail below the topic: merged groups mixed things and qualities; a score picked 339 groups | Reading the groups | Set aside; analysis stays at topic level | Chapter 4 |
+| 2026-12-06 | HNSW and MMR were left out "because the data is small" | I asked where they were | Elasticsearch with HNSW; MMR built | Chapter 8 |
+| 2026-12-10 | MMR with λ 0.5 picked off-topic opinions: reranker and similarity scores were on different scales | Notebook 08 | Scores rescaled per question; MMR off until the test questions | Chapter 8 |
+| 2026-12-16 | GitHub test runs stopped by a billing lock on the account | Every pull request run | Removed; tests run locally | Chapter 9 |
+| 2026-12-16 | Filtering after a top-10 vector search found 0 of the 2 matching opinions | Notebook 08 | The filter runs inside the search | Chapter 8 |
+| 2026-12-16 | Answer prompt v1: "No" from a missing opinion (cashiers); a 4-5 star search answered as if it covered all reviews | Reading the 6 answers against their sources | Prompt v2 and the filter named in the message; not tested on the same 6 | Chapter 8, notebook 08 |
+| 2026-12-17 | Checking v2 on the same 6 questions would be overfitting | I pointed it out | v1 and v2 compared on new test questions | plan.md |
+| 2026-12-17 | The search returns its top 10 even for "What is the capital of Finland?" | Notebook 08 | Minimum score and/or an "is it enough?" check, chosen on the test questions | plan.md, references.md |
 
 ## Decisions
 
@@ -47,6 +79,10 @@ Last update: 2026-12-16 (filters built).
 | 2026-12-16 | GitHub test runs removed; tests run locally | Account billing lock |
 | 2026-12-16 | Filters run inside the search, not after it. For now code sets them; the planner sets them later | Filtering after a top-10 search left 0 of 2 matching opinions (notebook 08) |
 | 2026-12-16 | "Complaints" means the feeling filter (negative), not low stars | A 1-2 star review can still praise the staff (notebook 08) |
+| 2026-12-17 | The fixed answer prompt (v2) is not tried on the 6 questions it was fixed on. v1 and v2 are compared on new RAG test questions | Testing on the same questions would be overfitting; a fix can also break other answers |
+| 2026-12-17 | Add a minimum reranker score, chosen on the test questions. Test questions include ones the reviews cannot answer | The search always returns its top 10, even for "capital of Finland"; real systems cut weak results and test "not found" (references.md) |
+| 2026-12-17 | The RAG test questions decide 7 things: answer instructions v1 or v2; a minimum reranker score; an "is it enough?" check (4 setups compared, the simplest that works is kept); answer length by question type (my idea; the planner sets it); 10 opinions or another number; MMR off, 0.7 or 0.5; MiniLM or BGE-M3. Labels are drafted by an AI that is not the checker being tested, and I check about 30 blind | One test set for all open choices; an AI must not grade its own answers |
+| 2026-12-17 | Goal: finish the project for job and PhD applications. What I still need to learn is listed privately and the work goes on | Time |
 
 ## Open
 

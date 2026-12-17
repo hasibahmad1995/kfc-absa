@@ -1,0 +1,74 @@
+{
+ "Question: Were the fries cold?\n\nOpinions:\n[748] The fries at this KFC were extremely stale because the customer believes they had been sitting out for a long time. Customer's words: \"the fries had been sitting out for who knows how long\" / \"they were extremely stale\" (stars: 1, date: 2021-11-30)\n[747] The food the customer got at this KFC was cold. Customer's words: \"The food we got was cold\" (stars: 1, date: 2021-11-30)\n[456] The food in the customer's delivery from this KFC was cold. Customer's words: \"was cold\" (stars: 1, date: 2023-07-18)\n[271] The fries at this KFC were fresh. Customer's words: \"the fries were fresh\" (stars: 2, date: 2022-03-06)\n[648] The customer's food at this KFC was cold. Customer's words: \"My food was cold\" (stars: 1, date: 2023-07-24)\n[297] The fried chicken in the customer's bucket was not even warm. Customer's words: \"So the fried chicken was not even warm\" (stars: 1, date: 2022-04-05)\n[225] The fries at this KFC were soggy. Customer's words: \"finger chips were soggy\" (stars: 1, date: 2023-09-24)\n[677] The customer's Zinger burger was cold. Customer's words: \"zinger burger was cold\" (stars: 1, date: 2021-12-06)\n[687] The burgers at this KFC were cold. Customer's words: \"cold burgers\" (stars: 1, date: 2023-10-05)\n[442] The food on the customer's second visit to this KFC was cold. Customer's words: \"Today at least the order was right, but it was cold.\" (stars: 2, date: 2022-06-10)": {
+  "found": true,
+  "answer": "No review calls the fries cold outright, but they were described as extremely stale, as if they had been sitting out for a long time [748], and soggy [225]. One customer did say the fries were fresh [271]. Separately, customers reported their food being cold overall [747][648].",
+  "cited": [
+   748,
+   225,
+   271,
+   747,
+   648
+  ]
+ },
+ "Question: Were the cashiers rude?\n\nOpinions:\n[227] The staff at this KFC were rude. Customer's words: \"staff was rude\" (stars: 1, date: 2023-09-24)\n[459] The staff at this KFC have a very bad attitude and talk to customers rudely, giving very bad customer service. Customer's words: \"VERY VERY BAD CUSTOMER SERVICE!!!!\" / \"THE STAFF HAVE A VERY VERY VERY BAD ATTITUDE\" / \"They talk to customers rudely..\" (stars: 1, date: 2025-08-17)\n[615] The staff at this KFC are now rude and unprofessional. Customer's words: \"now the staff is rude and unprofessional\" (stars: 1, date: 2022-03-25)\n[204] The girl at the cashier was the only staff member at this KFC who was actually nice. Customer's words: \"however the girl who was in the kassa, she was the only one who was actually nice and knew how to do her job\" (stars: 1, date: 2023-10-17)\n[318] The customer service at this KFC was awful and unprofessional. Customer's words: \"First of all the customer service was awful.\" / \"the the customer service was not professional.\" (stars: 1, date: 2022-08-20)\n[205] The girl at the cashier was the only staff member at this KFC who knew how to do her job. Customer's words: \"however the girl who was in the kassa, she was the only one who was actually nice and knew how to do her job\" (stars: 1, date: 2023-10-17)\n[659] The workers at this KFC were so lazy that they had no interest in customer service, which shocked the customer. Customer's words: \"the workers was so lazy they had no interest in costumer service I was so shocked\" (stars: 1, date: 2022-05-29)\n[253] The visit to this KFC left the customer angry, frustrated and disappointed. Customer's words: \"Angry\" / \"We were frustrated and disappointed.\" (stars: 1, date: 2021-11-21)\n[257] The drums at this KFC were a bit soggy. Customer's words: \"drums were a bit soggy\" (stars: 3, date: 2021-11-28)\n[384] The customer calls the workers at this KFC stupid. Customer's words: \"Stupid workers\" (stars: 1, date: 2025-06-15)": {
+  "found": true,
+  "answer": "No. The only cashier mentioned was described as the one staff member who was actually nice and knew how to do her job [204][205].",
+  "cited": [
+   204,
+   205
+  ]
+ },
+ "Question: Do people wait long for their food?\n\nOpinions:\n[413] The customer waited 45 minutes for their food after ordering, even though the visit was at 3.30pm, and cannot imagine how much worse it would be at an actual eating time. Customer's words: \"Then once ordered waited 45 mins for our food.\" / \"This was at 3.30pm too so i can't imagine how much worse it could be at an actual eating time.\" (stars: 1, date: 2022-02-13)\n[535] The customer waited 20 to 30 minutes for their food at this KFC. Customer's words: \"Service waits 20-30 minutes late.\" (stars: 1, date: 2022-03-23)\n[588] The customer waited 30 minutes for their food at this KFC. Customer's words: \"I waited food for30min\" (stars: 4, date: 2022-03-25)\n[179] The customer waited a very long time for their food at this KFC even though only one person was ahead of them. Customer's words: \"Took very long to get food with only 1 person before me\" (stars: 1, date: 2025-12-13)\n[702] The customer also had to wait a long time for their food at this KFC. Customer's words: \"also for the food I had to wait\" (stars: 3, date: 2022-05-17)\n[715] The customer waited almost an hour for their food at this fast food restaurant. Customer's words: \"Fast food restaurant and waiting time almost one hour\" (stars: 1, date: 2022-04-02)\n[586] The customer waited 30 minutes for their food at this KFC and asked for their money back because of it. Customer's words: \"30 minutes waiting for my food and I asked my money back\" (stars: 1, date: 2025-09-28)\n[490] The customer waited about 20 minutes to get their food at this KFC. Customer's words: \"Took 20 mins to get food or so\" (stars: 3, date: 2022-11-19)\n[62] The customer waited an hour for their food at this KFC and got coupons as an apology for the wait. Customer's words: \"First We vaited an huour for The food.\" / \"But For sorry for waiting We got cupongs.\" (stars: 2, date: 2021-12-14)\n[471] The customer had to wait over an hour for their food at this KFC. Customer's words: \"Have to wait +1 hour to get the food.\" (stars: 1, date: 2022-02-16)": {
+  "found": true,
+  "answer": "Yes, customers report long waits for their food. Some waited around 20 to 30 minutes [490][535][588][586], and one waited 45 minutes even at a non-peak time [413]. Others waited close to an hour or over an hour [715][62][471]. One customer waited a very long time even with only one person ahead of them [179], and another asked for their money back because of the 30-minute wait [586].",
+  "cited": [
+   413,
+   535,
+   588,
+   179,
+   702,
+   715,
+   586,
+   490,
+   62,
+   471
+  ]
+ },
+ "Question: Was the place dirty?\n\nOpinions:\n[657] This KFC was a bit dirty. Customer's words: \"a bit dirty\" (stars: 4, date: 2025-07-09)\n[275] The customer saw an employee at this KFC playing with a burger on the food counter, thinks it might have been dirty, and questions whether the staff want to make customers sick or even spit on the food. Customer's words: \"I saw that one of the employees was playing with that burger on the food counter and pulled it back and forward at the level of the food counter.\" / \"It might have been dirty. I was wondering.\" / \"If some of the employees want to make the customers sick? and... do they spit on the food too?\" / \"Food: poor food handling\" (stars: 1, date: 2023-03-17)\n[89] The floor at this KFC was dirty. Customer's words: \"Table and floor are dirty\" (stars: 2, date: 2023-09-18)\n[88] The tables at this KFC were dirty, and the customer could hardly find a clean table. Customer's words: \"Table and floor are dirty\" / \"we're hardly found a table that clean\" (stars: 2, date: 2023-09-18)\n[112] The table the customer sat at was dirty, and the customer had to clean it by themselves. Customer's words: \"the table was dirt\" / \"I cleaned by my self\" (stars: 2, date: 2023-05-01)\n[704] The tables and seats at this KFC were filthy. Customer's words: \"Filthy tables and seats\" (stars: 1, date: 2022-04-26)\n[636] This KFC was too dirty. Customer's words: \"place was too dirty\" (stars: 1, date: 2023-11-04)\n[230] The floors at this KFC are dirty. Customer's words: \"Dirty floors\" (stars: 1, date: 2023-09-24)\n[288] This KFC is dirty. Customer's words: \"It's dirty.\" (stars: 1, date: 2024-03-29)\n[292] The floor at this KFC is not clean. Customer's words: \"I hope they take care of the cleanliness of\" / \"the floor\" (stars: 3, date: 2023-06-03)": {
+  "found": true,
+  "answer": "Yes, customers described the place as dirty. Tables, seats, and floors were reported as dirty or filthy, with one customer hardly finding a clean table [88][89][704]. One customer had to clean their dirty table by themselves [112]. Others called the place 'a bit dirty', 'too dirty', or simply 'dirty' [657][636][288][230]. Another customer hoped the staff would take better care of the floor's cleanliness [292].",
+  "cited": [
+   657,
+   89,
+   88,
+   112,
+   704,
+   636,
+   230,
+   288,
+   292
+  ]
+ },
+ "Question: How are the staff?\n\nOpinions:\n[398] The staff at this KFC are nice and friendly. Customer's words: \"Staff is nice and friendly.\" (stars: 5, date: 2023-07-05)\n[176] The staff at this KFC are hardworking. Customer's words: \"hardworking staff\" (stars: 5, date: 2021-11-14)\n[175] The staff at this KFC are nice. Customer's words: \"Nice hardworking staff\" (stars: 5, date: 2021-11-14)\n[132] The customer loves the energy at this KFC, which comes from the young staff, who are very real human beings and all enjoy working there. Customer's words: \"Oh my god I love the energy here, the staff and young teenagers.\" / \"Very real human beings and they all enjoy here\" (stars: 5, date: 2026-02-07)\n[35] The staff at this KFC are doing an amazing job given how high the demand is. Customer's words: \"After 3 attempts we finally got in!!\" / \"staff\" / \"are doing an amazing job given the demand is so high\" (stars: 5, date: 2021-11-21)\n[462] Manager Ajay Sharma at this KFC helped the customer understand their food choice, and the customer is happy with such staff. Customer's words: \"Manager Ajay Sharma helped me to understand my choice food\" / \"Happy to talk such staff\" (stars: 5, date: 2024-11-18)\n[168] The people at this KFC are extraordinarily nice. Customer's words: \"people are extraordinary nice\" (stars: 5, date: 2024-01-19)\n[102] The service at this KFC is friendly. Customer's words: \"Friendly service\" (stars: 5, date: 2025-07-10)\n[672] All the staff at this KFC were very helpful. Customer's words: \"All the staff were very helpful\" (stars: 5, date: 2024-11-06)\n[120] The service from the staff member Elle at this KFC was very good and respectful. Customer's words: \"the Service was also very good and respectful\" / \"(((Elle)))\" (stars: 5, date: 2026-06-10)": {
+  "found": true,
+  "answer": "Customers describe the staff as nice, friendly, and respectful [398][168][102][120]. They are also called hardworking and helpful [176][175][672]. The young staff bring great energy and genuinely enjoy working there [132]. One customer noted the staff do an amazing job even when demand is very high [35], and a manager, Ajay Sharma, was praised for helping explain food choices [462]. Overall, reviews portray the staff very positively.",
+  "cited": [
+   398,
+   168,
+   102,
+   120,
+   176,
+   175,
+   672,
+   132,
+   35,
+   462
+  ]
+ },
+ "Question: What is the capital of Finland?\n\nOpinions:\n[460] This KFC is the worst place the customer has visited in Helsinki. Customer's words: \"The worst place i ever visited in helsinki.\" (stars: 1, date: 2025-08-17)\n[99] The customer will never order KFC in Finland again because alternatives like Chitir are way better than this KFC. Customer's words: \"I would never order KFC in Finland again\" / \"there are other alternatives like Chitir thats way better\" (stars: 1, date: 2022-10-05)\n[482] KFC in New Zealand, Australia and the Philippines is a bit more satisfying than this KFC in Finland. Customer's words: \"New zealand / australia , philippine kfc is bit more satisfying than here in finland.\" (stars: 2, date: 2022-01-13)\n[738] This KFC is probably the best KFC in Finland. Customer's words: \"Probably the best Kfc in Finland.\" (stars: 5, date: 2024-11-17)\n[609] The chicken at this KFC is the juiciest the customer had during many days in Finland. Customer's words: \"Juciest chicken after many days in Suomi\" (stars: 5, date: 2025-06-22)\n[465] This KFC gets quite crowded, which the customer thinks is because there are so few locations in Finland. Customer's words: \"Due to so few locations in Finland\" / \"the restaurant gets quite crowded\" (stars: 4, date: 2022-03-06)\n[139] The customer thinks KFC in Finland seriously needs an overhaul and is not surprised that its restaurants average 2.9 stars or less. Customer's words: \"KFC in Finland seriously needs an overhaul\" / \"It's no surprise their restaurants average 2.9 stars or less\" (stars: 1, date: 2025-01-12)\n[279] The customer is really disappointed with this KFC, Finland's first KFC, and does not recommend the place. Customer's words: \"I am really disappointed with Finland's first KFC.\" / \"I do not recommend this place.\" (stars: 1, date: 2023-03-17)\n[261] This KFC is far too crowded for anyone to have a comfortable time there, and the customer wonders why this first KFC in Finland did not choose a bigger property. Customer's words: \"the place is still far too ceowded for anyone to be able to have a comfortable time at\" / \"Wonder why the 1st KFC did not choose a bigger property.\" (stars: 3, date: 2021-11-28)\n[193] The customer was amazed by the very long queue at this KFC, the first KFC in Finland, and waited many hours to get in. Customer's words: \"Wow long long queue\" / \"Waited so many hours to get into first kfc in finland\" (stars: 5, date: 2021-11-16)": {
+  "found": false,
+  "answer": "",
+  "cited": []
+ },
+ "cost of the paid run (USD)": 0.0011
+}

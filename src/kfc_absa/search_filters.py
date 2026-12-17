@@ -35,6 +35,34 @@ def check(filters):
     return filters
 
 
+def describe(filters):
+    """The filter in plain words, so the answer model knows which reviews the search used ("" for no filter):
+    {"stars": (4, None), "sentiment": ["negative"]} -> "negative opinions; reviews with 4 stars or more"."""
+    filters = check(filters)
+    parts = []
+    if "topics" in filters:
+        parts.append("opinions on " + " or ".join(filters["topics"]))
+    if "sentiment" in filters:
+        parts.append(" or ".join(filters["sentiment"]) + " opinions")
+    if "stars" in filters:
+        low, high = filters["stars"]
+        if low == high:
+            stars = f"{low:g} star" + ("" if low == 1 else "s")
+        elif high is None:
+            stars = f"{low:g} stars or more"
+        elif low is None:
+            stars = f"{high:g} stars or fewer"
+        else:
+            stars = f"{low:g} to {high:g} stars"
+        parts.append("reviews with " + stars)
+    if "date" in filters:
+        low, high = filters["date"]
+        parts.append(f"reviews from {low} to {high}" if low and high else f"reviews from {low} on" if low else f"reviews up to {high}")
+    if "review_ids" in filters:
+        parts.append(f"{len(filters['review_ids'])} reviews chosen before the search")
+    return "; ".join(parts)
+
+
 def to_sql(filters):
     """(condition, parameters) for a query over `opinions o JOIN reviews r`. Dates in the database look like
     2025-12-31T15:40:14Z, so the day is the first 10 characters."""

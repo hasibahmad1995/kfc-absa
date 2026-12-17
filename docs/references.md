@@ -132,6 +132,41 @@ Jaime Carbonell, Jade Goldstein. SIGIR 1998. [doi:10.1145/290941.291025](https:/
 - Step 4b in notebook 08: pick results one by one, each scored as λ · relevance − (1 − λ) · highest similarity to the results already picked.
 - Our relevance is the reranker's score, stretched per question to 0-1 (our own choice, because its range changed from 0.12 to 0.97 across questions), and the similarity is the cosine of the stored opinion vectors. Off until the RAG test questions decide.
 
+## Saying "not found" when the search finds nothing useful (planned)
+
+The search always returns its top k, even for a question the reviews cannot answer ("What is the capital of Finland?"). Real systems
+handle this in up to three layers: a minimum reranker score, a separate "is this enough to answer?" check, and the answering model's own
+"not found". The plan here: a minimum score chosen on the RAG test questions, plus the answer rule that already exists; the second
+layer only if the tests show a need. The test questions must include questions with no answer in the reviews.
+
+**Kapa.ai: How we prune RAG context.** [kapa.ai](https://www.kapa.ai/blog/how-we-prune-rag-context) · Read: search summary
+- A score threshold is "the main dial between compression and recall". They keep the top few results whatever their score, as a guard
+  against grading mistakes.
+
+**Re-ranking for RAG.** [bthek1.github.io](https://bthek1.github.io/DL_methods/LLM/RAG/re-ranking.html) · Read: search summary
+- Reranker scores rank results; they do not measure relevance on a fixed scale. bge-reranker gives raw scores, so any minimum must be
+  tuned on labelled data.
+
+**Microsoft: Semantic ranking in Azure AI Search.** [learn.microsoft.com](https://learn.microsoft.com/azure/search/semantic-ranking) · Read: search summary
+- A reranker score from 0 to 4 per result, and a minimum can be set. No recommended value is given.
+
+**SAGE: A Framework of Precise Retrieval for RAG.** [arXiv:2503.01713](https://arxiv.org/pdf/2503.01713) · Read: search summary
+- Another way to cut: scores often drop sharply and then flatten; keep the results before the sharp drop.
+
+**Corrective Retrieval Augmented Generation (CRAG)**
+Shi-Qi Yan et al. 2024. [arXiv:2401.15884](https://arxiv.org/abs/2401.15884) · Read: search summary
+- A small evaluator grades the found texts as correct (use them), incorrect (throw them away) or ambiguous, using two score limits.
+
+**Sufficient Context: A New Lens on Retrieval Augmented Generation Systems**
+Hailey Joren et al. (Google). ICLR 2025. [arXiv:2411.06037](https://arxiv.org/abs/2411.06037) · Read: search summary
+- A prompted model decides whether the found texts are enough to answer; it agreed with people at least 93% of the time. Models given
+  too little context tend to make up an answer rather than abstain.
+
+**Benchmarking Large Language Models in Retrieval-Augmented Generation (RGB)**
+Jiawei Chen et al. AAAI 2024. [arXiv:2309.01431](https://arxiv.org/abs/2309.01431) · Read: search summary
+- One of its four tests is "negative rejection": only unhelpful texts are given, and the model should say the information is missing.
+  Models struggled with it. This is why our test questions include questions with no answer.
+
 ## Question handling before search (planned)
 
 The planned order, a design choice of this project and not taken from one source: (1) rewrite the question so it stands alone, (2) one planner call splits it into parts and marks each part SQL or RAG, (3) rewrite only the RAG parts into review-style words for search. The sources below agree that all three happen before search but disagree on the order of rewriting and routing.

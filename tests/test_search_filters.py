@@ -103,3 +103,21 @@ def test_a_filter_that_leaves_nothing_gives_an_empty_result(con):
     never_called = lambda question, texts: pytest.fail("the reranker should not run on nothing")
     assert search(con, "q", FAKE_EMBED, never_called, filters={"sentiment": ["positive"]}).empty
     assert search(con, "q", FAKE_EMBED, never_called, filters={"sentiment": ["positive"]}, diverse=True).empty
+
+
+@pytest.mark.parametrize("filters, words", [
+    (None, ""),
+    ({"stars": (4, None)}, "reviews with 4 stars or more"),
+    ({"stars": (None, 2)}, "reviews with 2 stars or fewer"),
+    ({"stars": (1, 2)}, "reviews with 1 to 2 stars"),
+    ({"stars": (1, 1)}, "reviews with 1 star"),
+    ({"stars": (5, 5)}, "reviews with 5 stars"),
+    ({"date": ("2025-01-01", "2025-12-31")}, "reviews from 2025-01-01 to 2025-12-31"),
+    ({"date": ("2025-01-01", None)}, "reviews from 2025-01-01 on"),
+    ({"date": (None, "2025-12-31")}, "reviews up to 2025-12-31"),
+    ({"review_ids": [3, 17]}, "2 reviews chosen before the search"),
+    ({"topics": ["Service", "Food"], "sentiment": ["negative"], "stars": (4, None)},
+     "opinions on Service or Food; negative opinions; reviews with 4 stars or more"),
+])
+def test_describe_says_the_filter_in_plain_words(filters, words):
+    assert search_filters.describe(filters) == words
