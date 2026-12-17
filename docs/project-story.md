@@ -267,7 +267,17 @@ SQLite and Elasticsearch kept exactly the same opinions for all 8 filters I trie
 One finding: stars are not feelings. A 1-2 star review can still praise the staff,
 so "complaints" needs the feeling filter, and a question like "what do unhappy customers say?" needs asking back.
 
-**Not done yet.** The written answer with citations, the planner that sets filters from the question, and test questions with known right opinions.
+**The written answer.** A model (GLM-5.3-Flash) reads the question and the top 10 opinions and writes a short answer.
+After each point it puts the id of the opinion that supports it, so every point can be checked against the customer's own words [notebook 08].
+Code checks that every cited id is one of the 10; it caught one id that the model listed but did not use.
+The first prompt answered 4 of 6 questions well and said "not found" for "What is the capital of Finland?".
+Two answers were misleading. "Were the cashiers rude?" got "No", although three of its opinions said the staff were rude.
+And a search limited to 4-5 star reviews was answered as if it covered all reviews, because the model was not told about the filter.
+I wrote a second prompt that fixes both, but I did not test it on the same questions: they were used to make the fix, so they cannot show it works.
+Both prompts will be compared on new test questions, including questions the reviews cannot answer.
+The search always returns its top 10, even for a question about Finland, so I will also add a minimum reranker score, chosen on those test questions.
+
+**Not done yet.** Test questions with known right opinions, and the planner that sets filters from the question.
 
 ---
 
@@ -292,7 +302,7 @@ It is saved in the project history and can come back when the lock is fixed.
 | A cheap model ($0.32 for 225 reviews) | The judge check had no bad items, so kappa cannot be computed |
 | An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
 | A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL is built but not yet tested with the model [notebook 07] |
-| Search in Elasticsearch: keyword, vector (HNSW), merge, reranker [notebook 08] | RAG: no written answers and no test questions yet |
+| Search in Elasticsearch: keyword, vector (HNSW), merge, reranker, filters, a written answer with checked citations [notebook 08] | RAG: no test questions yet, so the answer prompt is not proven |
 | Tests for all code, run with one command | The router (SQL, RAG or both) is not built |
 
 ---
@@ -314,7 +324,7 @@ It is saved in the project history and can come back when the lock is fixed.
 
 ## Next
 
-1. RAG step 6: a written answer with citations, which says "not found" when nothing fits.
+1. Test questions for RAG, including questions with no answer. They decide the answer prompt, a minimum reranker score, MMR and the embedding model.
 2. A planner that splits a question into SQL and RAG parts, sets the filters, and asks me back when the question is unclear.
-3. Test questions with answers written by me, for text-to-SQL and RAG. They decide open choices such as MMR and the embedding model.
+3. Test questions for text-to-SQL.
 4. A pipeline that takes in new reviews, and an API to ask questions.
