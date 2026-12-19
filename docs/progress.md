@@ -5,7 +5,7 @@ Read this file and [plan.md](plan.md) first when work starts again.
 Update both after every step.
 The full story with numbers is in [project-story.md](project-story.md).
 
-Last update: 2026-12-19 (RAG tests done; prompt v3 kept; code review fixes; PR #8).
+Last update: 2026-12-19 (RAG tests done; prompt v3 kept; code review fixes; PR #8 merged).
 
 ## Where the story is kept
 
@@ -19,10 +19,10 @@ Last update: 2026-12-19 (RAG tests done; prompt v3 kept; code review fixes; PR #
 
 ## Where things stand now
 
-- Pull requests #1 to #7 are merged. PR #8 holds the RAG tests (notebook 09), prompt v3 as the default, and the BGE-M3 switch.
+- Pull requests #1 to #8 are merged. PR #8 added the RAG tests (notebook 09), prompt v3 as the default, and the BGE-M3 switch.
 - The branch `history` holds old notebooks from early attempts. It is kept apart on purpose and is never merged.
 - 250 tests pass on my computer (`pytest`; start Elasticsearch first with `docker compose up -d`).
-- **Now:** RAG test questions (notebook 09) done. All 7 decisions made: BGE-M3, MMR off, no minimum score, no extra check, 20 opinions, normal answer length, and answer prompt v3 (every point with ids and a reason), chosen on 18 new held-out questions. Testing cost $0.317 in all (notebook 09, section 12). The database and Elasticsearch now hold BGE-M3 vectors. Next: upload the RAG test work (asked first), then the planner. See [plan.md](plan.md).
+- **Now:** RAG test questions (notebook 09) done. All 7 decisions made: BGE-M3, MMR off, no minimum score, no extra check, 20 opinions, normal answer length, and answer prompt v3 (every point with ids and a reason), chosen on 18 new held-out questions. Testing cost $0.317 in all (notebook 09, section 12). The database and Elasticsearch now hold BGE-M3 vectors. Next: the planner. See [plan.md](plan.md).
 
 ## Done
 
