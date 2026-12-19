@@ -141,7 +141,8 @@ def test_a_broken_reply_never_becomes_an_answer(reply):
 @pytest.mark.parametrize("question, short", [
     ("Was the food cold?", True), ("  did the staff help?", True), ("Is there parking?", True),
     ("What do people say about the fries?", False), ("How many people complained?", False), ("Mitä ihmiset sanovat?", False),
-    ("Island chicken: what do people think?", False)])
+    ("Island chicken: what do people think?", False), ("Isn't the food cold?", True), ("Doesn’t anyone clean?", True),
+    ("Won't they fix the kiosk?", True)])
 def test_answer_length_is_short_only_for_yes_no_questions(question, short):
     assert answer_length(question) == (SHORT_ANSWER if short else "")
 
@@ -209,3 +210,12 @@ def test_check_points_ignores_v2_replies_and_not_found():
     from kfc_absa.rag_answer import check_points
     assert check_points({"found": True, "answer": "x [2]", "cited": [2]}, {2}) == []
     assert check_points({"found": False, "points": [], "answer": ""}, {2}) == []
+
+
+def test_a_v3_answer_without_points_is_reported(con):
+    from kfc_absa.rag_answer import ANSWER_SYSTEM_V2
+    reply = {"found": True, "answer": "The burger was cold [2].", "cited": [2]}
+    a = answer("Was the food cold?", sources(con, found(2)), lambda system, user: reply)
+    assert "found is true but there are no points" in a.problems
+    a2 = answer("Was the food cold?", sources(con, found(2)), lambda system, user: reply, system=ANSWER_SYSTEM_V2)
+    assert a2.problems == []

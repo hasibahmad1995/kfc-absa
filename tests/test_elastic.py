@@ -185,3 +185,18 @@ def test_vector_filter_runs_inside_the_knn_search(es_index):
     es, name, _ = es_index
     found = elastic.vector_search(es, "q", FAKE_EMBED, k=1, index=name, filters={"stars": (None, 2)})
     assert found["opinion_id"].tolist() == [2]
+
+
+def test_a_store_missing_a_vector_fails_before_the_old_index_is_deleted(con):
+    class Recorder:
+        def __init__(self):
+            self.calls = []
+            self.indices = self
+
+        def delete(self, **kw):
+            self.calls.append("delete")
+
+    es = Recorder()
+    with pytest.raises(ValueError, match="no vector for opinions"):
+        elastic.build_index(es, con, index="unused", store=([1, 2], np.eye(2, dtype=np.float32)), model="m")
+    assert es.calls == []

@@ -85,7 +85,8 @@ def sources(con, found):
 # answer_length() stood in for the planner: a question that starts like a yes/no question gets SHORT_ANSWER.
 SHORT_ANSWER = ("Answer length: 1 or 2 short sentences. Start with a direct answer to the question (yes, no, or mixed), based on "
                 "these opinions.")
-YES_NO_START = re.compile(r"(is|are|was|were|do|does|did|can|could|has|have|had|will|would|should)\b", re.IGNORECASE)
+YES_NO_START = re.compile(r"((is|are|was|were|do|does|did|can|could|has|have|had|will|would|should)(n['’]t)?|won['’]t)\b",
+                          re.IGNORECASE)
 
 
 def answer_length(question):
@@ -150,7 +151,7 @@ def answer(question, src, ask, filters=None, system=None, length=""):
         return Answer(question, sources=src, problems=[])
     reply = ask(system, user_message(question, src, filters, length))
     found, text, cited, problems = check(reply, set(src["opinion_id"]))
-    return Answer(question, text, found, cited, problems + check_points(reply, set(src["opinion_id"])), src, reply)
+    return Answer(question, text, found, cited, problems + check_points(reply, set(src["opinion_id"]), system is ANSWER_SYSTEM_V3), src, reply)
 
 
 # Prompt v3 (2026-12-18). Written from one principle, not from single mistakes: every claim needs a reason in the opinions. The model
@@ -189,11 +190,14 @@ Return JSON only: {"found": true, "points": [{"point": "...", "ids": [12], "why"
 ANSWER_SYSTEM = ANSWER_SYSTEM_V3    # the default rules for answer()
 
 
-def check_points(reply, source_ids):
+def check_points(reply, source_ids, need_points=False):
     """Problems with a v3 reply's points: a point without ids or without a reason, ids that are not sources, and ids the answer cites
-    that no point gives a reason for. A reply without "points" (v1, v2) has nothing to check."""
-    if not isinstance(reply, dict) or "points" not in reply or not reply.get("found"):
+    that no point gives a reason for. need_points: the reply answers the v3 prompt, so a missing "points" is a problem; otherwise a
+    reply without "points" (v1, v2) has nothing to check."""
+    if not isinstance(reply, dict) or not reply.get("found"):
         return []
+    if "points" not in reply:
+        return ["found is true but there are no points"] if need_points else []
     points = reply.get("points")
     if not isinstance(points, list) or not points:
         return ["found is true but there are no points"]

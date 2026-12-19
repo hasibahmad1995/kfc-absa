@@ -1,5 +1,7 @@
 """Tests for the RAG test-question tools (notebook 09) and for searching with vectors from another embedding model.
 Reviews and opinions here are made up."""
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import pytest
@@ -70,7 +72,7 @@ def test_bad_questions_are_refused(tmp_path, text, message):
 
 
 def test_the_real_test_questions_load():
-    qs = load_questions("data/labels/rag_test_questions.yaml")
+    qs = load_questions(Path(__file__).resolve().parents[1] / "data/labels/rag_test_questions.yaml")
     assert len(qs) == len({q["id"] for q in qs}) >= 30
 
 
@@ -207,3 +209,22 @@ def test_bootstrap_needs_the_same_questions():
     from kfc_absa.rag_eval import paired_bootstrap
     with pytest.raises(ValueError):
         paired_bootstrap([1, 0], [1])
+
+
+def test_a_null_filter_range_is_dropped_not_a_crash(tmp_path):
+    qs = load_questions(write(tmp_path, '- {id: 1, question: "Q?", type: yes_no, filters: {stars: null, sentiment: [negative]}}\n'))
+    assert qs[0]["filters"] == {"sentiment": ["negative"]}
+
+
+def test_a_label_without_a_usable_id_is_reported_not_a_crash():
+    from kfc_absa.rag_eval import check_labels
+    labels, problems = check_labels({"labels": [{"id": [3], "label": "yes"}, {"id": 5, "label": "no"}]}, [3, 5])
+    assert labels == {5: False} and any("no usable id" in p for p in problems) and "no label for ids [3]" in problems
+
+
+def test_askers_are_read_without_case_or_spaces():
+    from kfc_absa.rag_eval import check_written_questions
+    reply = _written()
+    reply["questions"][0]["asker"] = " Restaurant Manager "
+    questions, problems = check_written_questions(reply)
+    assert problems == [] and questions[0]["asker"] == "restaurant manager"

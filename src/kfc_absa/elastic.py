@@ -65,6 +65,9 @@ def documents(con, store=None):
     topics = topics.groupby("opinion_id")["topic"].apply(list).to_dict()
     ids, matrix = store if store is not None else load_vectors(con)
     vectors = dict(zip(ids, matrix))
+    missing = sorted(set(rows["opinion_id"]) - set(vectors))
+    if missing:
+        raise ValueError(f"no vector for opinions {missing[:10]}{' ...' if len(missing) > 10 else ''}")
     for r in rows.itertuples(index=False):
         yield int(r.opinion_id), {
             "review_id": int(r.review_id),
@@ -89,9 +92,10 @@ def build_index(es, con, index=INDEX, store=None, model=None):
         model = con.execute("SELECT value FROM info WHERE key = 'embedding_model'").fetchone()[0]
     else:
         dims = int(store[1].shape[1])
+    docs = list(documents(con, store))      # made first, so a bad store fails before the old index is deleted
     es.indices.delete(index=index, ignore_unavailable=True)
     es.indices.create(index=index, mappings=mapping(dims, model))
-    helpers.bulk(es, ({"_index": index, "_id": i, "_source": doc} for i, doc in documents(con, store)))
+    helpers.bulk(es, ({"_index": index, "_id": i, "_source": doc} for i, doc in docs))
     es.indices.refresh(index=index)
     return es.count(index=index)["count"]
 

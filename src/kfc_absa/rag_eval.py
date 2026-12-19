@@ -24,7 +24,8 @@ def load_questions(path):
             raise ValueError(f"Question {q['id']}: unknown type {q['type']!r}. Known: {list(TYPES)}")
         filters = q.get("filters")
         if filters:
-            filters = {key: tuple(value) if key in ("stars", "date") else value for key, value in filters.items()}
+            filters = {key: tuple(value) if key in ("stars", "date") and value is not None else value
+                       for key, value in filters.items()}
             q["filters"] = search_filters.check(filters)
     return questions
 
@@ -77,6 +78,9 @@ def check_labels(reply, pool_ids):
     labels, problems, seen = {}, [], set()
     for item in reply["labels"]:
         i, label = (item.get("id"), item.get("label")) if isinstance(item, dict) else (None, None)
+        if not isinstance(i, int) or isinstance(i, bool):
+            problems.append(f"label {item!r} has no usable id")
+            continue
         if i in seen:
             problems.append(f"id {i} labelled more than once")
             labels.pop(i, None)
@@ -243,7 +247,7 @@ def question_writer_message(earlier):
 
 def check_written_questions(reply, earlier=()):
     """(questions, problems) from the question writer's JSON. Keeps every question with text; reports a wrong count per asker, unknown
-    askers or kinds, kinds covered fewer than twice, repeats, and exact copies of earlier questions (case and spaces ignored)."""
+    askers or kinds, kinds covered fewer than KIND_MIN times, repeats, and exact copies of earlier questions (case and spaces ignored)."""
     if not isinstance(reply, dict) or not isinstance(reply.get("questions"), list):
         return [], ["no usable list of questions from the model"]
     norm = lambda text: " ".join(str(text).lower().split())
@@ -260,12 +264,13 @@ def check_written_questions(reply, earlier=()):
         seen.add(norm(text))
         kinds = q.get("kinds") if isinstance(q.get("kinds"), list) else []
         kinds = list(dict.fromkeys(KIND_ALIASES.get(str(k).strip().lower(), str(k).strip().lower()) for k in kinds))
-        if q.get("asker") not in ASKERS:
+        asker = str(q.get("asker") or "").strip().lower()
+        if asker not in ASKERS:
             problems.append(f"question {n} has an unknown asker: {q.get('asker')!r}")
         unknown = [k for k in kinds if k not in QUESTION_KINDS]
         if unknown:
             problems.append(f"question {n} has unknown kinds: {unknown}")
-        questions.append({"question": text, "asker": q.get("asker"), "kinds": kinds, "style": str(q.get("style") or "")})
+        questions.append({"question": text, "asker": asker, "kinds": kinds, "style": str(q.get("style") or "")})
     for asker in ASKERS:
         count = sum(q["asker"] == asker for q in questions)
         if count != QUESTIONS_PER_ASKER:
