@@ -21,7 +21,7 @@ import pandas as pd
 from elasticsearch import Elasticsearch, helpers
 
 from kfc_absa import search_filters
-from kfc_absa.database import load_vectors
+from kfc_absa.database import load_vectors, vectors_of
 
 URL = "http://localhost:9200"
 INDEX = "opinions"
@@ -63,11 +63,8 @@ def documents(con, store=None):
            FROM opinions o JOIN reviews r USING (review_id) ORDER BY o.opinion_id""", con)
     topics = pd.read_sql_query("SELECT opinion_id, topic FROM opinion_topics ORDER BY opinion_id, topic", con)
     topics = topics.groupby("opinion_id")["topic"].apply(list).to_dict()
-    ids, matrix = store if store is not None else load_vectors(con)
+    ids, matrix = vectors_of(con, store)
     vectors = dict(zip(ids, matrix))
-    missing = sorted(set(rows["opinion_id"]) - set(vectors))
-    if missing:
-        raise ValueError(f"no vector for opinions {missing[:10]}{' ...' if len(missing) > 10 else ''}")
     for r in rows.itertuples(index=False):
         yield int(r.opinion_id), {
             "review_id": int(r.review_id),

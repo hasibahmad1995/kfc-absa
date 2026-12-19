@@ -162,7 +162,10 @@ def test_a_question_vector_from_the_wrong_model_is_refused(con):
 
 
 def test_a_store_without_an_opinion_gives_a_clear_error(con):
-    from kfc_absa.rag_search import sqlite_vectors
-    vectors = sqlite_vectors(con, ([1, 2], np.eye(2, dtype=np.float32)))
+    from kfc_absa.rag_search import sqlite_vectors, vector_search
     with pytest.raises(ValueError, match="no stored vector for opinions \\[3\\]"):
-        vectors([1, 3])
+        sqlite_vectors(con, ([1, 2], np.eye(2, dtype=np.float32)))
+    with pytest.raises(ValueError, match="no stored vector for opinions \\[3\\]"):
+        vector_search(con, "cold", lambda t: np.ones((1, 2), dtype=np.float32), store=([1, 2], np.eye(2, dtype=np.float32)))
+    with pytest.raises(ValueError, match="3 ids but 2 vectors"):
+        sqlite_vectors(con, ([1, 2, 3], np.eye(2, dtype=np.float32)))

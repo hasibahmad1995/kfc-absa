@@ -197,6 +197,6 @@ def test_a_store_missing_a_vector_fails_before_the_old_index_is_deleted(con):
             self.calls.append("delete")
 
     es = Recorder()
-    with pytest.raises(ValueError, match="no vector for opinions"):
+    with pytest.raises(ValueError, match="no stored vector for opinions"):
         elastic.build_index(es, con, index="unused", store=([1, 2], np.eye(2, dtype=np.float32)), model="m")
     assert es.calls == []

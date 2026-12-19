@@ -270,3 +270,8 @@ def test_found_given_as_text_is_read_as_its_value():
 def test_a_cited_value_that_is_not_a_list_is_reported_not_a_crash():
     found_, text, cited, problems = check({"found": True, "answer": "Cold [2].", "cited": 2}, {2})
     assert cited == [2] and any("not a list" in p for p in problems)
+
+
+def test_found_as_other_text_is_kept_and_reported():
+    found_, text, cited, problems = check({"found": "yes", "answer": "Cold [2].", "cited": [2]}, {2})
+    assert found_ is True and cited == [2] and problems == ["found is not true or false: 'yes'"]

@@ -16,6 +16,8 @@ TYPES = ("yes_no", "what_people_say", "no_answer", "count")
 def load_questions(path):
     """The test questions from the YAML file, checked: known type, unique ids, valid filters. Filter ranges become tuples."""
     questions = yaml.safe_load(Path(path).read_text(encoding="utf-8"))
+    if not isinstance(questions, list):
+        raise ValueError("The question file must be a list of questions")
     for n, q in enumerate(questions, 1):
         absent = [field for field in ("id", "question", "type") if not isinstance(q, dict) or field not in q]
         if absent:
@@ -27,6 +29,8 @@ def load_questions(path):
         if q["type"] not in TYPES:
             raise ValueError(f"Question {q['id']}: unknown type {q['type']!r}. Known: {list(TYPES)}")
         filters = q.get("filters")
+        if filters is not None and not isinstance(filters, dict):
+            raise ValueError(f"Question {q['id']}: filters must be a mapping, not {filters!r}")
         if filters:
             for key in ("stars", "date"):
                 value = filters.get(key)
@@ -276,7 +280,8 @@ def check_written_questions(reply, earlier=()):
             problems.append(f"question {n} is a repeat: {text!r}")
             continue
         seen.add(norm(text))
-        kinds = q.get("kinds") if isinstance(q.get("kinds"), list) else []
+        kinds = q.get("kinds")
+        kinds = [kinds] if isinstance(kinds, str) else kinds if isinstance(kinds, list) else []
         kinds = list(dict.fromkeys(KIND_ALIASES.get(str(k).strip().lower(), str(k).strip().lower()) for k in kinds))
         asker = str(q.get("asker") or "").strip().lower()
         if asker not in ASKERS:
@@ -305,6 +310,8 @@ def paired_bootstrap(first, second, n=10_000, seed=0):
     first, second = np.asarray(first, dtype=float), np.asarray(second, dtype=float)
     if first.shape != second.shape or first.ndim != 1 or len(first) == 0:
         raise ValueError("first and second need one number per question, for the same questions")
+    if np.isnan(first).any() or np.isnan(second).any():
+        raise ValueError("first and second must have a number for every question (no missing values)")
     diff = second - first
     rounds = np.random.default_rng(seed).integers(0, len(diff), size=(n, len(diff)))
     sums = diff[rounds].sum(axis=1)

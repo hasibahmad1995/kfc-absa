@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 from kfc_absa import search_filters
-from kfc_absa.database import load_vectors
+from kfc_absa.database import load_vectors, vectors_of
 
 
 def keyword_query(question):
@@ -62,7 +62,7 @@ def vector_search(con, question, embed, k=10, filters=None, store=None):
     filters: only opinions that pass are compared (see search_filters.py).
     store: (ids, matrix) vectors made by another embedding model, to compare models or re-run older steps (notebooks 08, 09);
     embed must be that model. None uses the vectors stored in the database."""
-    ids, matrix = store if store is not None else load_vectors(con)
+    ids, matrix = vectors_of(con, store)
     if search_filters.check(filters):
         keep = set(filtered_ids(con, filters))
         rows = [i for i, opinion_id in enumerate(ids) if opinion_id in keep]
@@ -179,15 +179,10 @@ def mmr(found, vectors, k=10, lam=MMR_LAMBDA, stretched=True):
 
 def sqlite_vectors(con, store=None):
     """vectors(opinion_ids) -> the stored vectors of those opinions, in that order, from SQLite (or from store: (ids, matrix))."""
-    ids, matrix = store if store is not None else load_vectors(con)
+    ids, matrix = vectors_of(con, store)
     row = {opinion_id: i for i, opinion_id in enumerate(ids)}
 
-    def vectors(opinion_ids):
-        missing = [i for i in opinion_ids if i not in row]
-        if missing:
-            raise ValueError(f"no stored vector for opinions {missing}: the store was saved before they were added")
-        return matrix[[row[i] for i in opinion_ids]]
-    return vectors
+    return lambda opinion_ids: matrix[[row[i] for i in opinion_ids]]
 
 
 def full_search(question, keyword, vector, score_pairs, k=ANSWER_K, candidates=CANDIDATES, vectors=None, lam=MMR_LAMBDA):

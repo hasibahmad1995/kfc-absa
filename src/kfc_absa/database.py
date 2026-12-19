@@ -108,6 +108,21 @@ def load_vectors(con):
     return ids, matrix
 
 
+def vectors_of(con, store=None):
+    """(opinion ids, matrix): the database's vectors, or store, (ids, matrix) vectors from another embedding model, checked: one row per
+    id, and a vector for every opinion in the database (a store saved before opinions were added would silently miss them)."""
+    if store is None:
+        return load_vectors(con)
+    ids, matrix = store
+    if len(ids) != matrix.shape[0]:
+        raise ValueError(f"the store has {len(ids)} ids but {matrix.shape[0]} vectors")
+    missing = sorted(set(r[0] for r in con.execute("SELECT opinion_id FROM opinions")) - set(ids))
+    if missing:
+        raise ValueError(f"no stored vector for opinions {missing[:10]}{' ...' if len(missing) > 10 else ''}: "
+                         "the store was saved before they were added")
+    return ids, matrix
+
+
 def _num(x):
     return None if pd.isna(x) else float(x)   # NaN or None -> NULL
 

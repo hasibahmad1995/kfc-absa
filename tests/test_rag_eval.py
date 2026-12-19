@@ -270,3 +270,26 @@ def test_grades_read_yes_and_no_in_any_case():
 def test_badly_shaped_questions_are_refused_clearly(tmp_path, text, message):
     with pytest.raises(ValueError, match=message):
         load_questions(write(tmp_path, text))
+
+
+@pytest.mark.parametrize("text, message", [
+    ("", "must be a list of questions"),
+    ('- {id: 1, question: "Q?", type: yes_no, filters: [stars, 4]}\n', "filters must be a mapping"),
+])
+def test_files_of_the_wrong_shape_are_refused_clearly(tmp_path, text, message):
+    with pytest.raises(ValueError, match=message):
+        load_questions(write(tmp_path, text))
+
+
+def test_kinds_given_as_one_text_are_kept():
+    from kfc_absa.rag_eval import check_written_questions
+    reply = _written()
+    reply["questions"][0]["kinds"] = "simple"
+    questions, _ = check_written_questions(reply)
+    assert questions[0]["kinds"] == ["simple"]
+
+
+def test_bootstrap_refuses_missing_values():
+    from kfc_absa.rag_eval import paired_bootstrap
+    with pytest.raises(ValueError, match="no missing values"):
+        paired_bootstrap([1, None, 0], [0, 1, 0])

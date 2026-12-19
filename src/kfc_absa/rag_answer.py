@@ -121,9 +121,10 @@ def cited_ids(text):
 
 
 def is_found(reply):
-    """The reply's "found" as a bool; the text "true" or "false" (any case) is read as that value."""
+    """The reply's "found" as a bool. Text is read by meaning: "false", "no", "0" or empty (any case) is False, any other text True,
+    as bool() would read it (check() reports text that is not "true" or "false")."""
     found = reply.get("found") if isinstance(reply, dict) else None
-    return found.strip().lower() == "true" if isinstance(found, str) else bool(found)
+    return found.strip().lower() not in ("false", "no", "0", "") if isinstance(found, str) else bool(found)
 
 
 def check(reply, source_ids):
@@ -139,6 +140,8 @@ def check(reply, source_ids):
         return False, NOT_FOUND, [], ([] if not found else ["found is true but the answer is empty"])
     in_text = cited_ids(text)
     problems = []
+    if not isinstance(reply.get("found"), bool) and str(reply.get("found")).strip().lower() != "true":
+        problems.append(f"found is not true or false: {reply.get('found')!r}")
     unknown = [i for i in in_text if i not in source_ids]
     if unknown:
         problems.append(f"cites ids that are not among the sources: {unknown}")
