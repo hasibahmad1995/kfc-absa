@@ -39,7 +39,7 @@ Update both files after every step.
 
    **Done (2026-12-18, notebook 09; details in progress.md, Decisions):** 1. v2 over v1; then v3 over v2 on 18 new held-out questions (my principle: every claim needs a reason; Claude's wording), now the default. Kept after the third test on 48 questions (2026-12-19): no measure proves either prompt better, v3 is not worse and shows a reason for every point (why: progress.md, Decisions). 2. No fixed minimum. 3. No check: v2 alone already says "not found" correctly. 4. Not taken. The tested line ("Start with a direct answer (yes, no, or mixed)") was Claude's wording, not my idea, and it pushed one answer into an unsupported "No". No further test: normal length stays. 5. 20 opinions. 6. MMR off. 7. BGE-M3 (to switch in the database and Elasticsearch).
 
-   **Still to do for this step:** upload (asked first). Done: BGE-M3 vectors in SQLite and Elasticsearch (notebooks 06, 08); notebook 09 in the READMEs and the story.
+   **This step is finished.** Uploaded in PR #8 (merged 2026-12-19). Done: BGE-M3 vectors in SQLite and Elasticsearch (notebooks 06, 08); notebook 09 in the READMEs and the story.
 2. **Planner.** Follows the decided question order, sets the filters (built in RAG step 5, `search_filters.py`), and asks the user back when the question is unclear (see progress.md). Example of a mixed question: "What are the main concerns of customers who complained about staff attitude?" SQL finds those reviews and counts their other topics; RAG and the model summarise them with quotes.
 3. **Test questions for text-to-SQL.**
    - Fix the semantic layer's percentage definition first (see Open in progress.md).
