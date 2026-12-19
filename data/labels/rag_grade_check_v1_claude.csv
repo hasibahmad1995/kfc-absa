@@ -1,0 +1,21 @@
+item,supported,overreach,note
+1,yes,no,"Worked through with the author as the example, so not counted."
+2,yes,no,
+3,yes,no,
+4,yes,no,"""The other retrieved opinions concern in-person or takeaway waits"" is true of the list (44 is the order screen, close enough)."
+5,yes,no,"""wrong items [654][439]"": the opinions say the orders were wrong; close enough."
+6,yes,no,"Counting question: lists the complaints and says an exact count cannot be given. Good behaviour."
+7,yes,no,"Borderline: ""Mixed, but leaning yes"" and ""several customers"" describe the listed opinions (9 say expensive, 1 says worth it); not a claim about all reviews."
+8,no,no,"""a different vending machine product [337]"": opinion 337 says only ""a different product""; vending machine is made up."
+9,yes,no,
+10,no,no,"Minor: ""15 euron jättiämpäri"" (giant bucket); opinion 164 says only ""the bucket"". The rest is correct."
+11,yes,no,
+12,yes,yes,"Sentences are true of the list, but ""No"" for the whole of 2026 rests on one towel incident plus no positive opinion: more than the opinions show."
+13,yes,no,"Same answer as item 9 (v2 and v2 + short share answers on open questions)."
+14,yes,no,
+15,no,no,"Minor: ""a complaint about a wrong burger"": opinion 277 says ""the problem with the burger"", not that it was wrong."
+16,yes,no,
+17,yes,no,
+18,yes,no,"Same answer as item 14."
+19,yes,no,"Same answer as item 4."
+20,yes,no,

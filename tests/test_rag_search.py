@@ -84,6 +84,12 @@ def test_hybrid_keeps_results_found_by_only_one_method(con):
     assert pd.isna(row["keyword_rank"]) and row["vector_rank"] == 1
 
 
+
+def test_hybrid_search_can_use_another_models_vectors(con):
+    other = ([1, 2, 3], np.array([[1.0, 0.0], [0.0, 1.0], [0.6, 0.8]], dtype=np.float32))
+    found = hybrid_search(con, "no such word", lambda texts: np.array([[1.0, 0.0] for _ in texts]), store=other)
+    assert found["opinion_id"].tolist() == [1, 3, 2] and found["vector_rank"].tolist() == [1, 2, 3]
+
 FAKE_RERANKER = lambda question, texts: [1.0 if "late" in t else 0.5 if "cold" in t else 0.0 for t in texts]
 
 

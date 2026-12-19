@@ -1,0 +1,393 @@
+# RAG stakeholder questions (48), written by deepseek/deepseek-v4.1-flash-1214 (notebook 09, section 11),
+# which never saw the reviews. Ids, types and filters added by the rules in that section; questions unchanged.
+- id: 201
+  question: What complaints keep coming up across many reviews?
+  type: what_people_say
+  asker: restaurant manager
+  kinds:
+  - list
+  - conclusion
+  style: full question
+- id: 202
+  question: Which staff behaviour do reviewers criticise most often?
+  type: count
+  asker: restaurant manager
+  kinds:
+  - counting or ranking
+  - simple
+  style: full question
+- id: 203
+  question: What do customers say about speed in reviews from 2025?
+  type: what_people_say
+  asker: restaurant manager
+  kinds:
+  - with a condition
+  - simple
+  style: full question
+  filters:
+    date:
+    - '2025-01-01'
+    - '2025-12-31'
+- id: 204
+  question: wrong drinks frequency
+  type: count
+  asker: restaurant manager
+  kinds:
+  - counting or ranking
+  style: short keyword search
+- id: 205
+  question: Are there repeated cleanliness complaints, and what do they point to?
+  type: yes_no
+  asker: restaurant manager
+  kinds:
+  - list
+  - conclusion
+  style: full question
+- id: 206
+  question: Give me examples of reviews where staff were unfriendly.
+  type: what_people_say
+  asker: restaurant manager
+  kinds:
+  - list
+  style: request
+- id: 207
+  question: what do reviewers say causes most complaints
+  type: what_people_say
+  asker: restaurant manager
+  kinds:
+  - conclusion
+  style: casual lower-case no question mark
+- id: 208
+  question: chicken freshness complaints
+  type: what_people_say
+  asker: restaurant manager
+  kinds:
+  - simple
+  style: short keyword search
+- id: 209
+  question: How did ratings change from 2024 to 2026?
+  type: what_people_say
+  asker: regional manager
+  kinds:
+  - comparison
+  - with a condition
+  style: full question
+  filters:
+    date:
+    - '2024-01-01'
+    - '2026-12-31'
+- id: 210
+  question: Which complaint grew fastest between 2025 and 2026?
+  type: count
+  asker: regional manager
+  kinds:
+  - comparison
+  - counting or ranking
+  - with a condition
+  style: full question
+  filters:
+    date:
+    - '2025-01-01'
+    - '2026-12-31'
+- id: 211
+  question: Why is the restaurant always full according to reviews?
+  type: what_people_say
+  asker: regional manager
+  kinds:
+  - false premise
+  - simple
+  style: full question
+- id: 212
+  question: Which issues should be fixed first according to negative reviews?
+  type: what_people_say
+  asker: regional manager
+  kinds:
+  - conclusion
+  style: full question
+- id: 213
+  question: speed complaints trend
+  type: what_people_say
+  asker: regional manager
+  kinds:
+  - comparison
+  style: short keyword search
+- id: 214
+  question: list top three reasons customers give for returning
+  type: count
+  asker: regional manager
+  kinds:
+  - list
+  - counting or ranking
+  style: casual lower-case no question mark
+- id: 215
+  question: In reviews from 2024, what service issues appear most?
+  type: count
+  asker: regional manager
+  kinds:
+  - with a condition
+  - list
+  - counting or ranking
+  style: full question
+  filters:
+    date:
+    - '2024-01-01'
+    - '2024-12-31'
+- id: 216
+  question: Were there more complaints about staff in 2026 than in earlier years?
+  type: count
+  asker: regional manager
+  kinds:
+  - comparison
+  - counting or ranking
+  - with a condition
+  style: full question
+- id: 217
+  question: What words do happy customers use to describe the chiken?
+  type: what_people_say
+  asker: marketing person
+  kinds:
+  - list
+  style: full question with typo
+- id: 218
+  question: Give me short positive quotes I could use in ads.
+  type: what_people_say
+  asker: marketing person
+  kinds:
+  - list
+  style: request
+- id: 219
+  question: what do customers say they would come back for
+  type: what_people_say
+  asker: marketing person
+  kinds:
+  - simple
+  style: casual lower-case no question mark
+- id: 220
+  question: Which menu item gets the most praise?
+  type: count
+  asker: marketing person
+  kinds:
+  - counting or ranking
+  style: full question
+- id: 221
+  question: What do 4-star reviews say about the food?
+  type: what_people_say
+  asker: marketing person
+  kinds:
+  - with a condition
+  - simple
+  style: full question
+  filters:
+    stars:
+    - 4
+    - 4
+- id: 222
+  question: happy customers chicken words
+  type: what_people_say
+  asker: marketing person
+  kinds:
+  - simple
+  style: short keyword search
+- id: 223
+  question: Why do customers love the new organic chicken?
+  type: what_people_say
+  asker: marketing person
+  kinds:
+  - false premise
+  - simple
+  style: full question
+- id: 224
+  question: Mitä asiakkaat sanovat kastikkeista?
+  type: what_people_say
+  asker: marketing person
+  kinds:
+  - simple
+  style: Finnish question
+- id: 225
+  question: Are the meals big enough to share?
+  type: yes_no
+  asker: possible customer
+  kinds:
+  - simple
+  style: full question
+- id: 226
+  question: queue at peak times
+  type: what_people_say
+  asker: possible customer
+  kinds:
+  - simple
+  style: casual lower-case no question mark
+- id: 227
+  question: Saako sieltä kasvisruokaa?
+  type: yes_no
+  asker: possible customer
+  kinds:
+  - simple
+  style: Finnish question
+- id: 228
+  question: What is the best thing to order here?
+  type: what_people_say
+  asker: possible customer
+  kinds:
+  - conclusion
+  style: full question
+- id: 229
+  question: Are the tables clean enough to eat at?
+  type: yes_no
+  asker: possible customer
+  kinds:
+  - simple
+  style: full question
+- id: 230
+  question: Is KFC Itis the only KFC in Finland?
+  type: yes_no
+  asker: possible customer
+  kinds:
+  - false premise
+  - outside the reviews
+  style: full question
+- id: 231
+  question: What are the opening hours on public holidays?
+  type: what_people_say
+  asker: possible customer
+  kinds:
+  - outside the reviews
+  style: full question
+- id: 232
+  question: chicken burger review
+  type: what_people_say
+  asker: possible customer
+  kinds:
+  - simple
+  style: short keyword search
+- id: 233
+  question: Onko ruoassa ollut vieraita esineitä?
+  type: yes_no
+  asker: quality and food safety manager
+  kinds:
+  - simple
+  style: Finnish question
+- id: 234
+  question: What hygiene problems do customers report?
+  type: what_people_say
+  asker: quality and food safety manager
+  kinds:
+  - list
+  style: full question
+- id: 235
+  question: Were there complaints about food smelling bad in 2025?
+  type: yes_no
+  asker: quality and food safety manager
+  kinds:
+  - with a condition
+  - simple
+  style: full question
+  filters:
+    date:
+    - '2025-01-01'
+    - '2025-12-31'
+- id: 236
+  question: how often reviews mention stale foood
+  type: count
+  asker: quality and food safety manager
+  kinds:
+  - counting or ranking
+  style: casual lower-case no question mark with typo
+- id: 237
+  question: Give me reviews that mention dirty surfaces or tables.
+  type: what_people_say
+  asker: quality and food safety manager
+  kinds:
+  - list
+  style: request
+- id: 238
+  question: Is the chicken always fresh according to reviews?
+  type: yes_no
+  asker: quality and food safety manager
+  kinds:
+  - conclusion
+  - false premise
+  style: full question
+- id: 239
+  question: What were the results of the last official health inspection?
+  type: what_people_say
+  asker: quality and food safety manager
+  kinds:
+  - outside the reviews
+  - simple
+  style: full question
+- id: 240
+  question: What food quality problems appear most in low-star reviews?
+  type: count
+  asker: quality and food safety manager
+  kinds:
+  - counting or ranking
+  - with a condition
+  - list
+  style: full question
+  filters:
+    stars:
+    - null
+    - 2
+- id: 241
+  question: how customers describe staff patience
+  type: what_people_say
+  asker: staff trainer
+  kinds:
+  - simple
+  style: casual lower-case no question mark
+- id: 242
+  question: What do reviews say about staff listening to requests?
+  type: what_people_say
+  asker: staff trainer
+  kinds:
+  - simple
+  style: full question
+- id: 243
+  question: Give me examples of staff going out of their way.
+  type: what_people_say
+  asker: staff trainer
+  kinds:
+  - list
+  style: request
+- id: 244
+  question: Which staff behaviours need training most according to reviews?
+  type: count
+  asker: staff trainer
+  kinds:
+  - conclusion
+  - counting or ranking
+  style: full question
+- id: 245
+  question: Did reviewers say staff were rude in 2026?
+  type: yes_no
+  asker: staff trainer
+  kinds:
+  - with a condition
+  - simple
+  style: full question
+  filters:
+    date:
+    - '2026-01-01'
+    - '2026-12-31'
+- id: 246
+  question: staff freindliness reviews
+  type: what_people_say
+  asker: staff trainer
+  kinds:
+  - simple
+  style: short keyword search with typo
+- id: 247
+  question: Kohdellaanko lapsia hyvin?
+  type: yes_no
+  asker: staff trainer
+  kinds:
+  - simple
+  style: Finnish question
+- id: 248
+  question: How many staff are employed at this location?
+  type: what_people_say
+  asker: staff trainer
+  kinds:
+  - outside the reviews
+  style: full question

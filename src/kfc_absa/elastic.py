@@ -55,14 +55,15 @@ def mapping(dims, embedding_model):
     }
 
 
-def documents(con):
-    """(opinion_id, document) for every opinion in the SQLite database, in opinion_id order."""
+def documents(con, store=None):
+    """(opinion_id, document) for every opinion in the SQLite database, in opinion_id order.
+    store: (ids, matrix) vectors from another embedding model; None uses the vectors stored in the database."""
     rows = pd.read_sql_query(
         """SELECT o.opinion_id, o.review_id, o.opinion, o.quotes, o.sentiment, r.stars, r.date
            FROM opinions o JOIN reviews r USING (review_id) ORDER BY o.opinion_id""", con)
     topics = pd.read_sql_query("SELECT opinion_id, topic FROM opinion_topics ORDER BY opinion_id, topic", con)
     topics = topics.groupby("opinion_id")["topic"].apply(list).to_dict()
-    ids, matrix = load_vectors(con)
+    ids, matrix = store if store is not None else load_vectors(con)
     vectors = dict(zip(ids, matrix))
     for r in rows.itertuples(index=False):
         yield int(r.opinion_id), {
@@ -77,13 +78,20 @@ def documents(con):
         }
 
 
-def build_index(es, con, index=INDEX):
-    """Rebuild the index from SQLite. Returns the number of documents in it."""
-    dims = int(con.execute("SELECT value FROM info WHERE key = 'vector_size'").fetchone()[0])
-    model = con.execute("SELECT value FROM info WHERE key = 'embedding_model'").fetchone()[0]
+def build_index(es, con, index=INDEX, store=None, model=None):
+    """Rebuild the index from SQLite. Returns the number of documents in it.
+    store, model: vectors from another embedding model and that model's name, for a separate index (notebook 08 keeps its MiniLM
+    steps in "opinions_minilm"). Both None: the vectors and model of the database."""
+    if (store is None) != (model is None):
+        raise ValueError("give both store and model, or neither")
+    if store is None:
+        dims = int(con.execute("SELECT value FROM info WHERE key = 'vector_size'").fetchone()[0])
+        model = con.execute("SELECT value FROM info WHERE key = 'embedding_model'").fetchone()[0]
+    else:
+        dims = int(store[1].shape[1])
     es.indices.delete(index=index, ignore_unavailable=True)
     es.indices.create(index=index, mappings=mapping(dims, model))
-    helpers.bulk(es, ({"_index": index, "_id": i, "_source": doc} for i, doc in documents(con)))
+    helpers.bulk(es, ({"_index": index, "_id": i, "_source": doc} for i, doc in documents(con, store)))
     es.indices.refresh(index=index)
     return es.count(index=index)["count"]
 

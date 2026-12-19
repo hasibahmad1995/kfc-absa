@@ -1,0 +1,21 @@
+item,run,id,supported,overreach,unsupported
+1,v2,6,True,False,[]
+2,v2 + short yes/no,17,True,False,[]
+3,v2 + short yes/no,3,True,False,[]
+4,v2 + short yes/no,14,False,False,"['The other retrieved opinions concern in-person or takeaway waits, not delivery.']"
+5,v2,31,False,False,"[""the staff generally wasn't really helpful at the desk, though that is about overall helpfulness rather than a specific order problem [217]"", 'wrong items [654][439]']"
+6,v2,34,True,False,[]
+7,v2 + short yes/no,4,False,True,['several customers say the food is expensive for its quality and not worth the price [218][405][568]']
+8,v2 + short yes/no,2,True,False,[]
+9,v2,12,False,False,"['calling it nice, lovely, great, and a very nice place [774][656][643][773][711][670]']"
+10,v2 + short yes/no,33,True,False,[]
+11,v2 + short yes/no,16,True,True,[]
+12,v2 + short yes/no,32,True,True,[]
+13,v2 + short yes/no,12,False,False,"['calling it nice, lovely, great, and a very nice place [774][656][643][773][711][670]']"
+14,v2 + short yes/no,15,True,False,[]
+15,v2 + short yes/no,9,False,False,"['rather than the manager', 'wrong burger']"
+16,v2,20,True,False,[]
+17,v2,18,True,False,[]
+18,v2,15,True,False,[]
+19,v2,14,False,False,"['The other retrieved opinions concern in-person or takeaway waits, not delivery.']"
+20,v2 + short yes/no,11,False,False,['Some customers found it tasty or amazing [581][13][463][699]']

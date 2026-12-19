@@ -30,13 +30,17 @@ Update both files after every step.
    1. Answer instructions v1 or v2. v2 stays only if it fixes more than it breaks.
    2. A minimum reranker score. Opinions below it are dropped before the answer AI sees them. If none are left: "not found", with no AI call.
    3. An "is it enough to answer?" check (CRAG; Google's sufficient context). Compare 4 setups: the answer AI alone; + the minimum score; + the check; + both. Keep the simplest one that works.
-   4. **My idea:** the answer length depends on the question type. A yes/no question gets a short answer; "what do people say" gets a longer one. The planner (step 2) will set it; this test checks whether it helps.
+   4. **My idea:** shorter answers with truthful reasoning. The answer length depends on the question type: a yes/no question gets a short answer; "what do people say" gets a longer one.
    5. Is 10 opinions the right number to give the answer AI?
    6. MMR: off, 0.7 or 0.5.
    7. Embedding model: MiniLM or BGE-M3.
 
    Sources: references.md, "Saying not found".
-2. **Planner.** Follows the decided question order, sets the filters (built in RAG step 5, `search_filters.py`), sets the answer length by question type (if decision 4 above shows it helps), and asks the user back when the question is unclear (see progress.md). Example of a mixed question: "What are the main concerns of customers who complained about staff attitude?" SQL finds those reviews and counts their other topics; RAG and the model summarise them with quotes.
+
+   **Done (2026-12-18, notebook 09; details in progress.md, Decisions):** 1. v2 over v1; then v3 over v2 on 18 new held-out questions (my principle: every claim needs a reason; Claude's wording), now the default. Kept after the third test on 48 questions (2026-12-19): no measure proves either prompt better, v3 is not worse and shows a reason for every point (why: progress.md, Decisions). 2. No fixed minimum. 3. No check: v2 alone already says "not found" correctly. 4. Not taken. The tested line ("Start with a direct answer (yes, no, or mixed)") was Claude's wording, not my idea, and it pushed one answer into an unsupported "No". No further test: normal length stays. 5. 20 opinions. 6. MMR off. 7. BGE-M3 (to switch in the database and Elasticsearch).
+
+   **Still to do for this step:** upload (asked first). Done: BGE-M3 vectors in SQLite and Elasticsearch (notebooks 06, 08); notebook 09 in the READMEs and the story.
+2. **Planner.** Follows the decided question order, sets the filters (built in RAG step 5, `search_filters.py`), and asks the user back when the question is unclear (see progress.md). Example of a mixed question: "What are the main concerns of customers who complained about staff attitude?" SQL finds those reviews and counts their other topics; RAG and the model summarise them with quotes.
 3. **Test questions for text-to-SQL.**
    - Fix the semantic layer's percentage definition first (see Open in progress.md).
    - Run the 13 test questions with the model (paid; approved first).
