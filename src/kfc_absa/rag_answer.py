@@ -136,7 +136,7 @@ def check(reply, source_ids):
     cited = [i for i in in_text if i in source_ids]
     if not cited:
         problems.append("the answer cites no source")
-    listed = {int(i) for i in reply.get("cited") or [] if str(i).isdigit()}
+    listed = {int(i) for i in reply.get("cited") or [] if str(i).isdecimal()}
     if listed != set(in_text):
         problems.append(f"the 'cited' list {sorted(listed)} differs from the ids in the text {sorted(in_text)}")
     return True, text, cited, problems
@@ -151,14 +151,17 @@ def answer(question, src, ask, filters=None, system=None, length=""):
         return Answer(question, sources=src, problems=[])
     reply = ask(system, user_message(question, src, filters, length))
     found, text, cited, problems = check(reply, set(src["opinion_id"]))
-    return Answer(question, text, found, cited, problems + check_points(reply, set(src["opinion_id"]), system == ANSWER_SYSTEM_V3), src, reply)
+    need_points = system == ANSWER_SYSTEM_V3
+    return Answer(question, text, found, cited, problems + check_points(reply, set(src["opinion_id"]), need_points), src, reply)
 
 
 # Prompt v3 (2026-12-18). Written from one principle, not from single mistakes: every claim needs a reason in the opinions. The model
 # first lists its points, each with the ids that show it and one sentence on why, and then writes the answer from those points only.
 # Each sentence reports what the customers in the cited opinions said and who said it, never what customers in general think.
 # Compared with v2 on 18 held-out questions (notebook 09, section 10): same found/not found and citations, fewer answers that claim
-# too much (1 of 15 against 3 of 15). The default since 2026-12-18 (ANSWER_SYSTEM below).
+# too much (1 of 15 against 3 of 15). On 48 stakeholder questions (section 11) v3 cited more right opinions (334 against 312 of 447)
+# but claimed too much more often (14 of 40 against 10 of 41). No difference is proven: every 95% bootstrap range includes 0.
+# The default since 2026-12-18 (ANSWER_SYSTEM below) because it is not worse and every point shows its reason (docs/progress.md).
 ANSWER_SYSTEM_V3 = """You answer a question about one KFC restaurant from customer opinions taken from its Google Maps reviews.
 You get the question and a numbered list of opinions. Each opinion has an id in square brackets, the opinion sentence, the customer's
 exact words, and the review's stars and date. These opinions are the best matches a search found, not all reviews.
@@ -205,8 +208,8 @@ def check_points(reply, source_ids, need_points=False):
     for n, point in enumerate(points, 1):
         given = point.get("ids") if isinstance(point, dict) else None
         given = given if isinstance(given, list) else []
-        ids = [int(i) for i in given if str(i).isdigit()]
-        bad = [i for i in given if not str(i).isdigit()]
+        ids = [int(i) for i in given if str(i).isdecimal()]
+        bad = [i for i in given if not str(i).isdecimal()]
         if bad:
             problems.append(f"point {n} has ids that are not whole numbers: {bad}")
         if not ids:

@@ -233,3 +233,10 @@ def test_a_copy_of_the_v3_rules_still_needs_points(con):
     reply = {"found": True, "answer": "The burger was cold [2].", "cited": [2]}
     a = answer("Was the food cold?", sources(con, found(2)), lambda system, user: reply, system=copy)
     assert "found is true but there are no points" in a.problems
+
+
+def test_a_digit_like_id_that_is_not_a_number_is_reported_not_a_crash():
+    from kfc_absa.rag_answer import check_points
+    reply = {"found": True, "points": [{"point": "p", "ids": [2, "\u00b2"], "why": "w"}], "answer": "x [2].", "cited": [2, "\u00b2"]}
+    assert any("not whole numbers" in p for p in check_points(reply, {2}))
+    assert check(reply, {2})[0] is True

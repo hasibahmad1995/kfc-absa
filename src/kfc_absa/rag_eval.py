@@ -26,6 +26,8 @@ def load_questions(path):
         if filters:
             filters = {key: tuple(value) if key in ("stars", "date") and value is not None else value
                        for key, value in filters.items()}
+            if "date" in filters and filters["date"] is not None:     # YAML reads an unquoted 2025-01-01 as a date, not text
+                filters["date"] = tuple(d.isoformat() if hasattr(d, "isoformat") else d for d in filters["date"])
             q["filters"] = search_filters.check(filters)
     return questions
 
@@ -185,7 +187,7 @@ def check_grade(reply, points=GRADE_POINTS):
             grade[point] = value == "yes"
         else:
             problems.append(f"{point}: {value!r} is not yes or no")
-    flagged = reply.get("unsupported", reply.get("where")) or []        # v1, v2: "unsupported"; v3: "where"
+    flagged = reply.get("unsupported") or reply.get("where") or []        # v1, v2: "unsupported"; v3: "where"
     grade["unsupported"] = [str(u) for u in flagged] if isinstance(flagged, list) else [str(flagged)]
     return grade, problems
 

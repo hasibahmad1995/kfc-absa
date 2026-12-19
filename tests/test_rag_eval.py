@@ -237,3 +237,14 @@ def test_same_prompts_keeps_the_text_and_stops_when_it_changes():
     assert same_prompts(saved, {"v2": "rules A"}) is False
     with pytest.raises(ValueError, match="'v2' has changed"):
         same_prompts(saved, {"v2": "rules B"})
+
+
+def test_unquoted_dates_are_read_as_text(tmp_path):
+    qs = load_questions(write(tmp_path, '- {id: 1, question: "Q?", type: yes_no, filters: {date: [2025-01-01, 2025-12-31]}}\n'))
+    assert qs[0]["filters"]["date"] == ("2025-01-01", "2025-12-31")
+
+
+def test_v3_grade_keeps_where_when_unsupported_is_empty():
+    from kfc_absa.rag_eval import GRADE_POINTS_V3, check_grade
+    grade, problems = check_grade({"overreach": "yes", "unsupported": [], "where": ["Most customers"]}, GRADE_POINTS_V3)
+    assert grade["unsupported"] == ["Most customers"] and problems == []
