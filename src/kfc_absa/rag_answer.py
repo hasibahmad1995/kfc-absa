@@ -120,12 +120,21 @@ def cited_ids(text):
     return list(dict.fromkeys(int(i) for i in re.findall(r"\[(\d+)\]", text or "")))
 
 
+def is_found(reply):
+    """The reply's "found" as a bool; the text "true" or "false" (any case) is read as that value."""
+    found = reply.get("found") if isinstance(reply, dict) else None
+    return found.strip().lower() == "true" if isinstance(found, str) else bool(found)
+
+
 def check(reply, source_ids):
     """(found, text, cited, problems) from the model's JSON. Citations are read from the answer text itself, so the "cited"
     list cannot claim a source the text does not use."""
     if not isinstance(reply, dict):
         return False, NOT_FOUND, [], ["no usable answer from the model"]
-    found, text = bool(reply.get("found")), (reply.get("answer") or "").strip()
+    found, raw = is_found(reply), reply.get("answer")
+    if found and raw and not isinstance(raw, str):
+        return False, NOT_FOUND, [], [f"the answer is not text: {type(raw).__name__}"]
+    text = raw.strip() if isinstance(raw, str) else ""
     if not found or not text:
         return False, NOT_FOUND, [], ([] if not found else ["found is true but the answer is empty"])
     in_text = cited_ids(text)
@@ -136,7 +145,11 @@ def check(reply, source_ids):
     cited = [i for i in in_text if i in source_ids]
     if not cited:
         problems.append("the answer cites no source")
-    listed = {int(i) for i in reply.get("cited") or [] if str(i).isdecimal()}
+    given = reply.get("cited") or []
+    if not isinstance(given, list):
+        problems.append(f"the 'cited' value is not a list: {given!r}")
+        given = []
+    listed = {int(i) for i in given if str(i).isdecimal()}
     if listed != set(in_text):
         problems.append(f"the 'cited' list {sorted(listed)} differs from the ids in the text {sorted(in_text)}")
     return True, text, cited, problems
@@ -197,7 +210,7 @@ def check_points(reply, source_ids, need_points=False):
     """Problems with a v3 reply's points: a point without ids or without a reason, ids that are not sources, and ids the answer cites
     that no point gives a reason for. need_points: the reply answers the v3 prompt, so a missing "points" is a problem; otherwise a
     reply without "points" (v1, v2) has nothing to check."""
-    if not isinstance(reply, dict) or not reply.get("found"):
+    if not isinstance(reply, dict) or not is_found(reply) or not isinstance(reply.get("answer") or "", str):
         return []
     if "points" not in reply:
         return ["found is true but there are no points"] if need_points else []
@@ -220,7 +233,7 @@ def check_points(reply, source_ids, need_points=False):
         if unknown:
             problems.append(f"point {n} gives ids that are not among the sources: {unknown}")
         reasoned |= set(ids)
-    unreasoned = [i for i in cited_ids(reply.get("answer")) if i not in reasoned]
+    unreasoned = [i for i in cited_ids(reply.get("answer")) if i not in reasoned and i in source_ids]   # unknown ids: check()
     if unreasoned:
         problems.append(f"the answer cites ids that no point gives a reason for: {unreasoned}")
     return problems
@@ -252,6 +265,7 @@ def is_enough(question, src, ask, filters=None):
         return False, None, []
     reply = ask(CHECK_SYSTEM, user_message(question, src, filters))
     verdict = reply.get("enough") if isinstance(reply, dict) else None
+    verdict = verdict.strip().lower() if isinstance(verdict, str) else verdict
     if verdict not in ("yes", "no"):
         return True, reply, [f"no clean yes/no from the check: {verdict!r}"]
     return verdict == "yes", reply, []

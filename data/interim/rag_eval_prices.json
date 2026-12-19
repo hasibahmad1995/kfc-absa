@@ -1,0 +1,15 @@
+{
+ "note": "USD per token, as read from OpenRouter's model list when each estimate was made. DeepSeek's price is the one shown when its run was approved on 2026-12-19 (its estimate $0.0146 = 1,174 x 0.15e-6 + 24,000 x 0.60e-6); OpenRouter later listed 0.034e-6 in, 0.75e-6 out.",
+ "anthropic/claude-haiku-5.5": [
+  1e-07,
+  5e-07
+ ],
+ "z-ai/glm-5.3-flash": [
+  4.2e-08,
+  1.84e-07
+ ],
+ "deepseek/deepseek-v4.1-flash-1214": [
+  1.5e-07,
+  6e-07
+ ]
+}

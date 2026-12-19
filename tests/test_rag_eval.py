@@ -248,3 +248,25 @@ def test_v3_grade_keeps_where_when_unsupported_is_empty():
     from kfc_absa.rag_eval import GRADE_POINTS_V3, check_grade
     grade, problems = check_grade({"overreach": "yes", "unsupported": [], "where": ["Most customers"]}, GRADE_POINTS_V3)
     assert grade["unsupported"] == ["Most customers"] and problems == []
+
+
+def test_labels_read_text_ids_and_any_case():
+    from kfc_absa.rag_eval import check_labels
+    labels, problems = check_labels({"labels": [{"id": "3", "label": "Yes"}, {"id": 5, "label": "NO"}]}, [3, 5])
+    assert labels == {3: True, 5: False} and problems == []
+
+
+def test_grades_read_yes_and_no_in_any_case():
+    from kfc_absa.rag_eval import GRADE_POINTS_V3, check_grade
+    grade, problems = check_grade({"overreach": "Yes", "where": ["Most"]}, GRADE_POINTS_V3)
+    assert grade["overreach"] is True and problems == []
+
+
+@pytest.mark.parametrize("text, message", [
+    ('- {id: 1, question: "Q?", type: yes_no, filters: {stars: 4}}\n', "stars must be a list of two values"),
+    ('- {id: 1, question: "Q?", type: yes_no, filters: {date: "2025-01-01"}}\n', "date must be a list of two values"),
+    ('- {id: 1, question: "Q?"}\n', "has no type"),
+])
+def test_badly_shaped_questions_are_refused_clearly(tmp_path, text, message):
+    with pytest.raises(ValueError, match=message):
+        load_questions(write(tmp_path, text))

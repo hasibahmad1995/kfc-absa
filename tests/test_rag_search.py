@@ -159,3 +159,10 @@ def test_a_question_vector_from_the_wrong_model_is_refused(con):
     other = ([1, 2, 3], np.array([[1.0, 0.0], [0.0, 1.0], [0.6, 0.8]], dtype=np.float32))
     with pytest.raises(ValueError, match="embed must be the model"):
         vector_search(con, "cold", lambda texts: np.ones((len(texts), 3), dtype=np.float32), store=other)
+
+
+def test_a_store_without_an_opinion_gives_a_clear_error(con):
+    from kfc_absa.rag_search import sqlite_vectors
+    vectors = sqlite_vectors(con, ([1, 2], np.eye(2, dtype=np.float32)))
+    with pytest.raises(ValueError, match="no stored vector for opinions \\[3\\]"):
+        vectors([1, 3])

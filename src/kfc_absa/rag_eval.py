@@ -16,6 +16,10 @@ TYPES = ("yes_no", "what_people_say", "no_answer", "count")
 def load_questions(path):
     """The test questions from the YAML file, checked: known type, unique ids, valid filters. Filter ranges become tuples."""
     questions = yaml.safe_load(Path(path).read_text(encoding="utf-8"))
+    for n, q in enumerate(questions, 1):
+        absent = [field for field in ("id", "question", "type") if not isinstance(q, dict) or field not in q]
+        if absent:
+            raise ValueError(f"Question {n} in the file has no {', '.join(absent)}")
     ids = [q["id"] for q in questions]
     if len(ids) != len(set(ids)):
         raise ValueError("Question ids must be unique")
@@ -24,6 +28,10 @@ def load_questions(path):
             raise ValueError(f"Question {q['id']}: unknown type {q['type']!r}. Known: {list(TYPES)}")
         filters = q.get("filters")
         if filters:
+            for key in ("stars", "date"):
+                value = filters.get(key)
+                if value is not None and not (isinstance(value, list) and len(value) == 2):
+                    raise ValueError(f"Question {q['id']}: {key} must be a list of two values (low, high), not {value!r}")
             filters = {key: tuple(value) if key in ("stars", "date") and value is not None else value
                        for key, value in filters.items()}
             if "date" in filters and filters["date"] is not None:     # YAML reads an unquoted 2025-01-01 as a date, not text
@@ -80,6 +88,8 @@ def check_labels(reply, pool_ids):
     labels, problems, seen = {}, [], set()
     for item in reply["labels"]:
         i, label = (item.get("id"), item.get("label")) if isinstance(item, dict) else (None, None)
+        i = int(i) if isinstance(i, str) and i.strip().isdecimal() else i
+        label = label.strip().lower() if isinstance(label, str) else label
         if not isinstance(i, int) or isinstance(i, bool):
             problems.append(f"label {item!r} has no usable id")
             continue
@@ -183,6 +193,7 @@ def check_grade(reply, points=GRADE_POINTS):
     grade, problems = {}, []
     for point in points:
         value = reply.get(point)
+        value = value.strip().lower() if isinstance(value, str) else value
         if value in ("yes", "no"):
             grade[point] = value == "yes"
         else:

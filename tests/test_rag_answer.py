@@ -240,3 +240,33 @@ def test_a_digit_like_id_that_is_not_a_number_is_reported_not_a_crash():
     reply = {"found": True, "points": [{"point": "p", "ids": [2, "\u00b2"], "why": "w"}], "answer": "x [2].", "cited": [2, "\u00b2"]}
     assert any("not whole numbers" in p for p in check_points(reply, {2}))
     assert check(reply, {2})[0] is True
+
+
+def test_an_answer_that_is_not_text_is_reported_not_a_crash():
+    found_, text, cited, problems = check({"found": True, "answer": ["The burger was cold [2]."], "cited": [2]}, {2})
+    assert found_ is False and problems == ["the answer is not text: list"]
+
+
+def test_an_unknown_cited_id_is_reported_once():
+    from kfc_absa.rag_answer import check_points
+    reply = {"found": True, "points": [{"point": "p", "ids": [2], "why": "w"}], "answer": "x [2] y [99].", "cited": [2, 99]}
+    assert check_points(reply, {2}) == [] and any("not among the sources: [99]" in p for p in check(reply, {2})[3])
+
+
+def test_is_enough_reads_yes_and_no_in_any_case(con):
+    enough, _, problems = is_enough("Q?", sources(con, found(2)), lambda s, u: {"enough": " No "})
+    assert enough is False and problems == []
+
+
+def test_a_not_found_reply_with_an_empty_list_is_not_a_problem():
+    assert check({"found": False, "answer": [], "cited": []}, {2}) == (False, NOT_FOUND, [], [])
+
+
+def test_found_given_as_text_is_read_as_its_value():
+    assert check({"found": "false", "answer": ""}, {2}) == (False, NOT_FOUND, [], [])
+    assert check({"found": "True", "answer": "Cold [2].", "cited": [2]}, {2})[0] is True
+
+
+def test_a_cited_value_that_is_not_a_list_is_reported_not_a_crash():
+    found_, text, cited, problems = check({"found": True, "answer": "Cold [2].", "cited": 2}, {2})
+    assert cited == [2] and any("not a list" in p for p in problems)

@@ -181,7 +181,13 @@ def sqlite_vectors(con, store=None):
     """vectors(opinion_ids) -> the stored vectors of those opinions, in that order, from SQLite (or from store: (ids, matrix))."""
     ids, matrix = store if store is not None else load_vectors(con)
     row = {opinion_id: i for i, opinion_id in enumerate(ids)}
-    return lambda opinion_ids: matrix[[row[i] for i in opinion_ids]]
+
+    def vectors(opinion_ids):
+        missing = [i for i in opinion_ids if i not in row]
+        if missing:
+            raise ValueError(f"no stored vector for opinions {missing}: the store was saved before they were added")
+        return matrix[[row[i] for i in opinion_ids]]
+    return vectors
 
 
 def full_search(question, keyword, vector, score_pairs, k=ANSWER_K, candidates=CANDIDATES, vectors=None, lam=MMR_LAMBDA):
