@@ -196,7 +196,7 @@ The full write-up: [`rules-eval.md`](rules-eval.md) ([PDF](rules-eval.pdf)). Cos
 
 **What is in it** (SQLite, `data/processed/kfc_absa.db`) [notebook 06]:
 - 225 reviews, 792 opinions, 15 topics, 819 opinion-topic links (an opinion can have more than one topic);
-- one vector per opinion (384 numbers from a small embedding model, `all-MiniLM-L6-v2`, run on my computer for $0);
+- one vector per opinion (first 384 numbers from a small embedding model, `all-MiniLM-L6-v2`; since the RAG tests, 1,024 numbers from `BAAI/bge-m3`; both run on my computer for $0);
 - a keyword index of each opinion and its quotes.
 
 **Checks in code.** Every count in the database equals the same count in the source files. The vectors read back unchanged.
@@ -277,7 +277,34 @@ I wrote a second prompt that fixes both, but I did not test it on the same quest
 Both prompts will be compared on new test questions, including questions the reviews cannot answer.
 The search always returns its top 10, even for a question about Finland, so I will also add a minimum reranker score, chosen on those test questions.
 
-**Not done yet.** Test questions with known right opinions, and the planner that sets filters from the question.
+**Testing search and answers on test questions.** I wrote 34 test questions before searching for any of them [notebook 09].
+Some the reviews answer, some they cannot (for example "What is the capital of Finland?"), and some ask for counts.
+An AI (Claude Haiku) marked which found opinions really answer each question; I checked 30 of its marks blind and agreed on 22 of the 25 I could decide.
+The tests decided seven things:
+- **Embedding model: BGE-M3.** It equals MiniLM on English questions, but on the same question in Finnish MiniLM found none of the right opinions, while BGE-M3 found 7 of the same 10.
+- **MMR: off.** It lowered recall, and the top 10 already come from about 9 different reviews.
+- **No minimum reranker score.** Many right opinions score near 0, so any minimum that removes the off-topic questions also empties answerable ones.
+- **No extra "is it enough?" check.** The answer prompt alone already said "not found" on every question the reviews cannot answer.
+- **20 opinions, not 10.** The answers cite many more right opinions (214 vs 127).
+- **Normal answer length.** A shorter answer that had to start with "yes, no, or mixed" (Claude's wording of my idea of short answers with truthful reasoning) pushed one answer into an unsupported "No".
+- **Prompt v3.** My principle: no claim without a reason. The model first lists its points, each with the opinion ids and one sentence on why, and only then writes the answer.
+  On 18 new questions, kept apart so the prompt was not fitted to them, v2 and v3 were equal on "found" / "not found" (18 of 18) and on right opinions cited (96 vs 95 of 99).
+  v3 claimed more than the opinions show in 1 of 15 answers, v2 in 3 (for example, "a vegetarian menu would include vegan options").
+  The gap is small, so the main reason for v3 is that every claim now shows its reason.
+
+A third test used 48 questions written by another AI (DeepSeek V4.1 Flash), which never saw the reviews. It wrote them as six kinds of people who might ask: a restaurant manager, a regional manager, a marketing person, a possible customer, a quality and food safety manager, and a staff trainer.
+Here v3 cited more of the right opinions (334 vs 312 of 447), but claimed more than the opinions show a little more often (14 of 40 answers vs 10 of 41).
+Neither difference is proven: for both, the middle 95% of 10,000 bootstrap rounds includes 0 [notebook 09].
+v3 stays because it is not worse and every claim shows its reason.
+Most claims that went too far came from "most" and ranking questions. They need counting, so the planner will send them to text-to-SQL.
+
+One more lesson: the AI grader is not a reliable judge of "is every sentence backed?". It saw only the opinions an answer cited at first, so it flagged true sentences about the others; even with all the opinions it disagreed with a second check on 7 of 16 answers. Its "claims too much" flags held up, so the decisions rest on those and on code checks.
+All testing in notebook 09 cost $0.317 [notebook 09, section 12].
+
+**Switching to BGE-M3.** The database and the Elasticsearch index now hold BGE-M3 vectors. SQLite and Elasticsearch still give the same top 10 [notebook 08].
+The MiniLM vectors are kept, so the earlier MiniLM steps re-run with the same results.
+
+**Not done yet.** The planner that sets filters from the question.
 
 ---
 
@@ -302,7 +329,7 @@ It is saved in the project history and can come back when the lock is fixed.
 | A cheap model ($0.32 for 225 reviews) | The judge check had no bad items, so kappa cannot be computed |
 | An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
 | A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL is built but not yet tested with the model [notebook 07] |
-| Search in Elasticsearch: keyword, vector (HNSW), merge, reranker, filters, a written answer with checked citations [notebook 08] | RAG: no test questions yet, so the answer prompt is not proven |
+| Search in Elasticsearch: keyword, vector (HNSW), merge, reranker, filters, a written answer with checked citations [notebook 08] | RAG tested on 34 + 18 questions, but labelled by an AI and checked by one person [notebook 09] |
 | Tests for all code, run with one command | The router (SQL, RAG or both) is not built |
 
 ---
@@ -319,12 +346,12 @@ It is saved in the project history and can come back when the lock is fixed.
 8. **Control the cost.** A cheap model, answer caching, length caps and a spend limit per run.
 9. **Build the standard parts, then compare them with the simple version.** Elasticsearch gave the same results as SQLite, so the move is safe and ready for more data.
 10. **Look at the numbers before combining them.** The reranker's scores and the similarity scores were on different scales, and that is why MMR failed at first.
+11. **Test a fix on questions it was not made on.** Prompt v3 was judged on 18 new questions, not on the ones that showed v2's mistakes.
 
 ---
 
 ## Next
 
-1. Test questions for RAG, including questions with no answer. They decide the answer prompt, a minimum reranker score, MMR and the embedding model.
-2. A planner that splits a question into SQL and RAG parts, sets the filters, and asks me back when the question is unclear.
-3. Test questions for text-to-SQL.
-4. A pipeline that takes in new reviews, and an API to ask questions.
+1. A planner that splits a question into SQL and RAG parts, sets the filters, and asks me back when the question is unclear.
+2. Test questions for text-to-SQL.
+3. A pipeline that takes in new reviews, and an API to ask questions.

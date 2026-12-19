@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 from kfc_absa import search_filters
-from kfc_absa.database import load_vectors
+from kfc_absa.database import load_vectors, vectors_of
 
 
 def keyword_query(question):
@@ -54,18 +54,24 @@ def embedding_model(con):
     return con.execute("SELECT value FROM info WHERE key = 'embedding_model'").fetchone()[0]
 
 
-def vector_search(con, question, embed, k=10, filters=None):
+def vector_search(con, question, embed, k=10, filters=None, store=None):
     """The k opinions closest in meaning to the question, best first.
     embed(texts) returns one unit-length vector per text, made by embedding_model(con).
     score is the cosine similarity (the dot product of two unit vectors): higher means closer in meaning, at most 1.
     Every opinion is compared (exact search); 792 vectors need no approximate index.
-    filters: only opinions that pass are compared (see search_filters.py)."""
-    ids, matrix = load_vectors(con)
+    filters: only opinions that pass are compared (see search_filters.py).
+    store: (ids, matrix) vectors made by another embedding model, to compare models or re-run older steps (notebooks 08, 09);
+    embed must be that model. None uses the vectors stored in the database."""
+    ids, matrix = vectors_of(con, store)
     if search_filters.check(filters):
         keep = set(filtered_ids(con, filters))
         rows = [i for i, opinion_id in enumerate(ids) if opinion_id in keep]
         ids, matrix = [ids[i] for i in rows], matrix[rows]
-    scores = matrix @ np.asarray(embed([question]), dtype=np.float32)[0]
+    query = np.asarray(embed([question]), dtype=np.float32)[0]
+    if query.shape[0] != matrix.shape[1]:
+        raise ValueError(f"the question vector has {query.shape[0]} numbers but the stored vectors have {matrix.shape[1]}: "
+                         "embed must be the model that made the stored vectors")
+    scores = matrix @ query
     top = np.argsort(-scores, kind="stable")[:k]
     found = pd.DataFrame({"opinion_id": [ids[i] for i in top], "score": scores[top].astype(float)})
     texts = pd.read_sql_query("SELECT opinion_id, opinion FROM opinions", con)
@@ -104,19 +110,21 @@ def hybrid(question, keyword, vector, k=10, depth=DEPTH, rrf_k=RRF_K):
     })
 
 
-def sqlite_searchers(con, embed, filters=None):
-    """The two SQLite searches as functions of (question, n), for hybrid() and full_search(). Both use the same filters."""
+def sqlite_searchers(con, embed, filters=None, store=None):
+    """The two SQLite searches as functions of (question, n), for hybrid() and full_search(). Both use the same filters.
+    store: other vectors for the vector search (see vector_search)."""
     return (lambda question, n: keyword_search(con, question, n, filters),
-            lambda question, n: vector_search(con, question, embed, n, filters))
+            lambda question, n: vector_search(con, question, embed, n, filters, store))
 
 
-def hybrid_search(con, question, embed, k=10, depth=DEPTH, rrf_k=RRF_K, filters=None):
-    """hybrid() over the SQLite searches."""
-    return hybrid(question, *sqlite_searchers(con, embed, filters), k=k, depth=depth, rrf_k=rrf_k)
+def hybrid_search(con, question, embed, k=10, depth=DEPTH, rrf_k=RRF_K, filters=None, store=None):
+    """hybrid() over the SQLite searches. store: other vectors for the vector search (see vector_search)."""
+    return hybrid(question, *sqlite_searchers(con, embed, filters, store), k=k, depth=depth, rrf_k=rrf_k)
 
 
 RERANK_MODEL = "BAAI/bge-reranker-v2-m3"
 CANDIDATES = 30     # how many hybrid results the reranker reads
+ANSWER_K = 20       # how many opinions the answer step gets. 20, not 10: the answers cite many more right opinions (notebook 09)
 
 
 def rerank(question, found, score_pairs, k=10):
@@ -130,7 +138,7 @@ def rerank(question, found, score_pairs, k=10):
     return out.sort_values("score", ascending=False, kind="stable").head(k).reset_index(drop=True)
 
 
-MMR_LAMBDA = 0.7    # balance in MMR: 1 = relevance only (no MMR), 0 = difference only. Provisional: the RAG eval decides.
+MMR_LAMBDA = 0.7    # balance in MMR: 1 = relevance only (no MMR), 0 = difference only. MMR is off by default: it lowered recall (notebook 09)
 
 
 def stretch(scores):
@@ -169,14 +177,15 @@ def mmr(found, vectors, k=10, lam=MMR_LAMBDA, stretched=True):
     return out
 
 
-def sqlite_vectors(con):
-    """vectors(opinion_ids) -> the stored vectors of those opinions, in that order, from SQLite."""
-    ids, matrix = load_vectors(con)
+def sqlite_vectors(con, store=None):
+    """vectors(opinion_ids) -> the stored vectors of those opinions, in that order, from SQLite (or from store: (ids, matrix))."""
+    ids, matrix = vectors_of(con, store)
     row = {opinion_id: i for i, opinion_id in enumerate(ids)}
+
     return lambda opinion_ids: matrix[[row[i] for i in opinion_ids]]
 
 
-def full_search(question, keyword, vector, score_pairs, k=10, candidates=CANDIDATES, vectors=None, lam=MMR_LAMBDA):
+def full_search(question, keyword, vector, score_pairs, k=ANSWER_K, candidates=CANDIDATES, vectors=None, lam=MMR_LAMBDA):
     """Steps 1 to 4: hybrid search finds `candidates` opinions, then the reranker keeps the k best.
     With vectors (a function: opinion ids -> their stored vectors), step 4b: the reranker orders all candidates and MMR picks k."""
     found = hybrid(question, keyword, vector, k=candidates)
@@ -188,7 +197,9 @@ def full_search(question, keyword, vector, score_pairs, k=10, candidates=CANDIDA
     return mmr(reranked, vectors(reranked["opinion_id"].tolist()), k, lam)
 
 
-def search(con, question, embed, score_pairs, k=10, candidates=CANDIDATES, diverse=False, lam=MMR_LAMBDA, filters=None):
-    """full_search() over the SQLite searches; diverse=True adds MMR (step 4b); filters limit both searches (step 5)."""
-    return full_search(question, *sqlite_searchers(con, embed, filters), score_pairs, k, candidates,
-                       vectors=sqlite_vectors(con) if diverse else None, lam=lam)
+def search(con, question, embed, score_pairs, k=ANSWER_K, candidates=CANDIDATES, diverse=False, lam=MMR_LAMBDA, filters=None,
+           store=None):
+    """full_search() over the SQLite searches; diverse=True adds MMR (step 4b); filters limit both searches (step 5);
+    store: vectors from another embedding model (see vector_search), used by the vector search and by MMR."""
+    return full_search(question, *sqlite_searchers(con, embed, filters, store), score_pairs, k, candidates,
+                       vectors=sqlite_vectors(con, store) if diverse else None, lam=lam)

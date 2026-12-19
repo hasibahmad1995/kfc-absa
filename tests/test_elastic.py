@@ -47,6 +47,17 @@ def test_one_document_per_opinion_with_review_fields(con):
     assert docs[2]["vector"] == [0.0, 1.0, 0.0]
 
 
+def test_documents_can_take_vectors_from_another_model(con):
+    other = ([1, 2, 3], np.array([[1.0, 0.0], [0.0, 1.0], [0.6, 0.8]], dtype=np.float32))
+    docs = dict(elastic.documents(con, store=other))
+    assert docs[3]["vector"] == pytest.approx([0.6, 0.8])
+
+
+def test_build_index_needs_both_store_and_model(con):
+    with pytest.raises(ValueError, match="both"):
+        elastic.build_index(None, con, index="unused", store=([1, 2, 3], np.eye(3, dtype=np.float32)))
+
+
 def test_mapping_keeps_the_embedding_model_and_vector_size():
     m = elastic.mapping(384, "some-model")
     assert m["_meta"]["embedding_model"] == "some-model"
@@ -129,6 +140,21 @@ def test_hybrid_runs_on_elasticsearch(es_index):
     assert found["opinion_id"].tolist()[0] == 2                         # found by both searches
 
 
+def test_a_separate_index_with_another_model(con):
+    es = _server()
+    if es is None:
+        pytest.skip("Elasticsearch is not running (docker compose up -d)")
+    name = f"test-opinions-{uuid.uuid4().hex[:8]}"
+    other = ([1, 2, 3], np.array([[1.0, 0.0], [0.0, 1.0], [0.6, 0.8]], dtype=np.float32))
+    try:
+        assert elastic.build_index(es, con, index=name, store=other, model="other-model") == 3
+        assert elastic.embedding_model(es, name) == "other-model"
+        found = elastic.vector_search(es, "q", lambda texts: np.array([[0.0, 1.0] for _ in texts]), index=name)
+        assert found["opinion_id"].tolist() == [2, 3, 1]
+    finally:
+        es.indices.delete(index=name, ignore_unavailable=True)
+
+
 def test_vectors_come_back_in_the_asked_order(es_index):
     es, name, _ = es_index
     got = elastic.vectors(es, index=name)([3, 1])
@@ -159,3 +185,18 @@ def test_vector_filter_runs_inside_the_knn_search(es_index):
     es, name, _ = es_index
     found = elastic.vector_search(es, "q", FAKE_EMBED, k=1, index=name, filters={"stars": (None, 2)})
     assert found["opinion_id"].tolist() == [2]
+
+
+def test_a_store_missing_a_vector_fails_before_the_old_index_is_deleted(con):
+    class Recorder:
+        def __init__(self):
+            self.calls = []
+            self.indices = self
+
+        def delete(self, **kw):
+            self.calls.append("delete")
+
+    es = Recorder()
+    with pytest.raises(ValueError, match="no stored vector for opinions"):
+        elastic.build_index(es, con, index="unused", store=([1, 2], np.eye(2, dtype=np.float32)), model="m")
+    assert es.calls == []

@@ -1,0 +1,31 @@
+item,question,filter,opinion,author_label,author_note
+1,Did the staff help when something went wrong with an order?,,"When the customer asked about the burger, the staff did not even check it in the box, because the customer believes they knew what they had done.",yes,
+2,How many people complained about the fries?,,The fries at this KFC are good.,no,
+3,Are there gluten-free options?,,"This KFC does not offer popcorn chicken, which the customer says goes against KFC's global brand book.",no,
+4,Was the delivery late?,,The food at this KFC was dry.,no,
+5,Is the food too expensive for what you get?,,The quality of the food at this KFC is quite bad.,partly,"Partly: says the food is not good, but without the price and the rest of the food's quality it cannot answer alone; together with item 8 it answers"
+6,What do people say about the seating and the dining area?,,This KFC does not have enough chairs.,yes,
+7,What do people say about the burgers?,,The customers loved their burgers at this KFC.,yes,
+8,Is the food too expensive for what you get?,,The food at this KFC was expensive.,yes,Together with item 5 (quality) it answers the question
+9,Did a manager deal with complaints well?,,"The staff at this KFC have a very bad attitude and talk to customers rudely, giving very bad customer service.",no,
+10,What do 5-star reviewers praise?,reviews with 5 stars,All the staff at this KFC were very helpful.,yes,
+11,What do people say about the seating and the dining area?,,The food at this KFC was nice.,no,
+12,Is the food too expensive for what you get?,,The wait for food inside this KFC was not too bad.,unsure,"Unsure: 'there are mixed opinions, I don't know how to answer in such situations'"
+13,Were the portions too small?,,"Because kids portions at this KFC are only sold as part of a meal and there were no fries, the customer had to buy adult portions for their son.",no,"No: the complaint is that the item they wanted was only sold as part of a meal, so they ordered something else (not portion size)"
+14,Did people get the wrong items in their order?,,"For the second time, the customer's takeaway order from this KFC was missing items, which they only noticed after going home without checking, so they warn others to always check their order before leaving.",yes,
+15,What do people say about delivery orders?,,"The customer would rate this KFC higher, but they believe that because of high demand one has to wait a very long time for the order.",yes,
+16,Were the self-service ordering machines hard to use?,,The service at this KFC seems really slow: everyone ended up waiting over 20 minutes for their orders.,no,
+17,What do people like about this KFC?,,The food at this KFC is very good.,yes,
+18,What did customers complain about in 2025?,negative opinions; reviews from 2025-01-01 to 2025-12-31,The customer's order at this KFC was missing the garlic mayo.,yes,
+19,Was the restaurant clean in 2026?,reviews from 2026-01-01 to 2026-12-31,The light at this KFC was blinking.,no,No: lighting has nothing to do with cleanliness
+20,What did customers complain about in 2025?,negative opinions; reviews from 2025-01-01 to 2025-12-31,"For the second time, the customer's takeaway order from this KFC was missing items, which they only noticed after going home without checking, so they warn others to always check their order before leaving.",yes,
+21,What do negative opinions say about the food?,opinions on Food; negative opinions,The food at this KFC tastes worse than most fried chicken the customer has tasted in Finland.,yes,
+22,How many people complained about the fries?,,One of the customer's fries was missing at this KFC and they had to ask for it.,unsure,No as an answer to a counting question (it needs SQL); yes as 'people saying something about the fries'. Some questions need SQL and RAG combined
+23,Did the staff help when something went wrong with an order?,,"Manager Ajay Sharma at this KFC helped the customer understand their food choice, and the customer is happy with such staff.",yes,
+24,What do people say about the burgers?,,"The customer would recommend other fast food places such as Burger King, McDonald's and Hesburger, which they have seen swarming with people, instead of this KFC.",no,No: they talk about KFC in general; the whole review might show the reason
+25,Did happy customers mention any problems?,reviews with 4 stars or more,"This KFC even offers a veggie twister, which the customer was glad about.",no,"No, if 'problem' means a complaint. How can an AI tell that offering something was a good thing, not a complaint?"
+26,What do 5-star reviewers praise?,reviews with 5 stars,The food at this KFC is excellent.,yes,
+27,Mitä ihmiset sanovat hinnoista?,,This KFC is the worst KFC branch in Helsinki.,unsure,"Unsure: it is about this KFC in general, not about prices"
+28,Is the restaurant easy to get to?,,It was a hassle for the customer to find a good place to sit down at this KFC.,no,Not sure what 'get to' means. Yes only if it meant seating capacity; recorded as no for the location meaning
+29,How many people complained about the fries?,,The fries at this KFC are awful.,unsure,A counting question cannot be answered (by RAG)
+30,What did customers complain about in 2025?,negative opinions; reviews from 2025-01-01 to 2025-12-31,"The customer's takeaway orders from this KFC have been wrong several times in the past, with wrong items or incorrect ingredients, and they never complained because they did not want to go all the way back from home to file a complaint.",yes,

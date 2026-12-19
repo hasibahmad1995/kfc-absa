@@ -58,7 +58,7 @@ SerpApi ──> reviews.csv ──> LLM extraction (prompt v14) ──> opinions
 
 ```
 docs/               project story, evaluation report, labelling rules, references
-notebooks/          8 main notebooks, one per step (guide: notebooks/README.md); earlier attempts are on the history branch
+notebooks/          9 main notebooks, one per step (guide: notebooks/README.md); earlier attempts are on the history branch
 src/kfc_absa/       the pipeline as tested modules: scraping, cleaning, language, prompts, llm (model calls, cost, offline mode),
                     extraction, review_counts, scoring, judge, database, text_to_sql, rag_search, search_filters, elastic, rag_answer
 semantic/           the text-to-SQL guide (semantic layer) and checked example queries
@@ -104,8 +104,10 @@ python scripts/make_rules_eval_report.py  # rebuild the evaluation report from s
 - [x] SQLite database: reviews, opinions, topics, opinion vectors and a keyword index (notebook 06)
 - [ ] Text-to-SQL for counting questions: built and unit-tested, not yet tested with the model (notebook 07)
 - [ ] RAG for "what do people say" questions: hybrid search on Elasticsearch (BM25 + HNSW vectors), merged by RRF, then a reranker;
-      filters (topic, feeling, stars, date, review ids); MMR for diverse results is built but off until the test questions decide;
-      a written answer with checked citations, not yet tested on test questions (notebook 08)
+      filters (topic, feeling, stars, date, review ids); MMR for diverse results is built and tested, off;
+      a written answer where every point has its opinion ids and a reason (notebook 08)
+- [x] RAG test questions: 34 questions, 18 held out, and 48 written by another AI as different people who might ask; they chose BGE-M3, MMR off, no minimum score, 20 opinions and answer prompt v3 (notebook 09)
+- [x] BGE-M3 vectors stored in SQLite and Elasticsearch (notebooks 06, 08)
 - [ ] A router that picks text-to-SQL, RAG or both
 - [ ] A small app to ask questions
 

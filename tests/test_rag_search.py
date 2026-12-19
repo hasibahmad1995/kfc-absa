@@ -84,6 +84,12 @@ def test_hybrid_keeps_results_found_by_only_one_method(con):
     assert pd.isna(row["keyword_rank"]) and row["vector_rank"] == 1
 
 
+
+def test_hybrid_search_can_use_another_models_vectors(con):
+    other = ([1, 2, 3], np.array([[1.0, 0.0], [0.0, 1.0], [0.6, 0.8]], dtype=np.float32))
+    found = hybrid_search(con, "no such word", lambda texts: np.array([[1.0, 0.0] for _ in texts]), store=other)
+    assert found["opinion_id"].tolist() == [1, 3, 2] and found["vector_rank"].tolist() == [1, 2, 3]
+
 FAKE_RERANKER = lambda question, texts: [1.0 if "late" in t else 0.5 if "cold" in t else 0.0 for t in texts]
 
 
@@ -146,3 +152,20 @@ def test_sqlite_vectors_come_back_in_the_asked_order(con):
 def test_search_with_mmr_runs_on_sqlite(con):
     # The stored vectors are all at right angles (similarity 0), so MMR keeps the reranker's order.
     assert search(con, "burger", FAKE_EMBED, FAKE_RERANKER, k=3, diverse=True)["opinion_id"].tolist() == [3, 2, 1]
+
+
+def test_a_question_vector_from_the_wrong_model_is_refused(con):
+    from kfc_absa.rag_search import vector_search
+    other = ([1, 2, 3], np.array([[1.0, 0.0], [0.0, 1.0], [0.6, 0.8]], dtype=np.float32))
+    with pytest.raises(ValueError, match="embed must be the model"):
+        vector_search(con, "cold", lambda texts: np.ones((len(texts), 3), dtype=np.float32), store=other)
+
+
+def test_a_store_without_an_opinion_gives_a_clear_error(con):
+    from kfc_absa.rag_search import sqlite_vectors, vector_search
+    with pytest.raises(ValueError, match="no stored vector for opinions \\[3\\]"):
+        sqlite_vectors(con, ([1, 2], np.eye(2, dtype=np.float32)))
+    with pytest.raises(ValueError, match="no stored vector for opinions \\[3\\]"):
+        vector_search(con, "cold", lambda t: np.ones((1, 2), dtype=np.float32), store=([1, 2], np.eye(2, dtype=np.float32)))
+    with pytest.raises(ValueError, match="3 ids but 2 vectors"):
+        sqlite_vectors(con, ([1, 2, 3], np.eye(2, dtype=np.float32)))

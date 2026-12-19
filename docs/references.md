@@ -167,6 +167,36 @@ Jiawei Chen et al. AAAI 2024. [arXiv:2309.01431](https://arxiv.org/abs/2309.0143
 - One of its four tests is "negative rejection": only unhelpful texts are given, and the model should say the information is missing.
   Models struggled with it. This is why our test questions include questions with no answer.
 
+## Test questions that look like real users
+
+The system has no users yet, so there are no real questions to test on. The third test set is written by a model from a third
+company (DeepSeek), which never sees the reviews, from instructions built on the sources below: six kinds of askers (restaurant
+manager, regional manager, marketing, a possible customer, a quality manager, a staff trainer), CRAG's question types, and different
+ways of writing (keywords only, lower case, Finnish, requests). Notebook 09, section 11; `rag_eval.QUESTION_WRITER_SYSTEM`.
+
+**Ragas: synthetic test set generation with personas.** [docs.ragas.io](https://docs.ragas.io/en/stable/howtos/customizations/testgenerator/_persona_generator/) · Read: docs (search summary)
+- Each test question is made from a persona (who asks, and why), a style and a length, so the questions are varied and sound like
+  real users. Taken: personas and styles, and a model writing the questions. Not taken: giving the model the documents; ours never
+  sees the reviews, so it writes what people want to know, not what the reviews happen to say.
+
+**CRAG: Comprehensive RAG Benchmark**
+Xiao Yang et al. NeurIPS 2024 Datasets and Benchmarks. [arXiv:2406.04744](https://arxiv.org/abs/2406.04744) · Read: search summary
+- Eight question types: simple, simple with a condition, set, comparison, aggregation, multi-hop, post-processing, and false premise
+  (a question built on something untrue, where the right answer is to say so). Taken: the question kinds in the question writer's
+  instructions (simple, with a condition, list, comparison, counting or ranking, conclusion, false premise, outside the reviews).
+
+**SubjQA: A Dataset for Subjectivity and Review Comprehension**
+Johannes Bjerva et al. EMNLP 2020. [ACL Anthology](https://aclanthology.org/2020.emnlp-main.442) · Read: search summary
+- Questions over reviews in six areas, restaurants among them; 73% of the questions are subjective (they ask for opinions, not
+  facts), and systems built for factual questions do worse on them. Taken: most questions should ask what customers think or experienced.
+
+**Practitioner guides on restaurant reviews.** [SpotOn](https://www.spoton.com/gated-assets/using-online-reviews-to-drive-operational-improvements),
+[Typsy](https://blog.typsy.com/use-the-voice-of-the-customer-how-to-improve-operations-at-your-restaurant),
+[Bar & Restaurant](https://www.barandrestaurant.com/ahf-50/turning-customer-reviews-operational-results),
+[Flipdish](https://www.flipdish.com/resources/blog/google-reviews-free-menu-consultant) · Read: search summary (vendor blogs, not research)
+- What managers look for in reviews: recurring complaints, staff who need training, speed, order accuracy, friendliness and
+  cleanliness, and the root cause behind a complaint. Taken: what the manager and the staff trainer want to know, in the question writer's instructions.
+
 ## Question handling before search (planned)
 
 The planned order, a design choice of this project and not taken from one source: (1) rewrite the question so it stands alone, (2) one planner call splits it into parts and marks each part SQL or RAG, (3) rewrite only the RAG parts into review-style words for search. The sources below agree that all three happen before search but disagree on the order of rewriting and routing.

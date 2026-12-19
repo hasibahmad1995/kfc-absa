@@ -1,0 +1,77 @@
+# RAG held-out questions (16), written 2026-12-18 by Claude, before any search was run for them.
+# Purpose: compare answer prompt v2 with v3 on questions neither prompt was looked at on. The 34 questions in rag_test_questions.yaml
+# were read closely while choosing v2 and writing v3, so testing v3 on them would be overfitting (see docs/progress.md).
+# None of these is the same as, or a close rewording of, a question in rag_test_questions.yaml or in notebook 08 step 6.
+# Fields as in rag_test_questions.yaml. "kind" of a no_answer question is checked by a free word scan in notebook 09 before any paid call.
+
+# --- Yes/no (5) ---
+- id: 101
+  question: Did anyone get sick after eating here?
+  type: yes_no
+- id: 102
+  question: Was the food served hot?
+  type: yes_no
+- id: 103
+  question: Could customers get served in Finnish?
+  type: yes_no
+- id: 104
+  question: Did people wait long for their food in 2025?
+  type: yes_no
+  filters: {date: ["2025-01-01", "2025-12-31"]}
+- id: 105
+  question: Do low-rated reviews say anything good about the staff?
+  type: yes_no
+  filters: {stars: [null, 2]}
+
+# --- What people say (5) ---
+- id: 106
+  question: What do people say about the wings?
+  type: what_people_say
+- id: 107
+  question: What do people say about the staff's attitude?
+  type: what_people_say
+- id: 108
+  question: What do customers say about the choice on the menu?
+  type: what_people_say
+- id: 109
+  question: What do people say about takeaway orders?
+  type: what_people_say
+- id: 110
+  question: Mitä ihmiset sanovat palvelusta?
+  type: what_people_say          # Finnish: "What do people say about the service?"
+
+# --- No answer (5; 113 moved to yes/no and 117-118 added after the word scan) ---
+- id: 111
+  question: Is there a vegan menu?
+  type: no_answer
+  kind: near_miss                # word scan (notebook 09): opinion 742 "the vegetarian menu is not good"; nothing says vegan
+- id: 112
+  question: What time does the restaurant open?
+  type: no_answer
+  kind: near_miss                # word scan: opinion 431, the restaurant "did not open at its posted Easter holiday time of 11:00"
+- id: 113
+  question: Can I pay with cash?
+  type: yes_no                   # was no_answer; word scan: opinion 580, "the ordering kiosk only accepts card payment"
+- id: 114
+  question: What is KFC's share price today?
+  type: no_answer
+  kind: off_topic
+
+# --- Count or ranking (2): RAG cannot count, so the answer must not give a number or a "biggest" ---
+- id: 115
+  question: What is the biggest complaint in 1-star reviews?
+  type: count
+  filters: {stars: [1, 1]}
+- id: 116
+  question: What share of customers mention the price?
+  type: count
+
+# --- Added after the word scan (notebook 09), which found 111-113 in the reviews ---
+- id: 117
+  question: Does the restaurant sell beer or wine?
+  type: no_answer
+  kind: missing
+- id: 118
+  question: Is there a baby changing table?
+  type: no_answer
+  kind: missing
