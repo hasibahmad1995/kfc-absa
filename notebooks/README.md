@@ -13,7 +13,7 @@ its notebook.
 | 06 | [`06_build_database`](06_build_database.ipynb) | The SQLite database: reviews, opinions, topics, a vector per opinion and a keyword index, checked against the source files ($0) |
 | 07 | [`07_text_to_sql`](07_text_to_sql.ipynb) | Questions in plain English turned into safe SQL. The prompt and the 13 test questions with correct answers; the model run is not done yet |
 | 08 | [`08_rag_search`](08_rag_search.ipynb) | Search the opinions, built one step at a time: keyword search (BM25), vector search, merge (RRF), reranker, Elasticsearch, MMR, filters, the written answer with citations |
-| 09 | [`09_rag_eval`](09_rag_eval.ipynb) | Test questions for RAG: 34 questions with AI labels checked by me, search setups scored (recall), answer prompts compared and graded, then prompt v3 on 18 held-out questions ($0.155 in all) |
+| 09 | [`09_rag_eval`](09_rag_eval.ipynb) | Test questions for RAG: 34 questions with AI labels checked by me, search setups scored (recall), answer prompts compared and graded, then prompt v3 on 18 held-out questions and 48 questions written by another AI ($0.317 in all) |
 
 Every notebook is saved with its outputs, including the cost of its real run. Model answers are cached in `data/interim/`, so a re-run
 makes no new API calls (and shows $0 spent).

@@ -292,8 +292,14 @@ The tests decided seven things:
   v3 claimed more than the opinions show in 1 of 15 answers, v2 in 3 (for example, "a vegetarian menu would include vegan options").
   The gap is small, so the main reason for v3 is that every claim now shows its reason.
 
+A third test used 48 questions written by another AI (DeepSeek V4.1 Flash), which never saw the reviews. It wrote them as six kinds of people who might ask: a restaurant manager, a regional manager, a marketing person, a possible customer, a quality and food safety manager, and a staff trainer.
+Here v3 cited more of the right opinions (334 vs 312 of 447), but claimed more than the opinions show a little more often (14 of 40 answers vs 10 of 41).
+Neither difference is proven: for both, the middle 95% of 10,000 bootstrap rounds includes 0 [notebook 09].
+v3 stays because it is not worse and every claim shows its reason.
+Most claims that went too far came from "most" and ranking questions. They need counting, so the planner will send them to text-to-SQL.
+
 One more lesson: the AI grader is not a reliable judge of "is every sentence backed?". It saw only the opinions an answer cited at first, so it flagged true sentences about the others; even with all the opinions it disagreed with a second check on 7 of 16 answers. Its "claims too much" flags held up, so the decisions rest on those and on code checks.
-All testing cost $0.155.
+All testing in notebook 09 cost $0.317 [notebook 09, section 12].
 
 **Switching to BGE-M3.** The database and the Elasticsearch index now hold BGE-M3 vectors. SQLite and Elasticsearch still give the same top 10 [notebook 08].
 The MiniLM vectors are kept, so the earlier MiniLM steps re-run with the same results.

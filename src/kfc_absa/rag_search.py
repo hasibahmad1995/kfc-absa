@@ -67,7 +67,11 @@ def vector_search(con, question, embed, k=10, filters=None, store=None):
         keep = set(filtered_ids(con, filters))
         rows = [i for i, opinion_id in enumerate(ids) if opinion_id in keep]
         ids, matrix = [ids[i] for i in rows], matrix[rows]
-    scores = matrix @ np.asarray(embed([question]), dtype=np.float32)[0]
+    query = np.asarray(embed([question]), dtype=np.float32)[0]
+    if query.shape[0] != matrix.shape[1]:
+        raise ValueError(f"the question vector has {query.shape[0]} numbers but the stored vectors have {matrix.shape[1]}: "
+                         "embed must be the model that made the stored vectors")
+    scores = matrix @ query
     top = np.argsort(-scores, kind="stable")[:k]
     found = pd.DataFrame({"opinion_id": [ids[i] for i in top], "score": scores[top].astype(float)})
     texts = pd.read_sql_query("SELECT opinion_id, opinion FROM opinions", con)

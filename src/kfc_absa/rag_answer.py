@@ -151,7 +151,7 @@ def answer(question, src, ask, filters=None, system=None, length=""):
         return Answer(question, sources=src, problems=[])
     reply = ask(system, user_message(question, src, filters, length))
     found, text, cited, problems = check(reply, set(src["opinion_id"]))
-    return Answer(question, text, found, cited, problems + check_points(reply, set(src["opinion_id"]), system is ANSWER_SYSTEM_V3), src, reply)
+    return Answer(question, text, found, cited, problems + check_points(reply, set(src["opinion_id"]), system == ANSWER_SYSTEM_V3), src, reply)
 
 
 # Prompt v3 (2026-12-18). Written from one principle, not from single mistakes: every claim needs a reason in the opinions. The model
@@ -203,8 +203,12 @@ def check_points(reply, source_ids, need_points=False):
         return ["found is true but there are no points"]
     problems, reasoned = [], set()
     for n, point in enumerate(points, 1):
-        ids = point.get("ids") if isinstance(point, dict) else None
-        ids = [int(i) for i in ids if str(i).isdigit()] if isinstance(ids, list) else []
+        given = point.get("ids") if isinstance(point, dict) else None
+        given = given if isinstance(given, list) else []
+        ids = [int(i) for i in given if str(i).isdigit()]
+        bad = [i for i in given if not str(i).isdigit()]
+        if bad:
+            problems.append(f"point {n} has ids that are not whole numbers: {bad}")
         if not ids:
             problems.append(f"point {n} has no ids")
         if not (isinstance(point, dict) and str(point.get("why") or "").strip()):

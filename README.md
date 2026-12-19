@@ -106,7 +106,7 @@ python scripts/make_rules_eval_report.py  # rebuild the evaluation report from s
 - [ ] RAG for "what do people say" questions: hybrid search on Elasticsearch (BM25 + HNSW vectors), merged by RRF, then a reranker;
       filters (topic, feeling, stars, date, review ids); MMR for diverse results is built and tested, off;
       a written answer where every point has its opinion ids and a reason (notebook 08)
-- [x] RAG test questions: 34 questions plus 18 held out; they chose BGE-M3, MMR off, no minimum score, 20 opinions and answer prompt v3 (notebook 09)
+- [x] RAG test questions: 34 questions, 18 held out, and 48 written by another AI as different people who might ask; they chose BGE-M3, MMR off, no minimum score, 20 opinions and answer prompt v3 (notebook 09)
 - [x] BGE-M3 vectors stored in SQLite and Elasticsearch (notebooks 06, 08)
 - [ ] A router that picks text-to-SQL, RAG or both
 - [ ] A small app to ask questions

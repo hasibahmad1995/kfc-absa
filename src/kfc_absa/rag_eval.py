@@ -246,8 +246,9 @@ def question_writer_message(earlier):
 
 
 def check_written_questions(reply, earlier=()):
-    """(questions, problems) from the question writer's JSON. Keeps every question with text; reports a wrong count per asker, unknown
-    askers or kinds, kinds covered fewer than KIND_MIN times, repeats, and exact copies of earlier questions (case and spaces ignored)."""
+    """(questions, problems) from the question writer's JSON. Keeps every question with text, except repeats and exact copies of
+    earlier questions (case and spaces ignored), which are reported and left out. Also reports a wrong count per asker, unknown
+    askers or kinds, and kinds covered fewer than KIND_MIN times."""
     if not isinstance(reply, dict) or not isinstance(reply.get("questions"), list):
         return [], ["no usable list of questions from the model"]
     norm = lambda text: " ".join(str(text).lower().split())
@@ -297,3 +298,18 @@ def paired_bootstrap(first, second, n=10_000, seed=0):
     low, high = np.percentile(sums, [2.5, 97.5])
     return {"difference": float(diff.sum()), "low": float(low), "high": float(high),
             "second higher": float((sums > 0).mean()), "second lower": float((sums < 0).mean()), "same": float((sums == 0).mean())}
+
+
+def same_prompts(saved, prompts):
+    """Saved answers are found by the prompt's name ("v2", "v3") and the message. If a prompt's text changes later, a re-run would
+    read answers made by the old text without notice. This keeps each prompt's text in the saved file (key "prompt text: <name>")
+    and raises ValueError if it differs from the text saved before. saved: a dict (SavedAnswers); prompts: {name: system text}.
+    Returns True if it added a text that was not saved yet (the caller then saves the file)."""
+    added = False
+    for name, text in prompts.items():
+        key = f"prompt text: {name}"
+        if key not in saved:
+            saved[key], added = text, True
+        elif saved[key] != text:
+            raise ValueError(f"prompt {name!r} has changed since its answers were saved: give it a new name to run it again")
+    return added

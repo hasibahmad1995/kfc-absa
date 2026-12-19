@@ -5,7 +5,7 @@ Read this file and [plan.md](plan.md) first when work starts again.
 Update both after every step.
 The full story with numbers is in [project-story.md](project-story.md).
 
-Last update: 2026-12-17 (answer step built; test questions next).
+Last update: 2026-12-19 (RAG tests done; prompt v3 kept; code review fixes; PR #8).
 
 ## Where the story is kept
 
@@ -19,10 +19,10 @@ Last update: 2026-12-17 (answer step built; test questions next).
 
 ## Where things stand now
 
-- All 6 pull requests are merged. RAG step 6 (the written answer) is built but not committed yet.
+- Pull requests #1 to #7 are merged. PR #8 holds the RAG tests (notebook 09), prompt v3 as the default, and the BGE-M3 switch.
 - The branch `history` holds old notebooks from early attempts. It is kept apart on purpose and is never merged.
-- 226 tests pass on my computer (`pytest`; start Elasticsearch first with `docker compose up -d`).
-- **Now:** RAG test questions (notebook 09) done. All 7 decisions made: BGE-M3, MMR off, no minimum score, no extra check, 20 opinions, normal answer length, and answer prompt v3 (every point with ids and a reason), chosen on 18 new held-out questions. Testing cost $0.155. The database and Elasticsearch now hold BGE-M3 vectors. Next: upload the RAG test work (asked first), then the planner. See [plan.md](plan.md).
+- 230 tests pass on my computer (`pytest`; start Elasticsearch first with `docker compose up -d`).
+- **Now:** RAG test questions (notebook 09) done. All 7 decisions made: BGE-M3, MMR off, no minimum score, no extra check, 20 opinions, normal answer length, and answer prompt v3 (every point with ids and a reason), chosen on 18 new held-out questions. Testing cost $0.317 in all (notebook 09, section 12). The database and Elasticsearch now hold BGE-M3 vectors. Next: upload the RAG test work (asked first), then the planner. See [plan.md](plan.md).
 
 ## Done
 
@@ -78,7 +78,8 @@ Every failure gets a row here, as it happens. Earlier details are in the story's
 | 2026-12-19 | On the stakeholder questions the labeller marked a right opinion for 47 of 48 questions, so "should say found" is not reliable there | Reading the questions both prompts called "not found" (health inspection, number of staff, Finnish questions) | The labeller's rule that wider-group opinions count ("the service is friendly" for "Are children treated well?") is too loose for this; the found/not-found score of that set is not used for decisions | notebook 09 |
 | 2026-12-19 | Both prompts name a "most" when the question asks for one ("Which menu item gets the most praise?"), although the prompt forbids it | Overreach grades on the stakeholder questions | Not fixed by prompt wording: the planner should send "most / how many / which grew fastest" questions to text-to-SQL | notebook 09 |
 | 2026-12-19 | v3's lead on right opinions was first reported as fairly sure; its 95% range (-3 to 47) includes 0, so it is not proven | The author asked for the range | The Done row and the Decisions row now give the range and say "not proven" | notebook 09, section 11 |
-| 2026-12-19 | Code review of PR #8 found 1 real bug and 8 small ones. The bug: an answer to the v3 prompt with no "points" passed as clean. Small ones: labeller problems were dropped in notebook 09 for the held-out and stakeholder sets; build_index deleted the old index before checking the vectors; a null filter range crashed load_questions; "Isn't"/"Don't" questions were not seen as yes/no; askers were compared with case; an id like [3] crashed check_labels; a wrong docstring; a test path that depended on the folder | Code review before merging | All fixed, each with a test (226 tests); notebook 09 now prints label problems | `rag_answer.py`, `rag_eval.py`, `elastic.py`, notebook 09 |
+| 2026-12-19 | Code review of PR #8 found 1 real bug and 8 small ones. The bug: an answer to the v3 prompt with no "points" passed as clean. Small ones: labeller problems were dropped in notebook 09 for the held-out and stakeholder sets; build_index deleted the old index before checking the vectors; a null filter range crashed load_questions; "Isn't"/"Don't" questions were not seen as yes/no; askers were compared with case; an id like [3] crashed check_labels; a wrong docstring; a test path that depended on the folder | Code review before merging | All fixed, each with a test (226 tests); notebook 09 now prints label problems (none) | `rag_answer.py`, `rag_eval.py`, `elastic.py`, notebook 09 |
+| 2026-12-19 | Second review of PR #8: the docs said testing cost $0.155, but notebook 09's paid runs add up to $0.317; three cost estimates said "at most" though they were not upper bounds; saved answers are found by the prompt's name, so an edited prompt would silently reuse old answers; small code gaps (point ids that are not numbers were dropped; a question vector from the wrong model gave a numpy error); progress.md, README and the story left out the third test | Second code review | Notebook 09 section 12 adds up every paid run from the saved files; estimates now say "about"; same_prompts() keeps each prompt's text in the saved answers and stops if it changes; the code gaps are reported with clear errors; docs updated (230 tests); results unchanged | notebook 09, `rag_eval.py`, `rag_answer.py`, `rag_search.py`, docs |
 
 ## Decisions
 

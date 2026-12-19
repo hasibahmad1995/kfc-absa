@@ -228,3 +228,12 @@ def test_askers_are_read_without_case_or_spaces():
     reply["questions"][0]["asker"] = " Restaurant Manager "
     questions, problems = check_written_questions(reply)
     assert problems == [] and questions[0]["asker"] == "restaurant manager"
+
+
+def test_same_prompts_keeps_the_text_and_stops_when_it_changes():
+    from kfc_absa.rag_eval import same_prompts
+    saved = {}
+    assert same_prompts(saved, {"v2": "rules A"}) is True and saved == {"prompt text: v2": "rules A"}
+    assert same_prompts(saved, {"v2": "rules A"}) is False
+    with pytest.raises(ValueError, match="'v2' has changed"):
+        same_prompts(saved, {"v2": "rules B"})

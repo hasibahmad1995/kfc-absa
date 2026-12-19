@@ -152,3 +152,10 @@ def test_sqlite_vectors_come_back_in_the_asked_order(con):
 def test_search_with_mmr_runs_on_sqlite(con):
     # The stored vectors are all at right angles (similarity 0), so MMR keeps the reranker's order.
     assert search(con, "burger", FAKE_EMBED, FAKE_RERANKER, k=3, diverse=True)["opinion_id"].tolist() == [3, 2, 1]
+
+
+def test_a_question_vector_from_the_wrong_model_is_refused(con):
+    from kfc_absa.rag_search import vector_search
+    other = ([1, 2, 3], np.array([[1.0, 0.0], [0.0, 1.0], [0.6, 0.8]], dtype=np.float32))
+    with pytest.raises(ValueError, match="embed must be the model"):
+        vector_search(con, "cold", lambda texts: np.ones((len(texts), 3), dtype=np.float32), store=other)

@@ -219,3 +219,17 @@ def test_a_v3_answer_without_points_is_reported(con):
     assert "found is true but there are no points" in a.problems
     a2 = answer("Was the food cold?", sources(con, found(2)), lambda system, user: reply, system=ANSWER_SYSTEM_V2)
     assert a2.problems == []
+
+
+def test_point_ids_that_are_not_whole_numbers_are_reported():
+    from kfc_absa.rag_answer import check_points
+    reply = {"found": True, "points": [{"point": "p", "ids": [2, "abc"], "why": "w"}], "answer": "x [2].", "cited": [2]}
+    assert any("not whole numbers: ['abc']" in p for p in check_points(reply, {2}))
+
+
+def test_a_copy_of_the_v3_rules_still_needs_points(con):
+    from kfc_absa.rag_answer import ANSWER_SYSTEM_V3
+    copy = "".join(list(ANSWER_SYSTEM_V3))        # equal text, a different string object
+    reply = {"found": True, "answer": "The burger was cold [2].", "cited": [2]}
+    a = answer("Was the food cold?", sources(con, found(2)), lambda system, user: reply, system=copy)
+    assert "found is true but there are no points" in a.problems
