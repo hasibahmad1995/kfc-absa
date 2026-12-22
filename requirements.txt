@@ -16,3 +16,4 @@ pytest
 sqlglot
 pyyaml
 elasticsearch>=9.5,<9.6
+redis>=8.2,<8.3

@@ -55,8 +55,17 @@ class CostMeter:
 
     def __exit__(self, *exc):
         if self.before is not None:
-            time.sleep(10)                      # OpenRouter updates the usage a few seconds after the calls
-            self.cost = round(credits_used() - self.before, 4)
+            # OpenRouter updates the usage some seconds after the calls, and in parts. One 10-second wait gave 0 (notebook 10,
+            # section 8); stopping at the first change gave only part of the cost (section 9). So it checks every 10 seconds, up to
+            # 6 times, and stops when the usage has moved and then stays the same for one check.
+            last = self.before
+            for _ in range(6):
+                time.sleep(10)
+                now = credits_used()
+                if now != self.before and now == last:
+                    break
+                last = now
+            self.cost = round(last - self.before, 4)
         return False
 
 
@@ -77,10 +86,12 @@ def usage_of(response):
 
 
 def chat_json(client, model, messages, *, provider=None, require_parameters=True, reasoning=None, temperature=0,
-              max_tokens=None, tries=2):
+              max_tokens=None, tries=2, schema=None, seed=None):
     """Ask for a JSON answer. Returns (answer, token use, problems).
     The answer is None when no try gave clean JSON; `problems` says what went wrong on each failed try.
-    provider: pin one OpenRouter provider (no fallback to others). temperature=None leaves the model's default."""
+    provider: pin one OpenRouter provider (no fallback to others). temperature=None leaves the model's default.
+    schema: {"name", "strict", "schema"} forces the answer into that JSON shape (structured output); None asks for any JSON object.
+    seed: asks the provider to repeat the same random choices for the same request (best effort, not guaranteed)."""
     if offline():
         raise OfflineError("a model call is needed, but KFC_ABSA_OFFLINE=1")
     body = {}
@@ -88,10 +99,11 @@ def chat_json(client, model, messages, *, provider=None, require_parameters=True
         body["reasoning"] = reasoning
     if provider is not None:
         body["provider"] = {"order": [provider], "allow_fallbacks": False, **({"require_parameters": True} if require_parameters else {})}
-    options = {k: v for k, v in (("temperature", temperature), ("max_tokens", max_tokens)) if v is not None}
+    options = {k: v for k, v in (("temperature", temperature), ("max_tokens", max_tokens), ("seed", seed)) if v is not None}
+    response_format = {"type": "json_schema", "json_schema": schema} if schema else {"type": "json_object"}
     problems = []
     for attempt in range(1, tries + 1):
-        r = client.chat.completions.create(model=model, messages=messages, response_format={"type": "json_object"},
+        r = client.chat.completions.create(model=model, messages=messages, response_format=response_format,
                                            extra_body=body, **options)
         use = usage_of(r)
         content = r.choices[0].message.content

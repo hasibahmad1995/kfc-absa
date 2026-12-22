@@ -1,0 +1,681 @@
+{
+ "Question: Were the self-service ordering machines hard to use?\n\nOpinions:\n[4] Takeaway orders at this KFC are incomplete, so customers have to check their items before leaving, which defeats the convenience the customer wanted when they ordered takeaway and were in a hurry to get home. Customer's words: \"Takeaway orders were not complete!\" / \"So the customers has to check the items first before leaving?\" / \"Thats why we ordered takeaway for convenience and also were in hurry to come home.\" (stars: 1, date: 2026-08-19)\n[91] The staff at this KFC shout the order numbers, which is really difficult to hear. Customer's words: \"Their staff screaming number which is really difficult to hear\" (stars: 2, date: 2023-09-18)\n[112] The table the customer sat at was dirty, and the customer had to clean it by themselves. Customer's words: \"the table was dirt\" / \"I cleaned by my self\" (stars: 2, date: 2023-05-01)\n[247] The customer ordered Hot and Spicy Wings at this KFC but was given Crispy Strips, which are not wings; even the printed ticket showed the wrong item, and the customer puts it down to an error in the ordering machine. Customer's words: \"so we picked Hot and Spicy Wings\" / \"got wrong product\" / \"Only when at home we realized that we were given \"Crispy Strips\" which are not wings\" / \"the ticket showed the wrong item too\" / \"an error in the machine messes up all\" (stars: 1, date: 2021-11-21)\n[380] The service at this KFC was too long. Customer's words: \"Service was too long.\" (stars: 1, date: 2025-06-15)\n[575] The service at this KFC is not managed well. Customer's words: \"Please manage your service well.\" (stars: 1, date: 2022-01-03)\n[580] The customer could not order at this KFC because the ordering kiosk only accepts card payment, unlike other similar establishments where you order on a screen and pay at the cash register. Customer's words: \"I came to order food and couldn't do it\" / \"the machine only allows you to pay for the order you made with a card\" / \"not like in all establishments of this type, you order on the screen, pay at the cash register\" (stars: 1, date: 2025-01-11)\n[605] The service at this KFC took so long that the customer waited 30 minutes even for a small order. Customer's words: \"The service took so long took us 30min just for an small order\" (stars: 1, date: 2025-09-15)\n[614] Orders at this KFC take forever. Customer's words: \"orders take forever\" (stars: 1, date: 2022-03-25)": {
+  "labels": [
+   {
+    "id": 4,
+    "label": "no"
+   },
+   {
+    "id": 91,
+    "label": "no"
+   },
+   {
+    "id": 112,
+    "label": null
+   }
+  ]
+ },
+ "Question: Is the food too expensive for what you get?\n\nOpinions:\n[129] The food at this KFC is good. Customer's words: \"Food is Good\" (stars: 2, date: 2026-03-05)\n[133] The customer's 6.55 euro burger at this KFC looked just soooo sad. Customer's words: \"thats the look of a 6,55 euros burger\" / \"just soooo sad\" (stars: 2, date: 2022-05-31)\n[337] The customer received a different product than the one they ordered at this KFC. Customer's words: \"One product I ordered from the vending machine was different from the one I got physically\" (stars: 1, date: 2021-11-21)\n[380] The service at this KFC was too long. Customer's words: \"Service was too long.\" (stars: 1, date: 2025-06-15)\n[438] Buying adult portions instead of the unavailable meals cost the customer way more, and they do not understand why this KFC could not just charge the meal price and leave out the fries. Customer's words: \"Why they couldn't just charge meals and leave out the fries no idea but cost way more than the meals.\" (stars: 2, date: 2022-06-10)\n[471] The customer had to wait over an hour for their food at this KFC. Customer's words: \"Have to wait +1 hour to get the food.\" (stars: 1, date: 2022-02-16)\n[518] The food at this KFC is good. Customer's words: \"Food is good\" (stars: 3, date: 2022-06-17)\n[520] The customer would rate this KFC higher, but they believe that because of high demand one has to wait a very long time for the order. Customer's words: \"Would rate this higher but because of high demand In food at KFC, you have to wait for your order a very long time\" (stars: 3, date: 2022-06-17)\n[525] The child meal at this KFC costs 4 euro, which the customer felt was paying just for a paper toy. Customer's words: \"pay 4 euro just for a paper toy\" (stars: 2, date: 2025-05-09)\n[548] The food at this KFC does not meet the standard of KFC elsewhere. Customer's words: \"definitely not KFC standard\" (stars: 2, date: 2022-02-15)\n[641] The food at this KFC is mediocre. Customer's words: \"mid food\" (stars: 1, date: 2025-10-14)\n[703] The customer did not like the food at this KFC because it was not what they expected. Customer's words: \"Didn't like food\" / \"not as expected\" (stars: 3, date: 2022-05-17)\n[759] This KFC is too crowded. Customer's words: \"Too crowd though.\" (stars: 5, date: 2022-04-29)\n[760] The food at this KFC is of average quality. Customer's words: \"Average quality of food\" (stars: 4, date: 2023-08-27)": {
+  "labels": [
+   {
+    "id": 129,
+    "label": "no"
+   },
+   {
+    "id": 133,
+    "label": "yes"
+   },
+   {
+    "id": 337,
+    "label": "no"
+   },
+   {
+    "id": 380,
+    "label": ""
+   }
+  ]
+ },
+ "Question: Were the portions too small?\n\nOpinions:\n[270] The chicken strips at this KFC were way too salty. Customer's words: \"way too\" / \"salty\" (stars: 2, date: 2022-03-06)\n[387] The customer believes this KFC's staff should not have miscounted such a small order when all the staff looked free, and doubts they can even give customers the correct number of strips or wings in a bucket. Customer's words: \"I hope the staff made a mistake but this mistake should not have happened because all staff looked free so bad.\" / \"Just 3 drumsticks!\" / \"If the \"3\" is kind of a big number for staff to count, i doubt that they are even able to offer the correct number of strips or wings in a bucket to customers.\" / \"Or i think KFC will be better to employ a counting device.\" (stars: 3, date: 2023-08-26)\n[438] Buying adult portions instead of the unavailable meals cost the customer way more, and they do not understand why this KFC could not just charge the meal price and leave out the fries. Customer's words: \"Why they couldn't just charge meals and leave out the fries no idea but cost way more than the meals.\" (stars: 2, date: 2022-06-10)\n[485] The chicken at this KFC seemed undercooked and could have been cooked more. Customer's words: \"seems like it could be cooked more\" (stars: 3, date: 2022-11-19)\n[510] The customer's order at this KFC was overcooked in general. Customer's words: \"In general, my order was overcooked\" (stars: 2, date: 2021-11-18)\n[629] The wings at this KFC were overcooked. Customer's words: \"The wings were overcooked\" (stars: 1, date: 2023-10-07)\n[630] The wings at this KFC were tasteless. Customer's words: \"The wings were overcooked and tasteless.\" (stars: 1, date: 2023-10-07)\n[717] This KFC was disappointing. Customer's words: \"Honestly, dissapointing.\" (stars: 2, date: 2022-03-16)": {
+  "labels": [
+   {
+    "id": 270,
+    "label": "no"
+   },
+   {
+    "id": null
+   }
+  ]
+ },
+ "Question: Was the delivery late?\n\nOpinions:\n[24] The customer's order at this KFC was missing the 7up. Customer's words: \"No 7up\" (stars: 1, date: 2025-01-07)\n[38] The customer waited 2 hours to receive their takeaway orders from this KFC, and waiting to receive a takeaway order there takes ages. Customer's words: \"It took us 2 hours to receive our takeaway orders.\" / \"waiting to receive one takes ages\" (stars: 3, date: 2021-12-11)\n[105] The customer visited this KFC at 14:30 and received their food at 15:15, a 45-minute wait. Customer's words: \"it can't take 45 min to receive the food\" / \"Visited the 7/11 at 14:30,received the food at 15:15\" (stars: 1, date: 2025-11-07)\n[352] On the customer's second visit, well over a month after opening, it still took 40 minutes after placing the order to get their food even though the queue was much shorter, which the customer found most infuriating. Customer's words: \"What was most infuriating was when I went the second time which was well over a month after initial opening - the queue was considerably shorter but somehow it still took 40 minutes after placing the order to get my food.\" (stars: 2, date: 2022-01-14)\n[440] The customer was told it would take over 30 minutes to replace their wrong order at this KFC. Customer's words: \"It would take over 30 minutes to replace the order.\" (stars: 2, date: 2022-06-10)\n[635] The food at this KFC was too cold. Customer's words: \"Food was too cold\" (stars: 1, date: 2023-11-04)\n[702] The customer also had to wait a long time for their food at this KFC. Customer's words: \"also for the food I had to wait\" (stars: 3, date: 2022-05-17)\n[722] The service at this KFC seems really slow: everyone ended up waiting over 20 minutes for their orders. Customer's words: \"The service seems to be really slow at KFC.\" / \"Everyone ended up waiting for over 20 minutes for their orders.\" (stars: 3, date: 2022-04-06)\n[764] Everything at this KFC was good. Customer's words: \"Everything was good\" (stars: 5, date: 2022-08-10)": {
+  "labels": [
+   {
+    "id": 24,
+    "label": "no"
+   },
+   {
+    "id": 38,
+    "label": "yes"
+   }
+  ]
+ },
+ "Question: What do people say about the prices?\n\nOpinions:\n[35] The staff at this KFC are doing an amazing job given how high the demand is. Customer's words: \"After 3 attempts we finally got in!!\" / \"staff\" / \"are doing an amazing job given the demand is so high\" (stars: 5, date: 2021-11-21)\n[106] The customer says that with 5 people working and only 6 orders to make, it can't take 45 minutes to receive food at this KFC, so it is too slow to be called fast food and should rebrand if it can't keep quick. Customer's words: \"They call it fast food\" / \"but with 5 people working and 6 orders to make,it can't take 45 min to receive the food\" / \"Rebrand the restaurant if not able to keep quick,like the name fast food suggests.\" (stars: 1, date: 2025-11-07)\n[244] The customer is not surprised by the lack of staff at this KFC because they believe the American company only cares about profits and not at all about its staff or customers, and supposes the company brought its values along with the secret recipe. Customer's words: \"In a way I am not surprised\" / \"American company that only cares about profits and not at all about the staff or customers.\" / \"I suppose they didn't only bring the secret recipe, the also brought the values.\" (stars: 2, date: 2022-02-13)\n[356] At times the employees at this KFC do not take care of the people waiting in line to let them in. Customer's words: \"not even taking care of people who wait in line to let them in at times\" (stars: 2, date: 2022-01-14)\n[525] The child meal at this KFC costs 4 euro, which the customer felt was paying just for a paper toy. Customer's words: \"pay 4 euro just for a paper toy\" (stars: 2, date: 2025-05-09)\n[556] The customer says the service at this KFC is good, but that it does not make up for the food making them sick. Customer's words: \"I dont care if service is good\" (stars: 1, date: 2023-07-02)\n[616] The customer says not to waste time or money at this KFC. Customer's words: \"Don't waste your time or money here.\" (stars: 1, date: 2022-03-25)\n[692] People who came after the customer got their orders before them at this KFC. Customer's words: \"People came later get their order sooner than me.\" (stars: 2, date: 2021-12-27)": {
+  "labels": [
+   {
+    "id": 35,
+    "label": "no"
+   },
+   {
+    "id": 106,
+    "label": "no"
+   },
+   {
+    "id": 244,
+    "label": "no"
+   },
+   {
+    "": null
+   }
+  ]
+ },
+ "Question: What do people say about the burgers?\n\nOpinions:\n[106] The customer says that with 5 people working and only 6 orders to make, it can't take 45 minutes to receive food at this KFC, so it is too slow to be called fast food and should rebrand if it can't keep quick. Customer's words: \"They call it fast food\" / \"but with 5 people working and 6 orders to make,it can't take 45 min to receive the food\" / \"Rebrand the restaurant if not able to keep quick,like the name fast food suggests.\" (stars: 1, date: 2025-11-07)\n[129] The food at this KFC is good. Customer's words: \"Food is Good\" (stars: 2, date: 2026-03-05)\n[133] The customer's 6.55 euro burger at this KFC looked just soooo sad. Customer's words: \"thats the look of a 6,55 euros burger\" / \"just soooo sad\" (stars: 2, date: 2022-05-31)\n[192] The staff at this KFC had no idea what they were doing: they were overwhelmed with orders and could not handle them. Customer's words: \"Staff have no idea what they doing.\" / \"They are overwhelmed with orders and can't handle it\" (stars: 1, date: 2021-12-04)\n[275] The customer saw an employee at this KFC playing with a burger on the food counter, thinks it might have been dirty, and questions whether the staff want to make customers sick or even spit on the food. Customer's words: \"I saw that one of the employees was playing with that burger on the food counter and pulled it back and forward at the level of the food counter.\" / \"It might have been dirty. I was wondering.\" / \"If some of the employees want to make the customers sick? and... do they spit on the food too?\" / \"Food: poor food handling\" (stars: 1, date: 2023-03-17)\n[356] At times the employees at this KFC do not take care of the people waiting in line to let them in. Customer's words: \"not even taking care of people who wait in line to let them in at times\" (stars: 2, date: 2022-01-14)\n[407] The customer's Zinger Deluxe burger looked like it had been just thrown into the box. Customer's words: \"The zinger deluxe burger seemed it was just thrown in the box.\" (stars: 1, date: 2022-03-17)\n[518] The food at this KFC is good. Customer's words: \"Food is good\" (stars: 3, date: 2022-06-17)\n[595] The customer's burger was missing from their order at this KFC. Customer's words: \"they even stole my burger\" (stars: 1, date: 2024-09-13)\n[618] The customer says this KFC is not worth the wait. Customer's words: \"Not worth the wait.\" (stars: 2, date: 2022-03-27)\n[692] People who came after the customer got their orders before them at this KFC. Customer's words: \"People came later get their order sooner than me.\" (stars: 2, date: 2021-12-27)": {
+  "labels": [
+   {
+    "id": 106,
+    "label": "no"
+   },
+   {
+    "id": 129,
+    "label": "yes"
+   },
+   {
+    "id": 133,
+    "label": "yes"
+   },
+   {
+    "id": 192,
+    "label": "no"
+   },
+   {
+    "id": null
+   }
+  ]
+ },
+ "Question: What did customers complain about in 2025?\nThe search used only: negative opinions; reviews from 2025-01-01 to 2025-12-31.\n\nOpinions:\n[106] The customer says that with 5 people working and only 6 orders to make, it can't take 45 minutes to receive food at this KFC, so it is too slow to be called fast food and should rebrand if it can't keep quick. Customer's words: \"They call it fast food\" / \"but with 5 people working and 6 orders to make,it can't take 45 min to receive the food\" / \"Rebrand the restaurant if not able to keep quick,like the name fast food suggests.\" (stars: 1, date: 2025-11-07)\n[152] The staff at this KFC are extremely dishonest, in the customer's view. Customer's words: \"Extremely dishonest staff.\" (stars: 1, date: 2025-08-04)\n[154] This KFC made the customer's Grand Texas burger (hot & spicy) with chicken strips instead of the full Zinger piece without their consent, saying the Zinger would take another 6 minutes to come out of the frier. Customer's words: \"This time however I reminded myself of checking the order after they have delivered and yes\" / \"they made the grand texas burger (hot&spicy) with the chicken strips instead of the full zinger piece without consent\" / \"I was told they did it because for zinger to come out of the frier it would take another 6 minutes\" (stars: 1, date: 2025-08-04)\n[158] The customer's Grand Texas burger from this KFC was smaller in size than it used to be. Customer's words: \"Smaller in size.\" (stars: 1, date: 2025-08-04)\n[459] The staff at this KFC have a very bad attitude and talk to customers rudely, giving very bad customer service. Customer's words: \"VERY VERY BAD CUSTOMER SERVICE!!!!\" / \"THE STAFF HAVE A VERY VERY VERY BAD ATTITUDE\" / \"They talk to customers rudely..\" (stars: 1, date: 2025-08-17)": {
+  "labels": [
+   {
+    "id": 106,
+    "label": "yes"
+   },
+   {
+    "id": 152,
+    "label": "yes"
+   },
+   {
+    "id": 154,
+    "label": null
+   }
+  ]
+ },
+ "Question: What do negative opinions say about the food?\nThe search used only: opinions on Food; negative opinions.\n\nOpinions:\n[53] The crust of the customer's Original XL chicken at this KFC was not crispy at all, not the good crust the customer says other places know how to make. Customer's words: \"I ordered original XL which had crust but it was not crispy at all\" / \"where they know how make better fried chicken with good crust\" (stars: 1, date: 2022-01-12)\n[157] The bun and the inside of the customer's Grand Texas burger from this KFC did not look the same and appealing as it used to be, based on eating it after a month. Customer's words: \"Looking at the burger bun and the inside it, doesnt look the same and appealing as it used to be atleast (eating it after a month)\" (stars: 1, date: 2025-08-04)\n[159] The customer had not eaten the burger yet when posting the review, but was pretty sure it would not taste as good as it should have. Customer's words: \"Haven't had a chance to eat it as I am posting a review right after but I am pretty sure its not gonna taste as good as it should have\" (stars: 1, date: 2025-08-04)\n[268] The chicken strips at this KFC taste nothing like the ones at other KFC locations (e.g. Poland, Lithuania, Slovakia, Thailand), and the customer believes they are not even made with the same batter. Customer's words: \"The chicken strips taste nothing like the ones available at other KFC locations (e.g. Poland, Lithuania, Slovakia, Thailand...).\" / \"They do not even use the same batter!\" (stars: 2, date: 2022-03-06)\n[323] The food at this KFC was dry. Customer's words: \"Food was dry.\" (stars: 2, date: 2024-10-27)\n[391] The chicken at this KFC is not fresh: the drumsticks tasted like rotten chicken prepared centuries before and refried after ordering, and the customer asks for fresh chicken, which they would wait even another hour for, because they don't want to spend the rest of their days in the toilet from eating it. Customer's words: \"The drumsticks were tastes like it's made from rotten chicken which were once prepared centuries before and refried again after you order.\" / \"serve us fresh chicken\" / \"we can do another hour\" / \"we don't want to spend the rest of our days in toilet after eating your chicken.\" (stars: 1, date: 2022-01-13)\n[635] The food at this KFC was too cold. Customer's words: \"Food was too cold\" (stars: 1, date: 2023-11-04)\n[648] The customer's food at this KFC was cold. Customer's words: \"My food was cold\" (stars: 1, date: 2023-07-24)": {
+  "labels": [
+   {
+    "id": 53,
+    "label": "yes"
+   },
+   {
+    "id": 157,
+    "label": "yes"
+   },
+   {
+    "id": 159,
+    "label": "yes"
+   },
+   {
+    "id": 268,
+    "label": "yes"
+   },
+   {
+    "id": 323,
+    "label": "yes"
+   },
+   {
+    "id": 391,
+    "label": "yes"
+   }
+  ]
+ },
+ "Question: Was the restaurant clean in 2026?\nThe search used only: reviews from 2026-01-01 to 2026-12-31.\n\nOpinions:\n[10] The food at this KFC tastes just like KFC. Customer's words: \"Food tastes just like KFC\" (stars: 4, date: 2026-04-12)\n[66] This KFC is the worst KFC branch in Helsinki. Customer's words: \"Worst branch in helsinki!\" (stars: 1, date: 2026-02-27)\n[108] This KFC has a very friendly environment. Customer's words: \"Very friendly environment\" (stars: 5, date: 2026-01-30)": {
+  "labels": [
+   {
+    "id": 10,
+    "label": "no"
+   },
+   {
+    "id": 66,
+    "label": "no"
+   }
+  ]
+ },
+ "Question: Mitä ihmiset sanovat hinnoista?\n\nOpinions:\n[12] The customer rates this KFC 5 stars. Customer's words: \"5 stars\" (stars: 4, date: 2026-04-12)\n[78] The food at this KFC was worthless, and the customer believes they could make better food themselves. Customer's words: \"worthless\" / \"I believe if I try, I can make good one\" (stars: 1, date: 2023-05-02)\n[91] The staff at this KFC shout the order numbers, which is really difficult to hear. Customer's words: \"Their staff screaming number which is really difficult to hear\" (stars: 2, date: 2023-09-18)\n[106] The customer says that with 5 people working and only 6 orders to make, it can't take 45 minutes to receive food at this KFC, so it is too slow to be called fast food and should rebrand if it can't keep quick. Customer's words: \"They call it fast food\" / \"but with 5 people working and 6 orders to make,it can't take 45 min to receive the food\" / \"Rebrand the restaurant if not able to keep quick,like the name fast food suggests.\" (stars: 1, date: 2025-11-07)\n[139] The customer thinks KFC in Finland seriously needs an overhaul and is not surprised that its restaurants average 2.9 stars or less. Customer's words: \"KFC in Finland seriously needs an overhaul\" / \"It's no surprise their restaurants average 2.9 stars or less\" (stars: 1, date: 2025-01-12)\n[149] This KFC is too expensive. Customer's words: \"Also too expensive\" (stars: 2, date: 2022-02-08)\n[219] The customer finds the service the worst thing about this KFC and thinks the restaurant should invest in customer service. Customer's words: \"However the worst thing is the service.\" / \"This place should invest in customer service and cleanliness.\" (stars: 1, date: 2023-04-29)\n[307] This KFC is very expensive. Customer's words: \"Very expensive\" (stars: 1, date: 2022-04-24)\n[315] The customer waited an hour and a half for their food on a Monday night, which they found tolerable. Customer's words: \"We waited for an hour and a half on Monday night, which was tolerable.\" (stars: 1, date: 2021-12-14)\n[453] The customer believes the kitchen staff at this KFC are much slower than KFC's service in the UK, and that waiting times and queues would be shorter if the kitchen staff sped up. Customer's words: \"If the kitchen staff sped up.\" / \"Half as fast as the service in the 🇬🇧 UK, the waiting times and cues would be shorter.\" (stars: 2, date: 2022-01-08)\n[472] The customer, who was first in the queue, kept seeing people who ordered after them get their food first, which they found unfair since their order was just 2 burgers and a wrap. Customer's words: \"We were the first in queue for like 20min\" / \"we kept seeing people who ordered after us got the food\" / \"That is unfair since orders were just 2 burgers and a wrap, I dont think that's a big order :)\" (stars: 1, date: 2022-02-16)\n[556] The customer says the service at this KFC is good, but that it does not make up for the food making them sick. Customer's words: \"I dont care if service is good\" (stars: 1, date: 2023-07-02)\n[568] The fried chicken at this KFC is too expensive. Customer's words: \"but the fried chicken itself is too expensive\" (stars: 4, date: 2025-01-05)\n[616] The customer says not to waste time or money at this KFC. Customer's words: \"Don't waste your time or money here.\" (stars: 1, date: 2022-03-25)\n[618] The customer says this KFC is not worth the wait. Customer's words: \"Not worth the wait.\" (stars: 2, date: 2022-03-27)\n[619] The customer says this KFC is worth a try when there is no line, and advises others to check the latest number being served before ordering. Customer's words: \"If there is no line, you should give it a go\" / \"but check the latest number on the line before ordering\" (stars: 2, date: 2022-03-27)\n[625] The customer, who usually finds KFC meh, gave this KFC 5 stars for its lightning fast service and thinks even Hesburger should take notes. Customer's words: \"KFC has always been 'meh' for me\" / \"But 5 stars for LIGHTNING FAST service\" / \"Hesburger should take notes\" (stars: 5, date: 2023-10-24)\n[651] The customer's meal at this KFC was very expensive. Customer's words: \"It was very expensive too.\" (stars: 1, date: 2023-07-24)\n[675] This KFC is too expensive. Customer's words: \"Too expencive.\" (stars: 1, date: 2021-12-06)\n[739] The food at this KFC is worth the money the customer spends. Customer's words: \"Worth for money you spend\" (stars: 5, date: 2023-11-21)": {
+  "labels": [
+   {
+    "id": 12,
+    "label": "no"
+   },
+   {
+    "id": 78,
+    "label": "no"
+   },
+   {
+    "id": 91,
+    "label": "no"
+   },
+   {
+    "id": 106,
+    "label": "no"
+   },
+   {
+    "id": 139,
+    "label": "no"
+   },
+   {
+    "id": 149,
+    "label": "yes"
+   }
+  ]
+ },
+ "Question: Did anyone get sick after eating here?\n\nOpinions:\n[48] The food at this KFC was very good. Customer's words: \"Food was very good\" (stars: 5, date: 2026-09-02)\n[92] This KFC has a halal certificate for its chicken, so the customer recommends it to people who eat halal. Customer's words: \"If you eat halal Chicken, So here.\" / \"KFC Itakeskus already got halal certificate\" / \"Thanks KFC\" (stars: 4, date: 2023-09-29)\n[111] The food at this KFC was good. Customer's words: \"The food was good\" (stars: 2, date: 2023-05-01)\n[119] The food at this KFC was very good. Customer's words: \"The food was very good\" (stars: 5, date: 2026-06-10)\n[183] The customer's food at this KFC was hot. Customer's words: \"The food was hot\" (stars: 5, date: 2023-04-23)\n[184] The food at this KFC was delicious. Customer's words: \"The food was hot and delicious.\" (stars: 5, date: 2023-04-23)\n[261] This KFC is far too crowded for anyone to have a comfortable time there, and the customer wonders why this first KFC in Finland did not choose a bigger property. Customer's words: \"the place is still far too ceowded for anyone to be able to have a comfortable time at\" / \"Wonder why the 1st KFC did not choose a bigger property.\" (stars: 3, date: 2021-11-28)\n[286] Despite making them sick, the customer finds the chicken wings at this KFC tasty. Customer's words: \"It's tasty but definitely something in it\" (stars: 1, date: 2022-08-02)\n[317] The customer is most worried about the hygiene at this KFC because they and their friend had to go to the toilet repeatedly after eating there, and other reviews show they are not the only ones. Customer's words: \"The most worrying thing is the problem of hygiene.\" / \"My friend and I went to the toilet crazily after returning.\" / \"And through the comment section, we are not the only special situation.\" (stars: 1, date: 2021-12-14)\n[347] The food at this KFC was good. Customer's words: \"The food was good\" (stars: 5, date: 2025-11-16)\n[376] The customer paid at this KFC and, after waiting 2 hours, left home without getting any food. Customer's words: \"So after paying and waiting for 2 hours, we left home without getting any food.\" (stars: 1, date: 2021-11-24)\n[383] The customer's food from this KFC was a bit burnt on the side. Customer's words: \"it was also a bit burnt on the side\" (stars: 1, date: 2025-06-15)\n[473] The customer will sadly not eat at this KFC again. Customer's words: \"Would be the last time eating here sadly.\" (stars: 1, date: 2022-02-16)\n[647] The customer had stomach pain for days after eating the ultra spicy item this KFC gave them instead of their normal order. Customer's words: \"got ultra spicy instead\" / \"had stomach pain for days\" (stars: 1, date: 2021-11-24)\n[731] The food at this KFC was very good. Customer's words: \"The food was so good\" (stars: 5, date: 2023-07-03)\n[747] The food the customer got at this KFC was cold. Customer's words: \"The food we got was cold\" (stars: 1, date: 2021-11-30)": {
+  "labels": [
+   {
+    "id": 48,
+    "label": "no"
+   },
+   {
+    "id": 92,
+    "label": "no"
+   },
+   {
+    "id": 111,
+    "label": "no"
+   },
+   {
+    "id": 119,
+    "label": "no"
+   },
+   {
+    "id": 183,
+    "label": "no"
+   },
+   {
+    "id": 184,
+    "label": "no"
+   },
+   {
+    "id": 261,
+    "label": "no"
+   },
+   {
+    "id": 286,
+    "label": "yes"
+   },
+   {
+    "id": 317,
+    "label": "yes"
+   },
+   {
+    "id": 347,
+    "label": "no"
+   },
+   {
+    "id": 376,
+    "label": "no"
+   },
+   {
+    "id": 383,
+    "label": "no"
+   },
+   {
+    "id": 473,
+    "label": "no"
+   },
+   {
+    "id": 647,
+    "label": "yes"
+   },
+   {
+    "id": 731,
+    "label": null
+   }
+  ]
+ },
+ "Question: Was the food served hot?\n\nOpinions:\n[48] The food at this KFC was very good. Customer's words: \"Food was very good\" (stars: 5, date: 2026-09-02)\n[119] The food at this KFC was very good. Customer's words: \"The food was very good\" (stars: 5, date: 2026-06-10)\n[154] This KFC made the customer's Grand Texas burger (hot & spicy) with chicken strips instead of the full Zinger piece without their consent, saying the Zinger would take another 6 minutes to come out of the frier. Customer's words: \"This time however I reminded myself of checking the order after they have delivered and yes\" / \"they made the grand texas burger (hot&spicy) with the chicken strips instead of the full zinger piece without consent\" / \"I was told they did it because for zinger to come out of the frier it would take another 6 minutes\" (stars: 1, date: 2025-08-04)\n[161] The customer doubts that this KFC added the correct hot & spicy Zinger variant to their burger. Customer's words: \"I also have a doubt if they added the correct zinger (hot&spicy) variant\" (stars: 1, date: 2025-08-04)\n[248] The ordering machine at this KFC wrongly shows Hot and Spicy Strips as 'Hot and Spicy Wings' on its English menu, and the customer saw 'Wings' on the order summary too, while the online menu lists only Hot and Spicy Strips; the customer thinks no one has noticed because the English menu is used less than the Finnish one. Customer's words: \"English menu error\" / \"We were very very sure we saw the word \"Wings\" on the screen of summary of order too\" / \"We checked online menu, but there are no \"Hot and Spicy Wings\", only \"Hot and Spicy Strips\".\" / \"the strips are showed as wings in the machine, but were passes to the system as strips\" / \"Maybe the English menu is not used so much as Finnish one so no one noticed that.\" / \"such an error in the most important interface(the vending machine) of an international fast food chain\" (stars: 1, date: 2021-11-21)\n[250] The customer wanted spicy wings but could not tell from the menu whether the 'Hot Wings' at this KFC are spicy. Customer's words: \"saw €13 \"Hot wings\"\" / \"we wanted spicy wings and not sure if \"hot\" wings are spicy\" (stars: 1, date: 2021-11-21)\n[285] The customer loves hot wings but has been vomiting and feeling sick after eating the chicken wings at this KFC, which has happened after every 3 visits, and since they have no food allergies they believe there is definitely something in the food. Customer's words: \"I love hot wings but after eating their chicken wings after every 3 visits I'm vomiting and sick\" / \"(I don't have any food allergies)\" / \"definitely something in it\" (stars: 1, date: 2022-08-02)\n[379] The customer was served cold wings inside this KFC, which they find impossible to explain since the wings should come out of a warmer or at least the pressure frier. Customer's words: \"how can you manage to serve cold wings inside the restaurant?\" / \"I mean that's not even possible considering the fact that the wings should, at least, come out of a warmer, if not the pressure frier!\" (stars: 1, date: 2021-12-07)\n[383] The customer's food from this KFC was a bit burnt on the side. Customer's words: \"it was also a bit burnt on the side\" (stars: 1, date: 2025-06-15)\n[496] The customer's food got a bit cold because this KFC served it 20 minutes before the rest of their group's food, even though they had ordered at almost the same time. Customer's words: \"I got my food 20 minutes before the others so it got a bit cold even though we ordered almost at the same time\" (stars: 3, date: 2021-12-24)\n[497] The food at this KFC was expensive. Customer's words: \"The food was expensive\" (stars: 3, date: 2021-12-24)\n[509] The hot wings at this KFC are not really spicy, which the customer notes makes them child-friendly. Customer's words: \"Hot wings aren't really spicy which is child-friendly\" (stars: 2, date: 2021-11-18)\n[510] The customer's order at this KFC was overcooked in general. Customer's words: \"In general, my order was overcooked\" (stars: 2, date: 2021-11-18)\n[584] The customer's order came quickly. Customer's words: \"My order came quickly.\" (stars: 5, date: 2022-02-05)\n[635] The food at this KFC was too cold. Customer's words: \"Food was too cold\" (stars: 1, date: 2023-11-04)\n[648] The customer's food at this KFC was cold. Customer's words: \"My food was cold\" (stars: 1, date: 2023-07-24)\n[731] The food at this KFC was very good. Customer's words: \"The food was so good\" (stars: 5, date: 2023-07-03)\n[747] The food the customer got at this KFC was cold. Customer's words: \"The food we got was cold\" (stars: 1, date: 2021-11-30)": {
+  "labels": [
+   {
+    "id": 48,
+    "label": "no"
+   },
+   {
+    "id": 119,
+    "label": "no"
+   },
+   {
+    "id": 154,
+    "label": "no"
+   },
+   {
+    "id": 161,
+    "label": "no"
+   },
+   {
+    "id": 248,
+    "label": "no"
+   },
+   {
+    "id": 250,
+    "label": "no"
+   },
+   {
+    "id": 285,
+    "label": "no"
+   },
+   {
+    "id": 379
+   }
+  ]
+ },
+ "Question: Could customers get served in Finnish?\n\nOpinions:\n[52] The customer had waited to eat KFC for the first time in Finland, but because of the poor quality they will skip this KFC next time and eat somewhere else, and they are so disappointed there will be no more KFC in Finland for them. Customer's words: \"Waited to eat 1st time in Finland\" / \"with poor quality I skip it next and eat somewhere else\" / \"I am so disappointed that no more KFC in Finland!\" (stars: 1, date: 2022-01-12)\n[203] The workers at this KFC were speaking, even shouting, in their own mother language in front of customers. Customer's words: \"the workers were speaking their own mother language in front of other costumer\" / \"Not even speaking, they were literally shouting the words out\" (stars: 1, date: 2023-10-17)\n[224] The customer never got hot food served at this KFC. Customer's words: \"Never got hot food served\" (stars: 1, date: 2023-09-24)\n[236] The customer will never go to KFC in Finland again after this visit. Customer's words: \"Never again going to KFC in Finland!\" (stars: 1, date: 2024-11-24)\n[283] The customer service at this KFC was ok, though the customer thinks it could be improved. Customer's words: \"Customer service: was ok, but could be improved.\" (stars: 1, date: 2023-03-17)\n[361] The customer got a parking ticket because the staff would not let them back into this KFC, so they could not get out. Customer's words: \"Got a parking ticket because couldn't get out of the restaurant because they wouldn't let me back in.\" / \"Thanks for that.\" (stars: 1, date: 2021-12-12)\n[429] The food at this KFC tastes worse than most fried chicken the customer has tasted in Finland. Customer's words: \"It tasted worst than most fried chicken I've tasted in this country.\" (stars: 1, date: 2021-12-31)\n[458] The customer was really disappointed with this KFC, although they had been so excited to try KFC in Finland, and they will never go back. Customer's words: \"Was so excited to try kfc in Finland.\" / \"Really dispointed not going back again ever.\" (stars: 1, date: 2023-07-18)\n[529] The food at this KFC was so very salty that the customer could not eat it. Customer's words: \"The food was very salty and we can't able to eat.\" (stars: 2, date: 2025-12-03)": {
+  "labels": [
+   {
+    "id": 52,
+    "label": "no"
+   },
+   {
+    "id": 203,
+    "label": null
+   }
+  ]
+ },
+ "Question: Did people wait long for their food in 2025?\nThe search used only: reviews from 2025-01-01 to 2025-12-31.\n\nOpinions:\n[107] The staff at this KFC need retraining, in the customer's view. Customer's words: \"I suggest retraining the staff.\" (stars: 1, date: 2025-11-07)\n[121] A staff member at this KFC told the customers their order would take 12-20 minutes because the chicken was being prepared, and offered them different meals. Customer's words: \"We were informed by one worker that it would take us 12-20 min as they preparing chicken and offered us different meals\" (stars: 5, date: 2025-05-26)\n[136] For the second time, the customer's takeaway order from this KFC was missing items, which they only noticed after going home without checking, so they warn others to always check their order before leaving. Customer's words: \"ALWAYS check your order there before leaving!!!\" / \"2nd time I've ordered in person and gone home without checking and noticed items are missing\" (stars: 1, date: 2025-10-04)\n[137] For the second time, the customer got items they had not ordered at this KFC, once ordering spicy chicken and getting normal. Customer's words: \"2nd time I've ordered in person and gone home without checking and noticed items are missing OR not what i ordered!!!!\" / \"Ordered spicy and got normal\" (stars: 1, date: 2025-10-04)\n[139] The customer thinks KFC in Finland seriously needs an overhaul and is not surprised that its restaurants average 2.9 stars or less. Customer's words: \"KFC in Finland seriously needs an overhaul\" / \"It's no surprise their restaurants average 2.9 stars or less\" (stars: 1, date: 2025-01-12)\n[140] The system at this KFC is chaotic. Customer's words: \"Their system is chaotic\" (stars: 1, date: 2025-01-12)\n[153] The customer's takeaway orders from this KFC have been wrong several times in the past, with wrong items or incorrect ingredients, and they never complained because they did not want to go all the way back from home to file a complaint. Customer's words: \"Has happened to me a few times in the past as well that when I takeaway something. It appears to be either a wrong item or all together or made with incorrect ingredients\" / \"but have never complained as I didnt want to go all the way back from home to file a complaint\" (stars: 1, date: 2025-08-04)\n[154] This KFC made the customer's Grand Texas burger (hot & spicy) with chicken strips instead of the full Zinger piece without their consent, saying the Zinger would take another 6 minutes to come out of the frier. Customer's words: \"This time however I reminded myself of checking the order after they have delivered and yes\" / \"they made the grand texas burger (hot&spicy) with the chicken strips instead of the full zinger piece without consent\" / \"I was told they did it because for zinger to come out of the frier it would take another 6 minutes\" (stars: 1, date: 2025-08-04)\n[178] The customer's burger at this KFC was cold, as if they had only warmed the chicken for a minute and taken everything else from the fridge, and even the cheese had not melted. Customer's words: \"Recieved cold burger.\" / \"It was like they only warmed chicken for minute and everything else came from fridge\" / \"even cheese had not melted.\" (stars: 1, date: 2025-12-13)\n[527] The chicken at this KFC looked like it had been made at least 7 days ago. Customer's words: \"Looks like the chicken made at least 7 days ago\" (stars: 1, date: 2025-10-06)\n[641] The food at this KFC is mediocre. Customer's words: \"mid food\" (stars: 1, date: 2025-10-14)\n[784] Ordering at this KFC was quick. Customer's words: \"Quick order\" (stars: 5, date: 2025-11-13)": {
+  "labels": [
+   {
+    "id": 107,
+    "label": "no"
+   },
+   {
+    "id": 121,
+    "label": "yes"
+   },
+   {
+    "id": 136,
+    "label": "no"
+   },
+   {
+    "id": 137,
+    "label": "no"
+   },
+   {
+    "id": null
+   }
+  ]
+ },
+ "Question: What do people say about the wings?\n\nOpinions:\n[106] The customer says that with 5 people working and only 6 orders to make, it can't take 45 minutes to receive food at this KFC, so it is too slow to be called fast food and should rebrand if it can't keep quick. Customer's words: \"They call it fast food\" / \"but with 5 people working and 6 orders to make,it can't take 45 min to receive the food\" / \"Rebrand the restaurant if not able to keep quick,like the name fast food suggests.\" (stars: 1, date: 2025-11-07)\n[168] The people at this KFC are extraordinarily nice. Customer's words: \"people are extraordinary nice\" (stars: 5, date: 2024-01-19)\n[177] Considering that this is the first KFC in Finland and the staff had to be trained, the customer thinks they are doing one hell of a job. Customer's words: \"most people don't realize that it is the first KFC in Finland and the staff had to be trained\" / \"considering that they are doing one hell of a job\" (stars: 5, date: 2021-11-14)\n[247] The customer ordered Hot and Spicy Wings at this KFC but was given Crispy Strips, which are not wings; even the printed ticket showed the wrong item, and the customer puts it down to an error in the ordering machine. Customer's words: \"so we picked Hot and Spicy Wings\" / \"got wrong product\" / \"Only when at home we realized that we were given \"Crispy Strips\" which are not wings\" / \"the ticket showed the wrong item too\" / \"an error in the machine messes up all\" (stars: 1, date: 2021-11-21)\n[248] The ordering machine at this KFC wrongly shows Hot and Spicy Strips as 'Hot and Spicy Wings' on its English menu, and the customer saw 'Wings' on the order summary too, while the online menu lists only Hot and Spicy Strips; the customer thinks no one has noticed because the English menu is used less than the Finnish one. Customer's words: \"English menu error\" / \"We were very very sure we saw the word \"Wings\" on the screen of summary of order too\" / \"We checked online menu, but there are no \"Hot and Spicy Wings\", only \"Hot and Spicy Strips\".\" / \"the strips are showed as wings in the machine, but were passes to the system as strips\" / \"Maybe the English menu is not used so much as Finnish one so no one noticed that.\" / \"such an error in the most important interface(the vending machine) of an international fast food chain\" (stars: 1, date: 2021-11-21)\n[249] The ordering machine at this KFC warned the customer that it would cancel the order if they did not act quickly, so they picked the Hot and Spicy Wings. Customer's words: \"the machine started to warn us that it will cancel the order if we don't act quickly, so we picked Hot and Spicy Wings\" (stars: 1, date: 2021-11-21)\n[285] The customer loves hot wings but has been vomiting and feeling sick after eating the chicken wings at this KFC, which has happened after every 3 visits, and since they have no food allergies they believe there is definitely something in the food. Customer's words: \"I love hot wings but after eating their chicken wings after every 3 visits I'm vomiting and sick\" / \"(I don't have any food allergies)\" / \"definitely something in it\" (stars: 1, date: 2022-08-02)\n[286] Despite making them sick, the customer finds the chicken wings at this KFC tasty. Customer's words: \"It's tasty but definitely something in it\" (stars: 1, date: 2022-08-02)\n[379] The customer was served cold wings inside this KFC, which they find impossible to explain since the wings should come out of a warmer or at least the pressure frier. Customer's words: \"how can you manage to serve cold wings inside the restaurant?\" / \"I mean that's not even possible considering the fact that the wings should, at least, come out of a warmer, if not the pressure frier!\" (stars: 1, date: 2021-12-07)\n[387] The customer believes this KFC's staff should not have miscounted such a small order when all the staff looked free, and doubts they can even give customers the correct number of strips or wings in a bucket. Customer's words: \"I hope the staff made a mistake but this mistake should not have happened because all staff looked free so bad.\" / \"Just 3 drumsticks!\" / \"If the \"3\" is kind of a big number for staff to count, i doubt that they are even able to offer the correct number of strips or wings in a bucket to customers.\" / \"Or i think KFC will be better to employ a counting device.\" (stars: 3, date: 2023-08-26)\n[509] The hot wings at this KFC are not really spicy, which the customer notes makes them child-friendly. Customer's words: \"Hot wings aren't really spicy which is child-friendly\" (stars: 2, date: 2021-11-18)": {
+  "labels": [
+   {
+    "id": 106,
+    "label": "no"
+   }
+  ]
+ },
+ "Question: Can I pay with cash?\n\nOpinions:\n[3] The staff at this KFC are not careful enough with orders. Customer's words: \"I hope the staff can be more careful with orders in the future.\" (stars: 1, date: 2026-05-16)\n[78] The food at this KFC was worthless, and the customer believes they could make better food themselves. Customer's words: \"worthless\" / \"I believe if I try, I can make good one\" (stars: 1, date: 2023-05-02)\n[114] The customer wrote their review in English so the staff would understand, because this KFC provides no customer service in Finnish, which they have never seen anywhere else in Finland, and they believe there should always be at least one fluent Finnish speaker working at the front. Customer's words: \"I'm going to write this in English so the staff can understand as well.\" / \"There is no customer service in Finnish\" / \"You should always have atleast one person who can speak fluent Finnish working in the front\" / \"I've never seen this anywhere else in Finland\" (stars: 1, date: 2025-05-24)\n[153] The customer's takeaway orders from this KFC have been wrong several times in the past, with wrong items or incorrect ingredients, and they never complained because they did not want to go all the way back from home to file a complaint. Customer's words: \"Has happened to me a few times in the past as well that when I takeaway something. It appears to be either a wrong item or all together or made with incorrect ingredients\" / \"but have never complained as I didnt want to go all the way back from home to file a complaint\" (stars: 1, date: 2025-08-04)\n[165] The ordering machine at this KFC is handy. Customer's words: \"Ordering machine is handy.\" (stars: 5, date: 2021-12-19)\n[189] The customer will easily go back to this KFC. Customer's words: \"I can easily go back there\" (stars: 5, date: 2023-04-23)\n[192] The staff at this KFC had no idea what they were doing: they were overwhelmed with orders and could not handle them. Customer's words: \"Staff have no idea what they doing.\" / \"They are overwhelmed with orders and can't handle it\" (stars: 1, date: 2021-12-04)\n[204] The girl at the cashier was the only staff member at this KFC who was actually nice. Customer's words: \"however the girl who was in the kassa, she was the only one who was actually nice and knew how to do her job\" (stars: 1, date: 2023-10-17)\n[209] The staff at this KFC do not pay attention to the queue of people standing outside the outlet. Customer's words: \"The staff is not paying attention to the queue of people standing outside the outlet.\" (stars: 1, date: 2022-01-23)\n[339] This KFC has too many kitchen staff but low efficiency compared with its competition: one girl stood at the payment counter with nothing to do because everyone paid at the vending machines, and the customer thinks she could be given more tasks. Customer's words: \"Too many kitchen staffs (comparing with its competition) but low efficiency\" / \"There was one girl standing in the payment counter with nothing to do because everybody paid at the vending machine\" / \"actually they could assign this girl more tasks, not just standing there\" (stars: 1, date: 2021-11-21)\n[376] The customer paid at this KFC and, after waiting 2 hours, left home without getting any food. Customer's words: \"So after paying and waiting for 2 hours, we left home without getting any food.\" (stars: 1, date: 2021-11-24)\n[408] For the same price, one can get a better and nicer meal at other places than at this KFC. Customer's words: \"You can get a better and nicer meal elsewhere for the same price.\" (stars: 1, date: 2022-03-17)\n[417] The customer tells others not to go to this KFC unless they have an entire day to waste and want to test how stressed they can get. Customer's words: \"Do not go unless you have an entire day to waste and you want to test how high your blood pressure can go through stress.\" (stars: 1, date: 2022-02-13)\n[438] Buying adult portions instead of the unavailable meals cost the customer way more, and they do not understand why this KFC could not just charge the meal price and leave out the fries. Customer's words: \"Why they couldn't just charge meals and leave out the fries no idea but cost way more than the meals.\" (stars: 2, date: 2022-06-10)\n[501] The customer had a problem with their receipt at this KFC. Customer's words: \"I encountered problem with my receipt\" (stars: 5, date: 2024-10-04)\n[566] The burgers at this KFC are affordable. Customer's words: \"burgers\" / \"affordable\" (stars: 4, date: 2025-01-05)\n[574] The customer had to wait in a queue outside before they could order at this KFC, even for takeaway, although there were not many orders going on inside. Customer's words: \"It's not alot of orders going on inside\" / \"But I have to wait outside in queue before I can make order even if it's take away\" (stars: 1, date: 2022-01-03)\n[583] This KFC offers top value for money among fast food places. Customer's words: \"Top fast food value for money.\" (stars: 5, date: 2022-02-05)\n[599] This KFC often has offers. Customer's words: \"there often some offers\" (stars: 4, date: 2023-12-30)\n[713] The customer ordered crispy chicken at this KFC but got regular chicken instead, and asked for their money back for it. Customer's words: \"We ordered crispy chicken but got just chicken.\" / \"We want our crispy money back.\" (stars: 1, date: 2021-12-22)": {
+  "labels": [
+   {
+    "id": 3,
+    "label": "no"
+   },
+   {
+    "id": 78,
+    "label": "no"
+   },
+   {
+    "id": 114,
+    "label": "no"
+   },
+   {
+    "id": 153,
+    "label": "no"
+   },
+   {
+    "id": 165,
+    "label": "no"
+   },
+   {
+    "id": 189,
+    "label": "no"
+   },
+   {
+    "id": 192,
+    "label": "no"
+   },
+   {
+    "id": 204,
+    "label": "no"
+   },
+   {
+    "id": 209,
+    "label": null
+   }
+  ]
+ },
+ "Question: What do customers say about speed in reviews from 2025?\nThe search used only: reviews from 2025-01-01 to 2025-12-31.\n\nOpinions:\n[22] The nuggets at this KFC were tiny. Customer's words: \"Nugets were tiny\" (stars: 1, date: 2025-01-07)\n[23] The nuggets at this KFC looked strange. Customer's words: \"Nugets were\" / \"strange looking\" (stars: 1, date: 2025-01-07)\n[107] The staff at this KFC need retraining, in the customer's view. Customer's words: \"I suggest retraining the staff.\" (stars: 1, date: 2025-11-07)\n[121] A staff member at this KFC told the customers their order would take 12-20 minutes because the chicken was being prepared, and offered them different meals. Customer's words: \"We were informed by one worker that it would take us 12-20 min as they preparing chicken and offered us different meals\" (stars: 5, date: 2025-05-26)\n[123] The customers loved their burgers at this KFC. Customer's words: \"In the end we loved our burgers\" (stars: 5, date: 2025-05-26)\n[136] For the second time, the customer's takeaway order from this KFC was missing items, which they only noticed after going home without checking, so they warn others to always check their order before leaving. Customer's words: \"ALWAYS check your order there before leaving!!!\" / \"2nd time I've ordered in person and gone home without checking and noticed items are missing\" (stars: 1, date: 2025-10-04)\n[141] The ordering machines at this KFC don't work. Customer's words: \"machines don't work\" (stars: 1, date: 2025-01-12)\n[152] The staff at this KFC are extremely dishonest, in the customer's view. Customer's words: \"Extremely dishonest staff.\" (stars: 1, date: 2025-08-04)\n[153] The customer's takeaway orders from this KFC have been wrong several times in the past, with wrong items or incorrect ingredients, and they never complained because they did not want to go all the way back from home to file a complaint. Customer's words: \"Has happened to me a few times in the past as well that when I takeaway something. It appears to be either a wrong item or all together or made with incorrect ingredients\" / \"but have never complained as I didnt want to go all the way back from home to file a complaint\" (stars: 1, date: 2025-08-04)\n[154] This KFC made the customer's Grand Texas burger (hot & spicy) with chicken strips instead of the full Zinger piece without their consent, saying the Zinger would take another 6 minutes to come out of the frier. Customer's words: \"This time however I reminded myself of checking the order after they have delivered and yes\" / \"they made the grand texas burger (hot&spicy) with the chicken strips instead of the full zinger piece without consent\" / \"I was told they did it because for zinger to come out of the frier it would take another 6 minutes\" (stars: 1, date: 2025-08-04)\n[155] When the customer asked about the burger, the staff did not even check it in the box, because the customer believes they knew what they had done. Customer's words: \"Upon asking they didnt even bother checking it from the box as they knew what they did\" (stars: 1, date: 2025-08-04)\n[157] The bun and the inside of the customer's Grand Texas burger from this KFC did not look the same and appealing as it used to be, based on eating it after a month. Customer's words: \"Looking at the burger bun and the inside it, doesnt look the same and appealing as it used to be atleast (eating it after a month)\" (stars: 1, date: 2025-08-04)\n[158] The customer's Grand Texas burger from this KFC was smaller in size than it used to be. Customer's words: \"Smaller in size.\" (stars: 1, date: 2025-08-04)\n[198] The staff at this KFC did not speak Finnish. Customer's words: \"Didnt speak Finnish\" (stars: 2, date: 2025-05-31)\n[431] This KFC did not open at its posted Easter holiday time of 11:00: at 11:25 the staff were still casually wiping the tables. Customer's words: \"Easter holiday hours say they open at 11:00.\" / \"At 11:25, they were still casually wiping the tables…\" (stars: 1, date: 2025-04-20)\n[459] The staff at this KFC have a very bad attitude and talk to customers rudely, giving very bad customer service. Customer's words: \"VERY VERY BAD CUSTOMER SERVICE!!!!\" / \"THE STAFF HAVE A VERY VERY VERY BAD ATTITUDE\" / \"They talk to customers rudely..\" (stars: 1, date: 2025-08-17)\n[526] The customer was really disappointed that the chicken was not crispy at all. Customer's words: \"Really disappointed.\" / \"Not crispy at all\" (stars: 1, date: 2025-10-06)\n[567] The wraps at this KFC are affordable. Customer's words: \"wraps\" / \"affordable\" (stars: 4, date: 2025-01-05)\n[662] The customer claims the food at this KFC is full of toxins and chemicals and exaggerates that they always 'die' from it. Customer's words: \"I always die from toxins and chemicals from food.\" (stars: 1, date: 2025-10-17)": {
+  "labels": [
+   {
+    "id": 22,
+    "label": "no"
+   },
+   {
+    "id": 23,
+    "label": "no"
+   },
+   {
+    "id": 107,
+    "label": "no"
+   },
+   {
+    "id": 121,
+    "label": "yes"
+   },
+   {
+    "id": 123,
+    "label": "no"
+   },
+   {
+    "id": 136,
+    "label": "no"
+   },
+   {
+    "id": 141,
+    "label": "no"
+   },
+   {
+    "id": 152,
+    "label": "no"
+   },
+   {
+    "id": 153,
+    "label": "no"
+   },
+   {
+    "id": 154,
+    "label": "y"
+   }
+  ]
+ },
+ "Question: Which issues should be fixed first according to negative reviews?\n\nOpinions:\n[4] Takeaway orders at this KFC are incomplete, so customers have to check their items before leaving, which defeats the convenience the customer wanted when they ordered takeaway and were in a hurry to get home. Customer's words: \"Takeaway orders were not complete!\" / \"So the customers has to check the items first before leaving?\" / \"Thats why we ordered takeaway for convenience and also were in hurry to come home.\" (stars: 1, date: 2026-08-19)\n[44] The order progress screen at this KFC showed order numbers that had already been taken, which the customer says needs improving. Customer's words: \"The progress screen and perhaps the ordering system also had problems because some order numbers were still shown although they were taken already.\" / \"That should be taken into notice and needs improving.\" (stars: 3, date: 2021-12-11)\n[52] The customer had waited to eat KFC for the first time in Finland, but because of the poor quality they will skip this KFC next time and eat somewhere else, and they are so disappointed there will be no more KFC in Finland for them. Customer's words: \"Waited to eat 1st time in Finland\" / \"with poor quality I skip it next and eat somewhere else\" / \"I am so disappointed that no more KFC in Finland!\" (stars: 1, date: 2022-01-12)\n[106] The customer says that with 5 people working and only 6 orders to make, it can't take 45 minutes to receive food at this KFC, so it is too slow to be called fast food and should rebrand if it can't keep quick. Customer's words: \"They call it fast food\" / \"but with 5 people working and 6 orders to make,it can't take 45 min to receive the food\" / \"Rebrand the restaurant if not able to keep quick,like the name fast food suggests.\" (stars: 1, date: 2025-11-07)\n[107] The staff at this KFC need retraining, in the customer's view. Customer's words: \"I suggest retraining the staff.\" (stars: 1, date: 2025-11-07)\n[254] The customer warns other customers to be aware of the problems at this KFC. Customer's words: \"BE AWARE!\" (stars: 1, date: 2021-11-21)\n[305] This KFC is horrible and the customer would not recommend it. Customer's words: \"Horrible!\" / \"Overall, would not recommend\" (stars: 1, date: 2022-04-24)\n[317] The customer is most worried about the hygiene at this KFC because they and their friend had to go to the toilet repeatedly after eating there, and other reviews show they are not the only ones. Customer's words: \"The most worrying thing is the problem of hygiene.\" / \"My friend and I went to the toilet crazily after returning.\" / \"And through the comment section, we are not the only special situation.\" (stars: 1, date: 2021-12-14)\n[362] The customer tells others not to come to this KFC for the next few months until it sorts out how to handle basic customer service, and says the Colonel would be ashamed. Customer's words: \"Don't come here for the next few months until they sort themselves out with how to work with basic customer service operations.\" / \"Colonel would be ashamed.\" (stars: 1, date: 2021-12-12)\n[370] The customer's visit to this KFC was not really good. Customer's words: \"Not really good…\" (stars: 1, date: 2022-04-20)\n[387] The customer believes this KFC's staff should not have miscounted such a small order when all the staff looked free, and doubts they can even give customers the correct number of strips or wings in a bucket. Customer's words: \"I hope the staff made a mistake but this mistake should not have happened because all staff looked free so bad.\" / \"Just 3 drumsticks!\" / \"If the \"3\" is kind of a big number for staff to count, i doubt that they are even able to offer the correct number of strips or wings in a bucket to customers.\" / \"Or i think KFC will be better to employ a counting device.\" (stars: 3, date: 2023-08-26)\n[422] The cleaning at this KFC is very bad and slow. Customer's words: \"the cleaning is so bad and slow\" (stars: 3, date: 2022-05-27)\n[435] The customer's two visits to this KFC were both not good. Customer's words: \"Been here twice and both experiences were not good..\" (stars: 2, date: 2022-06-10)\n[472] The customer, who was first in the queue, kept seeing people who ordered after them get their food first, which they found unfair since their order was just 2 burgers and a wrap. Customer's words: \"We were the first in queue for like 20min\" / \"we kept seeing people who ordered after us got the food\" / \"That is unfair since orders were just 2 burgers and a wrap, I dont think that's a big order :)\" (stars: 1, date: 2022-02-16)\n[491] The food at this KFC was not good. Customer's words: \"Food was not good.\" (stars: 1, date: 2022-03-18)\n[516] This KFC fulfils orders randomly instead of according to the queue. Customer's words: \"Orders getting fulfilled randomly, not according to the queue.\" (stars: 1, date: 2022-04-08)\n[563] The popcorn chicken at this KFC is a bit spicy, as it should be. Customer's words: \"A bit spicy as it should be.\" (stars: 5, date: 2023-09-17)\n[575] The service at this KFC is not managed well. Customer's words: \"Please manage your service well.\" (stars: 1, date: 2022-01-03)\n[590] This KFC did not meet what the customer expected. Customer's words: \"Clearly I expected too much.\" (stars: 2, date: 2023-04-10)\n[625] The customer, who usually finds KFC meh, gave this KFC 5 stars for its lightning fast service and thinks even Hesburger should take notes. Customer's words: \"KFC has always been 'meh' for me\" / \"But 5 stars for LIGHTNING FAST service\" / \"Hesburger should take notes\" (stars: 5, date: 2023-10-24)": {
+  "labels": [
+   {
+    "id": 4,
+    "label": "yes"
+   },
+   {
+    "id": 44,
+    "label": "yes"
+   },
+   {
+    "id": 52,
+    "label": "yes"
+   },
+   {
+    "id": 106,
+    "label": "yes"
+   },
+   {
+    "id": 107,
+    "label": "yes"
+   },
+   {
+    "id": 254,
+    "label": ""
+   }
+  ]
+ },
+ "Question: Give me short positive quotes I could use in ads.\n\nOpinions:\n[33] The Hot Wings at this KFC were great. Customer's words: \"Hot Wings\" / \"All were great!\" (stars: 5, date: 2021-11-21)\n[59] The chicken at this KFC is good. Customer's words: \"The chicken is good\" (stars: 4, date: 2021-11-26)\n[130] The service at this KFC is good. Customer's words: \"Service is Good\" (stars: 2, date: 2026-03-05)\n[144] The Nepali staff at this KFC are helpful and go above and beyond despite the mess there. Customer's words: \"The only positive is their helpful Nepali staff, who go above and beyond despite the mess.\" (stars: 1, date: 2025-01-12)\n[153] The customer's takeaway orders from this KFC have been wrong several times in the past, with wrong items or incorrect ingredients, and they never complained because they did not want to go all the way back from home to file a complaint. Customer's words: \"Has happened to me a few times in the past as well that when I takeaway something. It appears to be either a wrong item or all together or made with incorrect ingredients\" / \"but have never complained as I didnt want to go all the way back from home to file a complaint\" (stars: 1, date: 2025-08-04)\n[161] The customer doubts that this KFC added the correct hot & spicy Zinger variant to their burger. Customer's words: \"I also have a doubt if they added the correct zinger (hot&spicy) variant\" (stars: 1, date: 2025-08-04)\n[276] The customer thinks this KFC's food safety practices fall short, because following hygiene rules means more than washing hands only. Customer's words: \"I asked about the place's food safety, but following hygiene rules doesn't mean washing hands only.\" (stars: 1, date: 2023-03-17)\n[283] The customer service at this KFC was ok, though the customer thinks it could be improved. Customer's words: \"Customer service: was ok, but could be improved.\" (stars: 1, date: 2023-03-17)\n[293] The customer would give this KFC zero stars, would not recommend anyone to visit KFC Finland, and has definitely lost their taste for KFC Finland. Customer's words: \"I would like to put 0 star!!\" / \"I would not recommend anyone to visit KFC Finland.\" / \"definitely I do not have a taste for KFC Finland anymore!!!\" (stars: 1, date: 2022-04-05)\n[339] This KFC has too many kitchen staff but low efficiency compared with its competition: one girl stood at the payment counter with nothing to do because everyone paid at the vending machines, and the customer thinks she could be given more tasks. Customer's words: \"Too many kitchen staffs (comparing with its competition) but low efficiency\" / \"There was one girl standing in the payment counter with nothing to do because everybody paid at the vending machine\" / \"actually they could assign this girl more tasks, not just standing there\" (stars: 1, date: 2021-11-21)\n[361] The customer got a parking ticket because the staff would not let them back into this KFC, so they could not get out. Customer's words: \"Got a parking ticket because couldn't get out of the restaurant because they wouldn't let me back in.\" / \"Thanks for that.\" (stars: 1, date: 2021-12-12)\n[469] After waiting, the customer was told at the counter that this KFC had nothing to sell, which the customer found very disappointing and could not believe. Customer's words: \"when I reached to counter, person in the counter there told me he is sorry, he don't have anything to sell\" / \"Very disappointing.\" / \"How can they even got runout of everything?\" (stars: 1, date: 2023-12-31)\n[519] The customer service at this KFC is good. Customer's words: \"customer service is good also\" (stars: 3, date: 2022-06-17)\n[565] The wraps at this KFC are good. Customer's words: \"wraps are good\" (stars: 4, date: 2025-01-05)\n[599] This KFC often has offers. Customer's words: \"there often some offers\" (stars: 4, date: 2023-12-30)\n[643] This KFC is great. Customer's words: \"Great KFC\" (stars: 4, date: 2022-01-03)\n[670] This KFC is very good. Customer's words: \"It's a very good\" (stars: 5, date: 2024-11-06)\n[699] The chicken at this KFC was nice. Customer's words: \"the chimken was nice\" (stars: 5, date: 2021-12-03)\n[737] The service at this KFC is good. Customer's words: \"Service quality is also good\" (stars: 5, date: 2023-02-26)\n[766] The workers at this KFC were especially good. Customer's words: \"the workers as well\" (stars: 5, date: 2022-08-10)": {
+  "labels": [
+   {
+    "id": 33,
+    "label": "yes"
+   },
+   {
+    "id": 59,
+    "label": "yes"
+   },
+   {
+    "id": 130,
+    "label": "yes"
+   },
+   {
+    "id": 144,
+    "label": "yes"
+   },
+   {
+    "id": 153,
+    "label": "no"
+   },
+   {
+    "id": 161,
+    "label": "no"
+   },
+   {
+    "id": 276,
+    "label": "no"
+   },
+   {
+    "id": 283,
+    "label": "no"
+   },
+   {
+    "id": 293,
+    "label": "no"
+   }
+  ]
+ },
+ "Question: Are the meals big enough to share?\n\nOpinions:\n[3] The staff at this KFC are not careful enough with orders. Customer's words: \"I hope the staff can be more careful with orders in the future.\" (stars: 1, date: 2026-05-16)\n[45] The food at this KFC was quite good. Customer's words: \"On the bright side, the food was quite good.\" (stars: 3, date: 2021-12-11)\n[65] The customer thinks this KFC should be a little bit bigger. Customer's words: \"The resraurant Should be a little bit bigger\" (stars: 2, date: 2021-12-14)\n[111] The food at this KFC was good. Customer's words: \"The food was good\" (stars: 2, date: 2023-05-01)\n[121] A staff member at this KFC told the customers their order would take 12-20 minutes because the chicken was being prepared, and offered them different meals. Customer's words: \"We were informed by one worker that it would take us 12-20 min as they preparing chicken and offered us different meals\" (stars: 5, date: 2025-05-26)\n[145] The customer saw food lying on the floor at this KFC and asked a worker to take it away; the worker blamed a rush and promised to clean it soon, but after the customer had eaten their meal there for 30 minutes the floor had still not been cleaned — the customer does not believe the rush excuse, since there were only a couple of orders and 4 to 6 workers, and says they have never seen hygiene this low anywhere before. Customer's words: \"I didn't see low hygiene like this anywhere before\" / \"can u please take the food away from floor\" / \"aa sorry about that we was have a lot of rush we will clean it soon\" / \"i was sitting there eating my meal for 30 min it wasn't a lof of rush to be honest, just couple of orders\" / \"there was good amount of workers like 4 or 6\" / \"So after i finish my meal and started leaving i went to cashier to grab a paper the situation was the same\" / \"i did took those pictures and leave !\" (stars: 1, date: 2025-07-15)\n[168] The people at this KFC are extraordinarily nice. Customer's words: \"people are extraordinary nice\" (stars: 5, date: 2024-01-19)\n[182] This KFC prepared the customer's meal in around 5 minutes. Customer's words: \"It took them around 5 minutes to prepare the meal.\" (stars: 5, date: 2023-04-23)\n[199] The staff at this KFC would not take the customer's coupons, saying it was \"due to high demand in orders\", although only 5 orders were pending at the time and few of them big, and they took a first coupon with over 6 orders in it but did not want to take the others. Customer's words: \"couldnt take coupons \"due to high demand in orders\"\" / \"5 orders were on the list/to be done list at the time with only few of them seeming big for delivery/take away\" / \"they took a first coupon with over 6 orsers in but didnt want to take others\" (stars: 2, date: 2025-05-31)\n[242] This KFC's one big issue is that it lacks staff to deal with the demand, and the customer says it needs to hire more people. Customer's words: \"The one big issue is the lack of staff\" / \"they really need to hire people to be able to deal with the demand\" (stars: 2, date: 2022-02-13)\n[347] The food at this KFC was good. Customer's words: \"The food was good\" (stars: 5, date: 2025-11-16)\n[387] The customer believes this KFC's staff should not have miscounted such a small order when all the staff looked free, and doubts they can even give customers the correct number of strips or wings in a bucket. Customer's words: \"I hope the staff made a mistake but this mistake should not have happened because all staff looked free so bad.\" / \"Just 3 drumsticks!\" / \"If the \"3\" is kind of a big number for staff to count, i doubt that they are even able to offer the correct number of strips or wings in a bucket to customers.\" / \"Or i think KFC will be better to employ a counting device.\" (stars: 3, date: 2023-08-26)\n[408] For the same price, one can get a better and nicer meal at other places than at this KFC. Customer's words: \"You can get a better and nicer meal elsewhere for the same price.\" (stars: 1, date: 2022-03-17)\n[437] Because kids portions at this KFC are only sold as part of a meal and there were no fries, the customer had to buy adult portions for their son. Customer's words: \"had to buy adult portions for my son as kids portions didn't exist outside of a meal\" / \"I wanted meals but they didn't have fries\" (stars: 2, date: 2022-06-10)\n[438] Buying adult portions instead of the unavailable meals cost the customer way more, and they do not understand why this KFC could not just charge the meal price and leave out the fries. Customer's words: \"Why they couldn't just charge meals and leave out the fries no idea but cost way more than the meals.\" (stars: 2, date: 2022-06-10)\n[551] The food at this KFC is fairly good. Customer's words: \"Food is fairly good\" (stars: 1, date: 2021-12-15)\n[592] The drumstick meal the customer got at this KFC was limp. Customer's words: \"a limp tasteless result\" (stars: 2, date: 2023-04-10)\n[604] There is a big line at this KFC and the customer does not want to wait two hours again. Customer's words: \"and now there is big line I don't want to wait for the two hours again.\" (stars: 1, date: 2021-11-11)\n[645] The original drumsticks at this KFC were not crispy enough. Customer's words: \"I had some of the original drumsticks too but I just felt like it wasn't crispy enough\" (stars: 4, date: 2022-01-03)\n[694] This KFC is a good place to eat. Customer's words: \"Good place to eat\" (stars: 4, date: 2024-10-04)": {
+  "labels": [
+   {
+    "id": 3,
+    "label": "no"
+   },
+   {
+    "id": 45,
+    "label": "no"
+   },
+   {
+    "id": 65,
+    "label": "no"
+   },
+   {
+    "id": 111,
+    "label": null
+   }
+  ]
+ },
+ "Question: Onko ruoassa ollut vieraita esineitä?\n\nOpinions:\n[11] The customer's chicken at this KFC was not raw. Customer's words: \"our chicken wasnt raw\" (stars: 4, date: 2026-04-12)\n[79] The food the customer ordered at this KFC had too much salt, and the customer does not know how they put that much salt in the item. Customer's words: \"Too much salt\" / \"I don't know how they put salt in item\" (stars: 1, date: 2023-05-02)\n[112] The table the customer sat at was dirty, and the customer had to clean it by themselves. Customer's words: \"the table was dirt\" / \"I cleaned by my self\" (stars: 2, date: 2023-05-01)\n[137] For the second time, the customer got items they had not ordered at this KFC, once ordering spicy chicken and getting normal. Customer's words: \"2nd time I've ordered in person and gone home without checking and noticed items are missing OR not what i ordered!!!!\" / \"Ordered spicy and got normal\" (stars: 1, date: 2025-10-04)\n[183] The customer's food at this KFC was hot. Customer's words: \"The food was hot\" (stars: 5, date: 2023-04-23)\n[184] The food at this KFC was delicious. Customer's words: \"The food was hot and delicious.\" (stars: 5, date: 2023-04-23)\n[275] The customer saw an employee at this KFC playing with a burger on the food counter, thinks it might have been dirty, and questions whether the staff want to make customers sick or even spit on the food. Customer's words: \"I saw that one of the employees was playing with that burger on the food counter and pulled it back and forward at the level of the food counter.\" / \"It might have been dirty. I was wondering.\" / \"If some of the employees want to make the customers sick? and... do they spit on the food too?\" / \"Food: poor food handling\" (stars: 1, date: 2023-03-17)\n[287] The food at this KFC tastes different every visit, sometimes very salty and sometimes very spicy, even though the customer does not order chilli. Customer's words: \"Every time that I go there the food has different taste.\" / \"Sometime very salty sometime very hot (I don't order chilli)\" (stars: 1, date: 2024-03-29)\n[298] The fried chicken in the customer's bucket was terribly dry, like old chewing gum. Customer's words: \"terribly dry like old chewing gum\" (stars: 1, date: 2022-04-05)\n[358] The food at this KFC tastes pretty authentic to KFC abroad. Customer's words: \"the food itself was pretty authentic to KFC abroad\" (stars: 2, date: 2022-01-14)\n[364] The staff at this KFC were not being active: the customer had to ask again and again about their missing food. Customer's words: \"The staff was not being active\" / \"we have to ask again and again about the missing food\" (stars: 1, date: 2022-04-20)\n[381] The food at this KFC was made unchecked, without anyone checking it. Customer's words: \"The food itself was made unchecked.\" (stars: 1, date: 2025-06-15)\n[456] The food in the customer's delivery from this KFC was cold. Customer's words: \"was cold\" (stars: 1, date: 2023-07-18)\n[497] The food at this KFC was expensive. Customer's words: \"The food was expensive\" (stars: 3, date: 2021-12-24)\n[592] The drumstick meal the customer got at this KFC was limp. Customer's words: \"a limp tasteless result\" (stars: 2, date: 2023-04-10)\n[602] The customer's parcel from this KFC was missing the potato chips they had ordered, so they ask everyone to check and open their food before leaving. Customer's words: \"I have order 3 drum piece Pepsi and potato chips\" / \"So now I open the parcel they didn't put potatoes chips inside\" / \"so I will request every one check and open your food before you leave\" (stars: 1, date: 2021-11-11)\n[646] Last Friday the customer ordered a normal item at this KFC but was given an ultra spicy one instead. Customer's words: \"Last friday ordered normal but got ultra spicy instead\" (stars: 1, date: 2021-11-24)\n[747] The food the customer got at this KFC was cold. Customer's words: \"The food we got was cold\" (stars: 1, date: 2021-11-30)\n[785] The food at this KFC was delicious. Customer's words: \"delicious food\" (stars: 5, date: 2025-11-13)": {
+  "labels": [
+   {
+    "id": 11,
+    "label": "no"
+   },
+   {
+    "id": 79,
+    "label": "no"
+   },
+   {
+    "id": 112,
+    "label": "no"
+   },
+   {
+    "id": 137,
+    "label": "no"
+   },
+   {
+    "id": 183,
+    "label": "no"
+   },
+   {
+    "id": 184,
+    "label": "no"
+   },
+   {
+    "id": 275,
+    "label": "no"
+   },
+   {
+    "id": 287,
+    "label": "no"
+   },
+   {
+    "id": 298,
+    "label": "no"
+   }
+  ]
+ },
+ "Question: What hygiene problems do customers report?\n\nOpinions:\n[192] The staff at this KFC had no idea what they were doing: they were overwhelmed with orders and could not handle them. Customer's words: \"Staff have no idea what they doing.\" / \"They are overwhelmed with orders and can't handle it\" (stars: 1, date: 2021-12-04)\n[222] Nobody checked the tables at this KFC for 30 minutes, so the customer cleaned a table themselves to be able to eat there, and the customer thinks the restaurant should invest in cleanliness. Customer's words: \"During the 30 minutes nobody checked the tables\" / \"(I decided to do the cleaning work myself in order to be able to eat there)\" / \"This place should invest in customer service and cleanliness.\" (stars: 1, date: 2023-04-29)\n[277] When the customer raised the problem with the burger, other employees at this KFC corrected the situation and gave the customer a new burger. Customer's words: \"The situation was corrected by other employees\" / \"I got a new burger\" (stars: 1, date: 2023-03-17)\n[320] This KFC had no ketchup at all, so the customer's fries came with none, which the customer calls a total mess for a fast food restaurant like KFC. Customer's words: \"I asked for ketchup and they didn't even have ketchup.\" / \"I ordered fries and got no ketcup which is a total mess for a fast food restaurant specially for KFC.\" / \"What kind of restaurant runs out of ketchup.\" (stars: 1, date: 2022-08-20)\n[389] The customer got a severe stomach problem after eating at this KFC. Customer's words: \"Got severe stomach problem after eating there.\" (stars: 1, date: 2022-01-13)\n[447] This KFC was not clean at all. Customer's words: \"The premises was not clean at all\" (stars: 1, date: 2023-01-22)\n[541] The customer found the service at this KFC extremely poor. Customer's words: \"Extremely poor and slow service\" (stars: 1, date: 2023-06-21)\n[597] This KFC is standard KFC, so the customer knows what to expect. Customer's words: \"This is KFC so you know what you get.\" (stars: 4, date: 2023-12-30)\n[624] The chicken at this KFC tastes nothing like what the customer has tasted at KFC in other countries. Customer's words: \"nothing like what I have tasted in other countries\" (stars: 1, date: 2021-12-11)\n[638] The customer warns people looking for clean food not to go to this KFC. Customer's words: \"If u guys looking for a clean food don't go there seriously!\" (stars: 1, date: 2023-11-04)\n[666] The food at this KFC tasted really bad, which the customer calls a shame for the KFC brand. Customer's words: \"The taste was really bad a shame for kfc.\" (stars: 1, date: 2022-05-08)\n[714] The food at this KFC does not look like the pictures on the menu. Customer's words: \"What you see in picture is not what you get.\" (stars: 1, date: 2022-03-05)\n[753] The quality at this KFC is worse than at other KFCs the customer has been to. Customer's words: \"Had better quality kfc...\" (stars: 3, date: 2021-11-16)": {
+  "labels": [
+   {
+    "id": 192,
+    "label": "no"
+   },
+   {
+    "id": 222,
+    "label": "yes"
+   },
+   {
+    "id": 277,
+    "label": "no"
+   },
+   {
+    "id": 320,
+    "label": "no"
+   },
+   {
+    "id": 389,
+    "label": "yes"
+   },
+   {
+    "id": 447,
+    "label": ""
+   }
+  ]
+ },
+ "Question: Is the chicken always fresh according to reviews?\n\nOpinions:\n[53] The crust of the customer's Original XL chicken at this KFC was not crispy at all, not the good crust the customer says other places know how to make. Customer's words: \"I ordered original XL which had crust but it was not crispy at all\" / \"where they know how make better fried chicken with good crust\" (stars: 1, date: 2022-01-12)\n[296] The customer, who has worked many years in fast food, believes this KFC kept the fried chicken in their bucket over its time limit and did not throw it away. Customer's words: \"As a person with many years working in fastfood places\" / \"I believed that the fried chicken in my bucket was kept over the limited time but they did not threw it away!!!\" (stars: 1, date: 2022-04-05)\n[317] The customer is most worried about the hygiene at this KFC because they and their friend had to go to the toilet repeatedly after eating there, and other reviews show they are not the only ones. Customer's words: \"The most worrying thing is the problem of hygiene.\" / \"My friend and I went to the toilet crazily after returning.\" / \"And through the comment section, we are not the only special situation.\" (stars: 1, date: 2021-12-14)\n[368] The customer's chicken at this KFC was cold, which they think is because it had been on the shelf for quite a long time. Customer's words: \"the chicken was cold and I think it has been on the shelf for quite long time\" (stars: 1, date: 2022-04-20)\n[402] The chicken at this KFC was stale. Customer's words: \"Stale\" (stars: 1, date: 2022-03-17)\n[476] The chicken at this KFC just tasted like ordinary chicken. Customer's words: \"that just tastes like ordinary chicken\" (stars: 1, date: 2021-11-27)\n[484] The chicken at this KFC was okay. Customer's words: \"Chimken okay\" (stars: 3, date: 2022-11-19)\n[516] This KFC fulfils orders randomly instead of according to the queue. Customer's words: \"Orders getting fulfilled randomly, not according to the queue.\" (stars: 1, date: 2022-04-08)\n[561] The popcorn chicken at this KFC is perfect and worth 10 points. Customer's words: \"Popcorn chicken 10 points. Perfect.\" (stars: 5, date: 2023-09-17)\n[613] This KFC is always packed. Customer's words: \"Always packed\" (stars: 1, date: 2022-03-25)\n[699] The chicken at this KFC was nice. Customer's words: \"the chimken was nice\" (stars: 5, date: 2021-12-03)\n[718] The chicken at this KFC was bland. Customer's words: \"The chicken was bland\" (stars: 2, date: 2022-03-16)\n[778] The chicken at this KFC was fine, once the customer finally got it. Customer's words: \"Chicken was fine once I got it\" (stars: 2, date: 2022-01-10)": {
+  "labels": [
+   {
+    "id": 53,
+    "label": "no"
+   },
+   {
+    "id": 296,
+    "label": "yes"
+   },
+   {
+    "id": 317,
+    "label": "no"
+   },
+   {
+    "id": 368,
+    "label": "yes"
+   },
+   {
+    "id": 402,
+    "label": "yes"
+   },
+   {
+    "id": 476,
+    "label": "no"
+   },
+   {}
+  ]
+ },
+ "Question: Did reviewers say staff were rude in 2026?\nThe search used only: reviews from 2026-01-01 to 2026-12-31.\n\nOpinions:\n[6] This KFC is the worst of all KFC branches in Finland. Customer's words: \"This branch is the worst of all kfc in Finland!\" (stars: 1, date: 2026-08-19)\n[11] The customer's chicken at this KFC was not raw. Customer's words: \"our chicken wasnt raw\" (stars: 4, date: 2026-04-12)\n[67] The Crunch burger at this KFC was just 2 nuggets in a bun. Customer's words: \"they provided 2 nuggets in a bun and called it Crunch burger!\" (stars: 1, date: 2026-02-27)\n[68] The Crunch burger at this KFC is worse than the one at the KFC in Tripla mall, which had actual fillet in it. Customer's words: \"The crunch burger I've had in Tripla mall had some fillet in it\" / \"they provided 2 nuggets in a bun and called it Crunch burger!\" (stars: 1, date: 2026-02-27)\n[69] The fries at this KFC are awful. Customer's words: \"The fries are awful\" (stars: 1, date: 2026-02-27)\n[109] The customer got great service from Abiral at this KFC. Customer's words: \"Thank you so much Abiral for the great service\" (stars: 5, date: 2026-01-30)\n[138] This KFC gave the customer their worst food experience ever, and they will never come back. Customer's words: \"Worst food experience ever.\" / \"Never again\" (stars: 1, date: 2026-02-03)": {
+  "labels": [
+   {
+    "id": 6,
+    "label": "no"
+   },
+   {
+    "id": 11,
+    "label": "no"
+   },
+   {
+    "id": 67,
+    "label": "no"
+   },
+   {
+    "id": 68,
+    "label": "no"
+   },
+   {
+    "id": 69,
+    "label": null
+   }
+  ]
+ },
+ "Question: Kohdellaanko lapsia hyvin?\n\nOpinions:\n[100] The food at this KFC is fresh. Customer's words: \"Fresh food\" (stars: 5, date: 2025-07-10)\n[129] The food at this KFC is good. Customer's words: \"Food is Good\" (stars: 2, date: 2026-03-05)\n[132] The customer loves the energy at this KFC, which comes from the young staff, who are very real human beings and all enjoy working there. Customer's words: \"Oh my god I love the energy here, the staff and young teenagers.\" / \"Very real human beings and they all enjoy here\" (stars: 5, date: 2026-02-07)\n[170] The customer finds the manager at this KFC excellent. Customer's words: \"Excellent Manager!\" (stars: 5, date: 2021-11-14)\n[172] The food at this KFC is very tasty. Customer's words: \"the food is very tasty\" (stars: 5, date: 2021-11-14)\n[241] The customer's son loved the food at this KFC. Customer's words: \"my boy loved it\" (stars: 2, date: 2022-02-13)\n[356] At times the employees at this KFC do not take care of the people waiting in line to let them in. Customer's words: \"not even taking care of people who wait in line to let them in at times\" (stars: 2, date: 2022-01-14)\n[422] The cleaning at this KFC is very bad and slow. Customer's words: \"the cleaning is so bad and slow\" (stars: 3, date: 2022-05-27)\n[464] The burgers at this KFC are tasty. Customer's words: \"Tasty\" / \"burgers\" (stars: 4, date: 2022-03-06)\n[509] The hot wings at this KFC are not really spicy, which the customer notes makes them child-friendly. Customer's words: \"Hot wings aren't really spicy which is child-friendly\" (stars: 2, date: 2021-11-18)\n[518] The food at this KFC is good. Customer's words: \"Food is good\" (stars: 3, date: 2022-06-17)\n[549] This KFC seriously needs more staff working. Customer's words: \"seriously needs more staff working\" (stars: 2, date: 2022-02-15)\n[564] The burgers at this KFC are good. Customer's words: \"burgers\" / \"good\" (stars: 4, date: 2025-01-05)\n[569] The chicken at this KFC is okay. Customer's words: \"Chicken is okay\" (stars: 3, date: 2021-11-23)\n[582] The prices at this KFC are reasonable. Customer's words: \"Reasonable prices.\" (stars: 5, date: 2022-02-05)\n[584] The customer's order came quickly. Customer's words: \"My order came quickly.\" (stars: 5, date: 2022-02-05)\n[585] Everything was well at this KFC. Customer's words: \"All well.\" (stars: 5, date: 2022-02-05)\n[634] The food at this KFC is good. Customer's words: \"good\" (stars: 5, date: 2024-07-08)\n[682] The food at this KFC is finger licking good. Customer's words: \"Finger licking good\" (stars: 5, date: 2022-03-13)\n[759] This KFC is too crowded. Customer's words: \"Too crowd though.\" (stars: 5, date: 2022-04-29)\n[775] The food at this KFC is good. Customer's words: \"good food\" (stars: 4, date: 2022-10-12)\n[788] There are too many small children at this KFC. Customer's words: \"Too many small children\" (stars: 4, date: 2023-12-30)\n[789] The food at this KFC is good. Customer's words: \"Food good\" (stars: 4, date: 2023-12-30)": {
+  "labels": [
+   {
+    "id": 100,
+    "label": "no"
+   },
+   {
+    "id": 129,
+    "label": "no"
+   },
+   {
+    "id": 132,
+    "label": "no"
+   },
+   {
+    "id": 170,
+    "label": "no"
+   },
+   {
+    "id": 172,
+    "label": "no"
+   },
+   {
+    "id": 241,
+    "label": "yes"
+   },
+   {
+    "id": 356,
+    "label": "no"
+   },
+   {
+    "id": 422,
+    "label": "no"
+   },
+   {
+    "id": 464,
+    "label": "no"
+   },
+   {
+    "id": 509,
+    "label": "y"
+   }
+  ]
+ },
+ "Question: How many staff are employed at this location?\n\nOpinions:\n[140] The system at this KFC is chaotic. Customer's words: \"Their system is chaotic\" (stars: 1, date: 2025-01-12)\n[168] The people at this KFC are extraordinarily nice. Customer's words: \"people are extraordinary nice\" (stars: 5, date: 2024-01-19)\n[242] This KFC's one big issue is that it lacks staff to deal with the demand, and the customer says it needs to hire more people. Customer's words: \"The one big issue is the lack of staff\" / \"they really need to hire people to be able to deal with the demand\" (stars: 2, date: 2022-02-13)\n[252] The staff at this newly opened KFC worked at a peaceful pace and were not fast enough to handle the customer load compared with McDonald's or Burger King, even though more staff were working than at McDonald's; the customer thinks the staff and management are not prepared for the opening rush, which KFC should have experience with. Customer's words: \"we think the rush of newly opening are not handled well in this shop\" / \"I saw more staff than McDonald's are working, at a peaceful pace, not fast enough to handle the load of customer we saw, in comparison with McDonald's or Burger King\" / \"KFC should have experience with this opening rush. But I think at least here, the staff and the management is not prepared yet.\" (stars: 1, date: 2021-11-21)\n[339] This KFC has too many kitchen staff but low efficiency compared with its competition: one girl stood at the payment counter with nothing to do because everyone paid at the vending machines, and the customer thinks she could be given more tasks. Customer's words: \"Too many kitchen staffs (comparing with its competition) but low efficiency\" / \"There was one girl standing in the payment counter with nothing to do because everybody paid at the vending machine\" / \"actually they could assign this girl more tasks, not just standing there\" (stars: 1, date: 2021-11-21)\n[357] The management at this KFC is embarrassingly unprofessional compared with how other fast food chains are managed. Customer's words: \"They really need to look at how other fast food chains are managed because this was embarassingly unprofessional.\" (stars: 2, date: 2022-01-14)\n[453] The customer believes the kitchen staff at this KFC are much slower than KFC's service in the UK, and that waiting times and queues would be shorter if the kitchen staff sped up. Customer's words: \"If the kitchen staff sped up.\" / \"Half as fast as the service in the 🇬🇧 UK, the waiting times and cues would be shorter.\" (stars: 2, date: 2022-01-08)\n[465] This KFC gets quite crowded, which the customer thinks is because there are so few locations in Finland. Customer's words: \"Due to so few locations in Finland\" / \"the restaurant gets quite crowded\" (stars: 4, date: 2022-03-06)\n[466] Orders at this KFC take a while to complete, which the customer thinks is because there are so few locations in Finland. Customer's words: \"Due to so few locations in Finland\" / \"orders take a while to complete\" (stars: 4, date: 2022-03-06)\n[544] The staff at this KFC mostly stood around and chatted instead of working. Customer's words: \"Staff mostly just stood around and chatted\" (stars: 2, date: 2022-03-03)\n[589] Staff quit this KFC a lot. Customer's words: \"The ppl quit a lot.\" (stars: 4, date: 2022-03-25)\n[615] The staff at this KFC are now rude and unprofessional. Customer's words: \"now the staff is rude and unprofessional\" (stars: 1, date: 2022-03-25)\n[788] There are too many small children at this KFC. Customer's words: \"Too many small children\" (stars: 4, date: 2023-12-30)": {
+  "labels": [
+   {
+    "id": 140,
+    "label": "no"
+   },
+   {
+    "id": 168,
+    "label": "no"
+   },
+   {
+    "id": null
+   }
+  ]
+ }
+}

@@ -42,6 +42,15 @@ def test_an_empty_answer_is_tried_again():
     assert sent["max_tokens"] == 99 and sent["temperature"] == 0
 
 
+def test_a_schema_asks_for_that_shape_and_none_for_any_json():
+    client = FakeClient(['{"a": 1}', '{"a": 1}'])
+    schema = {"name": "s", "strict": True, "schema": {"type": "object"}}
+    chat_json(client, "m", [], schema=schema)
+    chat_json(client, "m", [])
+    assert client.calls[0]["response_format"] == {"type": "json_schema", "json_schema": schema}
+    assert client.calls[1]["response_format"] == {"type": "json_object"}
+
+
 def test_no_answer_after_all_tries_gives_none():
     answer, use, problems = chat_json(FakeClient(["not json", "still not"]), "m", [])
     assert answer is None and len(problems) == 2
@@ -72,3 +81,32 @@ def test_saved_answers_survive_a_restart(tmp_path):
     first = SavedAnswers(path)
     first.fill(["x"], lambda k: ({"v": 1}, []))
     assert SavedAnswers(path) == {"x": {"v": 1}}
+
+
+def test_cost_meter_waits_until_the_usage_stops_moving(monkeypatch):
+    from kfc_absa import llm
+    readings = iter([1.0, 1.0, 1.1, 1.25, 1.25])     # before; not updated yet; updated in two parts; then the same
+    monkeypatch.setattr(llm, "offline", lambda: False)
+    monkeypatch.setattr(llm, "credits_used", lambda: next(readings))
+    monkeypatch.setattr(llm.time, "sleep", lambda seconds: None)
+    with llm.CostMeter() as meter:
+        pass
+    assert meter.cost == 0.25
+
+
+def test_cost_meter_gives_up_after_six_checks(monkeypatch):
+    from kfc_absa import llm
+    monkeypatch.setattr(llm, "offline", lambda: False)
+    monkeypatch.setattr(llm, "credits_used", lambda: 1.0)
+    waits = []
+    monkeypatch.setattr(llm.time, "sleep", waits.append)
+    with llm.CostMeter() as meter:
+        pass
+    assert meter.cost == 0 and len(waits) == 6
+
+
+def test_a_seed_is_sent_only_when_given():
+    client = FakeClient(['{"a": 1}', '{"a": 1}'])
+    chat_json(client, "m", [], seed=7)
+    chat_json(client, "m", [])
+    assert client.calls[0]["seed"] == 7 and "seed" not in client.calls[1]
