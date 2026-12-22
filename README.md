@@ -58,15 +58,16 @@ SerpApi ──> reviews.csv ──> LLM extraction (prompt v14) ──> opinions
 
 ```
 docs/               project story, evaluation report, labelling rules, references
-notebooks/          9 main notebooks, one per step (guide: notebooks/README.md); earlier attempts are on the history branch
+notebooks/          11 main notebooks, one per step (guide: notebooks/README.md); earlier attempts are on the history branch
 src/kfc_absa/       the pipeline as tested modules: scraping, cleaning, language, prompts, llm (model calls, cost, offline mode),
-                    extraction, review_counts, scoring, judge, database, text_to_sql, rag_search, search_filters, elastic, rag_answer
+                    extraction, review_counts, scoring, judge, database, text_to_sql, rag_search, search_filters, elastic, rag_answer,
+                    rag_eval, planner (filters set by a model), cache (Redis), router (which path answers a question)
 semantic/           the text-to-SQL guide (semantic layer) and checked example queries
 scripts/            run_scrape.py, run_clean.py, make_rules_eval_report.py
 tests/              pytest tests for src/
 data/               processed reviews, labels, and saved model answers (guide: data/README.md)
 experiments/        the browser-scraper test, kept as evidence
-docker-compose.yml  Elasticsearch, the search engine for RAG
+docker-compose.yml  Elasticsearch, the search engine for RAG, and Redis, the cache for the planner and the router
 ```
 
 Every number in the docs comes from a saved notebook with its outputs. Model answers are cached in `data/interim/`, so the notebooks re-run without new API calls.
@@ -78,8 +79,8 @@ Set `KFC_ABSA_OFFLINE=1` to re-run them with no model calls at all: a missing an
 python -m venv .venv
 .venv\Scripts\activate          # Windows; on macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-docker compose up -d            # Elasticsearch on localhost:9200, for RAG (notebook 08); needs Docker
-pytest                          # the Elasticsearch tests are skipped when it is not running
+docker compose up -d            # Elasticsearch on localhost:9200 (RAG, notebook 08) and Redis on localhost:6379 (cache, notebook 10); needs Docker
+pytest                          # the Elasticsearch and Redis tests are skipped when they are not running
 ```
 
 API keys go in a `.env` file (never committed): `SERP_API_KEY` (scraping), `OPENROUTER_API_KEY` (models), `GROQ_API_KEY` (older notebooks).
@@ -108,7 +109,7 @@ python scripts/make_rules_eval_report.py  # rebuild the evaluation report from s
       a written answer where every point has its opinion ids and a reason (notebook 08)
 - [x] RAG test questions: 34 questions, 18 held out, and 48 written by another AI as different people who might ask; they chose BGE-M3, MMR off, no minimum score, 20 opinions and answer prompt v3 (notebook 09)
 - [x] BGE-M3 vectors stored in SQLite and Elasticsearch (notebooks 06, 08)
-- [ ] A router that picks text-to-SQL, RAG or both
+- [ ] A router that picks text-to-SQL, RAG, both or neither: built and unit-tested, not yet tested with the model (notebook 11)
 - [ ] A small app to ask questions
 
 Papers and docs behind the design choices: [`docs/references.md`](docs/references.md).

@@ -1,6 +1,6 @@
 # Notebooks
 
-Nine main notebooks, one per step of the pipeline. Read them in order. Each topic has one notebook; new work on a topic is added to
+Eleven main notebooks, one per step of the pipeline. Read them in order. Each topic has one notebook; new work on a topic is added to
 its notebook.
 
 | # | Notebook | What it does |
@@ -13,7 +13,9 @@ its notebook.
 | 06 | [`06_build_database`](06_build_database.ipynb) | The SQLite database: reviews, opinions, topics, a vector per opinion and a keyword index, checked against the source files ($0) |
 | 07 | [`07_text_to_sql`](07_text_to_sql.ipynb) | Questions in plain English turned into safe SQL. The prompt and the 13 test questions with correct answers; the model run is not done yet |
 | 08 | [`08_rag_search`](08_rag_search.ipynb) | Search the opinions, built one step at a time: keyword search (BM25), vector search, merge (RRF), reranker, Elasticsearch, MMR, filters, the written answer with citations |
-| 09 | [`09_rag_eval`](09_rag_eval.ipynb) | Test questions for RAG: 34 questions with AI labels checked by me, search setups scored (recall), answer prompts compared and graded, then prompt v3 on 18 held-out questions and 48 questions written by another AI ($0.317 in all) |
+| 09 | [`09_rag_eval`](09_rag_eval.ipynb) | Test questions for RAG: 34 questions with AI labels checked by me, search setups scored (recall), answer prompts compared and graded, then prompt v3 on 18 held-out questions and 48 questions written by another AI, and the test of how many opinions the reranker reads ($0.363 in all) |
+| 10 | [`10_planner`](10_planner.ipynb) | The planner: a model sets the search filters from the question. Filters checked by code, tested on the 100 RAG questions (more right opinions in the final 20: 1099 vs 829 with no filter), a narrow topic dropped, a second rule tried and not taken, thinking level low (3 times faster), and a Redis cache so the same question always gets the same filters |
+| 11 | [`11_router`](11_router.ipynb) | The router: a model picks the path for each question (opinions, numbers, both or neither) with a reason. One "both" example: text-to-SQL counts, the search finds what customers said, and the two answers are shown together. Built, not yet run with the model |
 
 Every notebook is saved with its outputs, including the cost of its real run. Model answers are cached in `data/interim/`, so a re-run
 makes no new API calls (and shows $0 spent).
