@@ -1,5 +1,7 @@
 # Text-to-SQL test set. Each question has the correct SQL, written by hand. Running it gives the correct answer.
 # ordered: true means the order of the rows is part of the answer.
+# Question 3 counts reviews, each review once (2026-12-22): it follows the percentage rule in docs/progress.md, Decisions
+# (2026-12-08). Before, it counted opinions: 73.0% (146 of 200 opinions); now 74.0% (94 of 127 reviews).
 # sql: null means the data cannot answer the question; the right response is to say so.
 
 - id: 1
@@ -15,8 +17,8 @@
 - id: 3
   question: What share of Service opinions are negative?
   sql: |
-    SELECT ROUND(100.0 * SUM(o.sentiment = 'negative') / COUNT(*), 1)
-    FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE t.topic = 'Service'
+    SELECT ROUND(100.0 * COUNT(DISTINCT CASE WHEN o.sentiment = 'negative' THEN o.review_id END) / COUNT(DISTINCT o.review_id), 1)
+    FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Service'
 
 - id: 4
   question: Which topic do people praise most?

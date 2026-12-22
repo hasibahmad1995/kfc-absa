@@ -220,8 +220,40 @@ Yunfan Gao et al. 2023. [arXiv:2312.10997](https://arxiv.org/abs/2312.10997) · 
 **Dissecting Agentic RAG: A Component Ablation for Multi-Hop QA with a Local 7B Model.** [arXiv:2606.21553](https://arxiv.org/abs/2606.21553) · Read: search summary
 - The question is split once at the start; the parts then run in order, each using what earlier parts found. Basis for passing SQL results (review ids) on to the RAG part.
 
+### The router (built in `router.py`, notebook 11)
 
-## Counting opinions for percentages (planned, text-to-SQL)
+The design (question type opinions / numbers / both / neither; SQL can back up an opinions answer) is the author's. The sources show that a model picking the path per question is a standard part.
+
+**LlamaIndex: router query engine and SQL router query engine.** [developers.llamaindex.ai](https://developers.llamaindex.ai/python/examples/query_engine/SQLRouterQueryEngine/) · Read: search summary
+- A model reads a short description of each path (a SQL engine, a vector index) and picks one; a multi selector can send one question to several paths. Basis for describing each path's strengths in the router prompt and for the "both" route.
+
+**Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity.** Soyeong Jeong et al., NAACL 2024. [arXiv:2403.14403](https://arxiv.org/abs/2403.14403) · Read: search summary
+- A small classifier sorts each question before retrieval (no retrieval, one step, many steps). Shows that sorting questions first and sending each to a different path is a studied method. Not copied: our routes are about the kind of answer (counts, opinions), not the number of steps.
+
+### Filters set by the model (built in `planner.py`, notebook 10)
+
+**LangChain: self-query retriever.** [python.langchain.com](https://python.langchain.com/docs/how_to/self_query) · Read: search summary
+- A model turns the question into a structured query: a search text plus filters on the stored fields, which the vector store then runs. The fields and their meaning are given to the model. Basis for reading the filter choices from the database and giving them to the planner.
+
+**LlamaIndex: auto-retrieval from a vector database.** [developers.llamaindex.ai](https://developers.llamaindex.ai/python/framework/integrations/vector_stores/elasticsearch_auto_retriever/) · Read: search summary
+- The model infers metadata filters and a query string from the question; either can be empty. The store is described to the model (what it holds, which filters it supports). Same idea; it supports letting a filter be empty when the question names none.
+
+### The same question, the same filters (built in `cache.py`, notebook 10, section 11)
+
+**Thinking Machines Lab (Horace He, 2025): Defeating Nondeterminism in LLM Inference.** [discussion with the link](https://community.openai.com/t/defeating-nondeterminism-in-llm-inference/1358623) · Read: search summary
+- At temperature 0 the answer can still change, because the provider runs requests in batches of changing size and the sums come out slightly different. The fix is on the provider's side (batch-invariant kernels). Explains why our planner changed about 1 in 4 filters between runs.
+
+**OpenAI cookbook: reproducible outputs with the seed parameter.** [developers.openai.com](https://developers.openai.com/cookbook/examples/reproducible_outputs_with_the_seed_parameter) · Read: search summary
+- A fixed seed makes outputs "mostly" the same, with no promise. OpenRouter lists `seed` for our model ([parameters](https://openrouter.ai/docs/api-reference/parameters)). Not used: a cache is sure.
+
+**Majority vote over repeated runs for extraction (arXiv 2604.13502, SDOH extraction from clinical notes).** [arxiv.org](https://arxiv.org/pdf/2604.13502) · Read: search summary
+- Asking three times and keeping the majority reduced run-to-run variation. Considered, not used: three times the cost, and the cache already gives the same filters.
+
+**Redis: what is semantic caching.** [redis.io](https://redis.io/blog/what-is-semantic-caching/) · Read: search summary
+- Caches for model replies are standard in production; a cache by meaning also matches reworded questions but can return a wrong answer when the threshold is loose. Basis for keeping our cache exact (same question text only).
+
+
+## Counting opinions for percentages (in the semantic layer since 2026-12-22, notebook 07)
 
 The rule, decided by the author: count each (review, aspect, sentiment) once. A review with 2 negative staff opinions counts as 1 negative; a review with 1 positive and 1 negative staff opinion counts as 1 positive and 1 negative. "% negative" for an aspect = negative counts / all counts of that aspect, so the parts add up to 100%. The sources below report per-topic sentiment and how often a topic comes up as two separate numbers; none of them states the once-per-review rule.
 

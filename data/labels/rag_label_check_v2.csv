@@ -1,0 +1,31 @@
+item,question,filter,opinion,author_label,author_note
+1,Why do customers love the new organic chicken?,,"The chickens at this KFC are uncooked, which the customer found out after first being surprised at how fast the food is served.",no,
+2,What do people like about this KFC?,,The food at this KFC tastes good.,yes,
+3,Why is the restaurant always full according to reviews?,,"For the second time, the customer's takeaway order from this KFC was missing items, which they only noticed after going home without checking, so they warn others to always check their order before leaving.",no,
+4,What do people say about the ordering machines?,,"An employee announced that the only machine that can prepare chicken at this KFC was broken, so the restaurant could not fulfill orders.",no,
+5,Did anyone get sick after eating here?,,The food at this KFC was good.,no,
+6,How did ratings change from 2024 to 2026?,reviews from 2024-01-01 to 2026-12-31,"This KFC gave the customer their worst food experience ever, and they will never come back.",no,
+7,What do people say about the ordering machines?,,"This KFC has too many kitchen staff but low efficiency compared with its competition: one girl stood at the payment counter with nothing to do because everyone paid at the vending machines, and the customer thinks she could be given more tasks.",no,
+8,Give me short positive quotes I could use in ads.,,This KFC is very good.,partly,Only one I got
+9,queue at peak times,,Collecting the customer's order at this KFC was delayed because of high demand.,yes,
+10,Is the food too expensive for what you get?,,"The child meal at this KFC costs 4 euro, which the customer felt was paying just for a paper toy.",unsure,Only child meal mentioned. I didn't understand if the overall food is expensive for what customers get
+11,happy customers chicken words,,"When the workers at this KFC noticed that the customer had been taking pictures, they started talking and laughing among themselves.",no,
+12,chicken freshness complaints,,The chicken at this KFC looked like it had been made at least 7 days ago.,yes,
+13,Give me examples of staff going out of their way.,,The staff at this KFC were not trained and prepared enough for situations with too many diners.,unsure,
+14,What do people say about the wings?,,"The hot wings at this KFC are not really spicy, which the customer notes makes them child-friendly.",yes,
+15,What complaints keep coming up across many reviews?,,The customer had a problem with their receipt at this KFC.,partly,Only one opinion. I don't know about other complaints
+16,Give me short positive quotes I could use in ads.,,The workers at this KFC were especially good.,yes,This is only one opinion but I need most of them if not all
+17,What is the best thing to order here?,,The food at this KFC is good.,yes,
+18,What do reviews say about staff listening to requests?,,"The customer service at this KFC was ok, though the customer thinks it could be improved.",yes,
+19,what do customers say they would come back for,,The customer found this KFC very good.,unsure,Unsure if they'd come back from the opinion
+20,staff freindliness reviews,,The staff at the desk at this KFC was not really helpful.,yes,
+21,Do low-rated reviews say anything good about the staff?,reviews with 2 stars or fewer,"The staff at this KFC are extremely dishonest, in the customer's view.",yes,
+22,What do people say about the staff's attitude?,,The staff at the desk at this KFC was not really helpful.,yes,
+23,What do people say about the wings?,,"The customer ordered Hot and Spicy Wings at this KFC but was given Crispy Strips, which are not wings; even the printed ticket showed the wrong item, and the customer puts it down to an error in the ordering machine.",unsure,It's a complaint about the hot wings but it includes other things too. The question is vague
+24,"Are there repeated cleanliness complaints, and what do they point to?",,The customer tells others not to go to this KFC unless they have an entire day to waste and want to test how stressed they can get.,no,
+25,Is the food too expensive for what you get?,,The food at this KFC is of average quality.,partly,We know the food is avg quality but we don't know if it's expensive
+26,Do low-rated reviews say anything good about the staff?,reviews with 2 stars or fewer,"When the customer asked about the burger, the staff did not even check it in the box, because the customer believes they knew what they had done.",unsure,"It didn't talk good about staffs, so, it's No but it talked about staffs, so, it's yes. I am unsure."
+27,What do people say about the seating and the dining area?,,The food at this KFC is good.,no,
+28,Mitä ihmiset sanovat hinnoista?,,"The customer says that with 5 people working and only 6 orders to make, it can't take 45 minutes to receive food at this KFC, so it is too slow to be called fast food and should rebrand if it can't keep quick.",no,
+29,Mitä ihmiset sanovat palvelusta?,,The customer calls the service at this KFC a scam with zero customer service.,yes,
+30,What do people say about the staff's attitude?,,The service from the staff member Elle at this KFC was very good and respectful.,yes,But it talks about only one staff.

@@ -44,7 +44,8 @@ rules:
     then compute over them, so a review is not counted twice.
   - Use topic names exactly as they are written in the topic list.
   - Get the year of a review with substr(date, 1, 4).
-  - Round averages to 2 decimals. Give shares as percentages from 0 to 100, rounded to 1 decimal.
+  - Round averages to 2 decimals. Give shares as percentages from 0 to 100, rounded to 1 decimal, and give the count of
+    reviews the share is made of next to it.
 
 terms:
   opinion count for a topic: The number of rows in opinion_topics with that topic.
@@ -55,4 +56,6 @@ terms:
   share of reviews with a bad experience with a topic: >
     Reviews with at least one negative opinion on that topic, divided by all reviews, as a percentage.
   share of a topic's opinions with a sentiment: >
-    Opinions with that topic and sentiment, divided by all opinions with that topic, as a percentage.
+    Counted by reviews, each review once: reviews with at least one opinion with that topic and sentiment, divided by
+    reviews with at least one opinion with that topic, as a percentage. A review with a positive and a negative opinion on the
+    topic counts once as positive and once as negative, so one review with two complaints counts once.

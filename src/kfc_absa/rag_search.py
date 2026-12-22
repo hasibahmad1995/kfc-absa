@@ -123,7 +123,8 @@ def hybrid_search(con, question, embed, k=10, depth=DEPTH, rrf_k=RRF_K, filters=
 
 
 RERANK_MODEL = "BAAI/bge-reranker-v2-m3"
-CANDIDATES = 30     # how many hybrid results the reranker reads
+CANDIDATES = 50     # how many hybrid results the reranker reads. 50, not 30: more right opinions reach the answer step, and 100 was
+                    # not clearly better than 50 (notebook 09, section 13). Notebooks 08 and 09 keep 30 for their earlier results
 ANSWER_K = 20       # how many opinions the answer step gets. 20, not 10: the answers cite many more right opinions (notebook 09)
 
 

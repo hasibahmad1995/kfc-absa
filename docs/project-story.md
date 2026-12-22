@@ -226,6 +226,8 @@ This rule is in code with tests (`src/kfc_absa/review_counts.py`).
 
 **Test questions.** 13 questions, each with SQL I checked by hand. None of them is also an example in the prompt.
 
+**Percentages count reviews.** The rule I set earlier: count each review once per topic and feeling, so one customer who complains twice counts once. The definition the model reads still counted opinions, and so did the correct SQL of one test question. Both now count reviews: "What share of Service opinions are negative?" went from 73.0% (146 of 200 opinions) to 74.0% (94 of 127 reviews) [notebook 07].
+
 **Not done yet.** The model has not answered the test questions yet (no paid run).
 
 ---
@@ -299,12 +301,28 @@ v3 stays because it is not worse and every claim shows its reason.
 Most claims that went too far came from "most" and ranking questions. They need counting, so the planner will send them to text-to-SQL.
 
 One more lesson: the AI grader is not a reliable judge of "is every sentence backed?". It saw only the opinions an answer cited at first, so it flagged true sentences about the others; even with all the opinions it disagreed with a second check on 7 of 16 answers. Its "claims too much" flags held up, so the decisions rest on those and on code checks.
-All testing in notebook 09 cost $0.317 [notebook 09, section 12].
+The RAG tests in notebook 09 cost $0.317; with the candidates test below, $0.363 [notebook 09, section 12].
 
 **Switching to BGE-M3.** The database and the Elasticsearch index now hold BGE-M3 vectors. SQLite and Elasticsearch still give the same top 10 [notebook 08].
 The MiniLM vectors are kept, so the earlier MiniLM steps re-run with the same results.
 
-**Not done yet.** The planner that sets filters from the question.
+**How many opinions the reranker reads.** The search hands its top 30 to the reranker, which keeps the best 20 for the answer.
+I asked where 30 came from: it was set early, when the answer got only 10 opinions, and never tested.
+So 20, 30, 50 and 100 were compared on 71 questions: how many right opinions reach the final 20.
+Opinions that only the bigger sizes bring in had no labels at first, which made the bigger sizes look worse; they were labelled before the comparison.
+50 brought 701 right opinions against 667 for 30 (+34, 95% range +1 to +66). 100 was not clearly better than 50 (range -5 to +42).
+The rule: take the smallest size that is clearly better than the one below it, so 50.
+I checked 30 of the new labels blind and agreed on 19 of the 22 I could decide. All 3 disagreements were the labeller saying "yes", so the real gain is likely a bit smaller [notebook 09, section 13].
+The reranker now runs on my laptop's graphics card: 50 candidates take under half a second.
+
+**The planner: a model sets the filters.** Until now the filters were set by hand. I asked why they were not set by an AI from the question. The planner reads the filter choices from the database (topics, feelings, stars, dates), a model picks filters in a fixed reply shape, and code drops any filter whose words are not in the question [notebook 10].
+Tested on the 100 RAG questions, the first count looked like a tie (790 against 784 right opinions in the final 20). But the filtered searches had found many opinions nobody had labelled, and those counted as wrong. After labelling them, filters gave 1099 right opinions against 829 with no filter (+270, 95% range +200 to +344).
+Two causes made some questions worse. A topic can be narrower than the question: "Was the delivery late?" got the topic Delivery & takeout, which holds 4 opinions. Now, if a filter leaves fewer than 20 opinions (the number the answer reads), the topic is dropped and date, stars and feeling stay. The other cause is a feeling filter on a "was it good or bad?" question. A rule against it was tried and not taken: it was applied wrongly and gave fewer right opinions.
+I asked why the model thinks before it answers, since thinking costs time. This model cannot turn thinking off, so "low" was compared with the default "max": the same right opinions, about 3 times faster (2.0 against 6.4 seconds per question).
+The same test showed that the planner gives different filters on about 1 in 4 questions when the same prompt runs again, even at temperature 0. A seed or a majority vote would only reduce this. I asked why not simply cache, so the replies are now saved in Redis: the same question always gets the same filters, with no model call.
+I also worried that we were tuning everything on the same 100 questions. So these checks only show that each fix does what it should; one final test on new questions, after the whole question path is built, decides.
+
+**The router: which path answers a question.** My design: a question can need opinions, numbers, both, or neither, and SQL can back up an opinions answer even when no number is asked. "In reviews from 2024, what service issues appear most?" needs both: "appear most" is a count, which the search cannot give because it returns only 20 opinions, and "what issues" needs what customers said. A model picks the route in a fixed reply shape with a reason; for "both", the database answer and the opinions answer are shown one after the other [notebook 11]. It is built and tested in code, but not yet run with the model. Each part gets its own test first: text-to-SQL on its 13 questions, the router on questions with the right route marked.
 
 ---
 
@@ -330,7 +348,7 @@ It is saved in the project history and can come back when the lock is fixed.
 | An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
 | A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL is built but not yet tested with the model [notebook 07] |
 | Search in Elasticsearch: keyword, vector (HNSW), merge, reranker, filters, a written answer with checked citations [notebook 08] | RAG tested on 34 + 18 questions, but labelled by an AI and checked by one person [notebook 09] |
-| Tests for all code, run with one command | The router (SQL, RAG or both) is not built |
+| Tests for all code, run with one command | The router (SQL, RAG, both or neither) is built but not yet run with the model [notebook 11] |
 
 ---
 
@@ -352,6 +370,6 @@ It is saved in the project history and can come back when the lock is fixed.
 
 ## Next
 
-1. A planner that splits a question into SQL and RAG parts, sets the filters, and asks me back when the question is unclear.
-2. Test questions for text-to-SQL.
+1. Test the router and text-to-SQL, each on its own.
+2. A decomposer that splits a question with several parts, query rewriting, and asking me back when a question is unclear.
 3. A pipeline that takes in new reviews, and an API to ask questions.
