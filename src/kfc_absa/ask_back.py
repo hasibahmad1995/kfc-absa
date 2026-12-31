@@ -138,7 +138,7 @@ def model_question_writer(model, log=None, system=None, message=None):
     def write_back(first, question, turns, topics):
         reply, use, problems = ask_structured(model, system or ASK_BACK_SYSTEM, message(first, question, turns, topics),
                                               ask_back_schema())
-        text = (reply or {}).get("question_back", "").strip() if isinstance(reply, dict) else ""
+        text = str(reply.get("question_back") or "").strip() if isinstance(reply, dict) else ""
         if log is not None:
             log.append({"step": "write_back", "use": use, "problems": problems})
         return text or FALLBACK_QUESTION_BACK
@@ -149,7 +149,7 @@ def model_rewriter(model, log=None):
     """rewrite(first, turns) -> one stand-alone question, by the model. A failed call keeps the question and adds the last reply."""
     def rewrite(first, turns):
         reply, use, problems = ask_structured(model, REWRITE_SYSTEM, rewrite_message(first, turns), rewrite_schema())
-        text = (reply or {}).get("question", "").strip() if isinstance(reply, dict) else ""
+        text = str(reply.get("question") or "").strip() if isinstance(reply, dict) else ""
         if log is not None:
             log.append({"step": "rewrite", "use": use, "problems": problems})
         return text or f"{first} ({turns[-1]['reply']})"

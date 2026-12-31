@@ -34,6 +34,8 @@ from kfc_absa.decomposer import EMPTY_ASK, MAX_PARTS, ask_decomposer, before_mod
 NO_ANSWER = "No answer was written for this question."
 STILL_UNCLEAR = "I still could not tell what this asks after {n} questions back. Please ask it again in other words."
 WAITS_FOR_ABOVE = "This waits for your answer to the question above."
+STILL_WAITING = "Not answered: it needs a part that is still unclear."
+NEEDS_MISSING = "Not answered: the part it needs has no answer."
 
 
 class FlowState(TypedDict, total=False):
@@ -81,7 +83,7 @@ def model_decompose(model, system, cache=None, log=None, check=None):
 def entry(d):
     """A decomposer.Done as plain values, for the graph's state: the checkpointer saves the state after every step, and the full
     answers hold tables (the found opinions, the SQL rows) that it cannot save."""
-    return {"question": d.question, "from_text": d.part.from_text, "ask_back": d.part.ask_back, "needs": d.part.needs,
+    return {"question": d.part.question, "from_text": d.part.from_text, "ask_back": d.part.ask_back, "needs": d.part.needs,
             "ran": d.result is not None, "text": getattr(d.result, "text", "") if d.result is not None else "", "note": d.note}
 
 
@@ -106,18 +108,20 @@ def join(split, done, asks, max_asks=MAX_ASKS):
         elif e["ask_back"]:
             body = e["ask_back"] if asking else STILL_UNCLEAR.format(n=max_asks)
             blocks.append((f'About "{e["from_text"]}":', body))
+        elif e["note"].startswith("waits"):
+            blocks.append((f'About "{e["from_text"]}":', WAITS_FOR_ABOVE if asking else STILL_WAITING))
         else:
-            blocks.append((f'About "{e["from_text"]}":', WAITS_FOR_ABOVE if asking else e["note"]))
+            blocks.append((f'About "{e["from_text"]}":', NEEDS_MISSING))
     if len(blocks) == 1 and done[0]["ran"] and not split.not_answered:
         return blocks[0][1]
     text = "\n\n".join(f"{head}\n{body}" for head, body in blocks)
     if split.not_answered:
-        cut = "; ".join(f'"{p.from_text}"' for p in split.not_answered)
+        cut = "; ".join(f'"{q}"' for q in split.not_answered)   # check_parts() keeps the cut questions as text
         text += f"\n\nNot answered (at most {MAX_PARTS} questions per message): {cut}"
     return text
 
 
-def build_flow(decompose, answer_one, fill, rewrite, max_asks=MAX_ASKS, checkpointer=None, on_answer=None):
+def build_flow(decompose, answer_one, fill, rewrite, max_asks=MAX_ASKS, checkpointer=None, on_answer=None, rewrite_from="words"):
     """The compiled LangGraph flow. decompose(message, history) -> decomposer.Split (model_decompose()); answer_one(question) -> an
     object with .text (router.answer()); fill(question, earlier_question, earlier_text) -> question; rewrite(first, turns) -> one
     question (ask_back.model_rewriter()).
@@ -125,6 +129,8 @@ def build_flow(decompose, answer_one, fill, rewrite, max_asks=MAX_ASKS, checkpoi
     asked, the result has "__interrupt__": its [0].value["reply"] is shown to the user; resume with
     app.invoke(Command(resume=the user's reply), config). Otherwise result["reply"] is the reply. The next message on the same
     thread is a new turn with the chat's history.
+    rewrite_from: "words" (default) joins the user's reply with the user's own words for the part, so a guess in the model's
+    rewrite (the rewrite check's reason to ask) is not carried on; "question" uses the rewritten part (notebook 14's saved runs).
     on_answer(done): called with each decomposer.Done that ran, with its full answer (router.Routed: the SQL rows, the opinions
     found, the cited ids), for tests and tracing; the state keeps only entry()."""
     from langgraph.checkpoint.memory import InMemorySaver
@@ -147,7 +153,7 @@ def build_flow(decompose, answer_one, fill, rewrite, max_asks=MAX_ASKS, checkpoi
             for d in done:
                 if d.result is not None:
                     on_answer(d)
-        answered = [d.question for d in done if d.result is not None]
+        answered = [d.part.question for d in done if d.result is not None]   # not the filled-in text with an earlier answer
         return {"done": [entry(d) for d in done], "history": state.get("history", []) + answered,
                 "log": state["log"] + [{"step": "run", "answered": answered,
                                         "waiting": [d.part.from_text for d in done if d.result is None]}]}
@@ -172,7 +178,7 @@ def build_flow(decompose, answer_one, fill, rewrite, max_asks=MAX_ASKS, checkpoi
                 if e["ran"]:
                     continue
                 if e["ask_back"]:
-                    first = e["question"] or e["from_text"]
+                    first = (e["from_text"] if rewrite_from == "words" else e["question"]) or e["question"] or e["from_text"]
                     waiting.append(rewrite(first, [{"asked": e["ask_back"], "reply": user_reply}]))
                 else:
                     waiting.append(e["question"])       # a part that needed an unclear part; the decomposer marks "needs" again

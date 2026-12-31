@@ -57,6 +57,7 @@ def test_keys_expire():
     assert store.expires == 2 * 24 * 3600
 
 
+@pytest.mark.slow
 def test_with_the_real_redis():
     try:
         client = cache.connect()

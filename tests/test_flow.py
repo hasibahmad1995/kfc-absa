@@ -59,14 +59,14 @@ def test_a_clear_part_runs_and_an_unclear_part_is_asked_back_then_answered_after
     m = "Is the chicken fresh? And how is it?"
     fakes = Fakes({m: Split(m, parts=[Part("Is the chicken fresh?", "Is the chicken fresh?"),
                                       Part("How is it?", "how is it", ask_back="What do you mean by 'it'?")]),
-                   "How is it? -> the service": Split("x", parts=[Part("How is the service?", "How is it? -> the service")])})
+                   "how is it -> the service": Split("x", parts=[Part("How is the service?", "how is it -> the service")])})
     app = flow(fakes)
     out = app.invoke({"message": m}, config())
     shown = out["__interrupt__"][0].value["reply"]
     assert "answer to Is the chicken fresh?" in shown and "About \"how is it\":\nWhat do you mean by 'it'?" in shown
     assert fakes.answered == ["Is the chicken fresh?"]                       # the unclear part did not run
     out = app.invoke(Command(resume="the service"), config())
-    assert fakes.rewrites == [("How is it?", [{"asked": "What do you mean by 'it'?", "reply": "the service"}])]
+    assert fakes.rewrites == [("how is it", [{"asked": "What do you mean by 'it'?", "reply": "the service"}])]   # the user's own words
     assert out["reply"] == "answer to How is the service?" and fakes.answered[-1] == "How is the service?"
 
 
@@ -105,7 +105,7 @@ def test_join_names_a_part_that_waits_for_an_unclear_part_and_the_parts_cut_off(
     from kfc_absa.decomposer import Done
     from kfc_absa.flow import entry
     split = Split("m", parts=[Part("Is it good?", "is it good", ask_back="What is 'it'?"), Part("Why?", "why", needs=1)],
-                  not_answered=[Part("Q6?", "q6")])
+                  not_answered=["q6"])                      # check_parts() keeps the cut questions as text
     done = [entry(Done(split.parts[0], "Is it good?", note="waits")), entry(Done(split.parts[1], "Why?", note="waits"))]
     text = join(split, done, asks=0)
     assert "What is 'it'?" in text and WAITS_FOR_ABOVE in text and 'Not answered (at most 5 questions per message): "q6"' in text
@@ -147,7 +147,7 @@ def test_full_answers_with_tables_stay_out_of_the_saved_state_and_go_to_on_answe
     table = pd.DataFrame({"opinion_id": [1], "opinion": ["good"]})
     full = lambda q: Routed(q, "both", "r", numbers=Result(q, rows=table), opinions=RagAnswer(q, "t", sources=table), text=f"answer to {q}")
     splits = {"m": Split("m", parts=[Part("A?", "a"), Part("B?", "b", ask_back="Which?")]),
-              "B? -> y": Split("B? -> y", parts=[Part("B y?", "B? -> y")])}
+              "b -> y": Split("b -> y", parts=[Part("B y?", "b -> y")])}
     got = []
     app = build_flow(lambda m, h: splits[m], full, fill_in_code, lambda f, t: f"{f} -> {t[-1]['reply']}", on_answer=got.append)
     with warnings.catch_warnings():
@@ -172,3 +172,68 @@ def test_model_decompose_runs_the_check_on_the_model_split(monkeypatch):
 
     out = model_decompose(None, "system", check=check)("hi", ["earlier"])
     assert seen == [("hi", ["earlier"])] and out.parts[0].ask_back == "Which?"
+
+
+# --- regression tests for the PR #11 review, and their borders
+
+def test_a_message_with_more_than_max_parts_names_the_cut_ones_without_crashing():
+    from kfc_absa.decomposer import MAX_PARTS, check_parts
+    asked = [f"Q{n}?" for n in range(1, MAX_PARTS + 3)]                 # 2 over the limit
+    reply = {"parts": [{"question": q, "from_text": q, "needs": None, "ask_back": None} for q in asked], "dropped": []}
+    split = check_parts(reply, " ".join(asked))
+    fakes = Fakes({"m": split})
+    out = flow(fakes).invoke({"message": "m"}, config())
+    assert f'"Q{MAX_PARTS + 1}?"; "Q{MAX_PARTS + 2}?"' in out["reply"] and len(fakes.answered) == MAX_PARTS
+
+
+def test_exactly_max_parts_cuts_nothing():
+    from kfc_absa.decomposer import MAX_PARTS, check_parts
+    asked = [f"Q{n}?" for n in range(1, MAX_PARTS + 1)]
+    reply = {"parts": [{"question": q, "from_text": q, "needs": None, "ask_back": None} for q in asked], "dropped": []}
+    out = flow(Fakes({"m": check_parts(reply, " ".join(asked))})).invoke({"message": "m"}, config())
+    assert "Not answered" not in out["reply"]
+
+
+def test_heading_and_history_keep_the_part_question_not_the_filled_in_answer():
+    m = "which topic has most complaints and what do people say about it"
+    fakes = Fakes({m: Split(m, parts=[Part("Which topic has the most complaints?", "which topic"),
+                                      Part("What do people say about that topic?", "what about it", needs=1)]),
+                   "next": Split("next", parts=[Part("Next?", "next")])})
+    app = flow(fakes)
+    out = app.invoke({"message": m}, config())
+    assert "What do people say about that topic?\nanswer to" in out["reply"]
+    assert "(The answer to the earlier question" not in out["reply"].split("\n")[3]     # the heading line of part 2
+    app.invoke({"message": "next"}, config())
+    assert fakes.histories[-1] == ["Which topic has the most complaints?", "What do people say about that topic?"]
+
+
+def test_a_part_whose_needed_part_has_no_answer_says_so_and_does_not_wait():
+    class Empty(Fakes):
+        def answer_one(self, question):
+            self.answered.append(question)
+            return Answer("")
+    m = "a and b"
+    fakes = Empty({m: Split(m, parts=[Part("A?", "a"), Part("B?", "b", needs=1)])})
+    out = flow(fakes).invoke({"message": m}, config())
+    from kfc_absa.flow import NEEDS_MISSING
+    assert "__interrupt__" not in out and NEEDS_MISSING in out["reply"] and WAITS_FOR_ABOVE not in out["reply"]
+
+
+def test_after_max_asks_a_part_that_needs_the_unclear_part_says_it_is_not_answered():
+    from kfc_absa.decomposer import Done
+    from kfc_absa.flow import STILL_WAITING, entry
+    split = Split("m", parts=[Part("Is it good?", "is it good", ask_back="What is 'it'?"), Part("Why?", "why", needs=1)])
+    done = [entry(Done(split.parts[0], "Is it good?", note="waits: it is unclear; the user is asked")),
+            entry(Done(split.parts[1], "Why?", note="waits: it needs part 1, which waits for the user"))]
+    text = join(split, done, asks=2, max_asks=2)
+    assert STILL_WAITING in text and "waits:" not in text
+
+
+def test_rewrite_from_question_keeps_the_old_behaviour_for_saved_runs():
+    m = "how is it"
+    fakes = Fakes({m: Split(m, parts=[Part("How is it?", "how is it", ask_back="What is 'it'?")]),
+                   "How is it? -> food": Split("x", parts=[Part("How is the food?", "food")])})
+    app = flow(fakes, rewrite_from="question")
+    app.invoke({"message": m}, config())
+    app.invoke(Command(resume="food"), config())
+    assert fakes.rewrites[0][0] == "How is it?"

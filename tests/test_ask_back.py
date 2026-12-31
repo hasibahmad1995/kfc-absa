@@ -228,3 +228,23 @@ def test_question_writer_sends_the_message_it_is_given():
     assert log[0]["problems"] == []
     model_question_writer(model, [], None)("q", "q", [], [("Food", 3)])
     assert model.seen[1] == [("system", ASK_BACK_SYSTEM), ("user", ask_back_message("q", "q", [], [("Food", 3)]))]
+
+
+class NullModel(FakeModel):
+    """A provider that breaks the schema: the field is there but null."""
+    def __init__(self, reply):
+        super().__init__()
+        self.reply = reply
+
+    def invoke(self, messages):
+        self.seen.append(messages)
+        return {"parsed": self.reply, "raw": None}
+
+
+def test_a_null_or_missing_field_falls_back_instead_of_crashing():
+    from kfc_absa.ask_back import FALLBACK_QUESTION_BACK, model_rewriter
+    for reply in ({"question_back": None}, {}, None, {"question_back": "   "}, {"question_back": 3}):
+        text = model_question_writer(NullModel(reply), [], None)("q", "q", [], [])
+        assert text == (FALLBACK_QUESTION_BACK if reply != {"question_back": 3} else "3")
+    for reply in ({"question": None}, {}, None, {"question": ""}):
+        assert model_rewriter(NullModel(reply))("is it ok", [{"asked": "Which?", "reply": "food"}]) == "is it ok (food)"

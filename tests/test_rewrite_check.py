@@ -76,3 +76,65 @@ def test_vote_check_failure_flags_nothing(monkeypatch):
     monkeypatch.setattr(rc, "ask_check", boom)
     split = Split("m", parts=[Part("q1", "a")])
     assert rc.vote_check(None, "sys")(split, "m", []).parts[0].ask_back is None
+
+
+# --- borders of the vote and the check
+
+A, N = {"added": ["x"], "ask_back": "What?"}, {"added": [], "ask_back": None}
+
+
+def test_majority_a_tie_is_not_flagged():
+    assert rc.flagged(rc.majority([A, A, N, N])) is None          # exactly half: not more than half
+    assert rc.flagged(rc.majority([A, A, A, N])) == "What?"        # just over half
+    assert rc.flagged(rc.majority([A, N])) is None
+
+
+def test_majority_of_one_and_of_none():
+    assert rc.flagged(rc.majority([A])) == "What?"
+    assert rc.flagged(rc.majority([N])) is None
+    assert rc.flagged(rc.majority([])) is None                     # no runs: nothing flagged
+
+
+def test_majority_keeps_the_first_flagged_question():
+    b = {"added": ["y"], "ask_back": "Which?"}
+    assert rc.flagged(rc.majority([N, b, A])) == "Which?"
+
+
+def test_flagged_with_a_blank_question_back_still_asks():
+    assert rc.flagged({"added": ["x"], "ask_back": "   "}) == "What exactly do you mean? Please say a bit more."
+    assert rc.flagged({"added": [""], "ask_back": None})           # a non-empty list counts, even with an empty item
+    assert rc.flagged({"ask_back": "x"}) is None                   # no "added" key: nothing added
+
+
+def test_others_of_one_part_is_empty():
+    assert rc.others_of(Split("m", parts=[Part("q", "a")]), 0) == []
+
+
+def test_vote_check_with_no_parts_makes_no_calls(monkeypatch):
+    calls = []
+    monkeypatch.setattr(rc, "ask_check", lambda *a: calls.append(a))
+    split = Split("m", parts=[])
+    assert rc.vote_check(None, "sys")(split, "m", []) is split and calls == []
+
+
+def test_vote_check_with_one_vote_and_with_an_even_number(monkeypatch):
+    replies = iter([A, A, N, N])
+    monkeypatch.setattr(rc, "ask_check", lambda *a: (next(replies), {}, []))
+    split = Split("m", parts=[Part("q", "a")])
+    assert rc.vote_check(None, "sys", votes=4)(split, "m", []).parts[0].ask_back is None    # 2 of 4: a tie
+    monkeypatch.setattr(rc, "ask_check", lambda *a: (A, {}, []))
+    assert rc.vote_check(None, "sys", votes=1)(split, "m", []).parts[0].ask_back == "What?"
+
+
+def test_vote_check_some_calls_fail(monkeypatch):
+    replies = iter([A, A, RuntimeError("down")])
+
+    def flaky(*a):
+        r = next(replies)
+        if isinstance(r, Exception):
+            raise r
+        return r, {}, []
+    monkeypatch.setattr(rc, "ask_check", flaky)
+    log = []
+    out = rc.vote_check(None, "sys", log=log)(Split("m", parts=[Part("q", "a")]), "m", [])
+    assert out.parts[0].ask_back == "What?" and any("the check failed" in p for e in log for p in e["problems"])

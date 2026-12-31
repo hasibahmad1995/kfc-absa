@@ -338,3 +338,10 @@ def test_schema_follows_the_prompt():
     from kfc_absa import decomposer as d
     assert d.schema_for(d.DECOMPOSER_SYSTEM_V7) == d.reply_schema_v6()
     assert d.schema_for(d.DECOMPOSER_SYSTEM_V5) == d.reply_schema()
+
+
+def test_a_template_without_restaurants_is_refused():
+    import pytest
+    with pytest.raises(ValueError):
+        d.decomposer_system({"Food": "the food"}, None, d.DECOMPOSER_SYSTEM_V7)
+    assert "Food" in d.decomposer_system({"Food": "the food"})          # no template: version 4, as before

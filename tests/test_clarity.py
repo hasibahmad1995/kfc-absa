@@ -32,6 +32,7 @@ def test_split_keeps_each_kind_in_both_halves():
     assert sorted(kinds[i] for i in test).count("vague") == 5
 
 
+@pytest.mark.slow
 def test_compare_runs_all_three_models_and_finds_an_easy_pattern():
     rng = np.random.default_rng(0)
     X = rng.normal(size=(80, 6))

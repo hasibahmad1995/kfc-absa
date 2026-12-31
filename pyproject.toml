@@ -10,3 +10,7 @@ requires-python = ">=3.10"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+# slow: needs Elasticsearch or Redis running, or trains models. While working: pytest -m "not slow"; before a commit: pytest
+markers = ["slow: needs a server (Elasticsearch, Redis) or trains models; skip with -m \"not slow\""]

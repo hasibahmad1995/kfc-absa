@@ -183,6 +183,8 @@ def decomposer_system(topics, restaurants=None, template=None):
     version 4 (kept for notebook 12)."""
     topic_list = "\n".join(f"- {t}: {d}" for t, d in topics.items())
     if restaurants is None:
+        if template is not None:
+            raise ValueError("template needs restaurants: only version 4 is built without them")
         return DECOMPOSER_SYSTEM_V4.format(topics=topic_list)
     return (template or DECOMPOSER_SYSTEM).format(topics=topic_list, restaurants=", ".join(restaurants))
 
