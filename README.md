@@ -38,7 +38,7 @@ The model's output (`data/interim/opinions_v14.csv`):
 | The customer's chicken was pink; the manager said it was the marinade, but the customer does not believe the marinade can go that deep into the chicken. | "chicken was pink", "told the manager they said it was the marinate", "but marinate cannot go that deep into the chicken", "NOT GOOD!!!" | Food, Food safety, Management | negative |
 | The customer has gotten pink chicken at this KFC more than once. | "This was not the first time me getting pink chicken" | Food, Food safety | negative |
 
-Each opinion reads on its own, without the review. That matters for the next step: storing the opinions and searching them one by one.
+Each opinion reads on its own, without the review. That matters for the later steps: storing the opinions and searching them one by one.
 
 ## How it works
 
@@ -98,24 +98,22 @@ python scripts/make_rules_eval_report.py  # rebuild the evaluation report from s
 - The reviewer's name is dropped. The raw API answer is not in the repo; `data/processed/reviews.csv` is.
 - **Test labels** (`data/labels/test_set_25.csv`) were first drafted with AI help, then reviewed and corrected by the author, who also set the labelling rules. The 22 blind test reviews were never used to tune the prompt.
 
-## Status and next steps
+## What it does
 
-- [x] Data collection and cleaning
-- [x] Opinion extraction on all 225 reviews (prompt v14)
-- [x] Evaluation against a baseline, with a checked AI judge
-- [x] Analysis kept at the topic level (attempts at finer detail are on the history branch)
-- [x] SQLite database: reviews, opinions, topics, opinion vectors and a keyword index (notebook 06)
-- [x] Text-to-SQL for counting questions: 13 of 13 test queries give the correct rows (notebook 07)
-- [x] RAG for "what do people say" questions: hybrid search on Elasticsearch (BM25 + HNSW vectors), merged by RRF, then a reranker;
+- Data collection and cleaning
+- Opinion extraction on all 225 reviews (prompt v14)
+- Evaluation against a baseline, with a checked AI judge
+- Analysis kept at the topic level (attempts at finer detail are on the history branch)
+- SQLite database: reviews, opinions, topics, opinion vectors and a keyword index (notebook 06)
+- Text-to-SQL for counting questions: 13 of 13 test queries give the correct rows (notebook 07)
+- RAG for "what do people say" questions: hybrid search on Elasticsearch (BM25 + HNSW vectors), merged by RRF, then a reranker;
       filters (topic, feeling, stars, date, review ids); MMR for diverse results is built and tested, off;
       a written answer where every point has its opinion ids and a reason (notebook 08)
-- [x] RAG test questions: 34 questions, 18 held out, and 48 written by another AI as different people who might ask; they chose BGE-M3, MMR off, no minimum score, 20 opinions and answer prompt v3 (notebook 09)
-- [x] BGE-M3 vectors stored in SQLite and Elasticsearch (notebooks 06, 08)
-- [x] A router that picks text-to-SQL, RAG, both or neither: 38 of 40 on new questions, with a safety net for "neither" (notebook 11)
-- [x] A decomposer that splits a message into stand-alone questions and asks back about unclear parts, plus a rewrite check
+- RAG test questions: 34 questions, 18 held out, and 48 written by another AI as different people who might ask; they chose BGE-M3, MMR off, no minimum score, 20 opinions and answer prompt v3 (notebook 09)
+- BGE-M3 vectors stored in SQLite and Elasticsearch (notebooks 06, 08)
+- A router that picks text-to-SQL, RAG, both or neither: 38 of 40 on new questions, with a safety net for "neither" (notebook 11)
+- A decomposer that splits a message into stand-alone questions and asks back about unclear parts, plus a rewrite check
       (3 runs, majority vote) so that nothing the user did not say is filled in (notebook 12)
-- [x] The whole question flow wired with LangGraph: split, route, answer, ask back, chat memory (notebook 14)
-- [ ] The final test of the whole system on new messages
-- [ ] A small app to ask questions
+- The whole question flow wired with LangGraph: split, route, answer, ask back, chat memory (notebook 14)
 
 Papers and docs behind the design choices: [`docs/references.md`](docs/references.md).
