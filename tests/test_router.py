@@ -57,14 +57,14 @@ def test_both_runs_both_paths_and_shows_both_parts():
 @pytest.mark.parametrize("route, expected", [("numbers", ["numbers"]), ("opinions", ["opinions"]), ("neither", []), (None, [])])
 def test_each_route_runs_only_its_paths(route, expected):
     calls, numbers, opinions = paths()
-    out = answer("q", route, "r", numbers, opinions)
+    out = answer("q", route, "r", numbers, opinions, search_neither=False)
     assert calls == expected
     assert (out.numbers is not None) == ("numbers" in expected) and (out.opinions is not None) == ("opinions" in expected)
 
 
 def test_neither_says_why_and_no_route_says_so():
     _, numbers, opinions = paths()
-    assert answer("q", "neither", "It asks about other restaurants.", numbers, opinions).text == (
+    assert answer("q", "neither", "It asks about other restaurants.", numbers, opinions, search_neither=False).text == (
         "The reviews cannot answer this question. It asks about other restaurants.")
     assert answer("q", None, "", numbers, opinions).text == router.NOT_ROUTED
 
@@ -75,5 +75,46 @@ def test_the_numbers_part_says_when_the_database_cannot_answer_or_failed():
 
 
 def test_the_cache_settings_change_with_the_prompt():
-    assert router.router_settings() == router.router_settings()
-    assert router.router_settings() != router.router_settings(system=router.router_system() + " ")
+    system = router.router_system(["Place A"])
+    assert router.router_settings(system) == router.router_settings(system)
+    assert router.router_settings(system) != router.router_settings(system + " ")
+
+
+def test_version_2_has_the_restaurant_names_and_the_judgment_rule_and_no_data_values():
+    assert router.ROUTER_SYSTEM == router.ROUTER_SYSTEM_V3
+    for word in ("KFC", "Itis", "Food", "Service", "2023", "one restaurant"):
+        assert word not in router.ROUTER_SYSTEM
+    system = router.router_system(["Place A", "Place B"])
+    assert "reviews of these restaurants: Place A, Place B." in system
+    assert "every question about how customers feel about something or how they judge it" in system
+    assert '"numbers": the question asks only for' in system and '"opinions": the question asks only what' in system
+
+
+def test_the_router_call_needs_the_prompt_built_from_the_data():
+    with pytest.raises(ValueError):
+        router.ask_router(None, "Is the food good?", None)
+
+
+def test_version_3_neither_never_guesses_what_the_reviews_hold():
+    v3 = router.ROUTER_SYSTEM_V3
+    assert "these reviews do not hold" not in v3 and "Never guess whether the" in v3
+    assert 'could be about the restaurants in any reading, do not pick "neither"' in v3
+    assert v3.replace(v3[v3.index('- "neither"'):v3.index("In \"reason\"")], "") == \
+        router.ROUTER_SYSTEM_V2.replace(router.ROUTER_SYSTEM_V2[router.ROUTER_SYSTEM_V2.index('- "neither"'):
+                                                                router.ROUTER_SYSTEM_V2.index("In \"reason\"")], "")
+
+
+def test_the_safety_net_searches_on_neither_and_shows_what_the_reviews_say():
+    calls, numbers, opinions = paths()
+    out = answer("q", "neither", "not about the restaurant", numbers, opinions)
+    assert calls == ["opinions"] and out.text == "Two customers waited long [5][9]."
+
+
+def test_the_safety_net_says_neither_when_the_reviews_hold_nothing():
+    calls = []
+
+    def nothing(q):
+        calls.append("opinions")
+        return Answer(q)                      # found=False
+    out = answer("q", "neither", "not about the restaurant", None, nothing)
+    assert calls == ["opinions"] and out.text == "The reviews cannot answer this question. not about the restaurant"

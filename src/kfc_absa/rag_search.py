@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 from kfc_absa import search_filters
-from kfc_absa.database import load_vectors, vectors_of
+from kfc_absa.database import vectors_of
 
 
 def keyword_query(question):

@@ -59,3 +59,8 @@ terms:
     Counted by reviews, each review once: reviews with at least one opinion with that topic and sentiment, divided by
     reviews with at least one opinion with that topic, as a percentage. A review with a positive and a negative opinion on the
     topic counts once as positive and once as negative, so one review with two complaints counts once.
+  sentiment split of a topic: >
+    Counted by reviews, each review in exactly one group, so the shares add up to 100%: reviews with positive but no negative
+    opinions on the topic, negative but no positive, both positive and negative, and only neutral. Each group's reviews divided
+    by the reviews that mention the topic, as a percentage. Use this whenever an answer gives the shares of more than one
+    feeling together, so no review is counted in two shares.

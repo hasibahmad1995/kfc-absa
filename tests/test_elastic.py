@@ -16,8 +16,8 @@ from kfc_absa.database import build_database, connect
 from kfc_absa.rag_search import filtered_ids, hybrid
 
 REVIEWS = pd.DataFrame([
-    {"id": 1, "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "x", "food": None, "service": None, "atmosphere": None},
-    {"id": 2, "rating": 5.0, "iso_date": "2026-02-07T12:00:00Z", "text": "y", "food": None, "service": None, "atmosphere": None},
+    {"id": 1, "restaurant": "Place A", "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "x", "food": None, "service": None, "atmosphere": None},
+    {"id": 2, "restaurant": "Place A", "rating": 5.0, "iso_date": "2026-02-07T12:00:00Z", "text": "y", "food": None, "service": None, "atmosphere": None},
 ])
 OPINIONS = pd.DataFrame([
     {"id": 1, "n": 1, "opinion": "The customer waited a long time for the food.", "evidence": ["we waited ages"], "sentiment": "negative", "aspects": ["Service"]},
@@ -99,34 +99,49 @@ def _server():
         return None
 
 
-@pytest.fixture
-def es_index(con):
+@pytest.fixture(scope="module")
+def es_con(tmp_path_factory):
+    """The same small database as con, built once for the file: the tests on the index only read it."""
+    path = tmp_path_factory.mktemp("es") / "t.db"
+    build_database(path, REVIEWS, OPINIONS, TOPICS, np.eye(3, dtype=np.float32), {"embedding_model": "made-up-model"})
+    c = connect(path)
+    yield c
+    c.close()
+
+
+@pytest.fixture(scope="module")
+def es_index(es_con):
+    """One test index for the whole file (building it takes about 2 s); every test that uses it only searches."""
     es = _server()
     if es is None:
         if os.environ.get("CI") == "true":
             pytest.fail("Elasticsearch should be running in CI (see .github/workflows/tests.yml)")
         pytest.skip("Elasticsearch is not running (docker compose up -d)")
     name = f"test-opinions-{uuid.uuid4().hex[:8]}"
-    count = elastic.build_index(es, con, index=name)
+    count = elastic.build_index(es, es_con, index=name)
     yield es, name, count
     es.indices.delete(index=name, ignore_unavailable=True)
 
 
+@pytest.mark.slow
 def test_every_opinion_is_loaded(es_index):
     es, name, count = es_index
     assert count == 3 and elastic.embedding_model(es, name) == "made-up-model"
 
 
+@pytest.mark.slow
 def test_word_forms_match_by_stem(es_index):
     es, name, _ = es_index
     assert elastic.keyword_search(es, "waiting", index=name)["opinion_id"].tolist() == [1]      # waiting ~ waited
 
 
+@pytest.mark.slow
 def test_quotes_are_searched_too(es_index):
     es, name, _ = es_index
     assert elastic.keyword_search(es, "wolt", index=name)["opinion_id"].tolist() == [3]
 
 
+@pytest.mark.slow
 def test_closest_meaning_comes_first(es_index):
     es, name, _ = es_index
     found = elastic.vector_search(es, "any question", FAKE_EMBED, index=name)
@@ -134,12 +149,14 @@ def test_closest_meaning_comes_first(es_index):
     assert found["score"].tolist() == pytest.approx([0.8, 0.6, 0.0], abs=1e-6)
 
 
+@pytest.mark.slow
 def test_hybrid_runs_on_elasticsearch(es_index):
     es, name, _ = es_index
     found = hybrid("burger", *elastic.searchers(es, FAKE_EMBED, index=name))
     assert found["opinion_id"].tolist()[0] == 2                         # found by both searches
 
 
+@pytest.mark.slow
 def test_a_separate_index_with_another_model(con):
     es = _server()
     if es is None:
@@ -155,6 +172,7 @@ def test_a_separate_index_with_another_model(con):
         es.indices.delete(index=name, ignore_unavailable=True)
 
 
+@pytest.mark.slow
 def test_vectors_come_back_in_the_asked_order(es_index):
     es, name, _ = es_index
     got = elastic.vectors(es, index=name)([3, 1])
@@ -167,6 +185,7 @@ FILTERS = [{"stars": (None, 2)}, {"topics": ["Service"]}, {"date": (None, "2026-
 
 
 @pytest.mark.parametrize("filters", FILTERS)
+@pytest.mark.slow
 def test_filters_keep_the_same_opinions_as_sqlite(es_index, con, filters):
     es, name, _ = es_index
     expected = filtered_ids(con, filters)
@@ -174,12 +193,14 @@ def test_filters_keep_the_same_opinions_as_sqlite(es_index, con, filters):
     assert sorted(found["opinion_id"]) == expected                     # vector search returns every opinion that passes
 
 
+@pytest.mark.slow
 def test_keyword_filter_on_elasticsearch(es_index):
     es, name, _ = es_index
     assert sorted(elastic.keyword_search(es, "late waited", index=name)["opinion_id"]) == [1, 3]
     assert elastic.keyword_search(es, "late waited", index=name, filters={"stars": (None, 2)})["opinion_id"].tolist() == [1]
 
 
+@pytest.mark.slow
 def test_vector_filter_runs_inside_the_knn_search(es_index):
     # Best without a filter is opinion 3. Filtering after a top-1 search would leave nothing; inside the search it gives opinion 2.
     es, name, _ = es_index

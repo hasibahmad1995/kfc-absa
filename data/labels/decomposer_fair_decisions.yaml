@@ -1,0 +1,18 @@
+# The author's calls where Qwen disagreed with the writer's expected answer (notebook 12, section 19; 2026-12-30).
+# Keys: the message number in the fair set. "expected": the answer to score against. "either_ask": asking back also counts as right.
+12:   # "how is it going"
+  expected: {parts: [], dropped: ["how is it going"], ask_back: false}
+  either_ask: true
+  why: "Qwen, but because it is an irrelevant, personal question, not small talk. Asking back is also fine, as long as the chat does not get stuck in greetings."
+15:   # "anything about service"
+  expected: writer
+  why: "DeepSeek: anything what?"
+20:   # staff friendliness, and the training needs those comments suggest
+  expected: {parts: [{question: "How do customers describe staff friendliness at KFC Itis?", needs: null, ask_back: false},
+                     {question: "What training needs do the reviews' comments about staff friendliness at KFC Itis suggest?", needs: 1, ask_back: false}],
+             dropped: [], ask_back: false}
+  why: "Qwen: the second question depends on the first ('those comments')."
+34:   # cold food; any food issues I should worry about
+  expected: writer
+  either_ask: true
+  why: "DeepSeek is right; Qwen is right too if it is answerable."

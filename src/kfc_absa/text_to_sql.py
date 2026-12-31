@@ -122,8 +122,30 @@ def run(con, sql, time_limit=TIME_LIMIT_S):
 
 # 6 and 7. The whole flow ------------------------------------------------------------------------------------------
 
-ANSWER_SYSTEM = """You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the
+ANSWER_SYSTEM_V1 = """You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the
 result. Write one or two short sentences. Return JSON only: {"answer": "..."}"""
+
+# v2 (2026-12-22): the author's rule, after two v1 sentences dropped part of the question (notebook 07, Part B).
+ANSWER_SYSTEM_V2 = """You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the
+result. Write one or two short sentences. Do not leave out any important keyword of the question. Return JSON only: {"answer": "..."}"""
+
+# v3 (2026-12-22): v2 did not fix them, so the message also carries the query (the author's call), and one rule says to use it.
+ANSWER_SYSTEM_V3 = """You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the
+result. Write one or two short sentences. The message also gives the query that made the result: say what it counted and every
+condition it sets. Return JSON only: {"answer": "..."}"""
+
+# v4 (2026-12-22): v3 kept every condition but described the query in database words ("joined to opinion_topics", "LIMIT 200").
+ANSWER_SYSTEM_V4 = """You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the
+result. Write one or two short sentences. The message also gives the query that made the result: use it to say exactly what was
+counted, with every condition it sets, in plain words. Do not describe the query itself. Return JSON only: {"answer": "..."}"""
+
+ANSWER_SYSTEM = ANSWER_SYSTEM_V4          # the default since 2026-12-22 (notebook 07, Part B)
+
+
+def answer_message(question, rows, sql=None):
+    """The user message of the answer step: the question, the query (only when `sql` is given) and at most 50 result rows as CSV."""
+    query = f"Query:\n{sql}\n\n" if sql else ""
+    return f"Question: {question}\n\n{query}Query result (CSV):\n{rows.head(50).to_csv(index=False)}"
 
 
 @dataclass
@@ -137,7 +159,8 @@ class Result:
     tries: list = field(default_factory=list)
 
 
-def answer_question(question, con, system, examples, ask, allowed_tables, write_answer=True):
+def answer_question(question, con, system, examples, ask, allowed_tables, write_answer=True, answer_system=ANSWER_SYSTEM,
+                    show_query=True):
     """Run the flow for one question. `ask(system, user)` returns the model's JSON as a dict (or None)."""
     res = Result(question)
     user = user_message(question, examples)
@@ -157,8 +180,7 @@ def answer_question(question, con, system, examples, ask, allowed_tables, write_
             res.error = f"{type(e).__name__}: {e}"
             user = f"{user}\n\nYour query:\n{sql}\nfailed with: {res.error}\nFix it."
     if res.rows is not None and write_answer:
-        table = res.rows.head(50).to_csv(index=False)
-        res.answer = (ask(ANSWER_SYSTEM, f"Question: {question}\n\nQuery result (CSV):\n{table}") or {}).get("answer")
+        res.answer = (ask(answer_system, answer_message(question, res.rows, res.sql if show_query else None)) or {}).get("answer")
     return res
 
 

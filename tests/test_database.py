@@ -5,11 +5,11 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from kfc_absa.database import build_database, connect, load_vectors
+from kfc_absa.database import build_database, connect, load_vectors, restaurants
 
 REVIEWS = pd.DataFrame([
-    {"id": 1, "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "Cold fries, nice staff.", "food": 2.0, "service": 4.0, "atmosphere": None},
-    {"id": 2, "rating": 5.0, "iso_date": "2026-02-07T12:00:00Z", "text": None, "food": None, "service": None, "atmosphere": None},
+    {"id": 1, "restaurant": "Place A", "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "Cold fries, nice staff.", "food": 2.0, "service": 4.0, "atmosphere": None},
+    {"id": 2, "restaurant": "Place A", "rating": 5.0, "iso_date": "2026-02-07T12:00:00Z", "text": None, "food": None, "service": None, "atmosphere": None},
 ])
 OPINIONS = pd.DataFrame([
     {"id": 1, "n": 1, "opinion": "The fries were cold.", "evidence": ["Cold fries"], "sentiment": "negative", "aspects": ["Food"]},
@@ -58,3 +58,23 @@ def test_an_unknown_sentiment_is_refused(tmp_path):
     bad = OPINIONS.assign(sentiment=["negative", "mixed"])
     with pytest.raises(sqlite3.IntegrityError):
         build_database(tmp_path / "bad.db", REVIEWS, bad, TOPICS, VECTORS, {})
+
+
+def test_each_review_keeps_its_restaurant(db):
+    assert db.execute("SELECT restaurant FROM reviews WHERE review_id = 1").fetchone() == ("Place A",)
+    assert restaurants(db) == ["Place A"]
+
+
+def test_two_restaurants_are_both_listed(tmp_path):
+    path = tmp_path / "two.db"
+    build_database(path, REVIEWS.assign(restaurant=["Place B", "Place A"]), OPINIONS, TOPICS, VECTORS, {})
+    con = connect(path)
+    assert restaurants(con) == ["Place A", "Place B"]
+    con.close()
+
+
+@pytest.mark.parametrize("bad", [REVIEWS.drop(columns="restaurant"), REVIEWS.assign(restaurant=["Place A", None]),
+                                 REVIEWS.assign(restaurant=["Place A", "  "])])
+def test_a_review_without_its_restaurant_is_refused(tmp_path, bad):
+    with pytest.raises(ValueError, match="restaurant"):
+        build_database(tmp_path / "bad.db", bad, OPINIONS, TOPICS, VECTORS, {})

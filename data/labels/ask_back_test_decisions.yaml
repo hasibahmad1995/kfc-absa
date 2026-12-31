@@ -1,0 +1,11 @@
+# The author's calls on the 9 first messages DeepSeek marked as "should be asked back" (2026-12-29).
+# ask: must be asked back. no ask: must not be asked back. either: both are right.
+"What are customers complaining about most?": no ask   # count complaints, say the top one
+"What do people say about the food?": either           # can be searched; asking back is fine too
+"Any red flags I should know about?": either           # red flag = complaint, searchable; may ask back
+"What's the trend?": ask                               # trend in what?
+"What do customers like?": either                      # searchable across topics; may ask back
+"How is the service?": either
+"Any red flags?": ask
+"What should I fix first?": no ask
+"How are things at this location?": ask

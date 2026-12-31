@@ -1,0 +1,38 @@
+# The author's own clear/vague labels (2026-12-23), given in chat on questions written by DeepSeek (version 1 of the question writer,
+# notebook 13, section 7) and on two test scenarios (section 5). No real review or real user question. These set the line between
+# clear and vague; the question writer's prompt states that line by meaning only (no example words: the author's rule), and these
+# questions are kept out of the prompt. Used later as a check of the classifier on the author's own labels.
+# "out of scope": the system does not give recommendations (the author, on "Should I go?").
+- {question: "how are the fries", label: clear}
+- {question: "how's the chicken", label: clear}
+- {question: "what do reviewers say about how friendly the staff are", label: clear}
+- {question: "how do customers feel about the staff", label: clear}
+- {question: "what share of complaints are about staff", label: clear, note: "goes to the database (SQL), not the search"}
+- {question: "how is the service", label: clear}
+- {question: "is it good", label: vague, note: "no earlier chat"}
+- {question: "Is this place good?", label: clear}
+- {question: "how's the vibe", label: vague, note: "the author (2026-12-24): what does vibe mean? A question back narrows it"}
+- {question: "is the temperature okay", label: vague, note: "the food or the room"}
+- {question: "what's the biggest issue", label: vague, note: "the author: 'Issue means what? Fix has a clear meaning' (unlike 'What should I fix first?'); kept vague on 2026-12-24: a question back narrows it"}
+- {question: "Should I go?", label: out of scope, note: "the system gives no recommendations"}
+- {question: "what's the kitchen like", label: vague}
+- {question: "how does it compare", label: vague}
+- {question: "anything wrong with the food lately", label: clear}
+- {question: "does it look good", label: vague}
+- {question: "what should we highlight in ads", label: clear}
+- {question: "is the team trained", label: clear}
+- {question: "How safe is it for someone with allergies?", label: clear}
+- {question: "what are customers saying about the new items", label: clear}
+- {question: "what do families say", label: vague}
+- {question: "How are customers treated during busy times?", label: clear}
+- {question: "is it worth it", label: vague}
+- {question: "what should I order", label: out of scope, note: "the author (2026-12-24): asks for a suggestion, and from a customer's side; the users are company members (first labelled vague, 2026-12-23)"}
+- {question: "What should I fix first?", label: clear, note: "from a manager: the complaints with the largest share are what to fix first"}
+# 2026-12-23, the author: the users of this system are company members only; customers do not ask questions. The question writer's
+# version 2 leaves out the possible customer.
+# 2026-12-24, the author, on DeepSeek's version 2 questions (notebook 13, section 8) that Claude thought might clash with the line:
+- {question: "what about the service", label: vague, note: "the author: 'what about' and 'how about' sound like a follow-up to something asked before"}
+- {question: "are the staff okay", label: vague, note: "the author: what does 'okay' mean here?"}
+- {question: "are customers happy with the quality", label: vague, note: "the author: what quality?"}
+- {question: "is the training working", label: vague, note: "the author: does not make sense"}
+- {question: "what do reviewers say about the portion", label: vague, note: "the author: which ones?"}

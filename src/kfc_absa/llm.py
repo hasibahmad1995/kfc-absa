@@ -39,6 +39,62 @@ def openrouter(max_retries=10, timeout=600):
     return OpenAI(base_url=OPENROUTER_URL, api_key=api_key(), max_retries=max_retries, timeout=timeout)
 
 
+def langchain_chat(model, *, provider=None, reasoning=None, max_tokens=None, temperature=0, http_client=None, key=None,
+                   max_retries=10, timeout=600):
+    """A LangChain chat model on OpenRouter, with the same request as chat_json(): one pinned provider (no fallback), the thinking
+    setting, and the output limit sent as "max_tokens". LangChain on its own sends "max_completion_tokens", a newer name, so the
+    limit goes in extra_body instead (checked 2026-12-23 by capturing the request LangChain builds).
+    Used by the parts built from 2026-12-23 on (the decomposer first); the earlier parts call chat_json()."""
+    if offline():
+        raise OfflineError("a model call is needed, but KFC_ABSA_OFFLINE=1")
+    from langchain_openai import ChatOpenAI
+    body = {}
+    if max_tokens is not None:
+        body["max_tokens"] = max_tokens
+    if reasoning is not None:
+        body["reasoning"] = reasoning
+    if provider is not None:
+        body["provider"] = {"order": [provider], "allow_fallbacks": False, "require_parameters": True}
+    return ChatOpenAI(model=model, base_url=OPENROUTER_URL, api_key=key or api_key(), temperature=temperature, extra_body=body,
+                      http_client=http_client, max_retries=max_retries, timeout=timeout)
+
+
+def ask_structured(model, system, user, schema):
+    """(reply, use, problems): one model call through LangChain with a strict JSON schema. model: a langchain_chat() model.
+    reply is the parsed JSON (None if it could not be read); problems says why."""
+    out = model.with_structured_output(schema, method="json_schema", strict=True, include_raw=True).invoke(
+        [("system", system), ("user", user)])
+    problems = [f"the reply could not be read: {out['parsing_error']}"[:200]] if out.get("parsing_error") else []
+    if out.get("parsed") is None and not problems:
+        problems.append("empty reply")
+    return out.get("parsed"), langchain_use(out.get("raw")), problems
+
+
+def ask_json(model, system, user):
+    """(reply, use, problems): one model call through LangChain that asks for any JSON object (no schema): the writers and the
+    checkers of the test sets. model: a langchain_chat() model."""
+    import json
+    raw = model.bind(response_format={"type": "json_object"}).invoke([("system", system), ("user", user)])
+    use = langchain_use(raw)
+    text = raw.content if isinstance(raw.content, str) else ""
+    finish = raw.response_metadata.get("finish_reason")
+    if not text:
+        return None, use, [f"empty reply, finish: {finish}"]
+    try:
+        return parse_json(text), use, []
+    except json.JSONDecodeError as e:
+        return None, use, [f"the reply is not clean JSON ({e}; {len(text)} characters, finish: {finish})"]
+
+
+def langchain_use(message):
+    """Token use from a LangChain reply, in the same shape as usage_of()."""
+    u = getattr(message, "usage_metadata", None) or {}
+    return {"prompt_tokens": u.get("input_tokens") or 0,
+            "cached_tokens": (u.get("input_token_details") or {}).get("cache_read") or 0,
+            "completion_tokens": u.get("output_tokens") or 0,
+            "reasoning_tokens": (u.get("output_token_details") or {}).get("reasoning") or 0}
+
+
 def credits_used():
     """Money this OpenRouter key has used so far, in USD."""
     r = httpx.get(f"{OPENROUTER_URL}/key", headers={"Authorization": f"Bearer {api_key()}"}, timeout=30)

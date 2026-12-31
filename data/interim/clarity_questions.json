@@ -1,0 +1,2174 @@
+{
+ "prompt text: question writer": "You write test questions for a chat assistant. The assistant answers questions about one restaurant: KFC Itis, in\nthe Itis shopping centre in Itäkeskus, Helsinki, Finland. It answers only from the restaurant's Google Maps reviews. Each review has\nits stars (1 to 5), its date (November 2021 to September 2026) and its text. Most reviews are in English, some in Finnish.\n\nThe assistant first checks whether a question is clear. A clear question is searched and answered. For a vague question, the\nassistant first asks the user what they mean. Your questions train and test that check.\n\nWho uses the assistant:\n1. restaurant manager: runs the restaurant day to day; wants complaints that keep coming back, and problems with speed, order\n   accuracy, friendliness and cleanliness.\n2. regional manager: responsible for several restaurants; wants trends over time, comparisons, and what to fix first.\n3. marketing person: wants to know what customers like, and customers' words that could be used in promotion.\n4. possible customer: deciding whether to go there.\n5. quality and food safety manager: wants problems with food quality, food safety and hygiene.\n6. staff trainer: wants to know how the staff treat customers and what training they need.\n\nYou write the questions of one of these users; the message names which one. Write 15 questions of each kind:\n- clear: asks one thing about the restaurant that customers write about in reviews; a reader of the reviews could answer it without asking what the user means.\n- not present: just as clear, but about something customers rarely or never write about in reviews, or that only the restaurant itself would know.\n- vague: a reader could take it in two or more different ways, or cannot tell what it is about, and the reviews would answer each reading differently; the assistant has to ask the user what they mean first.\n\nMake the questions like real ones:\n- Each question asks one thing.\n- Spread the three kinds over the same topics, so that the topic alone does not tell the kinds apart.\n- Vary the length in every kind: a clear question can be very short, and a vague one can be long.\n- At least half are typed casually: lower case, no question mark, short forms or typos. A few are in Finnish.\n- Some limit the question to a time or to star ratings, or ask for a count, share or ranking.\n- No two questions alike.\n\nFor each question, write \"kind\", \"question\", and \"why\": one short sentence on why it is of that kind.\nReturn JSON only: {\"questions\": [{\"kind\": \"clear\", \"question\": \"...\", \"why\": \"...\"}]}",
+ "Write the questions of the restaurant manager.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "what do reviews say about waiting times at the counter",
+     "why": "It asks one review topic, and readers can answer from comments about waits."
+    },
+    {
+     "kind": "clear",
+     "question": "kuinka usein arvosteluissa mainitaan väärät tilaukset",
+     "why": "It is a clear count question about order mistakes in the reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "do customers call the staff friendly",
+     "why": "It asks one clear staff attribute that reviews discuss."
+    },
+    {
+     "kind": "clear",
+     "question": "What do reviews say about dirty tables in the dining area?",
+     "why": "It asks about one specific cleanliness issue in the reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "which complaint comes up most in reviews: slow service, wrong orders or unfriendly staff?",
+     "why": "It asks for a clear ranking among named complaints."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the average wait time at the counter during weekday lunch rush?",
+     "why": "Only the restaurant's own timing data can answer this."
+    },
+    {
+     "kind": "not present",
+     "question": "how many orders are remade each week because of mistakes",
+     "why": "This needs internal remake records, not reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "how many staff completed customer-service training last year?",
+     "why": "Training records are only known to the restaurant."
+    },
+    {
+     "kind": "not present",
+     "question": "how often are the dining tables wiped down each day",
+     "why": "The cleaning schedule is internal information."
+    },
+    {
+     "kind": "not present",
+     "question": "which complaint was logged most often last month?",
+     "why": "This asks about the restaurant's complaint log, not reviews."
+    },
+    {
+     "kind": "vague",
+     "question": "how is the service",
+     "why": "It could mean speed or friendliness, and reviews answer those differently."
+    },
+    {
+     "kind": "vague",
+     "question": "are the staff good",
+     "why": "It could mean friendly, fast or accurate, which are different review topics."
+    },
+    {
+     "kind": "vague",
+     "question": "is it clean",
+     "why": "It could mean the dining area or the toilets, and reviews may differ."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the biggest problem with orders",
+     "why": "It could mean wrong items, missing items or slow service."
+    },
+    {
+     "kind": "vague",
+     "question": "Miten palvelu on toiminut viime kuussa?",
+     "why": "Finnish 'palvelu' could mean speed or friendliness, and reviews answer differently."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 601,
+   "cached_tokens": 0,
+   "completion_tokens": 3666,
+   "reasoning_tokens": 3167
+  },
+  "problems": []
+ },
+ "Write the questions of the regional manager.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "which complaint comes up most often in reviews from the last 12 months",
+     "why": "It asks for one ranked complaint topic that reviewers clearly write about."
+    },
+    {
+     "kind": "clear",
+     "question": "did star ratings go up or down between 2023 and 2025",
+     "why": "It asks one clear trend that can be checked from review dates and stars."
+    },
+    {
+     "kind": "clear",
+     "question": "Kuinka monessa arvostelussa mainitaan hidas palvelu?",
+     "why": "It asks for a clear count of reviews mentioning slow service."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviewers say about how friendly the staff are",
+     "why": "It asks one specific topic, staff friendliness, that reviews directly discuss."
+    },
+    {
+     "kind": "clear",
+     "question": "in 1-2 star reviews, which is mentioned more: food quality, service or cleanliness",
+     "why": "It asks for one clear comparison across named topics in low-star reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what was the average wait time in minutes at lunch last month",
+     "why": "Reviews rarely give exact wait times, so this is clear but not in the reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "how many staff are scheduled on Saturdays",
+     "why": "This is restaurant scheduling information that reviewers do not provide."
+    },
+    {
+     "kind": "not present",
+     "question": "how does customer satisfaction here compare with the other KFCs in Helsinki",
+     "why": "The reviews cover only this restaurant, not a comparison with other locations."
+    },
+    {
+     "kind": "not present",
+     "question": "what percentage of orders are remade because of mistakes",
+     "why": "This is an internal operational figure that reviews do not contain."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the staff turnover rate this year",
+     "why": "This is restaurant-only HR information, not something customers review."
+    },
+    {
+     "kind": "vague",
+     "question": "how is the service",
+     "why": "A reader could mean speed, friendliness or order accuracy, and reviews answer these differently."
+    },
+    {
+     "kind": "vague",
+     "question": "are the reviews getting better",
+     "why": "It could mean star ratings, review tone or specific topics, which do not all move together."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the biggest issue",
+     "why": "It could mean the most frequent complaint, the most severe one or the top category, so the user must clarify."
+    },
+    {
+     "kind": "vague",
+     "question": "how do customers feel about the staff",
+     "why": "It could mean friendliness, speed or competence, which reviews discuss in different ways."
+    },
+    {
+     "kind": "vague",
+     "question": "onko tilanne parantunut",
+     "why": "It does not say which aspect or time period has improved, so the reviews could answer several ways."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 576,
+   "cached_tokens": 0,
+   "completion_tokens": 2799,
+   "reasoning_tokens": 2245
+  },
+  "problems": []
+ },
+ "Write the questions of the marketing person.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "what do reviewers say the chicken tastes like",
+     "why": "It asks specifically about taste, which reviewers describe directly."
+    },
+    {
+     "kind": "clear",
+     "question": "Which menu item gets the most praise in the reviews?",
+     "why": "Asks for a ranking of praised menu items, which can be counted from reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "how are the fries",
+     "why": "It clearly asks for reviewers' opinions on the fries."
+    },
+    {
+     "kind": "clear",
+     "question": "do reviewers say the portions are big or small?",
+     "why": "It asks one clear question about portion size mentioned in reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "what do people write about value for money",
+     "why": "It asks specifically about value for money, a topic customers review."
+    },
+    {
+     "kind": "clear",
+     "question": "which deals do reviewers mention positively",
+     "why": "It asks which specific offers are praised, answerable from reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "mitä arvioijat kehuvat lounasannoksissa",
+     "why": "It asks what reviewers praise in lunch portions, a clear review topic."
+    },
+    {
+     "kind": "clear",
+     "question": "what words do reviewers use about the itis location",
+     "why": "It asks for the words used about the location, which reviews contain."
+    },
+    {
+     "kind": "clear",
+     "question": "do customers mention cleanliness in their reviews",
+     "why": "It clearly asks whether cleanliness is mentioned by reviewers."
+    },
+    {
+     "kind": "clear",
+     "question": "how do customers describe staff friendliness",
+     "why": "It asks one clear question about how reviewers describe staff friendliness."
+    },
+    {
+     "kind": "clear",
+     "question": "What do reviewers say about waiting times at lunch?",
+     "why": "It limits the question to lunch and asks about waiting times in reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "Which words show up most often in five-star reviews?",
+     "why": "It asks for a frequency ranking limited to five-star reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers say about the drinks",
+     "why": "It asks specifically what reviewers say about drinks."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers say about the sauces",
+     "why": "It asks one clear question about a menu feature reviewers discuss."
+    },
+    {
+     "kind": "clear",
+     "question": "what do people praise about the burger",
+     "why": "It asks what reviewers praise about the burger, a direct review topic."
+    },
+    {
+     "kind": "not present",
+     "question": "how many Instagram followers does KFC Itis have?",
+     "why": "Follower counts are only known to the restaurant, not from reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "which ad channel brings in the most customers",
+     "why": "Attribution data is internal and not written about in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what's the app coupon redemption rate",
+     "why": "Coupon redemption is a restaurant metric, not a review topic."
+    },
+    {
+     "kind": "not present",
+     "question": "How many loyalty members signed up last month?",
+     "why": "Sign-up numbers are internal data, not found in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what was the sales uplift from the last campaign",
+     "why": "Sales impact is only known to the restaurant."
+    },
+    {
+     "kind": "not present",
+     "question": "which influencer collab worked best",
+     "why": "Campaign performance data is internal and absent from reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the average spend per customer?",
+     "why": "Average spend is a business metric, not a review topic."
+    },
+    {
+     "kind": "not present",
+     "question": "what share of orders is delivery vs dine-in",
+     "why": "Order-channel shares are restaurant data, rarely mentioned by reviewers."
+    },
+    {
+     "kind": "not present",
+     "question": "Which nearby competitor has the stronger brand awareness?",
+     "why": "Brand awareness is survey or market data, not in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "how many people saw the window poster",
+     "why": "Poster visibility is not something customers report in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "kuinka moni käyttää KFC:n sovellusta Itiksessä",
+     "why": "App usage numbers are internal, not a review topic."
+    },
+    {
+     "kind": "not present",
+     "question": "How many kids' party bookings did we get this year?",
+     "why": "Booking counts are only known to the restaurant."
+    },
+    {
+     "kind": "not present",
+     "question": "what's the email open rate for our newsletter",
+     "why": "Email analytics are internal and not in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the receipt survey satisfaction score?",
+     "why": "Receipt survey scores are restaurant data, not review content."
+    },
+    {
+     "kind": "not present",
+     "question": "do customers prefer the new logo colors",
+     "why": "Logo preference is rarely reviewed and would need survey data."
+    },
+    {
+     "kind": "vague",
+     "question": "how's the chicken",
+     "why": "It could mean taste, quality, portion size, or value, which reviews answer differently."
+    },
+    {
+     "kind": "vague",
+     "question": "what do people think about lunch",
+     "why": "It could refer to lunch food, lunch prices, lunch wait, or the lunch atmosphere."
+    },
+    {
+     "kind": "vague",
+     "question": "is the itis location good for promotion",
+     "why": "It could mean customer convenience, visibility, foot traffic, or review sentiment."
+    },
+    {
+     "kind": "vague",
+     "question": "how are the deals",
+     "why": "It does not say which deals or whether the user means availability, value, or popularity."
+    },
+    {
+     "kind": "vague",
+     "question": "what are customers saying about the new items",
+     "why": "It is unclear which new items are meant and what aspect the user wants."
+    },
+    {
+     "kind": "vague",
+     "question": "how's the vibe",
+     "why": "Vibe could mean atmosphere, music, crowd, decor, or cleanliness."
+    },
+    {
+     "kind": "vague",
+     "question": "what do families say",
+     "why": "It could ask about family customers, kids' meals, seating, or family-friendly service."
+    },
+    {
+     "kind": "vague",
+     "question": "does it look good",
+     "why": "It could refer to food presentation, restaurant appearance, or social media content."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the feedback on service",
+     "why": "Service could mean friendliness, speed, order accuracy, or overall experience."
+    },
+    {
+     "kind": "vague",
+     "question": "how is the value",
+     "why": "Value could mean price level, portion size, deal quality, or overall worth."
+    },
+    {
+     "kind": "vague",
+     "question": "what words should we use in the next post",
+     "why": "It does not say which dish, quality, or customer quote the post should focus on."
+    },
+    {
+     "kind": "vague",
+     "question": "how does it compare",
+     "why": "It does not say compared with what or on which aspect."
+    },
+    {
+     "kind": "vague",
+     "question": "what should we highlight in ads",
+     "why": "It could mean chicken, deals, location, service, or price, with different review answers."
+    },
+    {
+     "kind": "vague",
+     "question": "mitä mieltä asiakkaat on lounaasta",
+     "why": "Lunch could mean the food, price, speed, or overall lunch experience."
+    },
+    {
+     "kind": "vague",
+     "question": "We want to promote the chicken more, so what do customers think about it?",
+     "why": "It does not specify whether the user means taste, quality, portion size, price, or appearance."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 601,
+   "cached_tokens": 0,
+   "completion_tokens": 5900,
+   "reasoning_tokens": 3897
+  },
+  "problems": []
+ },
+ "Write the questions of the possible customer.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "do reviewers say the fries are fresh",
+     "why": "It asks one concrete thing about fries that reviews commonly mention."
+    },
+    {
+     "kind": "clear",
+     "question": "how long's the weekday lunch wait according to reviews",
+     "why": "It is a clear, time-limited question about waiting times at lunch."
+    },
+    {
+     "kind": "clear",
+     "question": "what share of recent reviews mention dirty tables",
+     "why": "It asks for a share of reviews on one specific cleanliness issue."
+    },
+    {
+     "kind": "clear",
+     "question": "onko kananpalat yleensä tuoreita",
+     "why": "It asks a single clear food-freshness question in Finnish."
+    },
+    {
+     "kind": "clear",
+     "question": "which menu item do reviewers rank as best value for money",
+     "why": "It asks for a ranking on one clear topic, value for money."
+    },
+    {
+     "kind": "not present",
+     "question": "what are the exact calories in the zinger burger",
+     "why": "Reviews rarely or never give exact calorie information."
+    },
+    {
+     "kind": "not present",
+     "question": "which supplier provides the chicken at itis",
+     "why": "Only the restaurant itself would know its supplier."
+    },
+    {
+     "kind": "not present",
+     "question": "onko ravintolassa lastenhoitopöytä",
+     "why": "A baby-changing table is rarely mentioned in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the name of the franchise owner",
+     "why": "This is restaurant ownership information, not review content."
+    },
+    {
+     "kind": "not present",
+     "question": "how many grams of chicken are in the box meal",
+     "why": "Exact portion weights are not something reviews usually report."
+    },
+    {
+     "kind": "vague",
+     "question": "is it good",
+     "why": "A reader could mean the food, service, cleanliness, or overall experience."
+    },
+    {
+     "kind": "vague",
+     "question": "how's the chicken",
+     "why": "It could mean taste, freshness, portion size, or spiciness."
+    },
+    {
+     "kind": "vague",
+     "question": "is it worth it",
+     "why": "It could mean value for money, food quality, speed, or overall experience."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the wait like",
+     "why": "It could mean counter queue, lunch rush, delivery, or drive-through timing."
+    },
+    {
+     "kind": "vague",
+     "question": "jos olen nälkäinen itiksen ostosten jälkeen, kannattaako tänne tulla",
+     "why": "It could mean worth it for price, quality, speed, or overall experience."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 576,
+   "cached_tokens": 512,
+   "completion_tokens": 2941,
+   "reasoning_tokens": 2445
+  },
+  "problems": []
+ },
+ "Write the questions of the quality and food safety manager.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "how often do reviews mention food poisoning or getting sick after eating here",
+     "why": "It asks a single, review-answerable question about a specific food-safety complaint."
+    },
+    {
+     "kind": "clear",
+     "question": "are there reviews complaining about the chicken being undercooked",
+     "why": "It clearly asks whether reviewers mention one specific food-quality problem."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers say about the freshness of the food",
+     "why": "It is a direct question about a topic customers write about in reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "any complaints about hair in the food",
+     "why": "It clearly asks for reviews mentioning one specific hygiene issue."
+    },
+    {
+     "kind": "clear",
+     "question": "Which hygiene problem appears most often in the reviews?",
+     "why": "It asks for a ranking of review-mentioned hygiene complaints."
+    },
+    {
+     "kind": "clear",
+     "question": "do reviewers mention dirty tables or a dirty dining area",
+     "why": "It clearly targets customer comments about one cleanliness issue."
+    },
+    {
+     "kind": "clear",
+     "question": "How many reviews from 2024 mention greasy or oily food?",
+     "why": "It asks for a count limited to a specific year and food-quality issue."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers say about the temperature of the food when they get it",
+     "why": "It is a clear review question about food temperature at service."
+    },
+    {
+     "kind": "clear",
+     "question": "onko arvosteluissa valituksia likaisista wc-tiloista",
+     "why": "It clearly asks in Finnish about a specific cleanliness complaint in reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "Are there complaints about staff handling food without gloves?",
+     "why": "It directly asks whether reviewers mention a specific food-handling issue."
+    },
+    {
+     "kind": "clear",
+     "question": "What food quality complaints come up most in one- and two-star reviews?",
+     "why": "It asks for a ranking of food complaints limited to low-star reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "do people complain about stale or old-tasting food",
+     "why": "It clearly asks about one specific freshness complaint customers may write."
+    },
+    {
+     "kind": "clear",
+     "question": "How common are mentions of foreign objects in the food, like plastic or metal?",
+     "why": "It asks for the frequency of a specific food-safety complaint in reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviews say about the smell of the restaurant",
+     "why": "It is a direct question about a hygiene-related topic reviewers can describe."
+    },
+    {
+     "kind": "clear",
+     "question": "do any reviews mention flies or pests in the dining area",
+     "why": "It clearly asks whether reviewers mention one specific pest issue."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the kitchen fridge temperature set to?",
+     "why": "Only the restaurant would know this; customers do not write fridge settings in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "how often is the frying oil changed",
+     "why": "This is an internal operating detail that reviews do not report."
+    },
+    {
+     "kind": "not present",
+     "question": "Do you keep HACCP temperature logs for the kitchen?",
+     "why": "It asks about internal food-safety records not found in customer reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what cleaning schedule is used for the fryers",
+     "why": "It is a clear question but about a kitchen procedure reviewers never describe."
+    },
+    {
+     "kind": "not present",
+     "question": "Are staff trained in allergen cross-contact procedures?",
+     "why": "It asks about staff training records, which customers do not review."
+    },
+    {
+     "kind": "not present",
+     "question": "Which pest control company inspects the restaurant?",
+     "why": "The pest-control contractor is internal information absent from reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "How often are food handler certificates renewed?",
+     "why": "It asks about certification administration that reviews do not cover."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the dishwasher rinse temperature?",
+     "why": "This is an internal equipment setting that customers do not write about."
+    },
+    {
+     "kind": "not present",
+     "question": "do you have records of fridge temperature checks from last month",
+     "why": "It asks for internal monitoring records limited to a time period not available in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "How are delivery temperatures checked when food arrives?",
+     "why": "It asks about a receiving procedure that is not described in customer reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what's the maximum hold time for fried chicken under the heat lamp",
+     "why": "This is a kitchen holding-time rule that only the restaurant would know."
+    },
+    {
+     "kind": "not present",
+     "question": "Onko teillä kirjaa käsinpesujen suorittamisesta?",
+     "why": "It asks in Finnish about internal handwashing records that reviews do not contain."
+    },
+    {
+     "kind": "not present",
+     "question": "Which chicken supplier do you use?",
+     "why": "It is a clear supplier question, but customers rarely or never mention it in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "how often is the ice machine cleaned",
+     "why": "It asks about an internal cleaning frequency that reviews do not report."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the procedure for labeling opened food with use-by dates?",
+     "why": "It asks about a kitchen labeling procedure that customers do not review."
+    },
+    {
+     "kind": "vague",
+     "question": "onko ruoka turvallista",
+     "why": "It could mean safe from food poisoning, allergens, hygiene problems, or cross-contact."
+    },
+    {
+     "kind": "vague",
+     "question": "how clean is the place",
+     "why": "It could refer to tables, dining area, toilets, kitchen, or staff."
+    },
+    {
+     "kind": "vague",
+     "question": "any problems with the chicken",
+     "why": "It could mean quality, safety, undercooking, availability, or taste."
+    },
+    {
+     "kind": "vague",
+     "question": "do they follow good food safety practices",
+     "why": "It could mean glove use, temperature control, cross-contact, or visible cleanliness."
+    },
+    {
+     "kind": "vague",
+     "question": "How is the food quality?",
+     "why": "It could mean freshness, taste, temperature, safety, or ingredient quality."
+    },
+    {
+     "kind": "vague",
+     "question": "what do customers say about hygiene in the reviews from 2023",
+     "why": "Hygiene could mean toilets, tables, kitchen visibility, staff handling, or pests."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the kitchen like",
+     "why": "It could mean visible cleanliness, food-safety practices, equipment, or organization."
+    },
+    {
+     "kind": "vague",
+     "question": "are the staff careful with food",
+     "why": "It could mean gloves, handwashing, cross-contact, storage, or temperature control."
+    },
+    {
+     "kind": "vague",
+     "question": "anything wrong with the food lately",
+     "why": "It could mean quality, freshness, safety, serving temperature, or availability."
+    },
+    {
+     "kind": "vague",
+     "question": "does the restaurant have allergen issues",
+     "why": "It could mean labeling, cross-contact, staff knowledge, or available allergen information."
+    },
+    {
+     "kind": "vague",
+     "question": "How safe is it for someone with allergies?",
+     "why": "It could mean a specific allergen, cross-contact risk, labeling, or staff awareness."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the deal with cleanliness there",
+     "why": "It could refer to dining area, toilets, kitchen, staff, or packaging."
+    },
+    {
+     "kind": "vague",
+     "question": "How often do food problems come up?",
+     "why": "Food problems could mean illness, quality defects, foreign objects, or hygiene complaints."
+    },
+    {
+     "kind": "vague",
+     "question": "onko paikassa hygieniaongelmia",
+     "why": "It could refer to toilets, tables, kitchen, staff handling, or pests."
+    },
+    {
+     "kind": "vague",
+     "question": "is the temperature okay",
+     "why": "It could mean food temperature, dining-room temperature, fridge temperature, or drink temperature."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 604,
+   "cached_tokens": 0,
+   "completion_tokens": 5554,
+   "reasoning_tokens": 3447
+  },
+  "problems": []
+ },
+ "Write the questions of the staff trainer.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "how do reviewers describe the cashiers' friendliness at KFC Itis",
+     "why": "Reviews directly discuss cashier friendliness."
+    },
+    {
+     "kind": "clear",
+     "question": "What do 1-star reviews say about staff being rude?",
+     "why": "Reviews mention rude staff and include star ratings."
+    },
+    {
+     "kind": "clear",
+     "question": "do customers mention waiting time at the counter",
+     "why": "Reviews describe counter waiting times."
+    },
+    {
+     "kind": "clear",
+     "question": "are order mistakes mentioned in 2025 reviews",
+     "why": "Reviews from 2025 mention wrong orders."
+    },
+    {
+     "kind": "clear",
+     "question": "which staff complaint appears most in reviews: rudeness, slowness or wrong orders",
+     "why": "Reviews discuss all three complaints, so they can be ranked."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviewers say about staff handling complaints",
+     "why": "Reviews describe how staff respond to complaints."
+    },
+    {
+     "kind": "clear",
+     "question": "do reviews mention staff being helpful with menu questions",
+     "why": "Reviews mention staff help with menu questions."
+    },
+    {
+     "kind": "clear",
+     "question": "what share of 2025 reviews praise fast service",
+     "why": "Reviews from 2025 praise fast service and give a countable share."
+    },
+    {
+     "kind": "clear",
+     "question": "do 4- and 5-star reviews mention friendly staff more than 1-star reviews?",
+     "why": "Reviews mention friendly staff and include star ratings for comparison."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers say about staff patience with children?",
+     "why": "Reviews describe staff patience with children."
+    },
+    {
+     "kind": "clear",
+     "question": "do reviewers mention cashiers speaking English or Finnish",
+     "why": "Reviews mention the languages cashiers use."
+    },
+    {
+     "kind": "clear",
+     "question": "how many reviews complain that staff ignored them at the counter?",
+     "why": "Reviews describe being ignored and can be counted."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviews say about staff greeting customers?",
+     "why": "Reviews mention whether staff greet customers."
+    },
+    {
+     "kind": "clear",
+     "question": "puhuvatko työntekijät keskenään palvellessaan asiakkaita",
+     "why": "Reviews mention staff chatting among themselves while serving."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviewers say about staff appearance?",
+     "why": "Reviews describe staff appearance or uniform."
+    },
+    {
+     "kind": "not present",
+     "question": "kuinka monta työntekijää on vuorossa lounasaikaan",
+     "why": "Only the restaurant's scheduling records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the average length of staff training at KFC Itis?",
+     "why": "Only internal training records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "what percentage of staff completed food safety training last year",
+     "why": "Only the restaurant's training records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the staff turnover rate",
+     "why": "Only internal HR records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "kuinka moni kassatyöntekijä puhuu suomea",
+     "why": "Only internal staff records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the staff-to-customer ratio at peak times",
+     "why": "Only the restaurant's staffing data would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "how often are staff performance reviews held",
+     "why": "Only internal management records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the training budget for customer service?",
+     "why": "Only the restaurant's internal budget would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "do staff receive conflict de-escalation training",
+     "why": "Only the restaurant's training records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "how many sick days did staff take in 2025",
+     "why": "Only internal HR records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the average tenure of counter staff",
+     "why": "Only internal HR records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "How many staff are under 18?",
+     "why": "Only the restaurant's employment records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the internal complaint procedure for staff",
+     "why": "Only the restaurant's internal procedures would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "how many staff have allergen certificates",
+     "why": "Only the restaurant's training records would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviews mention staff break times",
+     "why": "Customers rarely write about staff breaks."
+    },
+    {
+     "kind": "vague",
+     "question": "how is the service",
+     "why": "Could mean speed, friendliness, accuracy or another service aspect."
+    },
+    {
+     "kind": "vague",
+     "question": "what are the staff like",
+     "why": "Could mean friendly, fast, knowledgeable or professional."
+    },
+    {
+     "kind": "vague",
+     "question": "do they treat customers well",
+     "why": "Could mean respectful, friendly, fast or fair treatment."
+    },
+    {
+     "kind": "vague",
+     "question": "what training do staff need",
+     "why": "Could mean customer service, food safety, speed or complaint handling."
+    },
+    {
+     "kind": "vague",
+     "question": "how do staff handle problems",
+     "why": "Could mean order mistakes, complaints, cleanliness or queue issues."
+    },
+    {
+     "kind": "vague",
+     "question": "is customer service good at KFC Itis",
+     "why": "Could refer to several different service aspects."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the attitude like",
+     "why": "Could mean staff friendliness, management attitude or busy-time behaviour."
+    },
+    {
+     "kind": "vague",
+     "question": "How are customers treated during busy times?",
+     "why": "Could mean speed, friendliness, accuracy or communication."
+    },
+    {
+     "kind": "vague",
+     "question": "which staff issue should be fixed first",
+     "why": "The answer depends on whether the issue is rudeness, speed or order accuracy."
+    },
+    {
+     "kind": "vague",
+     "question": "what share of complaints are about staff",
+     "why": "Staff complaints could be counted by rudeness, speed or mistakes, giving different shares."
+    },
+    {
+     "kind": "vague",
+     "question": "is the team trained",
+     "why": "Could mean trained in food safety, customer service, speed or complaint handling."
+    },
+    {
+     "kind": "vague",
+     "question": "how do employees deal with customers",
+     "why": "Could mean greeting, serving, answering questions or handling complaints."
+    },
+    {
+     "kind": "vague",
+     "question": "miten asiakkaisiin suhtaudutaan",
+     "why": "Could mean friendliness, respect, speed or helpfulness."
+    },
+    {
+     "kind": "vague",
+     "question": "are the workers nice",
+     "why": "Nice could mean friendly, patient, helpful or fast."
+    },
+    {
+     "kind": "vague",
+     "question": "what should the staff do differently",
+     "why": "Reviews point to several different possible changes."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 623,
+   "cached_tokens": 0,
+   "completion_tokens": 7817,
+   "reasoning_tokens": 6422
+  },
+  "problems": []
+ },
+ "cost of the paid runs (USD)": 0.0092,
+ "prompt text: question writer v2": "You write test questions for a chat assistant. The assistant answers questions about one restaurant: KFC Itis, in\nthe Itis shopping centre in Itäkeskus, Helsinki, Finland. It answers only from the restaurant's Google Maps reviews. Each review has\nits stars (1 to 5), its date (November 2021 to September 2026) and its text. Most reviews are in English, some in Finnish.\n\nThe assistant first checks whether a question is clear. A clear question is searched and answered. For a vague question, the\nassistant first asks the user what they mean. Your questions train and test that check.\n\nWho uses the assistant:\n1. restaurant manager: runs the restaurant day to day; wants complaints that keep coming back, and problems with speed, order\n   accuracy, friendliness and cleanliness.\n2. regional manager: responsible for several restaurants; wants trends over time, comparisons, and what to fix first.\n3. marketing person: wants to know what customers like, and customers' words that could be used in promotion.\n4. quality and food safety manager: wants problems with food quality, food safety and hygiene.\n5. staff trainer: wants to know how the staff treat customers and what training they need.\n\nYou write the questions of one of these users; the message names which one. Write 15 questions of each kind, 45 in all:\n- clear: names what it asks about, and the reviews could answer it as it is, even when it is broad and the answer has to sum up many reviews, or is a count or a share.\n- not present: just as clear, but about something customers rarely or never write about in reviews, or that only the restaurant itself would know; mix both.\n- vague: the reader cannot tell what it asks about, so the assistant has to ask the user what they mean first: it never says what topic it is about, or a word points to something the question never names, or a word has no settled meaning here, or it can be about two different things that need different answers. A question is not vague just because it is broad or loosely worded.\n\nMake the questions like real ones:\n- Each question asks one thing.\n- Spread the three kinds over the same topics, so that the topic alone does not tell the kinds apart.\n- Vary the length in every kind: a clear question can be very short, and a vague one can be long.\n- At least half are typed casually: lower case, no question mark, short forms or typos. A few are in Finnish.\n- Some limit the question to a time or to star ratings, or ask for a count, share or ranking.\n- No two questions alike.\n\nFor each question, write \"kind\", \"question\", and \"why\": one short sentence on why it is of that kind.\nReturn JSON only: {\"questions\": [{\"kind\": \"clear\", \"question\": \"...\", \"why\": \"...\"}]}",
+ "v2\n\nWrite the questions of the restaurant manager.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "how many reviews mention slow service",
+     "why": "It names speed and asks for a count the reviews can provide."
+    },
+    {
+     "kind": "clear",
+     "question": "What are the most common complaints about order accuracy?",
+     "why": "It names order accuracy and asks for a summary the reviews can answer."
+    },
+    {
+     "kind": "clear",
+     "question": "do customers complain about rude staff",
+     "why": "It asks clearly about staff friendliness and reviews can answer."
+    },
+    {
+     "kind": "clear",
+     "question": "How often do reviews mention dirty tables?",
+     "why": "It names cleanliness and asks for a frequency from reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviews say about waiting times at lunch",
+     "why": "It names speed and a time context, and reviews can answer."
+    },
+    {
+     "kind": "clear",
+     "question": "Are there more complaints about speed or friendliness in 2024?",
+     "why": "It asks a clear comparison between two named topics for a set year."
+    },
+    {
+     "kind": "clear",
+     "question": "which complaints keep coming back across the reviews",
+     "why": "It asks for recurring complaints and the reviews can show them."
+    },
+    {
+     "kind": "clear",
+     "question": "What share of negative reviews mention wrong orders?",
+     "why": "It names order accuracy and asks for a share reviews can support."
+    },
+    {
+     "kind": "clear",
+     "question": "how do customers describe the staff's friendliness",
+     "why": "It names friendliness and asks for a summary of review language."
+    },
+    {
+     "kind": "clear",
+     "question": "Are reviews about cleanliness better or worse than about speed?",
+     "why": "It asks a clear comparison between two named topics."
+    },
+    {
+     "kind": "clear",
+     "question": "onko jonossa ruuhkaa lounasaikaan",
+     "why": "It names the queue and lunchtime, and reviews can answer."
+    },
+    {
+     "kind": "clear",
+     "question": "how many one-star reviews mention missing items",
+     "why": "It asks a clear count about order accuracy in one-star reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "What are the main cleanliness complaints in the reviews?",
+     "why": "It names cleanliness and asks for a summary of complaints."
+    },
+    {
+     "kind": "clear",
+     "question": "do reviews mention missing items in orders",
+     "why": "It names order accuracy and asks whether reviews mention it."
+    },
+    {
+     "kind": "clear",
+     "question": "What do customers say about the kiosk ordering experience?",
+     "why": "It names kiosk ordering and asks for a review summary."
+    },
+    {
+     "kind": "not present",
+     "question": "How many staff are scheduled on the lunch shift?",
+     "why": "Only the restaurant would know the staffing schedule."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the average wait time in minutes at the counter",
+     "why": "Reviews rarely give exact minute-level wait times."
+    },
+    {
+     "kind": "not present",
+     "question": "How many refunds were issued for wrong orders last month?",
+     "why": "Refund counts are restaurant records, not review content."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviews mention the cleanliness of the kitchen",
+     "why": "Customers rarely see or review the kitchen's cleanliness."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the staff turnover rate?",
+     "why": "Turnover is internal HR data that reviews do not contain."
+    },
+    {
+     "kind": "not present",
+     "question": "do customers mention the temperature of the dining area",
+     "why": "Dining-area temperature is rarely written about in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "How many employees have completed food safety training?",
+     "why": "Training completion is restaurant-only information."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the monthly sales during the lunch rush",
+     "why": "Sales figures are internal data not found in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "How often are the toilets cleaned?",
+     "why": "Cleaning frequency is an internal schedule, not review content."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviews mention the supplier of the chicken",
+     "why": "Customers almost never write about suppliers in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the queue length at 12:30 on weekdays",
+     "why": "Exact queue length at a specific time is restaurant-only knowledge."
+    },
+    {
+     "kind": "not present",
+     "question": "Do reviews mention the manager by name?",
+     "why": "Customers rarely name the manager in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "how many customer complaints were made directly to the restaurant rather than Google",
+     "why": "Direct complaint counts are internal records, not reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the average order preparation time in the kitchen?",
+     "why": "Kitchen preparation time is operational data reviews rarely provide."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviews mention the cost of cleaning supplies",
+     "why": "Cleaning-supply costs are restaurant-only information."
+    },
+    {
+     "kind": "vague",
+     "question": "what keeps coming back",
+     "why": "It does not say what topic or kind of recurrence is meant."
+    },
+    {
+     "kind": "vague",
+     "question": "how's it looking overall",
+     "why": "It gives no topic for the overall assessment."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the main problem",
+     "why": "It does not say which area or type of problem is meant."
+    },
+    {
+     "kind": "vague",
+     "question": "I’ve been looking at the feedback for a while now and I still can’t tell what’s going on, so can you tell me what the real issue is?",
+     "why": "It is long but never names the topic being asked about."
+    },
+    {
+     "kind": "vague",
+     "question": "how often does that happen",
+     "why": "The word that points to something the question never names."
+    },
+    {
+     "kind": "vague",
+     "question": "is it bad",
+     "why": "It does not say what it or bad refers to."
+    },
+    {
+     "kind": "vague",
+     "question": "what do people say about the service",
+     "why": "Service could mean speed, friendliness or accuracy and needs clarification."
+    },
+    {
+     "kind": "vague",
+     "question": "are the staff okay",
+     "why": "Okay has no settled meaning here and could mean friendliness or competence."
+    },
+    {
+     "kind": "vague",
+     "question": "what is the biggest issue",
+     "why": "It does not name the topic or area of the issue."
+    },
+    {
+     "kind": "vague",
+     "question": "what should we fix first",
+     "why": "It names no problem area, so the manager must clarify what to prioritize."
+    },
+    {
+     "kind": "vague",
+     "question": "are there any recurring problems",
+     "why": "It does not say which kind of problem is meant."
+    },
+    {
+     "kind": "vague",
+     "question": "what do customers complain about most",
+     "why": "It gives no topic for the complaints."
+    },
+    {
+     "kind": "vague",
+     "question": "how does it compare",
+     "why": "It does not say what is being compared or with what."
+    },
+    {
+     "kind": "vague",
+     "question": "mikä siellä mättää",
+     "why": "It does not name what topic or problem is being asked about."
+    },
+    {
+     "kind": "vague",
+     "question": "onko se hyvä",
+     "why": "It does not say what se refers to or what good means here."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 647,
+   "cached_tokens": 0,
+   "completion_tokens": 8185,
+   "reasoning_tokens": 6245
+  },
+  "problems": []
+ },
+ "v2\n\nWrite the questions of the regional manager.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "how has the star rating changed year by year since 2021",
+     "why": "It names the rating trend and time span, which the dated reviews can answer."
+    },
+    {
+     "kind": "clear",
+     "question": "which complaint shows up most in 1-star reviews: wait, wrong order, cold food or rude staff",
+     "why": "It asks for a ranking among named complaints within a clear star filter."
+    },
+    {
+     "kind": "clear",
+     "question": "What share of 2024 reviews mention waiting time?",
+     "why": "It asks for a clear share in a named year."
+    },
+    {
+     "kind": "clear",
+     "question": "how many reviews mention wrong or missing items",
+     "why": "It asks a clear count about order accuracy."
+    },
+    {
+     "kind": "clear",
+     "question": "ovatko suomenkieliset arvostelut antaneet keskimäärin vähemmän tähtiä kuin englanninkieliset",
+     "why": "It asks a clear comparison between two language groups in the reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviewers say about staff friendliness in 2023",
+     "why": "It names the topic and year, and reviews can be summed to answer it."
+    },
+    {
+     "kind": "clear",
+     "question": "Which year had the most cleanliness complaints?",
+     "why": "It asks a clear year ranking for one named complaint type."
+    },
+    {
+     "kind": "clear",
+     "question": "whats the most common food quality complaint",
+     "why": "It asks for a clear ranking within food quality complaints."
+    },
+    {
+     "kind": "clear",
+     "question": "how many 5-star reviews came in 2025 compared with 2024",
+     "why": "It asks a clear count comparison between two years."
+    },
+    {
+     "kind": "clear",
+     "question": "What do 1-star reviews most often criticise?",
+     "why": "It asks for the most frequent criticism in a named star group."
+    },
+    {
+     "kind": "clear",
+     "question": "are reviews about staff friendliness mostly positive or negative",
+     "why": "It asks a clear sentiment split on a named topic."
+    },
+    {
+     "kind": "clear",
+     "question": "Which month in 2025 had the lowest average rating?",
+     "why": "It asks a clear monthly rating minimum within a named year."
+    },
+    {
+     "kind": "clear",
+     "question": "what share of reviews mention price or value for money",
+     "why": "It asks a clear share about a named theme."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers praise most in 5-star reviews",
+     "why": "It asks for the most common praise in a named star group."
+    },
+    {
+     "kind": "clear",
+     "question": "how many reviews from 2026 mention slow service",
+     "why": "It asks a clear count within a named year and topic."
+    },
+    {
+     "kind": "not present",
+     "question": "how many reviews mention the drive-thru",
+     "why": "It is a clear count, but reviews almost never cover a drive-thru at this shopping-centre restaurant."
+    },
+    {
+     "kind": "not present",
+     "question": "What do reviews say about the restaurant's loyalty app?",
+     "why": "It is clear, but customers rarely write reviews about a loyalty app."
+    },
+    {
+     "kind": "not present",
+     "question": "any reviews mention music volume in the dining area",
+     "why": "It is a clear yes/no count about a detail reviews rarely mention."
+    },
+    {
+     "kind": "not present",
+     "question": "How many reviews mention the temperature inside the restaurant?",
+     "why": "It is clear, but indoor temperature is rarely covered in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what share of reviews mention parking validation at itis",
+     "why": "It is a clear share, but parking validation is rarely discussed in these reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "What do reviews say about the sustainability of the packaging?",
+     "why": "It is clear, but packaging sustainability is almost never a review topic."
+    },
+    {
+     "kind": "not present",
+     "question": "how many reviews mention staff shift schedules",
+     "why": "It is clear, but only the restaurant would know or discuss staff schedules."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the average spend per customer?",
+     "why": "It is clear, but this is restaurant sales data rather than review content."
+    },
+    {
+     "kind": "not present",
+     "question": "which delivery partner gets the most complaints in the reviews",
+     "why": "It is a clear ranking, but reviews rarely name delivery partners."
+    },
+    {
+     "kind": "not present",
+     "question": "How many reviews mention the entrance ramp accessibility?",
+     "why": "It is clear, but entrance ramp accessibility is rarely mentioned in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "any reviews mention the corporate nutrition info",
+     "why": "It is a clear yes/no count, but corporate nutrition information is almost never reviewed."
+    },
+    {
+     "kind": "not present",
+     "question": "What share of 2025 reviews mention KFC app exclusive offers?",
+     "why": "It is clear, but app offers are rarely a review topic."
+    },
+    {
+     "kind": "not present",
+     "question": "montako arvostelua mainitsee jonon ravintolan ulkopuolella",
+     "why": "It is a clear count, but outside queues are rarely mentioned in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "What do reviews say about the chicken supplier?",
+     "why": "It is clear, but supplier information is not something reviewers usually discuss."
+    },
+    {
+     "kind": "not present",
+     "question": "how many 1-star reviews mention the air conditioning",
+     "why": "It is a clear count with a star filter, but air conditioning is rarely mentioned."
+    },
+    {
+     "kind": "vague",
+     "question": "is it getting better",
+     "why": "It never says what should be getting better, so the assistant must ask what the user means."
+    },
+    {
+     "kind": "vague",
+     "question": "What should we fix first?",
+     "why": "It asks for a priority without naming which aspect or measure to rank."
+    },
+    {
+     "kind": "vague",
+     "question": "how does it compare",
+     "why": "It names neither the comparison target nor the measure, so the topic is unreadable."
+    },
+    {
+     "kind": "vague",
+     "question": "Which one is the worst?",
+     "why": "The word one has no referent, so the assistant cannot tell what is being ranked."
+    },
+    {
+     "kind": "vague",
+     "question": "what do people mean by that",
+     "why": "The word that points to nothing in the question, so the topic is missing."
+    },
+    {
+     "kind": "vague",
+     "question": "Are the newer ones better?",
+     "why": "Newer ones has no referent, so the assistant must ask which reviews or items are meant."
+    },
+    {
+     "kind": "vague",
+     "question": "whats the main thing these days",
+     "why": "It never says what topic or measure main thing refers to."
+    },
+    {
+     "kind": "vague",
+     "question": "Is the other location better?",
+     "why": "The other location is unspecified and no comparison measure is given."
+    },
+    {
+     "kind": "vague",
+     "question": "how is the mood",
+     "why": "Mood of what and measured how is unclear, so the assistant must ask what is meant."
+    },
+    {
+     "kind": "vague",
+     "question": "Do the numbers look bad?",
+     "why": "The numbers are unnamed, so the question does not identify a topic."
+    },
+    {
+     "kind": "vague",
+     "question": "whats the story with the app",
+     "why": "Story has no settled meaning here, so the assistant must ask what about the app is wanted."
+    },
+    {
+     "kind": "vague",
+     "question": "Should we be worried about the recent ones?",
+     "why": "Recent ones has no referent and the concern is unspecified."
+    },
+    {
+     "kind": "vague",
+     "question": "how are they treating people",
+     "why": "They is unclear and treating people does not name a review topic or standard."
+    },
+    {
+     "kind": "vague",
+     "question": "Looking at everything customers have written since last year, is the place moving in the right direction?",
+     "why": "It gives a long time frame but never names the measure of right direction, so the assistant must clarify."
+    },
+    {
+     "kind": "vague",
+     "question": "kannattaako siihen puuttua",
+     "why": "The pronoun siihen has no referent, so the assistant cannot tell what issue is meant."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 669,
+   "cached_tokens": 0,
+   "completion_tokens": 7070,
+   "reasoning_tokens": 4931
+  },
+  "problems": []
+ },
+ "v2\n\nWrite the questions of the marketing person.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "what do reviewers praise most about the chicken",
+     "why": "It names chicken as the topic and reviews can answer it."
+    },
+    {
+     "kind": "clear",
+     "question": "Which words appear most often in 5-star reviews about the food?",
+     "why": "It names the star rating and asks for words reviews can provide."
+    },
+    {
+     "kind": "clear",
+     "question": "how many reviews from 2024 mention the fries",
+     "why": "It asks a countable question limited to 2024 and fries."
+    },
+    {
+     "kind": "clear",
+     "question": "What share of positive reviews mention friendly staff?",
+     "why": "It asks for a share about a named topic reviews discuss."
+    },
+    {
+     "kind": "clear",
+     "question": "do reviewers say the portions are big",
+     "why": "It names portions and asks what reviewers say."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers say about the burgers",
+     "why": "It names burgers and reviews can answer it."
+    },
+    {
+     "kind": "clear",
+     "question": "Which three menu items get the most positive mentions?",
+     "why": "It asks for a ranking of named review content."
+    },
+    {
+     "kind": "clear",
+     "question": "how do reviewers describe the location",
+     "why": "It names the location and asks for reviewers' descriptions."
+    },
+    {
+     "kind": "clear",
+     "question": "What do negative reviews say about waiting times?",
+     "why": "It names negative reviews and waiting times."
+    },
+    {
+     "kind": "clear",
+     "question": "do customers mention the sauces in a positive way",
+     "why": "It names sauces and asks about positive mentions."
+    },
+    {
+     "kind": "clear",
+     "question": "Millaisia sanoja asiakkaat käyttävät kanasta positiivisissa arvioissa?",
+     "why": "It names chicken and positive reviews, so reviews can answer it."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviews say about value for money",
+     "why": "It names value for money and asks what reviews say."
+    },
+    {
+     "kind": "clear",
+     "question": "Which complaints about cleanliness come up most often?",
+     "why": "It names cleanliness and asks for recurring complaints."
+    },
+    {
+     "kind": "clear",
+     "question": "are there more positive mentions of service in 2025 than in 2023",
+     "why": "It names service and compares two years in reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers say about the desserts",
+     "why": "It names desserts and reviews can answer it."
+    },
+    {
+     "kind": "not present",
+     "question": "how many members does the KFC Itis loyalty programme have",
+     "why": "It is clear but asks for loyalty data only the restaurant would know."
+    },
+    {
+     "kind": "not present",
+     "question": "What do reviews say about the speed of the free Wi-Fi?",
+     "why": "It is clear but customers rarely or never write about Wi-Fi speed."
+    },
+    {
+     "kind": "not present",
+     "question": "which supplier provides the chicken to KFC Itis?",
+     "why": "It is clear but asks for supply information only the restaurant knows."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviewers mention the music volume",
+     "why": "It is clear but music volume is rarely mentioned in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the average spend per customer at KFC Itis?",
+     "why": "It is clear but asks for sales data only the restaurant knows."
+    },
+    {
+     "kind": "not present",
+     "question": "how many reviews mention the children's play area",
+     "why": "It is clear but reviews rarely or never mention a play area."
+    },
+    {
+     "kind": "not present",
+     "question": "What do customers say about the mobile app ordering experience?",
+     "why": "It is clear but app ordering is rarely discussed in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the restaurant's monthly sales of chicken buckets",
+     "why": "It is clear but asks for internal sales figures."
+    },
+    {
+     "kind": "not present",
+     "question": "Do reviews mention the temperature of the dining room?",
+     "why": "It is clear but dining room temperature is rarely reviewed."
+    },
+    {
+     "kind": "not present",
+     "question": "Millainen on asiakkaiden mielipide parkkipaikan valaistuksesta?",
+     "why": "It is clear but parking lighting is rarely or never mentioned."
+    },
+    {
+     "kind": "not present",
+     "question": "Which cleaning products are used in the kitchen?",
+     "why": "It is clear but only the restaurant would know this."
+    },
+    {
+     "kind": "not present",
+     "question": "do customers talk about the awards KFC Itis has won",
+     "why": "It is clear but awards are rarely or never mentioned in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "What do reviews say about the staff's uniform?",
+     "why": "It is clear but staff uniforms are rarely mentioned."
+    },
+    {
+     "kind": "not present",
+     "question": "how many customers order through the KFC app each week",
+     "why": "It is clear but asks for app order data only the restaurant has."
+    },
+    {
+     "kind": "not present",
+     "question": "What do reviewers say about the background music playlist?",
+     "why": "It is clear but playlist details are rarely or never reviewed."
+    },
+    {
+     "kind": "vague",
+     "question": "is it good",
+     "why": "It does not name what 'it' refers to."
+    },
+    {
+     "kind": "vague",
+     "question": "what do people say about the new one",
+     "why": "It points to 'the new one' without naming it."
+    },
+    {
+     "kind": "vague",
+     "question": "how's the vibe",
+     "why": "'Vibe' has no settled meaning here and could mean several things."
+    },
+    {
+     "kind": "vague",
+     "question": "Is it worth the price?",
+     "why": "It does not name what 'it' is and 'worth' is unsettled."
+    },
+    {
+     "kind": "vague",
+     "question": "what should we promote",
+     "why": "It does not name the topic or item to promote."
+    },
+    {
+     "kind": "vague",
+     "question": "do customers like the change",
+     "why": "It refers to 'the change' without naming it."
+    },
+    {
+     "kind": "vague",
+     "question": "how does it compare",
+     "why": "It does not say what is being compared."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the main problem",
+     "why": "It does not name the area the problem is about."
+    },
+    {
+     "kind": "vague",
+     "question": "Mitä asiakkaat ajattelevat siitä?",
+     "why": "It refers to 'it' without naming the topic."
+    },
+    {
+     "kind": "vague",
+     "question": "are customers happy with the quality",
+     "why": "It does not say which quality is meant."
+    },
+    {
+     "kind": "vague",
+     "question": "what are the best words to use",
+     "why": "It does not say what the words are for."
+    },
+    {
+     "kind": "vague",
+     "question": "did that help",
+     "why": "It points to 'that' without naming what happened."
+    },
+    {
+     "kind": "vague",
+     "question": "should we push it more",
+     "why": "It does not name what 'it' is."
+    },
+    {
+     "kind": "vague",
+     "question": "what do reviewers say about the portion",
+     "why": "It does not say which portion or item is meant."
+    },
+    {
+     "kind": "vague",
+     "question": "onko se hyvä",
+     "why": "It does not name what 'se' refers to."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 647,
+   "cached_tokens": 0,
+   "completion_tokens": 6532,
+   "reasoning_tokens": 4583
+  },
+  "problems": []
+ },
+ "v2\n\nWrite the questions of the quality and food safety manager.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "what do reviews say about cold food",
+     "why": "It names cold food and can be answered by summing review comments."
+    },
+    {
+     "kind": "clear",
+     "question": "How many reviews mention undercooked chicken?",
+     "why": "It asks a clear count about a named food-safety issue."
+    },
+    {
+     "kind": "clear",
+     "question": "Do reviewers complain about dirty tables?",
+     "why": "It asks directly about a named cleanliness issue in the reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "what food quality problem comes up most often in the reviews",
+     "why": "It asks for a ranking of named review topics."
+    },
+    {
+     "kind": "clear",
+     "question": "Are there any reviews about bad smells in the restaurant?",
+     "why": "It names the smell issue and can be checked in the reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "how many 1 star reviews since 2024 mention hygiene",
+     "why": "It gives a star rating, time limit, and count for a named topic."
+    },
+    {
+     "kind": "clear",
+     "question": "What do reviews say about the freshness of the salad?",
+     "why": "It asks about a specific food quality attribute."
+    },
+    {
+     "kind": "clear",
+     "question": "do customers mention soggy fries",
+     "why": "It names fries and the quality problem clearly."
+    },
+    {
+     "kind": "clear",
+     "question": "Which food item gets the most complaints about being cold?",
+     "why": "It asks for a ranking by a specific complaint type."
+    },
+    {
+     "kind": "clear",
+     "question": "what share of negative reviews mention staff handling food",
+     "why": "It asks for a share of reviews about a named food-handling topic."
+    },
+    {
+     "kind": "clear",
+     "question": "any reviews about foreign objects in the food",
+     "why": "It asks clearly whether a named food-safety issue appears in reviews."
+    },
+    {
+     "kind": "clear",
+     "question": "What do reviewers say about the chicken being dry or stale?",
+     "why": "It names the food and the quality complaint being asked about."
+    },
+    {
+     "kind": "clear",
+     "question": "how many reviews mention getting sick after eating here",
+     "why": "It asks a clear count about a named food-safety concern."
+    },
+    {
+     "kind": "clear",
+     "question": "Do reviews mention clean or dirty restrooms?",
+     "why": "It asks about one named hygiene area, restroom cleanliness."
+    },
+    {
+     "kind": "clear",
+     "question": "what do reviews say about greasy food",
+     "why": "It names the food quality issue and can be answered from reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "who supplies the chicken",
+     "why": "Only the restaurant would know supplier details, which reviews do not cover."
+    },
+    {
+     "kind": "not present",
+     "question": "how often do you log fryer oil changes",
+     "why": "This is an internal operating record not found in customer reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "do any reviews mention hair in the food",
+     "why": "Customers rarely write about hair in food, so reviews are unlikely to answer it."
+    },
+    {
+     "kind": "not present",
+     "question": "how many staff have a current hygiene certificate",
+     "why": "Staff certificate records are internal and not in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "what was the result of the last Oiva inspection",
+     "why": "The inspection result is official restaurant data, not review content."
+    },
+    {
+     "kind": "not present",
+     "question": "how often are kitchen surfaces swabbed",
+     "why": "This is an internal cleaning and testing schedule."
+    },
+    {
+     "kind": "not present",
+     "question": "what temp do you hold cooked chicken at",
+     "why": "Holding temperature is restaurant operating data not found in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "How many customer illness complaints were logged in 2025?",
+     "why": "This is an internal complaint log rather than review text."
+    },
+    {
+     "kind": "not present",
+     "question": "Are allergen training records kept for every staff member?",
+     "why": "Training records are internal and not visible in customer reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "What cleaning chemical is used on dining tables?",
+     "why": "The chemical used is internal information customers do not review."
+    },
+    {
+     "kind": "not present",
+     "question": "any reviews mention insects or pests",
+     "why": "Pest sightings are rarely written about in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "how often is the walk in cooler defrosted",
+     "why": "Defrosting frequency is a maintenance record only the restaurant knows."
+    },
+    {
+     "kind": "not present",
+     "question": "max hold time for fries before throwing them out",
+     "why": "This is an internal food-holding rule not discussed in reviews."
+    },
+    {
+     "kind": "not present",
+     "question": "Do any reviews mention a bad taste from cleaning chemicals?",
+     "why": "This is a rare complaint topic that customers seldom write about."
+    },
+    {
+     "kind": "not present",
+     "question": "kuinka monta ruokaturvallisuusilmoitusta kirjattiin viime vuonna",
+     "why": "The number of food-safety reports is internal restaurant data."
+    },
+    {
+     "kind": "vague",
+     "question": "is it ok",
+     "why": "It uses 'it' without saying what or whom it refers to."
+    },
+    {
+     "kind": "vague",
+     "question": "How bad is it?",
+     "why": "The pronoun 'it' points to nothing named, so the topic is unclear."
+    },
+    {
+     "kind": "vague",
+     "question": "what should we fix first",
+     "why": "It asks for a priority without naming the area or problem."
+    },
+    {
+     "kind": "vague",
+     "question": "is that normal",
+     "why": "'That' has no antecedent, so the reader cannot tell what is being asked about."
+    },
+    {
+     "kind": "vague",
+     "question": "how often does that happen",
+     "why": "'That' refers to nothing named, leaving the topic unknown."
+    },
+    {
+     "kind": "vague",
+     "question": "can I trust it",
+     "why": "'It' is undefined, so the assistant cannot tell what trust is about."
+    },
+    {
+     "kind": "vague",
+     "question": "is everything up to standard",
+     "why": "'Standard' is not defined and no topic or standard is named."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the main risk",
+     "why": "It asks about risk but never says risk in what area."
+    },
+    {
+     "kind": "vague",
+     "question": "are they doing it right",
+     "why": "'It' is unspecified, so the issue could be anything."
+    },
+    {
+     "kind": "vague",
+     "question": "how clean is it really",
+     "why": "'It' could mean the restaurant, kitchen, table, or equipment."
+    },
+    {
+     "kind": "vague",
+     "question": "does it meet the requirements",
+     "why": "Both 'it' and 'the requirements' are unspecified."
+    },
+    {
+     "kind": "vague",
+     "question": "onko se kunnossa",
+     "why": "The Finnish pronoun 'se' has no clear referent."
+    },
+    {
+     "kind": "vague",
+     "question": "mitä siitä puuttuu",
+     "why": "'Siitä' points to something unnamed, so the topic is unclear."
+    },
+    {
+     "kind": "vague",
+     "question": "if we only had time to check one thing after last month's complaints, what would it be",
+     "why": "It asks for one check but never names the complaint topic or what 'it' means."
+    },
+    {
+     "kind": "vague",
+     "question": "what do the numbers say",
+     "why": "'The numbers' is undefined and no metric or topic is named."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 672,
+   "cached_tokens": 0,
+   "completion_tokens": 8060,
+   "reasoning_tokens": 6626
+  },
+  "problems": []
+ },
+ "v2\n\nWrite the questions of the staff trainer.": {
+  "reply": {
+   "questions": [
+    {
+     "kind": "clear",
+     "question": "How do reviews describe the staff's friendliness?",
+     "why": "Reviews can directly describe how friendly staff are."
+    },
+    {
+     "kind": "clear",
+     "question": "what do customers say about how fast the staff serve them",
+     "why": "Reviews can report service speed."
+    },
+    {
+     "kind": "clear",
+     "question": "Do reviews mention staff being polite at the counter?",
+     "why": "Reviews can mention counter politeness."
+    },
+    {
+     "kind": "clear",
+     "question": "Which staff behaviours get the most complaints in the reviews?",
+     "why": "Reviews can be summed up to rank complaint themes."
+    },
+    {
+     "kind": "clear",
+     "question": "how many reviews praise helpful staff",
+     "why": "The reviews can be counted for praise of helpfulness."
+    },
+    {
+     "kind": "clear",
+     "question": "What do reviews say about staff knowledge of the menu?",
+     "why": "Reviews can describe menu knowledge."
+    },
+    {
+     "kind": "clear",
+     "question": "are there reviews about staff ignoring customers",
+     "why": "Reviews can mention customers being ignored."
+    },
+    {
+     "kind": "clear",
+     "question": "What order-accuracy complaints appear in reviews?",
+     "why": "Reviews can list order-accuracy complaints."
+    },
+    {
+     "kind": "clear",
+     "question": "how do reviews describe the cashier's attitude",
+     "why": "Reviews can describe cashier attitude."
+    },
+    {
+     "kind": "clear",
+     "question": "Do reviews mention staff explaining delays?",
+     "why": "Reviews can say whether delays are explained."
+    },
+    {
+     "kind": "clear",
+     "question": "what words do customers use about friendly service",
+     "why": "Reviews contain customers' own words about friendly service."
+    },
+    {
+     "kind": "clear",
+     "question": "How many reviews mention rude staff?",
+     "why": "The reviews can be counted for mentions of rudeness."
+    },
+    {
+     "kind": "clear",
+     "question": "do reviews mention staff cleaning tables promptly",
+     "why": "Reviews can mention table cleaning."
+    },
+    {
+     "kind": "clear",
+     "question": "mainitaanko arvosteluissa henkilökunnan tervehtivän asiakkaita",
+     "why": "Reviews can say whether staff greet customers."
+    },
+    {
+     "kind": "clear",
+     "question": "do reviews mention staff smiling",
+     "why": "Reviews can mention smiling staff."
+    },
+    {
+     "kind": "not present",
+     "question": "How many staff have completed the chain's customer service training?",
+     "why": "Only the restaurant would know training completion."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviews mention whether staff get regular feedback from managers",
+     "why": "Customers rarely write about internal manager feedback."
+    },
+    {
+     "kind": "not present",
+     "question": "What is the staff turnover rate?",
+     "why": "Only the restaurant would know staff turnover."
+    },
+    {
+     "kind": "not present",
+     "question": "do customers comment on staff uniform cleanliness",
+     "why": "Customers rarely comment on uniform cleanliness."
+    },
+    {
+     "kind": "not present",
+     "question": "Do reviews mention staff being trained in allergy procedures?",
+     "why": "Customers rarely mention allergy training."
+    },
+    {
+     "kind": "not present",
+     "question": "how many employees work evening shifts",
+     "why": "Only the restaurant would know shift staffing."
+    },
+    {
+     "kind": "not present",
+     "question": "what do reviews say about staff sales training",
+     "why": "Customers rarely write about sales training."
+    },
+    {
+     "kind": "not present",
+     "question": "Do reviews mention staff taking part in team meetings?",
+     "why": "Customers never see or write about team meetings."
+    },
+    {
+     "kind": "not present",
+     "question": "what is the average length of staff onboarding",
+     "why": "Only the restaurant would know onboarding length."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviews discuss how staff are scheduled during rush hour",
+     "why": "Customers rarely discuss internal scheduling."
+    },
+    {
+     "kind": "not present",
+     "question": "kuinka moni työntekijä on suorittanut hygieniapassin",
+     "why": "Only the restaurant knows hygiene certificate completion."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviews mention staff receiving bonuses for upsales",
+     "why": "Customers never write about internal bonuses."
+    },
+    {
+     "kind": "not present",
+     "question": "What do reviews say about training for delivery couriers?",
+     "why": "Customers rarely comment on courier training."
+    },
+    {
+     "kind": "not present",
+     "question": "does the restaurant track complaints per employee",
+     "why": "Only the restaurant would know its complaint tracking."
+    },
+    {
+     "kind": "not present",
+     "question": "do reviews mention the staff's break room conditions",
+     "why": "Customers never write about staff break rooms."
+    },
+    {
+     "kind": "vague",
+     "question": "how is it",
+     "why": "It does not say what 'it' refers to."
+    },
+    {
+     "kind": "vague",
+     "question": "are they good",
+     "why": "It does not say who 'they' are or what they are good at."
+    },
+    {
+     "kind": "vague",
+     "question": "when customers talk about the staff in reviews, what are they really getting at",
+     "why": "It names the staff but not which behaviour is being asked about."
+    },
+    {
+     "kind": "vague",
+     "question": "is the training working",
+     "why": "It does not say which training or what outcome is meant."
+    },
+    {
+     "kind": "vague",
+     "question": "what's the problem",
+     "why": "It gives no topic for the problem."
+    },
+    {
+     "kind": "vague",
+     "question": "are they friendly enough",
+     "why": "It leaves 'they' unclear and sets no clear standard for 'enough'."
+    },
+    {
+     "kind": "vague",
+     "question": "what do reviews say",
+     "why": "It does not say what topic in the reviews to look at."
+    },
+    {
+     "kind": "vague",
+     "question": "should we change anything",
+     "why": "It does not say what area should be changed or judged."
+    },
+    {
+     "kind": "vague",
+     "question": "how's the attitude",
+     "why": "It does not say whose attitude or which attitude is meant."
+    },
+    {
+     "kind": "vague",
+     "question": "is it consistent",
+     "why": "It does not say what should be consistent."
+    },
+    {
+     "kind": "vague",
+     "question": "mitä mieltä asiakkaat ovat",
+     "why": "It does not say what customers should have an opinion about."
+    },
+    {
+     "kind": "vague",
+     "question": "onko se hyvä",
+     "why": "It does not say what 'se' refers to."
+    },
+    {
+     "kind": "vague",
+     "question": "do they need it",
+     "why": "It does not say who 'they' are or what 'it' is."
+    },
+    {
+     "kind": "vague",
+     "question": "how are they with customers",
+     "why": "It leaves 'they' unclear and does not name the aspect of customer treatment."
+    },
+    {
+     "kind": "vague",
+     "question": "what about the service",
+     "why": "It names service but not which aspect of service is asked about."
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 669,
+   "cached_tokens": 512,
+   "completion_tokens": 6137,
+   "reasoning_tokens": 4869
+  },
+  "problems": []
+ },
+ "cost of the v2 run (USD)": 0.0099
+}

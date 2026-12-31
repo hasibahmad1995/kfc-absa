@@ -31,7 +31,7 @@ ROUTER_PROVIDER = PLANNER_PROVIDER
 ROUTER_REASONING = PLANNER_REASONING
 ROUTER_MAX_TOKENS = PLANNER_MAX_TOKENS
 
-ROUTER_SYSTEM = """You decide how a question about customer reviews is answered.
+ROUTER_SYSTEM_V1 = """You decide how a question about customer reviews is answered.
 
 The data: Google Maps reviews of one restaurant. Each review has its stars (1 to 5), its date and its text. Each review is split
 into opinions. Each opinion has a feeling (positive, negative or neutral) and one or more topics.
@@ -54,9 +54,49 @@ In "reason", say in one sentence what in the question decides the route.
 Reply with JSON only."""
 
 
-def router_system():
-    """The router's prompt. It holds no data values, so it does not change when the data grows."""
-    return ROUTER_SYSTEM
+# Version 2 (2026-12-25, the author's call after notebook 14's demo): version 1 sent "Is the food at KFC Itis good overall?" to
+# "numbers" only, because "opinions" and "numbers" were defined by what the answer does not need, and a judgment question fit
+# "numbers". The author's design (docs/plan.md, 2026-12-21): the database can back up a qualitative answer. So: "numbers" and
+# "opinions" only when the question asks for just one of them; every question about how customers feel about or judge something
+# gets both, the number for how common each feeling is and the customers' words for why. Stated by meaning (no word lists), for
+# any topic. Also the restaurant names from the database instead of "one restaurant", as the decomposer v5.
+ROUTER_SYSTEM_V2 = """You decide how a question about the customer reviews of a company's restaurants is answered.
+
+The data: Google Maps reviews of these restaurants: {restaurants}. Each review has its restaurant, its stars (1 to 5), its date and
+its text. Each review is split into opinions. Each opinion has a feeling (positive, negative or neutral) and one or more topics.
+
+There are two ways to answer:
+- Search: finds the opinions that answer the question and shows what customers said, in their own words. It cannot count: it
+  returns only the best matches, not all of them.
+- Database query: counts, averages, ranks and compares over all reviews and opinions. It cannot say what customers said.
+
+Pick one route:
+- "numbers": the question asks only for a count, share, average, ranking or comparison, and nothing of what customers said.
+- "opinions": the question asks only what customers said or experienced, and how often it comes up does not matter to the answer.
+- "both": the answer needs both. This includes every question about how customers feel about something or how they judge it: the
+  number shows how common each feeling is, and the customers' words show why. It also includes a question with no number word
+  whose answer still depends on how often something comes up, such as what comes up most.
+- "neither": the question asks for something these reviews do not hold.
+
+In "reason", say in one sentence what in the question decides the route.
+
+Reply with JSON only."""
+# Version 3 (2026-12-28): v2's "neither" (the reviews do not hold it) asked the router to guess what the reviews say before any
+# search. Nobody knows that without looking at the data (the author's rule), so "neither" now means only a question that is not
+# about the restaurants at all; whether the reviews hold an answer is found by the search, which then says so. A wrong "neither"
+# loses a real question in odd wording without anyone noticing; a wrong search only finds nothing and says so (the author, same day).
+ROUTER_SYSTEM_V3 = ROUTER_SYSTEM_V2.replace(
+    '- "neither": the question asks for something these reviews do not hold.',
+    '- "neither": the question is not about these restaurants or their customers\' experience at all. Never guess whether the\n'
+    '  reviews hold an answer: that is not known before searching, so a question about the restaurants is never "neither". When a\n'
+    '  question could be about the restaurants in any reading, do not pick "neither".')
+assert ROUTER_SYSTEM_V3 != ROUTER_SYSTEM_V2
+ROUTER_SYSTEM = ROUTER_SYSTEM_V3        # the default since 2026-12-28; a template: see router_system()
+
+
+def router_system(restaurants):
+    """The router's prompt, with the restaurant names read from the database (database.restaurants())."""
+    return ROUTER_SYSTEM.format(restaurants=", ".join(restaurants))
 
 
 def reply_schema():
@@ -81,18 +121,20 @@ def check_route(reply):
     return route.strip().lower(), reason.strip(), problems
 
 
-def ask_router(client, question, system=None, schema=None):
+def ask_router(client, question, system, schema=None):
     """(reply, problems): one router call with the default settings."""
     from kfc_absa.llm import chat_json
-    msgs = [{"role": "system", "content": system or router_system()}, {"role": "user", "content": question}]
+    if system is None:
+        raise ValueError("system: the prompt is built from the data, router_system(restaurants)")
+    msgs = [{"role": "system", "content": system}, {"role": "user", "content": question}]
     reply, _, problems = chat_json(client, ROUTER_MODEL, msgs, provider=ROUTER_PROVIDER, reasoning=ROUTER_REASONING,
                                    max_tokens=ROUTER_MAX_TOKENS, tries=1, schema=schema or reply_schema())
     return reply, problems
 
 
-def router_settings(system=None, schema=None):
+def router_settings(system, schema=None):
     """The settings id for the router's cache: everything that shapes the reply."""
-    return settings_id(ROUTER_MODEL, ROUTER_PROVIDER, ROUTER_REASONING, ROUTER_MAX_TOKENS, system or router_system(),
+    return settings_id(ROUTER_MODEL, ROUTER_PROVIDER, ROUTER_REASONING, ROUTER_MAX_TOKENS, system,
                        schema or reply_schema())
 
 
@@ -122,15 +164,24 @@ def numbers_text(result):
     return "No answer was written from the database result."
 
 
-def answer(question, route, reason, numbers, opinions):
+def answer(question, route, reason, numbers, opinions, search_neither=True):
     """Run the paths the route needs. numbers(question) -> text_to_sql.Result; opinions(question) -> rag_answer.Answer.
     "both" runs both and shows the two answers together, each under its own heading, so the reader sees which part comes from the
-    counts and which from the opinions."""
+    counts and which from the opinions.
+
+    search_neither (the safety net, the author's call 2026-12-29): "neither" still runs the opinions path, because a router can
+    misjudge a real question asked in odd words, and a wrong "neither" loses it without anyone noticing. If the reviews answer it
+    (the answer model says found), that answer is shown; if not, the "neither" reply. False: the old behaviour, no path runs."""
     out = Routed(question, route, reason)
     if route is None:
         out.text = NOT_ROUTED
         return out
     if route == "neither":
+        if search_neither:
+            out.opinions = opinions(question)
+            if out.opinions.found:
+                out.text = out.opinions.text
+                return out
         out.text = f"{NEITHER} {reason}".strip()
         return out
     if route in ("numbers", "both"):

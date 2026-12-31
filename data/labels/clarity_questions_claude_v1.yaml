@@ -1,0 +1,168 @@
+# Training questions written AND labelled by Claude (2026-12-24), at the author's request ("write different length of sentences
+# and mark them"), imitating the author's line from the author's 247 labels (notebook 13, sections 10 and 11).
+# Why: DeepSeek's clear questions were long and its vague ones short, so the first classifier learned length (section 11). Here each
+# group has questions of every length: 2-4, 5-8, 9-14 and 15-25 words, about 20 of each per group.
+# The labels are Claude's reading of the author's line, not the author's own labels.
+# Claude has seen the author's 20 check questions (section 11); none is copied or reworded here, but the check is less independent
+# than a fresh set written by someone else.
+# No real review or real user question is used. fi: the English meaning of a Finnish question.
+- {question: "how's the coleslaw", label: clear}
+- {question: "fries soggy lately?", label: clear}
+- {question: "staff rude?", label: clear}
+- {question: "wait times bad?", label: clear}
+- {question: "kiosk working well?", label: clear}
+- {question: "toilets clean?", label: clear}
+- {question: "drive-thru speed?", label: clear}
+- {question: "delivery arriving cold?", label: clear}
+- {question: "prices too high?", label: clear}
+- {question: "any food poisoning?", label: clear}
+- {question: "wrong orders lately?", label: clear}
+- {question: "portions shrinking?", label: clear}
+- {question: "parking easy?", label: clear}
+- {question: "best rated item?", label: clear}
+- {question: "worst month 2025?", label: clear}
+- {question: "sauces mentioned positively?", label: clear}
+- {question: "manager handling complaints?", label: clear}
+- {question: "hygiene complaints?", label: clear}
+- {question: "onko ranskalaiset hyviä", label: clear, fi: "are the fries good"}
+- {question: "palvelu hidasta?", label: clear, fi: "is the service slow?"}
+- {question: "how do people rate the chicken burger", label: clear}
+- {question: "are the staff friendly at night", label: clear}
+- {question: "any complaints about dirty tables this year", label: clear}
+- {question: "what share of reviews are five stars", label: clear}
+- {question: "is the kiosk easier than the counter", label: clear}
+- {question: "what do customers love most here", label: clear}
+- {question: "do people mention long queues at lunch", label: clear}
+- {question: "how often do orders come incomplete", label: clear}
+- {question: "is the restaurant clean enough for customers", label: clear}
+- {question: "are delivery orders arriving on time", label: clear}
+- {question: "which menu item gets most complaints", label: clear}
+- {question: "has the average rating dropped this year", label: clear}
+- {question: "do reviewers think the meals are good value", label: clear}
+- {question: "what should we put on posters", label: clear}
+- {question: "are the staff helpful with allergies", label: clear}
+- {question: "do people find the seating area comfortable", label: clear}
+- {question: "are customers complaining about the music", label: clear}
+- {question: "how many reviews mention raw chicken", label: clear}
+- {question: "kuinka usein tilaukset ovat väärin", label: clear, fi: "how often are the orders wrong"}
+- {question: "mitä asiakkaat sanovat siisteydestä", label: clear, fi: "what do customers say about cleanliness"}
+- {question: "what do customers say about how long they wait for food at the counter", label: clear}
+- {question: "are there more complaints about cleanliness in 2025 than in 2024", label: clear}
+- {question: "which staff behaviour do customers praise most often in their reviews", label: clear}
+- {question: "do reviewers mention the ordering screens freezing or being hard to use", label: clear}
+- {question: "what share of negative reviews talk about missing items in takeaway bags", label: clear}
+- {question: "how do one-star reviews describe the way staff deal with complaints", label: clear}
+- {question: "is the chicken usually described as fresh and hot or as dry", label: clear}
+- {question: "what are the three most common reasons customers give for low ratings", label: clear}
+- {question: "do customers think the meal deals are good value for the price", label: clear}
+- {question: "how has the share of positive reviews about service changed since 2022", label: clear}
+- {question: "which words do happy customers use most when they talk about the food", label: clear}
+- {question: "are there reviews saying someone got sick after eating at the restaurant", label: clear}
+- {question: "what should our team focus on first based on the negative reviews", label: clear}
+- {question: "do customers say the restaurant is easy to find inside the shopping centre", label: clear}
+- {question: "how do reviewers describe the friendliness of the evening shift staff", label: clear}
+- {question: "are complaints about delivery mostly about lateness or about cold food", label: clear}
+- {question: "what do customers say about how clean the dining tables and floors are", label: clear}
+- {question: "mitä asiakkaat kirjoittavat odotusajoista viikonloppuisin ravintolassa", label: clear, fi: "what do customers write about waiting times at the restaurant at weekends"}
+- {question: "onko asiakaspalvelusta tullut enemmän valituksia viime vuonna kuin aiemmin", label: clear, fi: "were there more complaints about customer service last year than before"}
+- {question: "how often do reviewers mention allergens or allergy information on the menu", label: clear}
+- {question: "before our team meeting on monday I want to know what customers have been saying about the speed of service over the last six months", label: clear}
+- {question: "looking at all the reviews from 2025, which part of the visit gets the most complaints, the food, the service or the cleanliness", label: clear}
+- {question: "for the next campaign we want to know which dishes customers praise most so we can feature them on the screens", label: clear}
+- {question: "can you tell me whether reviews about the staff have become more positive or more negative since the new year started", label: clear}
+- {question: "I need a quick summary of what one star reviewers say about order mistakes so I can brief the shift leads tomorrow", label: clear}
+- {question: "as part of our food safety review I'd like to know if any customer has mentioned finding something in their food", label: clear}
+- {question: "we're planning the training calendar, so which customer service problems come up again and again in the reviews", label: clear}
+- {question: "how do customers who order through delivery apps describe the condition of their food when it arrives", label: clear}
+- {question: "I've heard people complain about prices, so what share of reviews actually say the meals are too expensive for what you get", label: clear}
+- {question: "please summarise what reviewers say about the cleanliness of the toilets, since that came up in my store visit", label: clear}
+- {question: "our regional numbers look fine, but what do the reviews say specifically about the way staff greet customers at the counter", label: clear}
+- {question: "which month in 2024 had the most negative reviews and what were those reviews mostly about", label: clear}
+- {question: "could you check whether customers mention long waits during lunch hours on weekdays compared to evenings", label: clear}
+- {question: "for the brand report, how do customers describe the taste and crispiness of the original recipe chicken", label: clear}
+- {question: "I want to know if the reviews show that people find the self-service kiosks confusing or slow to use", label: clear}
+- {question: "kerro mitä asiakkaat ovat sanoneet henkilökunnan ystävällisyydestä tämän vuoden arvosteluissa, koska valmistelen koulutusta", label: clear, fi: "tell me what customers have said about staff friendliness in this year's reviews, because I am preparing a training"}
+- {question: "are there reviews where customers say the staff ignored them or made them wait without explaining why", label: clear}
+- {question: "we got a complaint email today, so how often do the online reviews mention cold fries or cold chicken", label: clear}
+- {question: "what do the most recent reviews say about the overall experience compared with the reviews from two years ago", label: clear}
+- {question: "how do reviewers rate the value for money of the family buckets compared with the single meals", label: clear}
+- {question: "how's the energy", label: vague}
+- {question: "is it fine", label: vague}
+- {question: "thoughts?", label: vague}
+- {question: "what about delivery", label: vague}
+- {question: "how about the prices", label: vague}
+- {question: "any red flags", label: vague}
+- {question: "is this right", label: vague}
+- {question: "did it work", label: vague}
+- {question: "the usual?", label: vague}
+- {question: "how bad", label: vague}
+- {question: "what changed", label: vague}
+- {question: "is that true", label: vague}
+- {question: "any concerns", label: vague}
+- {question: "how's the feel", label: vague}
+- {question: "are they better", label: vague}
+- {question: "onko se ok", label: vague, fi: "is it ok"}
+- {question: "mitä siitä sanotaan", label: vague, fi: "what is said about it"}
+- {question: "is it improving", label: vague}
+- {question: "those numbers again?", label: vague}
+- {question: "which is worse", label: vague}
+- {question: "what do people think of it", label: vague}
+- {question: "is the new thing working", label: vague}
+- {question: "how did the weekend go", label: vague}
+- {question: "are customers okay with that", label: vague}
+- {question: "should we be concerned about this", label: vague}
+- {question: "what are people saying about them", label: vague}
+- {question: "is the quality where it should be", label: vague}
+- {question: "how's the overall mood lately", label: vague}
+- {question: "did the update make a difference", label: vague}
+- {question: "what's the biggest weakness right now", label: vague}
+- {question: "are we doing better than them", label: vague}
+- {question: "how do they compare to last time", label: vague}
+- {question: "is the team doing it right", label: vague}
+- {question: "what do reviewers make of it", label: vague}
+- {question: "is there anything we should worry about", label: vague}
+- {question: "onko tilanne parantunut viime aikoina", label: vague, fi: "has the situation improved lately"}
+- {question: "mitä mieltä he ovat siitä", label: vague, fi: "what do they think of it"}
+- {question: "are the families happy", label: vague}
+- {question: "how are things going with the staff", label: vague}
+- {question: "what's the deal with the app", label: vague}
+- {question: "I keep hearing mixed things, so what is really going on there", label: vague}
+- {question: "after the changes we made last month, are customers noticing any difference at all", label: vague}
+- {question: "is the thing people mentioned in the meeting showing up in the reviews too", label: vague}
+- {question: "can you tell me if it is getting better or worse over time", label: vague}
+- {question: "what do customers say about the one we talked about yesterday", label: vague}
+- {question: "is the problem from before still happening or has it gone away now", label: vague}
+- {question: "do the reviews back up what the regional team told us last week", label: vague}
+- {question: "are customers more or less happy with it than they used to be", label: vague}
+- {question: "what are people really trying to say when they leave those reviews", label: vague}
+- {question: "I'm a bit worried about the situation, so how serious is it", label: vague}
+- {question: "should we keep doing the same thing or is it time to change", label: vague}
+- {question: "how is the overall quality holding up at the moment for us", label: vague}
+- {question: "are the issues we saw earlier this year still there in the reviews", label: vague}
+- {question: "do customers still feel the same way about it as they did before", label: vague}
+- {question: "onko se asia, josta puhuimme, näkynyt asiakkaiden arvosteluissa", label: vague, fi: "has the thing we talked about shown up in the customers' reviews"}
+- {question: "mitä asiakkaat ajattelevat uudesta jutusta, jonka otimme käyttöön", label: vague, fi: "what do customers think of the new thing we started using"}
+- {question: "can you check whether that thing with the orders has been sorted out", label: vague}
+- {question: "is what happened with the delivery partner reflected anywhere in the feedback", label: vague}
+- {question: "what are customers getting at when they talk like that about us", label: vague}
+- {question: "are we on track with what we planned for this year in the reviews", label: vague}
+- {question: "I've been going through the dashboard all morning and I still can't figure it out, is it good news or bad news overall", label: vague}
+- {question: "we made a few adjustments after the last meeting and I'm curious whether people have reacted to them in any way", label: vague}
+- {question: "the regional office asked me about it again today, so could you tell me how things are looking now", label: vague}
+- {question: "before I reply to head office I need to know whether that problem we discussed is still showing up or not", label: vague}
+- {question: "a colleague mentioned something worrying about our location yesterday, can you check if customers are saying the same thing", label: vague}
+- {question: "given everything that has happened over the past few months, would you say we are heading the right way with this", label: vague}
+- {question: "I need something for the presentation on thursday, so what do the reviews say about the thing we launched in spring", label: vague}
+- {question: "people at the counter keep telling me different stories, so what is actually the case according to the customers", label: vague}
+- {question: "my manager keeps asking whether it is worth continuing, so what do customers think about it overall", label: vague}
+- {question: "now that the busy season is over, how did they handle it compared to what we expected from them", label: vague}
+- {question: "I'm putting together notes for the new staff, so what should they know about it from the customers' point of view", label: vague}
+- {question: "since the renovation plans came up again, do customers seem bothered by the way it is right now", label: vague}
+- {question: "we keep getting the same kind of comment over and over and I want to understand what is behind it", label: vague}
+- {question: "kun kävin raportit läpi eilen, en ihan ymmärtänyt mitä siellä tapahtuu, voitko kertoa miten asiat ovat", label: vague, fi: "when I went through the reports yesterday I did not quite understand what is happening there, can you tell me how things are"}
+- {question: "is the feedback from the last round any different from the round before it, or is it the same story", label: vague}
+- {question: "our marketing agency wants a yes or no answer, so is it working the way we hoped it would", label: vague}
+- {question: "the trainer said the new routine helps, but do the customers actually notice it in their reviews or not", label: vague}
+- {question: "looking ahead to next quarter, which of these should we put our energy into first according to the reviews", label: vague}
+- {question: "I'm not sure how to read the latest comments, are they a sign of something bigger or just a bad week", label: vague}
+- {question: "we tried something different at the counter last month, did customers pick up on it in what they wrote", label: vague}

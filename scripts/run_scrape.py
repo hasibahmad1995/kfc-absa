@@ -9,12 +9,12 @@ import sys
 import serpapi
 from dotenv import load_dotenv
 
-from kfc_absa.config import ENV_PATH, RAW_PATH
+from kfc_absa.config import ENV_PATH, RAW_PATH, RESTAURANT_DATA_ID
 from kfc_absa.data_io import save_raw_reviews
 from kfc_absa.scraping import fetch_reviews
 
 # Identifies the KFC branch (found from the place lookup)
-DEFAULT_DATA_ID = "0x46920fe83f431ac5:0x9645afeacf4bea1a"
+DEFAULT_DATA_ID = RESTAURANT_DATA_ID
 
 
 def main():

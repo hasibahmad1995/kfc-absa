@@ -21,7 +21,7 @@ import pandas as pd
 from elasticsearch import Elasticsearch, helpers
 
 from kfc_absa import search_filters
-from kfc_absa.database import load_vectors, vectors_of
+from kfc_absa.database import vectors_of
 
 URL = "http://localhost:9200"
 INDEX = "opinions"

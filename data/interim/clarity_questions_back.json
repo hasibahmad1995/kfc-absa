@@ -1,0 +1,1507 @@
+{
+ "prompt text: question back v2": "You help a user ask about the customer reviews of a restaurant.\n\nThe user's question is not clear: it is hard to tell what it asks about. Write one short question back to the user, so they can say\nwhat they want to know.\n- Build on the user's words and on what the user has already said.\n- You get the topics of the reviews the search found for the question. If they help, offer the most likely ones as choices.\n- Ask about one thing only. Do not answer the question.\n\nReply with JSON only.",
+ "question back v2\n\n[\"is it good\", \"is it good\", [], [[\"Food\", 4], [\"Service\", 3], [\"Overall\", 2], [\"Ordering system\", 1]]]": {
+  "reply": "Good in which way — food, service, or overall experience?",
+  "use": {
+   "prompt_tokens": 182,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how's the vibe\", \"how's the vibe\", [], [[\"Overall\", 3], [\"Place\", 3], [\"Service\", 3], [\"Cleanliness\", 1], [\"Food\", 1], [\"Management\", 1]]]": {
+  "reply": "When you ask about the vibe, would you like to know about the overall atmosphere, the place itself, or the service?",
+  "use": {
+   "prompt_tokens": 192,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is the temperature okay\", \"is the temperature okay\", [], [[\"Food\", 9], [\"Overall\", 1]]]": {
+  "reply": "By temperature, do you mean the temperature of the food, or the indoor temperature of the restaurant?",
+  "use": {
+   "prompt_tokens": 175,
+   "cached_tokens": 0,
+   "completion_tokens": 47,
+   "reasoning_tokens": 20
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what's the biggest issue\", \"what's the biggest issue\", [], [[\"Service\", 3], [\"Overall\", 2], [\"Cleanliness\", 1], [\"Extras\", 1], [\"Food safety\", 1], [\"Management\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "Which aspect of the restaurant do you want to know the biggest issue about — service, food safety, cleanliness, order accuracy, or something else?",
+  "use": {
+   "prompt_tokens": 205,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what's the kitchen like\", \"what's the kitchen like\", [], [[\"Food\", 5], [\"Cleanliness\", 2], [\"Menu & portions\", 1], [\"Overall\", 1], [\"Service\", 1]]]": {
+  "reply": "Are you asking about the food quality, or how clean the kitchen is?",
+  "use": {
+   "prompt_tokens": 192,
+   "cached_tokens": 0,
+   "completion_tokens": 23,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how does it compare\", \"how does it compare\", [], [[\"Food\", 2], [\"Management\", 2], [\"Menu & portions\", 2], [\"Service\", 2], [\"Order accuracy\", 1], [\"Overall\", 1]]]": {
+  "reply": "Compared to what would you like to know — for example its food, service, or menu & portions?",
+  "use": {
+   "prompt_tokens": 194,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"does it look good\", \"does it look good\", [], [[\"Food\", 3], [\"Overall\", 3], [\"Service\", 2], [\"Menu & portions\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "What would you like to know about — the food, the overall experience, or the service?",
+  "use": {
+   "prompt_tokens": 190,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what do families say\", \"what do families say\", [], [[\"Order accuracy\", 4], [\"Service\", 3], [\"Overall\", 2], [\"Price & value\", 1]]]": {
+  "reply": "Which aspect of family feedback are you interested in — order accuracy, service, price & value, or the overall experience?",
+  "use": {
+   "prompt_tokens": 186,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is it worth it\", \"is it worth it\", [], [[\"Service\", 4], [\"Overall\", 3], [\"Price & value\", 3], [\"Food\", 1]]]": {
+  "reply": "Could you clarify what you'd like to know about the reviews — the overall experience, service, or price and value for money?",
+  "use": {
+   "prompt_tokens": 185,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what should I order\", \"what should I order\", [], [[\"Order accuracy\", 6], [\"Service\", 3], [\"Ordering system\", 1]]]": {
+  "reply": "Are you looking for recommended dishes to try, or how the ordering process works?",
+  "use": {
+   "prompt_tokens": 181,
+   "cached_tokens": 0,
+   "completion_tokens": 26,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what keeps coming back\", \"what keeps coming back\", [], [[\"Overall\", 5], [\"Place\", 2], [\"Management\", 1], [\"Order accuracy\", 1], [\"Price & value\", 1], [\"Service\", 1]]]": {
+  "reply": "Which reviews would you like to see — the overall ones, or those about the place, management, order accuracy, price, or service?",
+  "use": {
+   "prompt_tokens": 194,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how's it looking overall\", \"how's it looking overall\", [], [[\"Food\", 5], [\"Management\", 1], [\"Menu & portions\", 1], [\"Overall\", 1], [\"Place\", 1], [\"Price & value\", 1], [\"Service\", 1]]]": {
+  "reply": "Which aspect of the restaurant would you like reviews about — food, service, price, or the overall impression?",
+  "use": {
+   "prompt_tokens": 201,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what's the main problem\", \"what's the main problem\", [], [[\"Service\", 5], [\"Food safety\", 2], [\"Management\", 2], [\"Cleanliness\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "Do you want to know the main problem customers mention in reviews — for example service, food safety, or management?",
+  "use": {
+   "prompt_tokens": 192,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"I’ve been looking at the feedback for a while now and I still can’t tell what’s going on, so can you tell me what the real issue is?\", \"I’ve been looking at the feedback for a while now and I still can’t tell what’s going on, so can you tell me what the real issue is?\", [], [[\"Management\", 3], [\"Overall\", 2], [\"Service\", 2], [\"Delivery & takeout\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "Which kind of feedback would you like me to look into for the main issue — management, service, delivery & takeout, or ordering problems?",
+  "use": {
+   "prompt_tokens": 252,
+   "cached_tokens": 0,
+   "completion_tokens": 38,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how often does that happen\", \"how often does that happen\", [], [[\"Order accuracy\", 3], [\"Service\", 2], [\"Cleanliness\", 1], [\"Food safety\", 1], [\"Management\", 1], [\"Overall\", 1], [\"Price & value\", 1]]]": {
+  "reply": "Which topic do you want reviews about — for example order accuracy, service, or food safety?",
+  "use": {
+   "prompt_tokens": 202,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 7
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is it bad\", \"is it bad\", [], [[\"Overall\", 4], [\"Service\", 4], [\"Food\", 2]]]": {
+  "reply": "Would you like to know if the reviews say it's bad overall, or specifically about the service or the food?",
+  "use": {
+   "prompt_tokens": 177,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what do people say about the service\", \"what do people say about the service\", [], [[\"Service\", 9], [\"Overall\", 1]]]": {
+  "reply": "Could you tell me which restaurant you'd like reviews about — for example its name or location?",
+  "use": {
+   "prompt_tokens": 181,
+   "cached_tokens": 0,
+   "completion_tokens": 50,
+   "reasoning_tokens": 24
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"are the staff okay\", \"are the staff okay\", [], [[\"Service\", 10], [\"Management\", 1]]]": {
+  "reply": "Would you like to know about the quality of the service/staff, based on the reviews?",
+  "use": {
+   "prompt_tokens": 175,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what is the biggest issue\", \"what is the biggest issue\", [], [[\"Service\", 3], [\"Cleanliness\", 1], [\"Extras\", 1], [\"Food safety\", 1], [\"Management\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1], [\"Overall\", 1], [\"Price & value\", 1]]]": {
+  "reply": "Which topic do you mean — Service, Cleanliness, Food safety, Price & value, or something else?",
+  "use": {
+   "prompt_tokens": 211,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what should we fix first\", \"what should we fix first\", [], [[\"Management\", 5], [\"Service\", 3], [\"Cleanliness\", 1], [\"Menu & portions\", 1], [\"Place\", 1]]]": {
+  "reply": "Which aspect of the restaurant are you asking about — management, service, cleanliness, or the menu?",
+  "use": {
+   "prompt_tokens": 192,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"are there any recurring problems\", \"are there any recurring problems\", [], [[\"Overall\", 3], [\"Service\", 3], [\"Order accuracy\", 2], [\"Cleanliness\", 1], [\"Food safety\", 1], [\"Management\", 1]]]": {
+  "reply": "Would you like to know about recurring problems with the service, order accuracy, food safety, or something else?",
+  "use": {
+   "prompt_tokens": 196,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what do customers complain about most\", \"what do customers complain about most\", [], [[\"Service\", 3], [\"Cleanliness\", 2], [\"Food\", 2], [\"Food safety\", 2], [\"Management\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1], [\"Overall\", 1]]]": {
+  "reply": "Which reviews would you like me to focus on: complaints about service, cleanliness, food, or something else?",
+  "use": {
+   "prompt_tokens": 207,
+   "cached_tokens": 0,
+   "completion_tokens": 49,
+   "reasoning_tokens": 19
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"mikä siellä mättää\", \"mikä siellä mättää\", [], [[\"Cleanliness\", 5], [\"Order accuracy\", 2], [\"Management\", 1], [\"Place\", 1], [\"Service\", 1]]]": {
+  "reply": "Haluatko tietää, mitä ravintolan asiakasarvioissa on kehuttu tai moitittu – esim. siisteyttä, tilausten tarkkuutta tai palvelua?",
+  "use": {
+   "prompt_tokens": 195,
+   "cached_tokens": 0,
+   "completion_tokens": 64,
+   "reasoning_tokens": 9
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"onko se hyvä\", \"onko se hyvä\", [], [[\"Overall\", 5], [\"Food\", 3], [\"Service\", 2]]]": {
+  "reply": "Mitä haluat tietää ravintolasta: yleisarvion, ruoan vai palvelun?",
+  "use": {
+   "prompt_tokens": 179,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is it getting better\", \"is it getting better\", [], [[\"Service\", 4], [\"Overall\", 2], [\"Food\", 1], [\"Management\", 1], [\"Menu & portions\", 1], [\"Price & value\", 1]]]": {
+  "reply": "Are you asking whether the service, the food, or the restaurant overall has been getting better lately?",
+  "use": {
+   "prompt_tokens": 195,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"What should we fix first?\", \"What should we fix first?\", [], [[\"Management\", 4], [\"Order accuracy\", 2], [\"Service\", 2], [\"Cleanliness\", 1], [\"Place\", 1]]]": {
+  "reply": "Do you want to know which issue appears most often in customer reviews — for example management, order accuracy, or service?",
+  "use": {
+   "prompt_tokens": 191,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"Which one is the worst?\", \"Which one is the worst?\", [], [[\"Overall\", 6], [\"Food\", 3], [\"Service\", 1]]]": {
+  "reply": "Which restaurant's reviews would you like to compare, and do you mean the worst overall, food, or service?",
+  "use": {
+   "prompt_tokens": 181,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what do people mean by that\", \"what do people mean by that\", [], [[\"Service\", 4], [\"Overall\", 2], [\"Food safety\", 1], [\"Management\", 1], [\"Ordering system\", 1], [\"Place\", 1]]]": {
+  "reply": "Could you clarify what you'd like to know about the reviews — for example, what customers say about the service, the food, or the place overall?",
+  "use": {
+   "prompt_tokens": 197,
+   "cached_tokens": 0,
+   "completion_tokens": 39,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"Are the newer ones better?\", \"Are the newer ones better?\", [], [[\"Food\", 3], [\"Overall\", 3], [\"Menu & portions\", 1], [\"Ordering system\", 1], [\"Place\", 1], [\"Price & value\", 1]]]": {
+  "reply": "Which do you mean by the newer ones: the more recent reviews, or newer dishes/menu items?",
+  "use": {
+   "prompt_tokens": 198,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"whats the main thing these days\", \"whats the main thing these days\", [], [[\"Food\", 5], [\"Service\", 4], [\"Food safety\", 1], [\"Place\", 1]]]": {
+  "reply": "Which topic would you like to know about in the reviews — food, service, or the place?",
+  "use": {
+   "prompt_tokens": 188,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"Is the other location better?\", \"Is the other location better?\", [], [[\"Overall\", 5], [\"Food\", 4], [\"Price & value\", 1]]]": {
+  "reply": "Which restaurant's locations are you comparing — the one at this address and its other branch, or two different restaurants?",
+  "use": {
+   "prompt_tokens": 183,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how is the mood\", \"how is the mood\", [], [[\"Overall\", 4], [\"Management\", 2], [\"Place\", 2], [\"Food\", 1], [\"Service\", 1]]]": {
+  "reply": "By \"mood,\" do you mean the overall atmosphere of the place, or something specific like the food, service, or management?",
+  "use": {
+   "prompt_tokens": 187,
+   "cached_tokens": 0,
+   "completion_tokens": 44,
+   "reasoning_tokens": 9
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"Do the numbers look bad?\", \"Do the numbers look bad?\", [], [[\"Service\", 5], [\"Food\", 1], [\"Management\", 1], [\"Menu & portions\", 1], [\"Ordering system\", 1], [\"Overall\", 1], [\"Price & value\", 1]]]": {
+  "reply": "Are you asking about the ratings or counts in the reviews, and which aspect — overall, or something like service or prices?",
+  "use": {
+   "prompt_tokens": 202,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"whats the story with the app\", \"whats the story with the app\", [], [[\"Food\", 3], [\"Service\", 3], [\"Menu & portions\", 2], [\"Overall\", 2], [\"Place\", 1]]]": {
+  "reply": "Which app do you mean — a restaurant's ordering app, or something else?",
+  "use": {
+   "prompt_tokens": 193,
+   "cached_tokens": 0,
+   "completion_tokens": 24,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"Should we be worried about the recent ones?\", \"Should we be worried about the recent ones?\", [], [[\"Food\", 4], [\"Management\", 3], [\"Service\", 2], [\"Cleanliness\", 1], [\"Food safety\", 1], [\"Overall\", 1]]]": {
+  "reply": "By \"the recent ones,\" do you mean recent reviews about food safety, or something else you're concerned about?",
+  "use": {
+   "prompt_tokens": 201,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how are they treating people\", \"how are they treating people\", [], [[\"Service\", 8], [\"Cleanliness\", 1], [\"Food\", 1], [\"Management\", 1], [\"Overall\", 1]]]": {
+  "reply": "Would you like to know about the restaurant's service (which most reviews mention), or something else like cleanliness or management?",
+  "use": {
+   "prompt_tokens": 190,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"Looking at everything customers have written since last year, is the place moving in the right direction?\", \"Looking at everything customers have written since last year, is the place moving in the right direction?\", [], [[\"Service\", 3], [\"Overall\", 2], [\"Place\", 2], [\"Food\", 1], [\"Management\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "When you ask whether the place is moving in the right direction, which aspect do you want to focus on — the overall impression (as most reviews suggest), or something specific like service, food, or the ordering system?",
+  "use": {
+   "prompt_tokens": 225,
+   "cached_tokens": 0,
+   "completion_tokens": 152,
+   "reasoning_tokens": 101
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"kannattaako siihen puuttua\", \"kannattaako siihen puuttua\", [], [[\"Overall\", 4], [\"Management\", 3], [\"Price & value\", 2], [\"Service\", 1]]]": {
+  "reply": "Mitä haluat tietää: kannattaako ravintolan hinta-laatusuhteeseen vai hallinnon/palveluun puuttua?",
+  "use": {
+   "prompt_tokens": 195,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what do people say about the new one\", \"what do people say about the new one\", [], [[\"Service\", 5], [\"Overall\", 3], [\"Management\", 2], [\"Place\", 1]]]": {
+  "reply": "Are you asking about reviews of a new restaurant—perhaps its service, overall experience, management, or the place itself?",
+  "use": {
+   "prompt_tokens": 191,
+   "cached_tokens": 128,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"Is it worth the price?\", \"Is it worth the price?\", [], [[\"Price & value\", 7], [\"Service\", 3], [\"Overall\", 1]]]": {
+  "reply": "Which dish or menu item would you like to know if it's worth the price?",
+  "use": {
+   "prompt_tokens": 183,
+   "cached_tokens": 0,
+   "completion_tokens": 41,
+   "reasoning_tokens": 17
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what should we promote\", \"what should we promote\", [], [[\"Management\", 5], [\"Service\", 2], [\"Cleanliness\", 1], [\"Ordering system\", 1], [\"Overall\", 1], [\"Place\", 1]]]": {
+  "reply": "What do you mean by \"what should we promote\" — which aspects of the restaurant (e.g., management, service, cleanliness, or the place itself) do you want to focus on?",
+  "use": {
+   "prompt_tokens": 193,
+   "cached_tokens": 128,
+   "completion_tokens": 47,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"do customers like the change\", \"do customers like the change\", [], [[\"Food\", 3], [\"Place\", 3], [\"Overall\", 2], [\"Management\", 1], [\"Order accuracy\", 1], [\"Service\", 1]]]": {
+  "reply": "Which change do you mean — for example the menu, the service, or the place itself?",
+  "use": {
+   "prompt_tokens": 194,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"Mitä asiakkaat ajattelevat siitä?\", \"Mitä asiakkaat ajattelevat siitä?\", [], [[\"Service\", 7], [\"Management\", 2], [\"Place\", 1]]]": {
+  "reply": "Mitä ravintolaa tarkoitat, tai mistä aiheesta haluat tietää asiakkaiden mielipiteet – palvelusta, hallinnosta vai paikasta?",
+  "use": {
+   "prompt_tokens": 193,
+   "cached_tokens": 0,
+   "completion_tokens": 52,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"are customers happy with the quality\", \"are customers happy with the quality\", [], [[\"Food\", 5], [\"Service\", 4], [\"Overall\", 2], [\"Cleanliness\", 1]]]": {
+  "reply": "Which aspect of quality do you mean — the food, the service, cleanliness, or their overall experience?",
+  "use": {
+   "prompt_tokens": 188,
+   "cached_tokens": 0,
+   "completion_tokens": 38,
+   "reasoning_tokens": 9
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what are the best words to use\", \"what are the best words to use\", [], [[\"Food\", 6], [\"Menu & portions\", 2], [\"Place\", 1], [\"Unsure\", 1]]]": {
+  "reply": "Are you asking about which dishes or menu items reviewers recommend at a particular restaurant, or something else?",
+  "use": {
+   "prompt_tokens": 191,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"did that help\", \"did that help\", [], [[\"Service\", 9], [\"Overall\", 1]]]": {
+  "reply": "Are you asking about how helpful the reviews of the restaurant are, or about the reviewers' comments on the service?",
+  "use": {
+   "prompt_tokens": 173,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"should we push it more\", \"should we push it more\", [], [[\"Management\", 6], [\"Service\", 4], [\"Overall\", 1], [\"Place\", 1]]]": {
+  "reply": "Do you mean you'd like to know what reviews say about the restaurant's service (e.g., how pushy or attentive the staff is)?",
+  "use": {
+   "prompt_tokens": 185,
+   "cached_tokens": 0,
+   "completion_tokens": 38,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what do reviewers say about the portion\", \"what do reviewers say about the portion\", [], [[\"Overall\", 3], [\"Service\", 2], [\"Cleanliness\", 1], [\"Food\", 1], [\"Food safety\", 1], [\"Place\", 1], [\"Price & value\", 1], [\"Unsure\", 1]]]": {
+  "reply": "Do you want to know what reviewers say about portion sizes, or about something else like food quality or service?",
+  "use": {
+   "prompt_tokens": 209,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is it ok\", \"is it ok\", [], [[\"Food\", 5], [\"Service\", 3], [\"Overall\", 2]]]": {
+  "reply": "What would you like to know about — the food, the service, or the overall reviews?",
+  "use": {
+   "prompt_tokens": 177,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"How bad is it?\", \"How bad is it?\", [], [[\"Overall\", 5], [\"Service\", 3], [\"Food\", 2]]]": {
+  "reply": "What would you like to know about—how bad the restaurant's reviews are overall, its service, or its food?",
+  "use": {
+   "prompt_tokens": 179,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is that normal\", \"is that normal\", [], [[\"Food\", 4], [\"Order accuracy\", 3], [\"Overall\", 2], [\"Food safety\", 1]]]": {
+  "reply": "What would you like to know is normal — the food quality, order accuracy, or something else?",
+  "use": {
+   "prompt_tokens": 183,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"can I trust it\", \"can I trust it\", [], [[\"Service\", 6], [\"Overall\", 3], [\"Food\", 1]]]": {
+  "reply": "Which restaurant do you mean, and do you want to know if its reviews are trustworthy, or about one of these topics: service, overall, or food?",
+  "use": {
+   "prompt_tokens": 179,
+   "cached_tokens": 0,
+   "completion_tokens": 55,
+   "reasoning_tokens": 15
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is everything up to standard\", \"is everything up to standard\", [], [[\"Overall\", 7], [\"Extras\", 1], [\"Food\", 1], [\"Menu & portions\", 1]]]": {
+  "reply": "Which aspect would you like reviews about — the overall experience, the food, the menu & portions, or the extras?",
+  "use": {
+   "prompt_tokens": 187,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what's the main risk\", \"what's the main risk\", [], [[\"Overall\", 5], [\"Food safety\", 3], [\"Cleanliness\", 1], [\"Management\", 1], [\"Service\", 1]]]": {
+  "reply": "Which main risk are you interested in — food safety, cleanliness, or something else?",
+  "use": {
+   "prompt_tokens": 191,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"are they doing it right\", \"are they doing it right\", [], [[\"Service\", 5], [\"Management\", 2], [\"Order accuracy\", 2], [\"Food\", 1]]]": {
+  "reply": "Could you tell me which restaurant or aspect you'd like to check — for example, service, order accuracy, management, or food?",
+  "use": {
+   "prompt_tokens": 186,
+   "cached_tokens": 0,
+   "completion_tokens": 47,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how clean is it really\", \"how clean is it really\", [], [[\"Cleanliness\", 9], [\"Overall\", 1], [\"Place\", 1]]]": {
+  "reply": "Are you asking about the restaurant's overall cleanliness as described in customer reviews, or about something else (like food safety or the state of a specific area, e.g., kitchen or bathrooms)?",
+  "use": {
+   "prompt_tokens": 182,
+   "cached_tokens": 0,
+   "completion_tokens": 47,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"does it meet the requirements\", \"does it meet the requirements\", [], [[\"Overall\", 3], [\"Service\", 3], [\"Food\", 1], [\"Management\", 1], [\"Menu & portions\", 1], [\"Order accuracy\", 1]]]": {
+  "reply": "Are you asking about the restaurant's overall quality, or about something specific like service, food, or menu options?",
+  "use": {
+   "prompt_tokens": 196,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"onko se kunnossa\", \"onko se kunnossa\", [], [[\"Food\", 4], [\"Overall\", 4], [\"Service\", 2]]]": {
+  "reply": "Mitä haluat tietää ravintolasta – onko ruoka, palvelu vai kokonaisuus yleisesti kunnossa?",
+  "use": {
+   "prompt_tokens": 183,
+   "cached_tokens": 128,
+   "completion_tokens": 50,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"mitä siitä puuttuu\", \"mitä siitä puuttuu\", [], [[\"Order accuracy\", 7], [\"Cleanliness\", 1], [\"Extras\", 1], [\"Menu & portions\", 1]]]": {
+  "reply": "Haluatko tietää, mistä ravintolasta asiakkarviot kertovat puuttuvan – esimerkiksi tilauksien tarkkuudesta, siisteydestä vai annoksista?",
+  "use": {
+   "prompt_tokens": 189,
+   "cached_tokens": 0,
+   "completion_tokens": 75,
+   "reasoning_tokens": 17
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"if we only had time to check one thing after last month's complaints, what would it be\", \"if we only had time to check one thing after last month's complaints, what would it be\", [], [[\"Service\", 5], [\"Order accuracy\", 2], [\"Food\", 1], [\"Management\", 1], [\"Overall\", 1]]]": {
+  "reply": "Which area would you like to focus on — service, order accuracy, food, or management?",
+  "use": {
+   "prompt_tokens": 218,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 8
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what do the numbers say\", \"what do the numbers say\", [], [[\"Service\", 4], [\"Ordering system\", 2], [\"Overall\", 2], [\"Management\", 1], [\"Price & value\", 1]]]": {
+  "reply": "Would you like to see the review ratings for service, ordering, prices, or something else?",
+  "use": {
+   "prompt_tokens": 192,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how is it\", \"how is it\", [], [[\"Food\", 3], [\"Management\", 2], [\"Overall\", 2], [\"Service\", 2], [\"Menu & portions\", 1]]]": {
+  "reply": "What would you like to know about the restaurant — its food, service, management, menu & portions, or the overall experience?",
+  "use": {
+   "prompt_tokens": 187,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"are they good\", \"are they good\", [], [[\"Food\", 7], [\"Overall\", 2], [\"Service\", 1]]]": {
+  "reply": "Could you clarify what you'd like to know — the food (7 reviews), overall experience, or service?",
+  "use": {
+   "prompt_tokens": 177,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"when customers talk about the staff in reviews, what are they really getting at\", \"when customers talk about the staff in reviews, what are they really getting at\", [], [[\"Service\", 7], [\"Management\", 2], [\"Cleanliness\", 1], [\"Food safety\", 1]]]": {
+  "reply": "Do you want to know what customers say about the staff's service, or about management?",
+  "use": {
+   "prompt_tokens": 207,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is the training working\", \"is the training working\", [], [[\"Service\", 7], [\"Management\", 4], [\"Place\", 1]]]": {
+  "reply": "When you ask if the training is working, do you mean the staff training (e.g., in service or management), as mentioned in the reviews?",
+  "use": {
+   "prompt_tokens": 179,
+   "cached_tokens": 0,
+   "completion_tokens": 50,
+   "reasoning_tokens": 13
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what's the problem\", \"what's the problem\", [], [[\"Service\", 4], [\"Management\", 2], [\"Extras\", 1], [\"Food safety\", 1], [\"Ordering system\", 1], [\"Overall\", 1]]]": {
+  "reply": "Would you like to know about the problems customers mention with the service, the management, or something else?",
+  "use": {
+   "prompt_tokens": 193,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"are they friendly enough\", \"are they friendly enough\", [], [[\"Service\", 7], [\"Management\", 2], [\"Food\", 1], [\"Place\", 1]]]": {
+  "reply": "Which restaurant would you like to know about — are you asking how friendly the staff or service is somewhere specific?",
+  "use": {
+   "prompt_tokens": 183,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what do reviews say\", \"what do reviews say\", [], [[\"Service\", 7], [\"Food\", 1], [\"Overall\", 1], [\"Unsure\", 1]]]": {
+  "reply": "Which aspect of the restaurant do you want reviews about — service, food, or the overall experience?",
+  "use": {
+   "prompt_tokens": 183,
+   "cached_tokens": 128,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"should we change anything\", \"should we change anything\", [], [[\"Management\", 4], [\"Service\", 4], [\"Overall\", 2], [\"Cleanliness\", 1], [\"Place\", 1]]]": {
+  "reply": "Would you like to know about changes to the service (or management), or something else like the place or cleanliness?",
+  "use": {
+   "prompt_tokens": 188,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how's the attitude\", \"how's the attitude\", [], [[\"Service\", 4], [\"Management\", 3], [\"Place\", 2], [\"Cleanliness\", 1], [\"Food\", 1], [\"Overall\", 1]]]": {
+  "reply": "Do you want to know about the attitude of the service staff, or the management?",
+  "use": {
+   "prompt_tokens": 192,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"is it consistent\", \"is it consistent\", [], [[\"Food\", 4], [\"Overall\", 3], [\"Cleanliness\", 1], [\"Menu & portions\", 1], [\"Service\", 1]]]": {
+  "reply": "What would you like to know is consistent — the food quality, the service, or something else?",
+  "use": {
+   "prompt_tokens": 188,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"mitä mieltä asiakkaat ovat\", \"mitä mieltä asiakkaat ovat\", [], [[\"Service\", 5], [\"Management\", 2], [\"Cleanliness\", 1], [\"Food\", 1], [\"Food safety\", 1], [\"Place\", 1]]]": {
+  "reply": "Mitä asiakkaiden mielipiteistä haluaisit tietää tarkemmin – esimerkiksi palvelusta, ruoasta vai siisteydestä?",
+  "use": {
+   "prompt_tokens": 203,
+   "cached_tokens": 128,
+   "completion_tokens": 53,
+   "reasoning_tokens": 7
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"do they need it\", \"do they need it\", [], [[\"Management\", 4], [\"Order accuracy\", 2], [\"Service\", 2], [\"Ordering system\", 1], [\"Overall\", 1]]]": {
+  "reply": "What would you like to know about the restaurant — for example, its service, order accuracy, or management?",
+  "use": {
+   "prompt_tokens": 189,
+   "cached_tokens": 0,
+   "completion_tokens": 55,
+   "reasoning_tokens": 24
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"how are they with customers\", \"how are they with customers\", [], [[\"Service\", 7], [\"Management\", 2], [\"Overall\", 2], [\"Cleanliness\", 1], [\"Food\", 1]]]": {
+  "reply": "Which restaurant are you asking about?",
+  "use": {
+   "prompt_tokens": 190,
+   "cached_tokens": 128,
+   "completion_tokens": 16,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v2\n\n[\"what about the service\", \"what about the service\", [], [[\"Service\", 10]]]": {
+  "reply": "Would you like to know what reviewers say about the service speed, staff friendliness, or overall service quality?",
+  "use": {
+   "prompt_tokens": 171,
+   "cached_tokens": 0,
+   "completion_tokens": 48,
+   "reasoning_tokens": 18
+  },
+  "problems": []
+ },
+ "cost of the paid runs (USD)": 0.0032,
+ "prompt text: question back v3": "You help a user ask about the customer reviews of restaurants.\n\nThe user's question is not clear: it is hard to tell what it asks about. Write one short question back to the user, so they can say\nwhat they want to know.\n- Build on the user's words and on what the user has already said.\n- You get the restaurants the reviews are about. Ask which one only when there is more than one.\n- If a word points to something the user has not said, ask what it is. Do not guess.\n- You get the topics of the reviews the search found for the question, most common first. If they help, offer the most likely ones\n  as choices. Every choice must be narrower than the question.\n- Ask about one thing only. Do not answer the question.\n\nReply with JSON only.",
+ "prompt text: restaurants for v3": "KFC Itis",
+ "question back v3\n\n[\"is it good\", \"is it good\", [], [[\"Food\", 4], [\"Service\", 3], [\"Overall\", 2], [\"Ordering system\", 1]]]": {
+  "reply": "What do you mean by good — Food, Service, or Overall?",
+  "use": {
+   "prompt_tokens": 238,
+   "cached_tokens": 0,
+   "completion_tokens": 23,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how's the vibe\", \"how's the vibe\", [], [[\"Overall\", 3], [\"Place\", 3], [\"Service\", 3], [\"Cleanliness\", 1], [\"Food\", 1], [\"Management\", 1]]]": {
+  "reply": "Do you want to know about the overall atmosphere of the place, or something specific like cleanliness or service?",
+  "use": {
+   "prompt_tokens": 244,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is the temperature okay\", \"is the temperature okay\", [], [[\"Food\", 9], [\"Overall\", 1]]]": {
+  "reply": "Are you asking about the temperature of the food or the temperature inside the restaurant?",
+  "use": {
+   "prompt_tokens": 235,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 13
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what's the biggest issue\", \"what's the biggest issue\", [], [[\"Service\", 3], [\"Overall\", 2], [\"Cleanliness\", 1], [\"Extras\", 1], [\"Food safety\", 1], [\"Management\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "Which issue topic do you mean — Service, Cleanliness, Food safety, or something else?",
+  "use": {
+   "prompt_tokens": 253,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what's the kitchen like\", \"what's the kitchen like\", [], [[\"Food\", 5], [\"Cleanliness\", 2], [\"Menu & portions\", 1], [\"Overall\", 1], [\"Service\", 1]]]": {
+  "reply": "By \"kitchen\", do you mean the food, cleanliness, or menu & portions at KFC Itis?",
+  "use": {
+   "prompt_tokens": 246,
+   "cached_tokens": 0,
+   "completion_tokens": 44,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how does it compare\", \"how does it compare\", [], [[\"Food\", 2], [\"Management\", 2], [\"Menu & portions\", 2], [\"Service\", 2], [\"Order accuracy\", 1], [\"Overall\", 1]]]": {
+  "reply": "Compared to what would you like to know about KFC Itis — another restaurant, or one aspect like its food or service?",
+  "use": {
+   "prompt_tokens": 246,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"does it look good\", \"does it look good\", [], [[\"Food\", 3], [\"Overall\", 3], [\"Service\", 2], [\"Menu & portions\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "What do you want to know looks good at KFC Itis: the food, the overall impression, the service, or something else?",
+  "use": {
+   "prompt_tokens": 244,
+   "cached_tokens": 192,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what do families say\", \"what do families say\", [], [[\"Order accuracy\", 4], [\"Service\", 3], [\"Overall\", 2], [\"Price & value\", 1]]]": {
+  "reply": "Do you want to know about families' opinions on order accuracy, service, overall experience, or price & value at KFC Itis?",
+  "use": {
+   "prompt_tokens": 242,
+   "cached_tokens": 0,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is it worth it\", \"is it worth it\", [], [[\"Service\", 4], [\"Overall\", 3], [\"Price & value\", 3], [\"Food\", 1]]]": {
+  "reply": "Do you want to know if KFC Itis is worth it in terms of service, overall experience, price & value, or food?",
+  "use": {
+   "prompt_tokens": 241,
+   "cached_tokens": 0,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what should I order\", \"what should I order\", [], [[\"Order accuracy\", 6], [\"Service\", 3], [\"Ordering system\", 1]]]": {
+  "reply": "What would you like to know about ordering at KFC Itis — order accuracy, service, or the ordering system?",
+  "use": {
+   "prompt_tokens": 239,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what keeps coming back\", \"what keeps coming back\", [], [[\"Overall\", 5], [\"Place\", 2], [\"Management\", 1], [\"Order accuracy\", 1], [\"Price & value\", 1], [\"Service\", 1]]]": {
+  "reply": "About KFC Itis, do you want to know which topics keep coming back in reviews, like the place, management, or order accuracy?",
+  "use": {
+   "prompt_tokens": 246,
+   "cached_tokens": 0,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how's it looking overall\", \"how's it looking overall\", [], [[\"Food\", 5], [\"Management\", 1], [\"Menu & portions\", 1], [\"Overall\", 1], [\"Place\", 1], [\"Price & value\", 1], [\"Service\", 1]]]": {
+  "reply": "Would you like to hear reviews about the overall impression, or a specific aspect like food, service, price, or the place itself?",
+  "use": {
+   "prompt_tokens": 251,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what's the main problem\", \"what's the main problem\", [], [[\"Service\", 5], [\"Food safety\", 2], [\"Management\", 2], [\"Cleanliness\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "Which topic do you want to know about — Service, Food safety, Management, Cleanliness, or the Ordering system?",
+  "use": {
+   "prompt_tokens": 246,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"I’ve been looking at the feedback for a while now and I still can’t tell what’s going on, so can you tell me what the real issue is?\", \"I’ve been looking at the feedback for a while now and I still can’t tell what’s going on, so can you tell me what the real issue is?\", [], [[\"Management\", 3], [\"Overall\", 2], [\"Service\", 2], [\"Delivery & takeout\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "Which aspect of KFC Itis do you want the main issue on — management, service, delivery & takeout, order accuracy, or the ordering system?",
+  "use": {
+   "prompt_tokens": 304,
+   "cached_tokens": 0,
+   "completion_tokens": 40,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how often does that happen\", \"how often does that happen\", [], [[\"Order accuracy\", 3], [\"Service\", 2], [\"Cleanliness\", 1], [\"Food safety\", 1], [\"Management\", 1], [\"Overall\", 1], [\"Price & value\", 1]]]": {
+  "reply": "What does 'that' refer to — for example, wrong orders (order accuracy), slow or poor service, or something else?",
+  "use": {
+   "prompt_tokens": 252,
+   "cached_tokens": 0,
+   "completion_tokens": 48,
+   "reasoning_tokens": 15
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is it bad\", \"is it bad\", [], [[\"Overall\", 4], [\"Service\", 4], [\"Food\", 2]]]": {
+  "reply": "What would you like to know about KFC Itis — its overall rating, service, or food?",
+  "use": {
+   "prompt_tokens": 235,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what do people say about the service\", \"what do people say about the service\", [], [[\"Service\", 9], [\"Overall\", 1]]]": {
+  "reply": "Would you like to know about the service in general, or specifically what people like or dislike about it?",
+  "use": {
+   "prompt_tokens": 241,
+   "cached_tokens": 192,
+   "completion_tokens": 42,
+   "reasoning_tokens": 13
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"are the staff okay\", \"are the staff okay\", [], [[\"Service\", 10], [\"Management\", 1]]]": {
+  "reply": "What do you want to know about the staff, for example their friendliness, speed of service, or how management treats them?",
+  "use": {
+   "prompt_tokens": 235,
+   "cached_tokens": 0,
+   "completion_tokens": 46,
+   "reasoning_tokens": 13
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what is the biggest issue\", \"what is the biggest issue\", [], [[\"Service\", 3], [\"Cleanliness\", 1], [\"Extras\", 1], [\"Food safety\", 1], [\"Management\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1], [\"Overall\", 1], [\"Price & value\", 1]]]": {
+  "reply": "Which issue do you want to know about at KFC Itis — service, cleanliness, food safety, or something else?",
+  "use": {
+   "prompt_tokens": 257,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what should we fix first\", \"what should we fix first\", [], [[\"Management\", 5], [\"Service\", 3], [\"Cleanliness\", 1], [\"Menu & portions\", 1], [\"Place\", 1]]]": {
+  "reply": "Which topic do you want to fix first at KFC Itis: Management, Service, Cleanliness, or Menu & portions?",
+  "use": {
+   "prompt_tokens": 246,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"are there any recurring problems\", \"are there any recurring problems\", [], [[\"Overall\", 3], [\"Service\", 3], [\"Order accuracy\", 2], [\"Cleanliness\", 1], [\"Food safety\", 1], [\"Management\", 1]]]": {
+  "reply": "Which kind of recurring problems do you mean — overall, service, order accuracy, cleanliness, food safety, or management?",
+  "use": {
+   "prompt_tokens": 248,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what do customers complain about most\", \"what do customers complain about most\", [], [[\"Service\", 3], [\"Cleanliness\", 2], [\"Food\", 2], [\"Food safety\", 2], [\"Management\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1], [\"Overall\", 1]]]": {
+  "reply": "What do you want to know — complaints about service, food, or cleanliness?",
+  "use": {
+   "prompt_tokens": 255,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"mikä siellä mättää\", \"mikä siellä mättää\", [], [[\"Cleanliness\", 5], [\"Order accuracy\", 2], [\"Management\", 1], [\"Place\", 1], [\"Service\", 1]]]": {
+  "reply": "Mitä haluat tietää KFC Itiksestä: siisteydestä, tilausvirheistä, johdosta, paikasta vai palvelusta?",
+  "use": {
+   "prompt_tokens": 249,
+   "cached_tokens": 0,
+   "completion_tokens": 47,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"onko se hyvä\", \"onko se hyvä\", [], [[\"Overall\", 5], [\"Food\", 3], [\"Service\", 2]]]": {
+  "reply": "Mitä KFC Itiksestä haluaisit tietää tarkemmin: kokonaisvaikutelman, ruoan vai palvelun?",
+  "use": {
+   "prompt_tokens": 237,
+   "cached_tokens": 0,
+   "completion_tokens": 56,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is it getting better\", \"is it getting better\", [], [[\"Service\", 4], [\"Overall\", 2], [\"Food\", 1], [\"Management\", 1], [\"Menu & portions\", 1], [\"Price & value\", 1]]]": {
+  "reply": "\"It\" could mean several things — do you want to know if the service, the food, or KFC Itis overall is getting better?",
+  "use": {
+   "prompt_tokens": 247,
+   "cached_tokens": 192,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"What should we fix first?\", \"What should we fix first?\", [], [[\"Management\", 4], [\"Order accuracy\", 2], [\"Service\", 2], [\"Cleanliness\", 1], [\"Place\", 1]]]": {
+  "reply": "Which issue should we focus on: Management, Order accuracy, Service, Cleanliness, or the Place?",
+  "use": {
+   "prompt_tokens": 245,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"Which one is the worst?\", \"Which one is the worst?\", [], [[\"Overall\", 6], [\"Food\", 3], [\"Service\", 1]]]": {
+  "reply": "What do you mean by the worst — the overall rating, food, or service?",
+  "use": {
+   "prompt_tokens": 239,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 8
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what do people mean by that\", \"what do people mean by that\", [], [[\"Service\", 4], [\"Overall\", 2], [\"Food safety\", 1], [\"Management\", 1], [\"Ordering system\", 1], [\"Place\", 1]]]": {
+  "reply": "Which topic do you want to know what people mean by — Service, Overall, Food safety, Management, Ordering system, or Place?",
+  "use": {
+   "prompt_tokens": 249,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 9
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"Are the newer ones better?\", \"Are the newer ones better?\", [], [[\"Food\", 3], [\"Overall\", 3], [\"Menu & portions\", 1], [\"Ordering system\", 1], [\"Place\", 1], [\"Price & value\", 1]]]": {
+  "reply": "What do you mean by 'the newer ones' — newer reviews, or newer menu items at KFC Itis?",
+  "use": {
+   "prompt_tokens": 250,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"whats the main thing these days\", \"whats the main thing these days\", [], [[\"Food\", 5], [\"Service\", 4], [\"Food safety\", 1], [\"Place\", 1]]]": {
+  "reply": "What would you like to know about KFC Itis — are you interested in reviews about the food, the service, food safety, or the place?",
+  "use": {
+   "prompt_tokens": 244,
+   "cached_tokens": 0,
+   "completion_tokens": 39,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"Is the other location better?\", \"Is the other location better?\", [], [[\"Overall\", 5], [\"Food\", 4], [\"Price & value\", 1]]]": {
+  "reply": "Which other location do you mean, and what do you want to know about it — the overall experience, the food, or the price & value?",
+  "use": {
+   "prompt_tokens": 241,
+   "cached_tokens": 0,
+   "completion_tokens": 38,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how is the mood\", \"how is the mood\", [], [[\"Overall\", 4], [\"Management\", 2], [\"Place\", 2], [\"Food\", 1], [\"Service\", 1]]]": {
+  "reply": "What do you mean by \"mood\" — for example the atmosphere of the place, or how the overall experience was?",
+  "use": {
+   "prompt_tokens": 241,
+   "cached_tokens": 0,
+   "completion_tokens": 45,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"Do the numbers look bad?\", \"Do the numbers look bad?\", [], [[\"Service\", 5], [\"Food\", 1], [\"Management\", 1], [\"Menu & portions\", 1], [\"Ordering system\", 1], [\"Overall\", 1], [\"Price & value\", 1]]]": {
+  "reply": "Which numbers do you mean: review ratings, or something else like price or portion sizes?",
+  "use": {
+   "prompt_tokens": 252,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"whats the story with the app\", \"whats the story with the app\", [], [[\"Food\", 3], [\"Service\", 3], [\"Menu & portions\", 2], [\"Overall\", 2], [\"Place\", 1]]]": {
+  "reply": "What would you like to know about the app at KFC Itis — for example how ordering through it works, or problems people mention with it?",
+  "use": {
+   "prompt_tokens": 247,
+   "cached_tokens": 0,
+   "completion_tokens": 61,
+   "reasoning_tokens": 24
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"Should we be worried about the recent ones?\", \"Should we be worried about the recent ones?\", [], [[\"Food\", 4], [\"Management\", 3], [\"Service\", 2], [\"Cleanliness\", 1], [\"Food safety\", 1], [\"Overall\", 1]]]": {
+  "reply": "What do you mean by \"worried about\" — are you asking about negative reviews, a specific topic like food safety, or something else?",
+  "use": {
+   "prompt_tokens": 253,
+   "cached_tokens": 0,
+   "completion_tokens": 54,
+   "reasoning_tokens": 18
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how are they treating people\", \"how are they treating people\", [], [[\"Service\", 8], [\"Cleanliness\", 1], [\"Food\", 1], [\"Management\", 1], [\"Overall\", 1]]]": {
+  "reply": "About KFC Itis — do you want to know about their service, cleanliness, food, or management in customer reviews?",
+  "use": {
+   "prompt_tokens": 244,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"Looking at everything customers have written since last year, is the place moving in the right direction?\", \"Looking at everything customers have written since last year, is the place moving in the right direction?\", [], [[\"Service\", 3], [\"Overall\", 2], [\"Place\", 2], [\"Food\", 1], [\"Management\", 1], [\"Order accuracy\", 1], [\"Ordering system\", 1]]]": {
+  "reply": "Which aspect of KFC Itis would you like to focus on — for example Service, Food, Order accuracy, or the overall experience?",
+  "use": {
+   "prompt_tokens": 275,
+   "cached_tokens": 0,
+   "completion_tokens": 53,
+   "reasoning_tokens": 17
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"kannattaako siihen puuttua\", \"kannattaako siihen puuttua\", [], [[\"Overall\", 4], [\"Management\", 3], [\"Price & value\", 2], [\"Service\", 1]]]": {
+  "reply": "Mitä haluaisit tietää KFC Itis -ravintolan arvosteluista – esimerkiksi hinta-laatusuhteesta, palvelusta, hallinnosta vai kokonaiskokemuksesta?",
+  "use": {
+   "prompt_tokens": 251,
+   "cached_tokens": 0,
+   "completion_tokens": 80,
+   "reasoning_tokens": 23
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what do people say about the new one\", \"what do people say about the new one\", [], [[\"Service\", 5], [\"Overall\", 3], [\"Management\", 2], [\"Place\", 1]]]": {
+  "reply": "What about KFC Itis do you want reviews on: the service, the management, the place, or something else that's new?",
+  "use": {
+   "prompt_tokens": 247,
+   "cached_tokens": 192,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"Is it worth the price?\", \"Is it worth the price?\", [], [[\"Price & value\", 7], [\"Service\", 3], [\"Overall\", 1]]]": {
+  "reply": "What do you mean by \"worth the price\" — the price & value for money, the overall quality, or the service?",
+  "use": {
+   "prompt_tokens": 241,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what should we promote\", \"what should we promote\", [], [[\"Management\", 5], [\"Service\", 2], [\"Cleanliness\", 1], [\"Ordering system\", 1], [\"Overall\", 1], [\"Place\", 1]]]": {
+  "reply": "Which topic's reviews do you want to look at for promotion ideas: Management, Service, Cleanliness, Ordering system, or Place?",
+  "use": {
+   "prompt_tokens": 245,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"do customers like the change\", \"do customers like the change\", [], [[\"Food\", 3], [\"Place\", 3], [\"Overall\", 2], [\"Management\", 1], [\"Order accuracy\", 1], [\"Service\", 1]]]": {
+  "reply": "What change are you asking about at KFC Itis?",
+  "use": {
+   "prompt_tokens": 246,
+   "cached_tokens": 0,
+   "completion_tokens": 20,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"Mitä asiakkaat ajattelevat siitä?\", \"Mitä asiakkaat ajattelevat siitä?\", [], [[\"Service\", 7], [\"Management\", 2], [\"Place\", 1]]]": {
+  "reply": "Mitä haluat tietää arvosteluista tarkemmin: palvelusta, johdosta vai paikasta?",
+  "use": {
+   "prompt_tokens": 251,
+   "cached_tokens": 0,
+   "completion_tokens": 47,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"are customers happy with the quality\", \"are customers happy with the quality\", [], [[\"Food\", 5], [\"Service\", 4], [\"Overall\", 2], [\"Cleanliness\", 1]]]": {
+  "reply": "What aspect of quality do you want to know about, such as the food, service, or cleanliness?",
+  "use": {
+   "prompt_tokens": 244,
+   "cached_tokens": 192,
+   "completion_tokens": 35,
+   "reasoning_tokens": 7
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what are the best words to use\", \"what are the best words to use\", [], [[\"Food\", 6], [\"Menu & portions\", 2], [\"Place\", 1], [\"Unsure\", 1]]]": {
+  "reply": "What do you want to know about \"best words\" at KFC Itis — for example, the food, the menu & portions, or the place?",
+  "use": {
+   "prompt_tokens": 247,
+   "cached_tokens": 0,
+   "completion_tokens": 56,
+   "reasoning_tokens": 16
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"did that help\", \"did that help\", [], [[\"Service\", 9], [\"Overall\", 1]]]": {
+  "reply": "What would you like to know about KFC Itis — are you asking about its service or its overall reviews?",
+  "use": {
+   "prompt_tokens": 233,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"should we push it more\", \"should we push it more\", [], [[\"Management\", 6], [\"Service\", 4], [\"Overall\", 1], [\"Place\", 1]]]": {
+  "reply": "What do you want to know about KFC Itis — for example its management, service, overall impression, or the place itself?",
+  "use": {
+   "prompt_tokens": 241,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what do reviewers say about the portion\", \"what do reviewers say about the portion\", [], [[\"Overall\", 3], [\"Service\", 2], [\"Cleanliness\", 1], [\"Food\", 1], [\"Food safety\", 1], [\"Place\", 1], [\"Price & value\", 1], [\"Unsure\", 1]]]": {
+  "reply": "What do you want to know about the portion — its size, or its value for the price?",
+  "use": {
+   "prompt_tokens": 257,
+   "cached_tokens": 192,
+   "completion_tokens": 65,
+   "reasoning_tokens": 38
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is it ok\", \"is it ok\", [], [[\"Food\", 5], [\"Service\", 3], [\"Overall\", 2]]]": {
+  "reply": "Would you like to know if KFC Itis is okay overall, or about its food or service specifically?",
+  "use": {
+   "prompt_tokens": 235,
+   "cached_tokens": 0,
+   "completion_tokens": 41,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"How bad is it?\", \"How bad is it?\", [], [[\"Overall\", 5], [\"Service\", 3], [\"Food\", 2]]]": {
+  "reply": "What do you want to know about KFC Itis — its overall rating, service, or food?",
+  "use": {
+   "prompt_tokens": 237,
+   "cached_tokens": 192,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is that normal\", \"is that normal\", [], [[\"Food\", 4], [\"Order accuracy\", 3], [\"Overall\", 2], [\"Food safety\", 1]]]": {
+  "reply": "What would you like to know is normal at KFC Itis — for example the food, order accuracy, or food safety?",
+  "use": {
+   "prompt_tokens": 239,
+   "cached_tokens": 192,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"can I trust it\", \"can I trust it\", [], [[\"Service\", 6], [\"Overall\", 3], [\"Food\", 1]]]": {
+  "reply": "What do you mean by \"it\" — are you asking whether the reviews themselves are trustworthy, or what customers say about a specific topic like service, food, or KFC Itis overall?",
+  "use": {
+   "prompt_tokens": 237,
+   "cached_tokens": 0,
+   "completion_tokens": 60,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is everything up to standard\", \"is everything up to standard\", [], [[\"Overall\", 7], [\"Extras\", 1], [\"Food\", 1], [\"Menu & portions\", 1]]]": {
+  "reply": "Do you want reviews about the overall quality, the food, the extras, or the menu and portions at KFC Itis?",
+  "use": {
+   "prompt_tokens": 243,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what's the main risk\", \"what's the main risk\", [], [[\"Overall\", 5], [\"Food safety\", 3], [\"Cleanliness\", 1], [\"Management\", 1], [\"Service\", 1]]]": {
+  "reply": "What kind of risk do you mean — food safety, cleanliness, or something else?",
+  "use": {
+   "prompt_tokens": 245,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"are they doing it right\", \"are they doing it right\", [], [[\"Service\", 5], [\"Management\", 2], [\"Order accuracy\", 2], [\"Food\", 1]]]": {
+  "reply": "What do you want to know about KFC Itis — are they getting things right with the service, management, order accuracy, or the food?",
+  "use": {
+   "prompt_tokens": 242,
+   "cached_tokens": 0,
+   "completion_tokens": 54,
+   "reasoning_tokens": 17
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how clean is it really\", \"how clean is it really\", [], [[\"Cleanliness\", 9], [\"Overall\", 1], [\"Place\", 1]]]": {
+  "reply": "Are you asking about the restaurant's cleanliness overall, or the cleanliness of a specific area like the dining area, restrooms, or kitchen?",
+  "use": {
+   "prompt_tokens": 240,
+   "cached_tokens": 0,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"does it meet the requirements\", \"does it meet the requirements\", [], [[\"Overall\", 3], [\"Service\", 3], [\"Food\", 1], [\"Management\", 1], [\"Menu & portions\", 1], [\"Order accuracy\", 1]]]": {
+  "reply": "What do you want to know about KFC Itis — for example its overall rating, service, food, or management?",
+  "use": {
+   "prompt_tokens": 248,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"onko se kunnossa\", \"onko se kunnossa\", [], [[\"Food\", 4], [\"Overall\", 4], [\"Service\", 2]]]": {
+  "reply": "Mitä \"se\" tarkoittaa — haluatko tietää ruoasta, palvelusta vai ravintolasta yleisesti KFC Itisissä?",
+  "use": {
+   "prompt_tokens": 241,
+   "cached_tokens": 0,
+   "completion_tokens": 76,
+   "reasoning_tokens": 32
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"mitä siitä puuttuu\", \"mitä siitä puuttuu\", [], [[\"Order accuracy\", 7], [\"Cleanliness\", 1], [\"Extras\", 1], [\"Menu & portions\", 1]]]": {
+  "reply": "Mitä tarkoitat sanalla \"puuttuu\" – haluatko tietää ravintolan puutteista arvosteluissa (esim. tilauksen tarkkuus, puhtaus, lisukkeet tai annokset) vai jostain muusta?",
+  "use": {
+   "prompt_tokens": 245,
+   "cached_tokens": 0,
+   "completion_tokens": 100,
+   "reasoning_tokens": 30
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"if we only had time to check one thing after last month's complaints, what would it be\", \"if we only had time to check one thing after last month's complaints, what would it be\", [], [[\"Service\", 5], [\"Order accuracy\", 2], [\"Food\", 1], [\"Management\", 1], [\"Overall\", 1]]]": {
+  "reply": "Which topic from last month's complaints should we focus on: Service, Order accuracy, Food, Management, or Overall experience?",
+  "use": {
+   "prompt_tokens": 272,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what do the numbers say\", \"what do the numbers say\", [], [[\"Service\", 4], [\"Ordering system\", 2], [\"Overall\", 2], [\"Management\", 1], [\"Price & value\", 1]]]": {
+  "reply": "What do you mean by \"numbers\" — review ratings, or something else?",
+  "use": {
+   "prompt_tokens": 246,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how is it\", \"how is it\", [], [[\"Food\", 3], [\"Management\", 2], [\"Overall\", 2], [\"Service\", 2], [\"Menu & portions\", 1]]]": {
+  "reply": "What would you like to know about KFC Itis — for example its food, service, management, menu & portions, or overall impression?",
+  "use": {
+   "prompt_tokens": 241,
+   "cached_tokens": 192,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"are they good\", \"are they good\", [], [[\"Food\", 7], [\"Overall\", 2], [\"Service\", 1]]]": {
+  "reply": "What would you like to know about KFC Itis - the food, the service, or the overall impression?",
+  "use": {
+   "prompt_tokens": 235,
+   "cached_tokens": 0,
+   "completion_tokens": 40,
+   "reasoning_tokens": 9
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"when customers talk about the staff in reviews, what are they really getting at\", \"when customers talk about the staff in reviews, what are they really getting at\", [], [[\"Service\", 7], [\"Management\", 2], [\"Cleanliness\", 1], [\"Food safety\", 1]]]": {
+  "reply": "Are you interested in reviews about the service, the management, or something else about the staff at KFC Itis?",
+  "use": {
+   "prompt_tokens": 263,
+   "cached_tokens": 0,
+   "completion_tokens": 50,
+   "reasoning_tokens": 17
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is the training working\", \"is the training working\", [], [[\"Service\", 7], [\"Management\", 4], [\"Place\", 1]]]": {
+  "reply": "What do you mean by \"the training\" — could you clarify what you'd like to know about the reviews of KFC Itis?",
+  "use": {
+   "prompt_tokens": 237,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what's the problem\", \"what's the problem\", [], [[\"Service\", 4], [\"Management\", 2], [\"Extras\", 1], [\"Food safety\", 1], [\"Ordering system\", 1], [\"Overall\", 1]]]": {
+  "reply": "What kind of problem do you want to know about at KFC Itis — for example service, management, or food safety?",
+  "use": {
+   "prompt_tokens": 245,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"are they friendly enough\", \"are they friendly enough\", [], [[\"Service\", 7], [\"Management\", 2], [\"Food\", 1], [\"Place\", 1]]]": {
+  "reply": "Who do you mean by \"they\" — the staff, or something else like the management?",
+  "use": {
+   "prompt_tokens": 239,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 10
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what do reviews say\", \"what do reviews say\", [], [[\"Service\", 7], [\"Food\", 1], [\"Overall\", 1], [\"Unsure\", 1]]]": {
+  "reply": "Which topic would you like to know about: service, food, or overall impressions?",
+  "use": {
+   "prompt_tokens": 239,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"should we change anything\", \"should we change anything\", [], [[\"Management\", 4], [\"Service\", 4], [\"Overall\", 2], [\"Cleanliness\", 1], [\"Place\", 1]]]": {
+  "reply": "What kind of change do you mean — for example, something to change in the management, service, cleanliness, or the place itself?",
+  "use": {
+   "prompt_tokens": 242,
+   "cached_tokens": 0,
+   "completion_tokens": 48,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how's the attitude\", \"how's the attitude\", [], [[\"Service\", 4], [\"Management\", 3], [\"Place\", 2], [\"Cleanliness\", 1], [\"Food\", 1], [\"Overall\", 1]]]": {
+  "reply": "Whose attitude do you want to know about — for example the staff's service attitude, or the management's?",
+  "use": {
+   "prompt_tokens": 244,
+   "cached_tokens": 192,
+   "completion_tokens": 45,
+   "reasoning_tokens": 15
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"is it consistent\", \"is it consistent\", [], [[\"Food\", 4], [\"Overall\", 3], [\"Cleanliness\", 1], [\"Menu & portions\", 1], [\"Service\", 1]]]": {
+  "reply": "Consistent in what way — food quality, cleanliness, service, or something else?",
+  "use": {
+   "prompt_tokens": 242,
+   "cached_tokens": 0,
+   "completion_tokens": 26,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"mitä mieltä asiakkaat ovat\", \"mitä mieltä asiakkaat ovat\", [], [[\"Service\", 5], [\"Management\", 2], [\"Cleanliness\", 1], [\"Food\", 1], [\"Food safety\", 1], [\"Place\", 1]]]": {
+  "reply": "Mitä asiakkaiden mielipidettä haluaisit tarkemmin tietää: palvelusta, hallinnosta, siisteydestä, ruoasta, elintarviketurvallisuudesta vai paikasta?",
+  "use": {
+   "prompt_tokens": 255,
+   "cached_tokens": 0,
+   "completion_tokens": 62,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"do they need it\", \"do they need it\", [], [[\"Management\", 4], [\"Order accuracy\", 2], [\"Service\", 2], [\"Ordering system\", 1], [\"Overall\", 1]]]": {
+  "reply": "What does \"it\" refer to — what would you like to know if KFC Itis needs, such as a better ordering system, improved service, or something else?",
+  "use": {
+   "prompt_tokens": 243,
+   "cached_tokens": 0,
+   "completion_tokens": 57,
+   "reasoning_tokens": 15
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"how are they with customers\", \"how are they with customers\", [], [[\"Service\", 7], [\"Management\", 2], [\"Overall\", 2], [\"Cleanliness\", 1], [\"Food\", 1]]]": {
+  "reply": "Do you want to know about their service, management, or something else, like cleanliness or food?",
+  "use": {
+   "prompt_tokens": 244,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "question back v3\n\n[\"what about the service\", \"what about the service\", [], [[\"Service\", 10]]]": {
+  "reply": "What exactly about the service at KFC Itis do you want to know — e.g., speed, friendliness of staff, or complaints?",
+  "use": {
+   "prompt_tokens": 233,
+   "cached_tokens": 0,
+   "completion_tokens": 60,
+   "reasoning_tokens": 23
+  },
+  "problems": []
+ },
+ "cost of the v3 run (USD)": 0.0041
+}

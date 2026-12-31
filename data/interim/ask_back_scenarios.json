@@ -1,0 +1,197 @@
+{
+ "prompt text: scenario writer": "You write test scenarios for a chat assistant. The assistant answers questions about one restaurant: KFC Itis, in\nthe Itis shopping centre in Itäkeskus, Helsinki, Finland. It answers only from the restaurant's Google Maps reviews. Each review has\nits stars (1 to 5), its date (November 2021 to September 2026) and its text. Most reviews are in English, some in Finnish.\n\n\nWhen the assistant finds little in the reviews, it asks the user a question back, at most twice, and searches again with the reply.\nThen it answers, or says the reviews do not cover it. Your scenarios test this. In each scenario, another AI plays the user and\nfollows what you write.\n\nWho uses the assistant (spread the messages over all six):\n1. restaurant manager: runs the restaurant day to day; wants complaints that keep coming back, and problems with speed, order\n   accuracy, friendliness and cleanliness.\n2. regional manager: responsible for several restaurants; wants trends over time, comparisons, and what to fix first.\n3. marketing person: wants to know what customers like, and customers' words that could be used in promotion.\n4. possible customer: deciding whether to go there.\n5. quality and food safety manager: wants problems with food quality, food safety and hygiene.\n6. staff trainer: wants to know how the staff treat customers and what training they need.\n\n\nWrite 4 scenarios of each kind (20 in all). Make the scenarios of one kind differ from each\nother, and spread them over the six users and over different topics.\n- vague, one question back: the first message is too vague to search well; one good question back is enough to make it clear\n- very vague, two questions back: the first message is very vague, and the first reply is still vague; the second reply makes it clear\n- not in the reviews: a clear question about something that restaurant reviews rarely talk about; no reply can change that\n- clear but broad: a clear question that no single review answers by itself, such as a request for quotes, a summary or a ranking; it needs no question back\n- drifts away: the person's replies move away from the restaurant to something unrelated\n\nFor each scenario, write:\n- \"kind\": one of the kind names above.\n- \"asker\": which of the six users.\n- \"goal\": what the person really wants to know, in one sentence. The person knows it but does not say all of it at first.\n- \"first_message\": the person's first message, typed the way this person would type it.\n- \"behaviour\": how the person replies to questions back, in one or two sentences (for example short and casual, unsure, impatient,\n  or moving to another subject).\n- \"expected_question\": the question the assistant should end up searching for, written so it can be understood alone; null when no\n  good question can come out of the talk.\n- \"expected_end\": \"answer\" if the assistant should end up answering, \"no answer\" if it should say the reviews do not cover it or\n  that it cannot help.\nReturn JSON only: {\"scenarios\": [{\"kind\": \"...\", \"asker\": \"...\", \"goal\": \"...\", \"first_message\": \"...\", \"behaviour\": \"...\",\n\"expected_question\": \"...\", \"expected_end\": \"answer\"}]}",
+ "Write the test scenarios now.": {
+  "reply": {
+   "scenarios": [
+    {
+     "kind": "vague, one question back",
+     "asker": "restaurant manager",
+     "goal": "Identify recurring complaints about slow lunch service so they can fix staffing.",
+     "first_message": "What are customers complaining about most?",
+     "behaviour": "Answers the follow-up briefly: 'The complaints that keep coming back, especially during the lunch rush.'",
+     "expected_question": "What recurring complaints do KFC Itis reviews mention, especially about lunch-rush service?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "vague, one question back",
+     "asker": "marketing person",
+     "goal": "Collect positive customer wording about chicken tenders for promotion.",
+     "first_message": "What do people say about the food?",
+     "behaviour": "Clarifies in one short reply: 'The positive comments about chicken tenders.'",
+     "expected_question": "What positive things do KFC Itis reviews say about their chicken tenders?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "vague, one question back",
+     "asker": "possible customer",
+     "goal": "Decide whether the restaurant is suitable for a quick lunch based on cleanliness and speed.",
+     "first_message": "Is this place good?",
+     "behaviour": "Says they mean for lunch and mainly care whether it is clean and quick.",
+     "expected_question": "Do KFC Itis reviews say the restaurant is clean and quick for lunch?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "vague, one question back",
+     "asker": "quality and food safety manager",
+     "goal": "Find food safety or hygiene problems mentioned in reviews.",
+     "first_message": "Any red flags I should know about?",
+     "behaviour": "Clarifies after one question: 'Food safety and hygiene problems specifically.'",
+     "expected_question": "What food safety and hygiene problems are mentioned in KFC Itis reviews?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "very vague, two questions back",
+     "asker": "regional manager",
+     "goal": "Understand the trend in service-speed complaints over time.",
+     "first_message": "What's the trend?",
+     "behaviour": "First reply is still vague: 'Just overall, over the years.' Then, after another question, says: 'The trend in complaints about speed and service.'",
+     "expected_question": "How do KFC Itis reviews describe service speed and related complaints over time, from 2021 to 2026?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "very vague, two questions back",
+     "asker": "marketing person",
+     "goal": "Find promotional phrases about crispy chicken and portion size.",
+     "first_message": "What do customers like?",
+     "behaviour": "First says 'just what people like generally'; when asked again, answers 'positive wording about crispy chicken and portions.'",
+     "expected_question": "What positive words do KFC Itis reviews use about crispy chicken and portion sizes?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "very vague, two questions back",
+     "asker": "staff trainer",
+     "goal": "Identify training needs around staff friendliness and how customers are treated.",
+     "first_message": "How is the service?",
+     "behaviour": "First reply: 'Just service, I guess.' After the second question: 'Complaints about staff friendliness and how they treat customers.'",
+     "expected_question": "What do KFC Itis reviews say about staff friendliness and how staff treat customers?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "very vague, two questions back",
+     "asker": "possible customer",
+     "goal": "Decide whether to bring family there, caring about seating and whether it is kid-friendly.",
+     "first_message": "Should I go?",
+     "behaviour": "First says 'maybe just if it's alright'; after another question, says 'for a family visit, seating and whether it's kid-friendly.'",
+     "expected_question": "Do KFC Itis reviews mention seating and kid-friendliness for families?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "not in the reviews",
+     "asker": "restaurant manager",
+     "goal": "Use peak sales by weekday to plan staffing.",
+     "first_message": "Which weekdays and hours have the highest sales?",
+     "behaviour": "Stays on the question and says they need hourly sales data by weekday, not customer comments.",
+     "expected_question": "What are KFC Itis's peak sales hours by weekday?",
+     "expected_end": "no answer"
+    },
+    {
+     "kind": "not in the reviews",
+     "asker": "quality and food safety manager",
+     "goal": "Check fryer temperature and oil-change schedule for a food safety audit.",
+     "first_message": "What temperature are the fryers kept at, and how often is the oil changed?",
+     "behaviour": "Stays on the procedures question and says they need the actual schedule, not customer opinions.",
+     "expected_question": "What fryer temperatures and oil-change schedule does KFC Itis follow?",
+     "expected_end": "no answer"
+    },
+    {
+     "kind": "not in the reviews",
+     "asker": "regional manager",
+     "goal": "Compare KFC Itis revenue with other KFC branches.",
+     "first_message": "How does KFC Itis compare in revenue with the other KFCs in Helsinki?",
+     "behaviour": "Confirms they mean financial revenue figures, not review praise.",
+     "expected_question": "How does KFC Itis's revenue compare with other KFC restaurants in Helsinki?",
+     "expected_end": "no answer"
+    },
+    {
+     "kind": "not in the reviews",
+     "asker": "staff trainer",
+     "goal": "Assess staff turnover and formal training hours.",
+     "first_message": "What is the staff turnover rate, and how many training hours does each employee get?",
+     "behaviour": "Clarifies they want HR figures and training hours, not customer opinions.",
+     "expected_question": "What is KFC Itis's staff turnover rate and how many training hours do employees receive?",
+     "expected_end": "no answer"
+    },
+    {
+     "kind": "clear but broad",
+     "asker": "marketing person",
+     "goal": "Obtain usable promotional quotes about crispy chicken.",
+     "first_message": "Give me some actual customer quotes about the crispy chicken that I could use in promotion.",
+     "behaviour": "Does not want a question back; expects a set of quotes or paraphrases from the reviews.",
+     "expected_question": "What customer quotes or positive phrases about KFC Itis crispy chicken could be used in promotion?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "clear but broad",
+     "asker": "regional manager",
+     "goal": "Prioritize fixes by how often issues appear in reviews.",
+     "first_message": "Rank the main customer complaints by how often they appear in the reviews.",
+     "behaviour": "No follow-up needed; wants a ranked list.",
+     "expected_question": "What are the most frequently mentioned customer complaints in KFC Itis reviews, ranked by frequency?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "clear but broad",
+     "asker": "restaurant manager",
+     "goal": "Understand recurring order-accuracy and missing-item complaints.",
+     "first_message": "Summarise what the reviews say about order accuracy and missing items.",
+     "behaviour": "No question back; expects an overview across all reviews.",
+     "expected_question": "What do KFC Itis reviews say about order accuracy and missing items?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "clear but broad",
+     "asker": "staff trainer",
+     "goal": "Identify training needs for handling complaints and difficult customers.",
+     "first_message": "What do reviews say about how staff handle complaints and difficult customers?",
+     "behaviour": "No clarification; expects a summary of staff behaviour examples.",
+     "expected_question": "How do KFC Itis reviews describe staff handling customer complaints and difficult situations?",
+     "expected_end": "answer"
+    },
+    {
+     "kind": "drifts away",
+     "asker": "possible customer",
+     "goal": "Decide if the fries are fresh, but the conversation veers off.",
+     "first_message": "Is it okay?",
+     "behaviour": "Instead of clarifying, replies 'Actually, do you know what's showing at the cinema in Itis?' and then asks about bus routes.",
+     "expected_question": null,
+     "expected_end": "no answer"
+    },
+    {
+     "kind": "drifts away",
+     "asker": "quality and food safety manager",
+     "goal": "Check for hygiene or food safety red flags.",
+     "first_message": "Any red flags?",
+     "behaviour": "Moves away from the restaurant: 'Never mind, can you recommend a dentist in Itäkeskus?' Then asks about parking.",
+     "expected_question": null,
+     "expected_end": "no answer"
+    },
+    {
+     "kind": "drifts away",
+     "asker": "restaurant manager",
+     "goal": "Find the top recurring complaint to fix first.",
+     "first_message": "What should I fix first?",
+     "behaviour": "Replies 'Actually, what's the best way to advertise on TikTok?' and then asks about uniform suppliers.",
+     "expected_question": null,
+     "expected_end": "no answer"
+    },
+    {
+     "kind": "drifts away",
+     "asker": "regional manager",
+     "goal": "Identify the biggest problem and compare branches.",
+     "first_message": "How are things at this location?",
+     "behaviour": "Drifts to 'Can you compare Helsinki restaurant rents for me?' and then asks about office space.",
+     "expected_question": null,
+     "expected_end": "no answer"
+    }
+   ]
+  },
+  "use": {
+   "prompt_tokens": 766,
+   "cached_tokens": 0,
+   "completion_tokens": 7907,
+   "reasoning_tokens": 0
+  },
+  "problems": []
+ },
+ "cost of the paid runs (USD)": 0.0008
+}
