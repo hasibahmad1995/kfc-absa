@@ -1,0 +1,391 @@
+# Router test, parts 2 and 3: 55 questions written by DeepSeek (notebook 11, section 7) with the route it meant.
+# checked_route: checked by Claude on the author's behalf (the author's call, 2026-12-28). All 55 follow router v2's rules; none changed.
+- id: 1
+  set: writer v1
+  asker: restaurant manager
+  question: how many reviews mention slow service
+  route: numbers
+  why: It only needs a count of reviews mentioning slow service.
+  checked_route: numbers
+- id: 2
+  set: writer v1
+  asker: restaurant manager
+  question: What share of the 1- and 2-star reviews from 2024 complain about wrong orders?
+  route: numbers
+  why: It asks for a share calculated across a filtered set of reviews.
+  checked_route: numbers
+- id: 3
+  set: writer v1
+  asker: restaurant manager
+  question: missä kuussa 2025 tuli eniten puhtausvalituksia
+  route: numbers
+  why: It asks for a ranking of months by complaint count.
+  checked_route: numbers
+- id: 4
+  set: writer v1
+  asker: restaurant manager
+  question: how often do customers complain about rude staff and what do they say
+  route: both
+  why: It needs both the frequency and the customers' own wording.
+  checked_route: both
+- id: 5
+  set: writer v1
+  asker: restaurant manager
+  question: How do customers describe service speed in 3-star reviews, and how many such reviews mention it?
+  route: both
+  why: It asks for descriptions plus a count within a star-rating limit.
+  checked_route: both
+- id: 6
+  set: writer v1
+  asker: restaurant manager
+  question: What cleanliness problems keep coming up, and how many reviews mention each one?
+  route: both
+  why: It needs recurring complaint themes and their counts.
+  checked_route: both
+- id: 7
+  set: writer v1
+  asker: restaurant manager
+  question: any examples of staff being really friendly in recent reviews
+  route: opinions
+  why: It only asks for examples of what customers wrote.
+  checked_route: opinions
+- id: 8
+  set: writer v1
+  asker: restaurant manager
+  question: how many lunch shifts last month had too few staff on the till
+  route: neither
+  why: This staffing information would not be in customer reviews.
+  checked_route: neither
+- id: 9
+  set: writer v1
+  asker: regional manager
+  question: avg star rating 2025 vs 2024?
+  route: numbers
+  why: Only star ratings and review dates are needed to compare yearly averages.
+  checked_route: numbers
+- id: 10
+  set: writer v1
+  asker: regional manager
+  question: how many 1-star reviews did KFC Itis get between January and June 2026
+  route: numbers
+  why: It is a count filtered by star rating and date, with no review text needed.
+  checked_route: numbers
+- id: 11
+  set: writer v1
+  asker: regional manager
+  question: minä vuonna 1–2 tähden osuus oli suurin
+  route: numbers
+  why: It ranks years by the share of low-star reviews using only ratings and dates.
+  checked_route: numbers
+- id: 12
+  set: writer v1
+  asker: regional manager
+  question: since 2024 how often do reviews mention wrong orders and what do ppl say went wrong
+  route: both
+  why: It needs the frequency of a theme plus customers' own descriptions of the errors.
+  checked_route: both
+- id: 13
+  set: writer v1
+  asker: regional manager
+  question: In 2025, what do customers say about cleanliness compared with 2023, and how many reviews mention it?
+  route: both
+  why: It combines customer judgments about cleanliness with a count of how often cleanliness comes up.
+  checked_route: both
+- id: 14
+  set: writer v1
+  asker: regional manager
+  question: Which complaint comes up most in 1-star reviews since Jan 2025, and what words do reviewers use for it?
+  route: both
+  why: It requires ranking complaints by frequency and quoting the reviewers' wording.
+  checked_route: both
+- id: 15
+  set: writer v1
+  asker: regional manager
+  question: what do customers write about speed in 2025
+  route: opinions
+  why: It asks only for customer descriptions, not how often speed is mentioned.
+  checked_route: opinions
+- id: 16
+  set: writer v1
+  asker: regional manager
+  question: what was kfc itis avg kitchen ticket time in 2025
+  route: neither
+  why: An internal average ticket time is not something customer reviews could contain.
+  checked_route: neither
+- id: 17
+  set: writer v1
+  asker: marketing person
+  question: what % of 2025 reviews are 5-star
+  route: numbers
+  why: It only needs a share of star ratings from a date range.
+  checked_route: numbers
+- id: 18
+  set: writer v1
+  asker: marketing person
+  question: how often do customers mention crispy chicken, and what exactly do they like about it?
+  route: both
+  why: It needs a frequency count plus customers' own descriptions.
+  checked_route: both
+- id: 19
+  set: writer v1
+  asker: marketing person
+  question: give me two short quotes from 5-star reviews about the chicken that would work in an ad
+  route: opinions
+  why: It only needs example wording from reviews, not a count.
+  checked_route: opinions
+- id: 20
+  set: writer v1
+  asker: marketing person
+  question: was avg rating higher in 2024 or 2025
+  route: numbers
+  why: It is a comparison of average star ratings over time.
+  checked_route: numbers
+- id: 21
+  set: writer v1
+  asker: marketing person
+  question: how many reviews praise the staff, and what do customers say about friendliness?
+  route: both
+  why: It needs a count and customers' wording about service.
+  checked_route: both
+- id: 22
+  set: writer v1
+  asker: marketing person
+  question: montako arvostelua tuli vuonna 2025
+  route: numbers
+  why: It is only a count of reviews from one year.
+  checked_route: numbers
+- id: 23
+  set: writer v1
+  asker: marketing person
+  question: how often do reviews say the food is good value, and what do they say about prices?
+  route: both
+  why: It needs how often value comes up plus the comments themselves.
+  checked_route: both
+- id: 24
+  set: writer v1
+  asker: marketing person
+  question: which kfc itis instagram post got the most likes in 2025
+  route: neither
+  why: Instagram engagement is not in Google Maps reviews.
+  checked_route: neither
+- id: 25
+  set: writer v1
+  asker: quality and food safety manager
+  question: kuinka monessa vuoden 2025 arvostelussa mainitaan ruokamyrkytys tai sairastuminen ruoan jälkeen
+  route: numbers
+  why: Counts 2025 reviews mentioning illness; no review wording is needed.
+  checked_route: numbers
+- id: 26
+  set: writer v1
+  asker: quality and food safety manager
+  question: what % of 1-2 star reviews complain about hygiene or cleanliness
+  route: numbers
+  why: Computes a share within 1–2-star reviews only.
+  checked_route: numbers
+- id: 27
+  set: writer v1
+  asker: quality and food safety manager
+  question: Which month between November 2021 and September 2026 has the most reviews mentioning food safety?
+  route: numbers
+  why: Ranks months by a count of mentions.
+  checked_route: numbers
+- id: 28
+  set: writer v1
+  asker: quality and food safety manager
+  question: how often do people complain about undercooked or cold chicken and what do they say about it
+  route: both
+  why: Needs frequency plus customers' descriptions of undercooked or cold chicken.
+  checked_route: both
+- id: 29
+  set: writer v1
+  asker: quality and food safety manager
+  question: Among 2024–2026 reviews that mention food quality, what share are positive and what do they praise?
+  route: both
+  why: Needs a sentiment share plus the words customers use to praise food quality.
+  checked_route: both
+- id: 30
+  set: writer v1
+  asker: quality and food safety manager
+  question: how many reviews mention dirty tables or floors and what examples do they give
+  route: both
+  why: Needs a count of hygiene complaints plus examples.
+  checked_route: both
+- id: 31
+  set: writer v1
+  asker: quality and food safety manager
+  question: show me examples of reviews where someone says they got sick after eating here
+  route: opinions
+  why: Only asks for examples of illness reports, not how common they are.
+  checked_route: opinions
+- id: 32
+  set: writer v1
+  asker: quality and food safety manager
+  question: what temp is the walk-in fridge set to
+  route: neither
+  why: The fridge temperature is operational data absent from reviews.
+  checked_route: neither
+- id: 33
+  set: writer v1
+  asker: staff trainer
+  question: how many reviews mention staff being rude or unfriendly
+  route: numbers
+  why: Needs a count over all reviews to measure how often this complaint appears.
+  checked_route: numbers
+- id: 34
+  set: writer v1
+  asker: staff trainer
+  question: Among reviews of 1 or 2 stars, how many are about how customers were treated?
+  route: numbers
+  why: Requires counting a subset of all reviews filtered by star rating and topic.
+  checked_route: numbers
+- id: 35
+  set: writer v1
+  asker: staff trainer
+  question: Does the share of reviews praising the staff rise or fall from 2024 to 2025?
+  route: numbers
+  why: A comparison of shares over time across all reviews is a numeric answer.
+  checked_route: numbers
+- id: 36
+  set: writer v1
+  asker: staff trainer
+  question: how do customers feel about how the staff treat them, and how often does this come up
+  route: both
+  why: Needs both customers' own words about treatment and the frequency it appears across reviews.
+  checked_route: both
+- id: 37
+  set: writer v1
+  asker: staff trainer
+  question: What do reviewers say about how quickly and politely staff handle a wrong order, and how common is that complaint over the
+    past year?
+  route: both
+  why: Requires quotes about handling wrong orders plus a count of how often it occurs.
+  checked_route: both
+- id: 38
+  set: writer v1
+  asker: staff trainer
+  question: is the friendliness of the staff getting better or worse, based on what people write and how many mention it
+  route: both
+  why: Combines customers' descriptions with how often staff friendliness is mentioned over time.
+  checked_route: both
+- id: 39
+  set: writer v1
+  asker: staff trainer
+  question: What exactly do people say about how the staff act when a customer complains?
+  route: opinions
+  why: Only needs examples or descriptions of what customers wrote, not how often it happens.
+  checked_route: opinions
+- id: 40
+  set: writer v1
+  asker: staff trainer
+  question: How many staff members at KFC Itis have completed the customer service training?
+  route: neither
+  why: No customer review could contain internal training records.
+  checked_route: neither
+- id: 41
+  set: writer judge
+  asker: restaurant manager
+  question: in 1- and 2-star reviews, how do customers feel about the speed of service at kfc itis
+  route: both
+  why: It asks for a customer judgment, so the answer needs both how common each view is and the reviewers' own reasons.
+  checked_route: both
+- id: 42
+  set: writer judge
+  asker: restaurant manager
+  question: Since 2025, how do customers judge order accuracy at KFC Itis?
+  route: both
+  why: It asks one judgment over a time range, so a full answer needs the count of positive and negative views plus their wording.
+  checked_route: both
+- id: 43
+  set: writer judge
+  asker: restaurant manager
+  question: miten asiakkaat arvioivat itiksen kfc:n siisteyttä
+  route: both
+  why: It asks how customers judge cleanliness, so the answer needs both the frequency of each judgment and the reasons customers give.
+  checked_route: both
+- id: 44
+  set: writer judge
+  asker: regional manager
+  question: How have customers felt about the service at KFC Itis since 2023?
+  route: both
+  why: It asks for a customer judgement over time, so a full answer needs how common each feeling is plus customers' wording.
+  checked_route: both
+- id: 45
+  set: writer judge
+  asker: regional manager
+  question: what do ppl reckon about the food quality at kfc itis in the 1-2 star reviews
+  route: both
+  why: It asks how customers judge food quality in low-star reviews, so the answer needs counts of each view and their comments.
+  checked_route: both
+- id: 46
+  set: writer judge
+  asker: regional manager
+  question: miltä asiakkaista tuntuu odotusaika itiksen kfc:ssä
+  route: both
+  why: It asks how customers feel about waiting time, so a full answer needs how often each feeling appears and customers' reasons.
+  checked_route: both
+- id: 47
+  set: writer judge
+  asker: marketing person
+  question: how do people feel about the chicken here in 4- and 5-star reviews
+  route: both
+  why: It asks for customers’ judgment of the chicken, so a full answer needs the mix of positive and negative feelings plus their wording.
+  checked_route: both
+- id: 48
+  set: writer judge
+  asker: marketing person
+  question: What do customers think of the value for money at this KFC since 2024?
+  route: both
+  why: It asks one opinion about value, requiring both how common each view is and the reasons customers give.
+  checked_route: both
+- id: 49
+  set: writer judge
+  asker: marketing person
+  question: miten asiakkaat kokee henkilökunnan ystävällisyyden
+  route: both
+  why: It asks how customers judge staff friendliness, so it needs the spread of feelings and customers’ own words for why.
+  checked_route: both
+- id: 50
+  set: writer judge
+  asker: quality and food safety manager
+  question: How do customers judge the food quality at KFC Itis — what do they say about taste, freshness and how the food is prepared?
+  route: both
+  why: It asks for one judgement question, so the answer needs counts of positive and negative food-quality comments plus customers'
+    own words explaining why.
+  checked_route: both
+- id: 51
+  set: writer judge
+  asker: quality and food safety manager
+  question: how do people feel about the hygiene and cleanliness of the restaurant and the food handling
+  route: both
+  why: Feelings about hygiene are asked as one plain question, requiring how common each feeling is across reviews and the wording customers
+    use to justify it.
+  checked_route: both
+- id: 52
+  set: writer judge
+  asker: quality and food safety manager
+  question: In reviews from 2024 onward, how satisfied are customers with the safety and quality of the food they received?
+  route: both
+  why: It is a single satisfaction judgement limited to recent reviews, needing counts of satisfied versus dissatisfied customers and
+    their reasons in their own words.
+  checked_route: both
+- id: 53
+  set: writer judge
+  asker: staff trainer
+  question: how do customers feel about how friendly the staff are
+  route: both
+  why: It needs how common each feeling about staff friendliness is across all reviews, plus customers' words explaining why.
+  checked_route: both
+- id: 54
+  set: writer judge
+  asker: staff trainer
+  question: in the 1 and 2 star reviews, how do people judge the way staff deal with problems
+  route: both
+  why: It needs counts of how customers judge staff handling problems and their wording explaining those judgments.
+  checked_route: both
+- id: 55
+  set: writer judge
+  asker: staff trainer
+  question: Miten asiakkaat kokevat henkilökunnan antaman avun?
+  route: both
+  why: It needs how common each experience of staff help is across reviews and customers' words describing the reasons.
+  checked_route: both

@@ -12,7 +12,7 @@ from kfc_absa.rag_eval import GRADE_POINTS_V1, check_grade, grade_message, load_
 from kfc_absa.rag_search import sqlite_vectors, vector_search
 
 REVIEWS = pd.DataFrame([
-    {"id": 1, "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "x", "food": None, "service": None, "atmosphere": None},
+    {"id": 1, "restaurant": "Place A", "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "x", "food": None, "service": None, "atmosphere": None},
 ])
 OPINIONS = pd.DataFrame([
     {"id": 1, "n": 1, "opinion": "The wait was long.", "evidence": ["long wait"], "sentiment": "negative", "aspects": ["Service"]},

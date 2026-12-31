@@ -1,0 +1,6 @@
+# The author's decisions on the fair router test (notebook 11, section 10), 2026-12-29.
+- {question: "rank the top three complaint topics by number of mentions in 2025", route: numbers, rule: markers disagree}
+# Both markers and the router said "neither"; the author: "how many" asks for a number; if the data does not hold it, say so.
+- {question: "how many kfc restaurants are there in finland", route: numbers, rule: about the restaurant's company}
+# The author: search; if the reviews do not say, say so.
+- {question: "onko itiksen ostoskeskus sunnuntaina auki", route: opinions, rule: about the restaurant's place}

@@ -252,6 +252,28 @@ The design (question type opinions / numbers / both / neither; SQL can back up a
 **Redis: what is semantic caching.** [redis.io](https://redis.io/blog/what-is-semantic-caching/) · Read: search summary
 - Caches for model replies are standard in production; a cache by meaning also matches reworded questions but can return a wrong answer when the threshold is loose. Basis for keeping our cache exact (same question text only).
 
+**Fu Bang (2023): GPTCache: An Open-Source Semantic Cache for LLM Applications Enabling Faster Answers and Cost Savings.** NLP-OSS workshop, ACL 2023. [aclanthology.org](https://aclanthology.org/2023.nlposs-1.24/) · Read: not read, known by name
+- A semantic cache: embed the question, find the closest saved one, reuse its answer above a similarity line. Named when the author asked about reusing answers for close questions (2026-12-24); our plan keys the cache on the planner's settings instead (docs/plan.md, "Later, maybe").
+
+
+## Writing the answer from a SQL result (answer prompt v4, notebook 07, Part B)
+
+Sending the query to the answer step was the author's call, after a rule alone (v2) did not stop sentences from dropping part of the question. The sources show that the question, the SQL and the result together is the usual input of this step.
+
+**LangChain: Build a Question/Answering system over SQL data.** [python.langchain.com](https://python.langchain.com/docs/tutorials/sql_qa) · Read: search summary
+- The answer prompt gets the user question, the SQL query and the SQL result. The tutorial also warns that running model-written SQL is risky and leaves the protection to the builder. Basis for sending the query; our checks (one read-only SELECT, known tables, row and time limits) are that protection.
+
+**LlamaIndex: Workflows for Advanced Text-to-SQL.** [developers.llamaindex.ai](https://developers.llamaindex.ai/python/examples/workflow/advanced_text_to_sql/) · Read: search summary
+- The response step gets the question, the SQL and the SQL response. Same input as LangChain.
+
+**CoSQL: A Conversational Text-to-SQL Challenge.** Tao Yu et al., EMNLP 2019. [arXiv:1909.05378](https://arxiv.org/abs/1909.05378) · Read: search summary
+- Its response task gives the model the SQL and the result, and stresses that the sentence must stay consistent with the SQL. That is the problem v1 had (question 10 lost "1-star").
+
+**Enhancing Accuracy and Maintainability in Nuclear Plant Data Retrieval: A Function-Calling LLM Approach Over NL-to-SQL.** [arXiv:2506.08757](https://arxiv.org/abs/2506.08757) · Read: search summary
+- Faithfulness: every claim in the answer must be backed by the query output. Basis for the planned number check (every number in the sentence must be in the result or the question).
+
+**CYCLESQL.** [arXiv:2411.02948](https://arxiv.org/abs/2411.02948) · Read: search summary
+- A sentence written from the SQL can look right even when the SQL is wrong. Why the query rows are scored on their own (same rows as the correct SQL), not through the sentence.
 
 ## Counting opinions for percentages (in the semantic layer since 2026-12-22, notebook 07)
 
@@ -274,3 +296,106 @@ The rule, decided by the author: no silent defaults. When something in a questio
 Mohammad Aliannejadi, Hamed Zamani, Fabio Crestani, W. Bruce Croft. SIGIR 2019, pp. 475–484. [doi:10.1145/3331184.3331265](https://doi.org/10.1145/3331184.3331265) · [arXiv:1907.06554](https://arxiv.org/abs/1907.06554) · Read: search summary
 - A search system asks the user a clarifying question when the request is unclear, then searches with the answer.
 - In their tests with an ideal question picked by hand, one good clarifying question raised top-1 precision (P@1) by over 170%. That is an upper bound, not what a real system gets.
+
+**ConvAI3: Generating Clarifying Questions for Open-Domain Dialogue Systems (ClariQ)**
+Mohammad Aliannejadi, Julia Kiseleva, Aleksandr Chuklin, Jeff Dalton, Mikhail Burtsev. 2020. [arXiv:2009.11352](https://arxiv.org/abs/2009.11352) · [GitHub](https://github.com/aliannejadi/ClariQ) · Read: search summary
+- A dataset built on Qulac (above). Each request has a "clarification need" label from 1 (clear, no question back needed) to 4. Predicting this label is one of the challenge's tasks.
+- Used here as support for the author's clarity classifier (notebook 13, 2026-12-23): deciding whether a question needs a question back is a known classification task. Its data is not used: the requests are general web searches, it has no "not in the reviews" label, and its license is listed as unknown.
+
+## Splitting messages and asking back (the decomposer, notebook 12; researched 2026-12-23)
+
+The design is the author's: never assume what users type. These sources back parts of it.
+
+**DialogUSR: Complex Dialogue Utterance Splitting and Reformulation for Multiple Intent Detection**
+Haoran Meng et al. Findings of EMNLP 2022. [aclanthology.org/2022.findings-emnlp.234](https://aclanthology.org/2022.findings-emnlp.234) · [arXiv:2210.11279](https://arxiv.org/abs/2210.11279) · Read: search summary
+- Splits a message with several intents into single-intent sub-queries, then restores the words each sub-query left out or pointed to ("it", "that"). A plug-in step before an existing chatbot. Basis for the decomposer's split-then-rewrite.
+
+**Do Large Language Model Understand Multi-Intent Spoken Language?** [arXiv:2403.04481](https://arxiv.org/abs/2403.04481) · Read: search summary
+- With prompting, LLMs match or beat trained multi-intent models; also a divide-solve-combine prompting method (AAAI). Basis for using a prompted model, not a trained one.
+
+**HiFi-RAG: Hierarchical Content Filtering and Two-Pass Generation for Open-Domain RAG** [arXiv:2512.22442](https://arxiv.org/abs/2512.22442) · Read: search summary
+- User queries are often too long or chatty for search; a model first pulls out the core intent as concise queries. Basis for rewriting long, many-sentence messages into short parts.
+
+**Manning, AI Agents and Applications, chapter 9** [manning.com](https://www.manning.com/preview/ai-agents-and-applications/chapter-9) · Read: search summary
+- Search with the rewritten question, but keep the original question for writing the answer. Basis for keeping the user's message next to its parts.
+
+**CLAM: Selective Clarification for Ambiguous Questions** Lorenz Kuhn et al. [arXiv:2212.07769](https://arxiv.org/abs/2212.07769) · Read: search summary
+- Answer clear questions directly; ask a follow-up only when the question is ambiguous.
+
+**Clarify When Necessary: Resolving Ambiguity Through Interaction with LMs** [arXiv:2311.09469](https://arxiv.org/abs/2311.09469) · Read: search summary
+- Three steps: decide when to ask, decide what to ask, and use the user's reply.
+
+**ClarifyMT-Bench** [arXiv:2512.21120](https://arxiv.org/abs/2512.21120) · and **Clarify, Abstain or Answer?** (INLG 2026) [arXiv:2605.25831](https://arxiv.org/abs/2605.25831) · Read: search summary
+- Most models answer too early instead of asking, more so deeper in a chat; by default they rarely ask back. The second paper found no published work that mixes answering, asking back and declining in one reply. So "answer the clear parts, ask about the unclear part" is the author's own design, and must be tested here.
+
+**A Small Model Asks Better: Fine-Tuning Query Clarification for RAG** [arXiv:2610.28686](https://arxiv.org/abs/2610.28686) · Read: search summary
+- Prompted models ask back too often or too rarely. Basis for scoring both mistakes separately in the test.
+
+**LangGraph: interrupts and human-in-the-loop** [docs.langchain.com](https://docs.langchain.com/oss/python/langgraph/interrupts) · Read: search summary
+- `interrupt()` pauses the flow and saves its state; the user's reply resumes it (`Command(resume=...)`). Needs a checkpointer (saved state) and a thread id (which chat). Basis for asking back and remembering the reply.
+
+**Unsupervised Question Clarity Prediction Through Retrieved Item Coherency**
+Negar Arabzadeh, Mahsa Seifikar, Charles L. A. Clarke. CIKM 2022. [arXiv:2208.04882](https://arxiv.org/abs/2208.04882) · Read: search summary
+- A clear question finds passages that agree with each other; an unclear question finds scattered ones. They measure how connected the found passages are and use it to decide whether to ask back, with no training data. Supports the author's own idea (2026-12-23): search first, and ask back when the matching reviews are weak or scattered.
+
+**AWS: Improve LLM responses in RAG use cases by interacting with the user** [aws.amazon.com](https://aws.amazon.com/blogs/machine-learning/improve-llm-responses-in-rag-use-cases-by-interacting-with-the-user) · Read: search summary
+- A LangChain agent gets an "ask the human" tool next to its search tool, for vague questions.
+
+**Efficient Few-Shot Learning Without Prompts (SetFit)**
+Lewis Tunstall, Nils Reimers, Unso Eun Seo Jo, Luke Bates, Daniel Korat, Moshe Wasserblat, Oren Pereg. 2022.
+[arXiv:2209.11055](https://arxiv.org/abs/2209.11055) · and the SetFit guide [huggingface.co/docs/setfit](https://huggingface.co/docs/setfit/conceptual_guides/setfit) · Read: abstract and guide
+- Fine-tunes a sentence embedding model on pairs of labelled texts (same label: pulled together; different labels: pushed apart),
+  then trains a logistic regression on the new vectors. Made for few labelled examples. By default every pair is used, with the
+  smaller pair type repeated so both types are equal ("oversampling"). Basis for the next clarity classifier try (notebook 13):
+  the fixed BGE-M3 vector did not catch the one word that makes a question vague.
+
+**Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks**
+Nils Reimers, Iryna Gurevych. EMNLP 2019. [arXiv:1908.10084](https://arxiv.org/abs/1908.10084) · Read: known, not re-read
+- Trains a model on sentence pairs so that one vector per sentence can be compared by cosine similarity. The base of the
+  sentence-transformers library used here, and of SetFit's pair training.
+
+**Scikit-learn: Machine Learning in Python**
+Fabian Pedregosa et al. JMLR 12, 2011. [jmlr.org](https://jmlr.org/papers/v12/pedregosa11a.html) · Read: library docs
+- The three clarity classifiers (logistic regression, random forest, gradient boosting), the stratified split, GridSearchCV and
+  the scores (notebook 13, sections 11-12).
+
+**Annotation Artifacts in Natural Language Inference Data**
+Suchin Gururangan et al. NAACL 2018. [arXiv:1803.02324](https://arxiv.org/abs/1803.02324) · Read: known, not re-read
+- Texts written to order carry traces of how they were written (word choice, length), and a model can learn those traces instead of
+  the task. Matches what notebook 13 found: DeepSeek wrote short vague and long clear questions, and the first classifier learned length.
+
+**Shortcut Learning in Deep Neural Networks**
+Robert Geirhos et al. Nature Machine Intelligence, 2020. [arXiv:2004.07780](https://arxiv.org/abs/2004.07780) · Read: known, not re-read
+- A model takes the easiest pattern that fits the training data, and a test from the same source does not show it; a test from
+  another source does. Basis for checking the classifier on the 20 questions the author labelled first (from DeepSeek's first run, another prompt), not only on the test half.
+
+**LoRA: Low-Rank Adaptation of Large Language Models**
+Edward J. Hu et al. ICLR 2022. [arXiv:2106.09685](https://arxiv.org/abs/2106.09685) · Read: known, not re-read
+- Keeps a model's own numbers frozen and trains two small matrices beside chosen weight matrices; their product is added to the
+  frozen output. Applied to the attention's query and value matrices in the paper. Results close to training every number, with no
+  extra time when the model is used. Basis for training BGE-M3 on the laptop's 8 GB graphics card (notebook 13, section 14).
+
+**PEFT: Parameter-Efficient Fine-Tuning library** (Hugging Face) [github.com/huggingface/peft](https://github.com/huggingface/peft) · Read: used
+- The library that adds the LoRA numbers to BGE-M3 (`LoraConfig`), used through sentence-transformers' `add_adapter`.
+
+**Other kinds of parameter-efficient fine-tuning (for the choice of LoRA)** · Read: known, not re-read
+- Adapters: Houlsby et al. 2019, [arXiv:1902.00751](https://arxiv.org/abs/1902.00751): small new layers between the model's
+  layers; they add time every time the model runs.
+- Prompt tuning: Lester et al. 2021, [arXiv:2104.08691](https://arxiv.org/abs/2104.08691): learned "words" before every input;
+  it matches full training only on very large models.
+- BitFit: Ben Zaken et al. 2021, [arXiv:2106.10199](https://arxiv.org/abs/2106.10199): trains only the bias numbers.
+- QLoRA: Dettmers et al. 2023, [arXiv:2305.14314](https://arxiv.org/abs/2305.14314): LoRA on a model stored in 4 bits, for
+  models that do not fit in memory even when frozen. Not needed here: BGE-M3 fits.
+
+**Distilling the Knowledge in a Neural Network**
+Geoffrey Hinton, Oriol Vinyals, Jeff Dean. 2015. [arXiv:1503.02531](https://arxiv.org/abs/1503.02531) · Read: known, not re-read
+- A small "student" model is trained on the outputs of a large "teacher". Basis for the author's later idea: a teacher model
+  teaches a small model to be the decomposer and the ask-back step (plan.md). See also "A Small Model Asks Better" above.
+
+
+**Self-Consistency Improves Chain of Thought Reasoning in Language Models**
+Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou. ICLR 2023.
+[arXiv:2203.11171](https://arxiv.org/abs/2203.11171) · Read: known, not re-read
+- Ask the model several times and take the answer most runs give. The paper votes over reasoning paths for maths answers; the
+  rewrite check uses the same idea for a yes/no verdict: 3 runs at once, the majority decides (notebook 12, section 25). Our own
+  measure came first: two runs of the same check prompt shared only about half their flags.

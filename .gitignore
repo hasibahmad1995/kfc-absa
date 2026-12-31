@@ -10,3 +10,6 @@ learning/
 papers/
 dev/
 
+
+# trained LoRA weights (20 MB, rebuilt by notebook 13; its log is kept)
+data/interim/clarity_lora_v1/

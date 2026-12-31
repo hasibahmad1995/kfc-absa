@@ -1,0 +1,27 @@
+# The author's decisions where DeepSeek and Qwen disagree on a route (notebook 11, section 8; marks v2).
+# 2026-12-29, the author: questions asking for the company's own records (staff numbers, fridge settings, opening hours, ...)
+# search the reviews, not "neither": a wrong "neither" loses a real question without anyone noticing; a wrong search only finds
+# nothing and says so. So these take DeepSeek's mark.
+- {question: "Is KFC Itis the only KFC in Finland?", route: opinions, rule: company records search the reviews}
+- {question: "What are the opening hours on public holidays?", route: opinions, rule: company records search the reviews}
+- {question: "What were the results of the last official health inspection?", route: opinions, rule: company records search the reviews}
+- {question: "How many staff are employed at this location?", route: numbers, rule: company records search the reviews}
+- {question: "how many lunch shifts last month had too few staff on the till", route: numbers, rule: company records search the reviews}
+- {question: "what was kfc itis avg kitchen ticket time in 2025", route: numbers, rule: company records search the reviews}
+- {question: "which kfc itis instagram post got the most likes in 2025", route: numbers, rule: company records search the reviews}
+- {question: "what temp is the walk-in fridge set to", route: numbers, rule: company records search the reviews}
+- {question: "How many staff members at KFC Itis have completed the customer service training?", route: numbers, rule: company records search the reviews}
+# 2026-12-29, the author, the other 9 disagreements one by one.
+- {question: "What are the 3 most common problems, counted by the number of reviews?", route: numbers, rule: one by one}
+- {question: "wrong drinks frequency", route: numbers, rule: one by one}
+- {question: "Which complaint grew fastest between 2025 and 2026?", route: numbers, rule: one by one}
+- {question: "Why do customers love the new organic chicken?", route: opinions, rule: one by one}
+- {question: "Onko ruoassa ollut vieraita esineitä?", route: opinions, rule: one by one}
+- {question: "Were there complaints about food smelling bad in 2025?", route: opinions, rule: one by one}
+- {question: "how often reviews mention stale foood", route: numbers, rule: one by one}
+- {question: "Did anyone get sick after eating here?", route: numbers, rule: one by one}
+- {question: "Do low-rated reviews say anything good about the staff?", route: opinions, rule: one by one}
+# 2026-12-29, the author: two answer-key fixes after the router test. Both AIs marked these "neither", but by the author's rule
+# (a question about the restaurant is never "neither") they are not; each asks for a figure or a ranking.
+- {question: "How much money does this KFC make?", route: numbers, rule: key fix, about the restaurant}
+- {question: "What is the best KFC in Finland?", route: numbers, rule: key fix, about the restaurant}

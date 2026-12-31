@@ -213,7 +213,7 @@ This rule is in code with tests (`src/kfc_absa/review_counts.py`).
 
 ---
 
-## Chapter 7. Counting questions: text-to-SQL (built, not yet run)
+## Chapter 7. Counting questions: text-to-SQL
 
 **Goal.** "How many reviews complain about waiting?" must get an exact number. An AI reading text cannot count reliably; a database can.
 
@@ -228,7 +228,9 @@ This rule is in code with tests (`src/kfc_absa/review_counts.py`).
 
 **Percentages count reviews.** The rule I set earlier: count each review once per topic and feeling, so one customer who complains twice counts once. The definition the model reads still counted opinions, and so did the correct SQL of one test question. Both now count reviews: "What share of Service opinions are negative?" went from 73.0% (146 of 200 opinions) to 74.0% (94 of 127 reviews) [notebook 07].
 
-**Not done yet.** The model has not answered the test questions yet (no paid run).
+**The test run.** The model wrote a correct query for all 13 questions, each on the first try, so the repair step never ran. For "How much money does this KFC make?" it wrote no query and said the data has no sales figures. The run cost $0.0042 [notebook 07].
+
+**What is not right yet.** Only the query is scored, not the sentence written from its result. Two sentences lose part of the question: "What share of Service opinions are negative?" gets "74.0% of Service opinions", although the number counts reviews, and "How many 1-star reviews mention Cleanliness?" gets "12 reviews mention Cleanliness", without "1-star". I added one rule to the answer prompt: "Do not leave out any important keyword of the question." It did not help: question 10 became just "12 reviews", and question 3 still said "opinions". Then I decided to send the query along with the result, which is also how LangChain and LlamaIndex do it. The first try (v3) kept every condition but explained the query in database words ("joined to opinion_topics"). The second (v4) says what was counted in plain words: "12 reviews with 1 star mention the topic Cleanliness." Question 3 is only half fixed: the counts are named as reviews, but the sentence still ends with "of Service opinions". v4 is now the default; it takes about half a second more per answer than the first prompt. The final test will check the sentences again. 13 questions is also a small test.
 
 ---
 
@@ -324,6 +326,27 @@ I also worried that we were tuning everything on the same 100 questions. So thes
 
 **The router: which path answers a question.** My design: a question can need opinions, numbers, both, or neither, and SQL can back up an opinions answer even when no number is asked. "In reviews from 2024, what service issues appear most?" needs both: "appear most" is a count, which the search cannot give because it returns only 20 opinions, and "what issues" needs what customers said. A model picks the route in a fixed reply shape with a reason; for "both", the database answer and the opinions answer are shown one after the other [notebook 11]. It is built and tested in code, but not yet run with the model. Each part gets its own test first: text-to-SQL on its 13 questions, the router on questions with the right route marked.
 
+**The decomposer: one message, many questions.** Users do not always ask one clean question. A message can hold several questions, a follow-up to an earlier one ("What about 2024?"), a question whose second half needs the first half's answer, junk, a trick that tries to change the task, or something the reviews cannot answer. So a model first splits the message into stand-alone questions. A part that needs another part's answer is marked and runs after it. An unclear part waits while the model asks me back about it; the clear parts still run. I found no published study that answers the clear parts while asking about the unclear one, so this design is mine and had to be tested [notebook 12].
+I asked why the project used no framework so far. From here on, new parts use LangChain, and LangGraph will wire the whole flow. The decomposer is the first part built this way.
+Another AI (DeepSeek) wrote 160 test messages with the split each one should get. Its first set looked real in form but not in content: 8 of 52 asked about vegan food and only 1 had a date. So it got a second brief with the kinds of people who would use this, and a third for the cases both sets missed. I checked the expected splits and changed 4.
+Prompt v2 dropped every trick (20 of 20), but 9 follow-ups failed: the earlier chat questions were numbered like the parts, so the model pointed at them. Prompt v3 lists them without numbers and states each rule by its meaning only. I had rejected a version with example word lists ("it", "that", "the place"), because a list fails on words nobody listed. v3 used the safety net 0 times out of 160 (v2: 10), at $0.02 per run.
+It still rarely asks back about "it" or "the place": 8 messages were not asked back that should have been. The prompt says the reviews are of one restaurant, so the model takes "the place" to mean it. A prompt rule alone did not fix this. These numbers come from the same messages the fixes were made on, so they look better than they really are.
+My next idea: search first, and ask back when the matching reviews are weak or scattered. I later found a 2022 paper that does almost this (Arabzadeh et al., references.md). Weak matches can also mean the reviews never mention the topic (parking), and then the answer should say so instead of asking. It is tested before it is trusted.
+
+**Search first, then ask back (notebook 13).** The search's own numbers split questions the reviews can answer from those they cannot only weakly (69% at best), and they do not show a vague question at all: "Is this place good?" scored higher than clear questions. So no score line can decide when to ask back. I designed a loop on LangGraph instead (low score, ask back, reply, search again, at most twice) and then a classifier that says whether a question is clear or vague before the search.
+
+**My line between clear and vague.** I labelled questions by hand until a pattern showed: a question is clear when it points to something the data records (a topic, a good or bad feeling, the stars, a time) and each word points to one thing; it is vague when nothing does, a word points to more than one thing, or it leans on something said before ("what about the service", "is the training working"). Checked on my 30 labels, the definition agreed with 28. The two left, "vibe" and "biggest issue", stay vague: I do not know what those words mean here. A person finds some words of a kind clear and others not, and a rule cannot hold that. So the definition guides; my labels decide. I then checked all 217 questions DeepSeek wrote, in chat forms on my phone: DeepSeek agreed on 201.
+
+**The question back.** For a vague question the system asks one question back. I read all 75 of version 2: it asked "which restaurant?" although there is one, guessed what "it" meant, and wrote "food (7 reviews)" from a count of the best 10 results. The database now keeps each review's restaurant, and version 3 fixed all three.
+
+**The classifier learned the wrong thing.** Three scikit-learn models on the BGE-M3 vector of each question scored 0.91 on DeepSeek's test half. On the first 20 questions I labelled the best got 12 right: it called "how are the fries" vague. DeepSeek's clear questions were 8 words long on average, its vague ones 4 to 5, so the model learned length. Claude wrote 160 more questions with both kinds at every length: 13 of 20. The vector is made to find the same topic, and it does not catch the one word that makes a question vague. A test from the same writer hid this; those 20 questions showed it. Then SetFit: BGE-M3 itself was trained on my labels, with pairs of questions. It is too big to train fully on my laptop's 8 GB graphics card, so its own 568 million numbers stayed frozen and only 0.8 million LoRA numbers were trained (37 minutes, $0). It learned the training questions by heart, and on the 20 check questions it got 14 right. Three tries with small models, 12 to 14 of 20: a small model does not yet tell "how's the chicken" (clear) from "how's the vibe" (vague).
+
+**A model with my definition.** GLM, the decomposer's model, got my definition as a prompt (Claude's wording, no word lists, no labelled question). Version 1 called 14 company-only questions vague ("customer reviews do not record this"). My point: nobody knows what the reviews hold before the search, and the search can say so later. Version 2 says that, and got 99 of 108 questions it was not fixed on (92%). To save an AI call, I chose not to make it a separate step: my definition went into the decomposer's prompt.
+
+**The decomposer with my definition (notebook 12).** Version 4 matched the separate check (98 of 108) but asked "which restaurant?" twice as often on clear questions: Claude had changed "one restaurant" to "the company's restaurants" without naming them. Version 5 gets the names from the database and asks only when there is more than one. On the 160 decomposer messages it is the best so far (146 asked back right; v3 143), and 99 of 108 on clarity. It is the default now. It still misses some short vague questions ("how is it").
+
+**The whole flow (notebook 14).** LangGraph joins the parts: decompose, run each clear part (router, then the numbers or opinions path), join the answers into one reply in code (no extra AI call), wait for the user when a part is unclear, rewrite that part with the reply, and check it again, at most twice. The answered questions are kept as the chat's history for follow-ups. Tested offline with fake models; one demo chat with real models waits for my OK.
+
 ---
 
 ## Chapter 9. Automatic tests
@@ -346,11 +369,47 @@ It is saved in the project history and can come back when the lock is fixed.
 | A fixed topic list, with more than one topic per opinion | No detail below the topic (set aside, chapter 4) |
 | A cheap model ($0.32 for 225 reviews) | The judge check had no bad items, so kappa cannot be computed |
 | An evaluation with a baseline, three runs and ranges | Only one person labelled the test set |
-| A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL is built but not yet tested with the model [notebook 07] |
+| A SQLite database with vectors and a keyword index [notebook 06] | Text-to-SQL answer sentences can drop part of the question; only 13 test questions [notebook 07] |
 | Search in Elasticsearch: keyword, vector (HNSW), merge, reranker, filters, a written answer with checked citations [notebook 08] | RAG tested on 34 + 18 questions, but labelled by an AI and checked by one person [notebook 09] |
+| Text-to-SQL: 13 of 13 test queries right [notebook 07] |  |
 | Tests for all code, run with one command | The router (SQL, RAG, both or neither) is built but not yet run with the model [notebook 11] |
+| A decomposer that splits messages, drops tricks and asks back about unclear parts; safety net 0 of 160 [notebook 12] | The decomposer rarely asks back about "it" or "the place"; tested only on the messages the fixes were made on |
 
 ---
+
+## The router test
+
+The router decides how each question is answered: by counting, by searching opinions, both, or "neither".
+I built the router, so I did not mark its test answers. DeepSeek and Qwen marked them blind. I settled the cases where they disagreed.
+
+The first check showed a flaw. "Neither" asked the model to guess what the reviews hold. Nobody knows that before searching. So "neither" now means only a question not about the restaurant. And when the router says "neither", the search runs anyway.
+
+On 40 new questions, the router got 38 right. The safety net then rescued a question all three AIs had turned away.
+
+## No guessing: the rewrite check
+
+The flow asks the user back when a question is unclear. On 17 test messages it was right 15 times. The 2 misses were not
+asked back: they were filled in. "What's the trend?" became a trend "over time". "How are things at this location?" became "overall".
+
+My rule: guessing what a question leaves open is strictly not allowed. The answer step already cites its sources and says "not found".
+But this guess happened earlier, when the decomposer rewrote the question.
+
+**Prompts first.** I asked for the decomposer to keep to the user's words the way the opinion prompt keeps to the review. Prompt v6
+wrote a short "why" first and said "add nothing". It joined two questions into one part, so v7 also says the parts together keep the
+whole meaning. On 40 new messages written by another AI, v7 split all 40 right. It still filled in 7 that should have been asked back.
+
+**A second call.** One call that both rewrites and judges missed it. So a small second call has one job: list what the rewrite added
+to the user's words. If anything was added, the part is asked back. On the 40 new messages, the missed asks fell from 7 to 3.
+I marked its 25 flags by hand: 21 were right.
+
+**Two surprises.**
+1. The check saw each part alone. "To fix the complaint from part 1" looked made up, because it could not see part 1. Version 3
+   also gets the other parts.
+2. The check was not steady. Two runs of the same prompt shared only about half their flags, at temperature 0. So most of the
+   differences between my prompt versions were chance. A majority vote of 3 runs, all at once, fixed most of it: 143 of 160 right,
+   for about 0.6 s more than one check. Writing a reason first did not help.
+
+The vote is now the default and is wired into the flow. A message takes about 5.3 s (median), against 3.3 s without the check.
 
 ## What I learned
 
@@ -365,11 +424,13 @@ It is saved in the project history and can come back when the lock is fixed.
 9. **Build the standard parts, then compare them with the simple version.** Elasticsearch gave the same results as SQLite, so the move is safe and ready for more data.
 10. **Look at the numbers before combining them.** The reranker's scores and the similarity scores were on different scales, and that is why MMR failed at first.
 11. **Test a fix on questions it was not made on.** Prompt v3 was judged on 18 new questions, not on the ones that showed v2's mistakes.
+12. **Don't let a model guess what the data holds.** The router sent "how many KFC restaurants are there in Finland?" to "no answer". All three AIs agreed. A safety net that searches anyway found a customer saying it is the only KFC in Finland.
+13. **Measure how much a model disagrees with itself before comparing prompts.** Two runs of the same check shared only half their flags, so my first prompt comparisons were mostly chance.
 
 ---
 
 ## Next
 
-1. Test the router and text-to-SQL, each on its own.
-2. A decomposer that splits a question with several parts, query rewriting, and asking me back when a question is unclear.
+1. Query rewriting (until then, a part that needs an earlier answer gets it as plain text).
+2. The final test of the whole system, on new questions, with the rewrite check on.
 3. A pipeline that takes in new reviews, and an API to ask questions.

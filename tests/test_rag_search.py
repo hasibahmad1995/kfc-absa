@@ -7,7 +7,7 @@ from kfc_absa.database import build_database, connect
 from kfc_absa.rag_search import (embedding_model, hybrid_search, keyword_query, keyword_search, mmr, rerank, rrf_merge, search,
                                   sqlite_vectors, stretch, vector_search)
 
-REVIEWS = pd.DataFrame([{"id": 1, "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "x", "food": None, "service": None, "atmosphere": None}])
+REVIEWS = pd.DataFrame([{"id": 1, "restaurant": "Place A", "rating": 2.0, "iso_date": "2026-01-05T10:00:00Z", "text": "x", "food": None, "service": None, "atmosphere": None}])
 OPINIONS = pd.DataFrame([
     {"id": 1, "n": 1, "opinion": "The customer waited a long time for the food.", "evidence": ["we waited ages"], "sentiment": "negative", "aspects": ["Service"]},
     {"id": 1, "n": 2, "opinion": "The burger was cold.", "evidence": ["burger cold"], "sentiment": "negative", "aspects": ["Food"]},

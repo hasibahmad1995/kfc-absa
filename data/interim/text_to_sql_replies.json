@@ -1,0 +1,703 @@
+{
+ "prompt text: sql": "You write SQLite queries that answer questions about a database. Read the schema, its rules and its terms below, and follow them.\n\nGoogle Maps reviews of one KFC restaurant. An AI model broke each review into opinions. Each opinion has a sentiment and one or more topics.\n\nSQLite tables:\n\nreviews: One row per Google Maps review.\n  - review_id (INTEGER): The review's id.\n  - stars (REAL): The review's overall star rating, 1 to 5.\n  - date (TEXT): When the review was posted, ISO text such as 2026-05-16T10:29:04Z.\n  - text (TEXT): The review's text.\n  - food_stars (REAL): The food score the reviewer gave on Google, 1 to 5. Often empty (NULL).\n  - service_stars (REAL): The service score the reviewer gave on Google, 1 to 5. Often empty (NULL).\n  - atmosphere_stars (REAL): The atmosphere score the reviewer gave on Google, 1 to 5. Often empty (NULL).\n\nopinions: One row per opinion taken from a review.\n  - opinion_id (INTEGER): The opinion's id.\n  - review_id (INTEGER): The review it comes from.\n  - n (INTEGER): Its number inside the review.\n  - opinion (TEXT): The opinion as one sentence that makes sense on its own.\n  - quotes (TEXT): The exact words from the review it is based on (a JSON list).\n  - sentiment (TEXT): positive, negative or neutral.\n\nopinion_topics: The topics of each opinion. One opinion can have more than one topic, so it can appear in more than one row.\n  - opinion_id (INTEGER): The opinion.\n  - topic (TEXT): One of its topics.\n\ntopics: The list of topics, each with a description.\n  - topic (TEXT): The topic's name.\n  - description (TEXT): What the topic covers.\n\nTopic list (topics.topic, with what each covers):\n  - Cleanliness: How clean the restaurant is.\n  - Delivery & takeout: How delivered food arrives: its state on arrival and the delivery time.\n  - Extras: Small things given with the food that are not the food itself.\n  - Food: How the food and drinks taste and their quality.\n  - Food safety: Whether the food is safe to eat.\n  - Location: How easy the restaurant is to reach.\n  - Management: How the restaurant is run and staffed.\n  - Menu & portions: What the restaurant offers, how its menu shows it, and how much the customer gets.\n  - Order accuracy: Whether the customer got what they ordered, complete and correct.\n  - Ordering system: How ordering and paying work at the restaurant.\n  - Overall: A verdict on the whole restaurant or visit.\n  - Place: The space and how it feels to be there.\n  - Price & value: What things cost and whether they are worth it.\n  - Service: How the staff serve customers: how long customers wait, the staff's manner, packing, and handling of orders and problems.\n  - Unsure: The context does not tell what the comment is about.\n\nRules:\n  - The food_stars, service_stars and atmosphere_stars columns are the reviewer's own Google scores. Never use them to answer questions about topics or sentiment, and never use topics to answer questions about these scores.\n  - Count reviews with COUNT(DISTINCT review_id). One review can hold several opinions on the same topic.\n  - When a question is about reviews with some kind of opinion (for example their average stars), first find the distinct reviews, then compute over them, so a review is not counted twice.\n  - Use topic names exactly as they are written in the topic list.\n  - Get the year of a review with substr(date, 1, 4).\n  - Round averages to 2 decimals. Give shares as percentages from 0 to 100, rounded to 1 decimal, and give the count of reviews the share is made of next to it.\n\nTerms:\n  - opinion count for a topic: The number of rows in opinion_topics with that topic.\n  - praise, liked, good: A positive opinion.\n  - complaint, problem, bad: A negative opinion.\n  - a review mentions a topic: The review has at least one opinion with that topic, of any sentiment.\n  - a review had a bad experience with a topic: The review has at least one negative opinion with that topic.\n  - share of reviews with a bad experience with a topic: Reviews with at least one negative opinion on that topic, divided by all reviews, as a percentage.\n  - share of a topic's opinions with a sentiment: Counted by reviews, each review once: reviews with at least one opinion with that topic and sentiment, divided by reviews with at least one opinion with that topic, as a percentage. A review with a positive and a negative opinion on the topic counts once as positive and once as negative, so one review with two complaints counts once.\n\nWrite one SELECT query that answers the question. Select only the columns the answer needs.\nIf the database cannot answer the question, do not write a query; say why instead.\nReturn JSON only: {\"sql\": \"...\"} or {\"sql\": null, \"reason\": \"...\"}",
+ "prompt text: sql answer": "You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the\nresult. Write one or two short sentences. Return JSON only: {\"answer\": \"...\"}",
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many neutral opinions does each topic have?\nSQL: SELECT t.topic, COUNT(*) AS opinions FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'neutral' GROUP BY t.topic ORDER BY opinions DESC\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: How many opinions are about Food?": {
+  "reply": {
+   "sql": "SELECT COUNT(*) AS opinions FROM opinion_topics WHERE topic = 'Food'"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: How many opinions are about Food?\n\nQuery result (CSV):\nopinions\r\n249\r\n": {
+  "reply": {
+   "answer": "249 opinions are about Food."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many neutral opinions does each topic have?\nSQL: SELECT t.topic, COUNT(*) AS opinions FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'neutral' GROUP BY t.topic ORDER BY opinions DESC\n\nQuestion: Show the negative Cleanliness opinions with the stars of their review.\nSQL: SELECT o.opinion, r.stars FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id JOIN reviews r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND o.sentiment = 'negative'\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: Which topic has the most negative opinions?": {
+  "reply": {
+   "sql": "SELECT t.topic, COUNT(*) AS negative_opinions FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'negative' GROUP BY t.topic ORDER BY negative_opinions DESC LIMIT 1"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: Which topic has the most negative opinions?\n\nQuery result (CSV):\ntopic,negative_opinions\r\nService,146\r\n": {
+  "reply": {
+   "answer": "Service has the most negative opinions, with 146."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many neutral opinions does each topic have?\nSQL: SELECT t.topic, COUNT(*) AS opinions FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'neutral' GROUP BY t.topic ORDER BY opinions DESC\n\nQuestion: Show the negative Cleanliness opinions with the stars of their review.\nSQL: SELECT o.opinion, r.stars FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id JOIN reviews r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND o.sentiment = 'negative'\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: What share of Service opinions are negative?": {
+  "reply": {
+   "sql": "SELECT ROUND(100.0 * COUNT(DISTINCT CASE WHEN o.sentiment = 'negative' THEN o.review_id END) / COUNT(DISTINCT o.review_id), 1) AS share_negative, COUNT(DISTINCT CASE WHEN o.sentiment = 'negative' THEN o.review_id END) AS negative_reviews, COUNT(DISTINCT o.review_id) AS service_reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Service'"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: What share of Service opinions are negative?\n\nQuery result (CSV):\nshare_negative,negative_reviews,service_reviews\r\n74.0,94,127\r\n": {
+  "reply": {
+   "answer": "74.0% of Service opinions are negative, with 94 negative reviews out of 127 service reviews."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many neutral opinions does each topic have?\nSQL: SELECT t.topic, COUNT(*) AS opinions FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'neutral' GROUP BY t.topic ORDER BY opinions DESC\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: Which topic do people praise most?": {
+  "reply": {
+   "sql": "SELECT t.topic, COUNT(*) AS praise FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'positive' GROUP BY t.topic ORDER BY praise DESC LIMIT 1"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: Which topic do people praise most?\n\nQuery result (CSV):\ntopic,praise\r\nFood,84\r\n": {
+  "reply": {
+   "answer": "Food is the most praised topic, with 84 mentions."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: Show the negative Cleanliness opinions with the stars of their review.\nSQL: SELECT o.opinion, r.stars FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id JOIN reviews r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND o.sentiment = 'negative'\n\nQuestion: How many reviews have at least one negative Food opinion?": {
+  "reply": {
+   "sql": "SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative'"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: How many reviews have at least one negative Food opinion?\n\nQuery result (CSV):\nreviews\r\n73\r\n": {
+  "reply": {
+   "answer": "73 reviews have at least one negative Food opinion."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: How many neutral opinions does each topic have?\nSQL: SELECT t.topic, COUNT(*) AS opinions FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'neutral' GROUP BY t.topic ORDER BY opinions DESC\n\nQuestion: What are the 3 most common problems, counted by the number of reviews?": {
+  "reply": {
+   "sql": "SELECT t.topic, COUNT(DISTINCT o.review_id) AS reviews FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'negative' GROUP BY t.topic ORDER BY reviews DESC LIMIT 3"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: What are the 3 most common problems, counted by the number of reviews?\n\nQuery result (CSV):\ntopic,reviews\r\nService,94\r\nFood,73\r\nOverall,72\r\n": {
+  "reply": {
+   "answer": "The 3 most common problems are Service (94 reviews), Food (73 reviews), and Overall (72 reviews)."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: Show the negative Cleanliness opinions with the stars of their review.\nSQL: SELECT o.opinion, r.stars FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id JOIN reviews r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND o.sentiment = 'negative'\n\nQuestion: What percentage of reviews had a bad food experience?": {
+  "reply": {
+   "sql": "SELECT ROUND(100.0 * (SELECT COUNT(DISTINCT o.review_id) FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative') / (SELECT COUNT(*) FROM reviews), 1) AS share_bad_food, (SELECT COUNT(DISTINCT o.review_id) FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative') AS bad_food_reviews"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: What percentage of reviews had a bad food experience?\n\nQuery result (CSV):\nshare_bad_food,bad_food_reviews\r\n32.4,73\r\n": {
+  "reply": {
+   "answer": "32.4% of reviews had a bad food experience, corresponding to 73 reviews."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: What is the average atmosphere score reviewers gave on Google?\nSQL: SELECT ROUND(AVG(atmosphere_stars), 2) AS avg_atmosphere_stars FROM reviews\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: What is the average star rating per year?": {
+  "reply": {
+   "sql": "SELECT substr(date, 1, 4) AS year, ROUND(AVG(stars), 2) AS avg_stars FROM reviews GROUP BY substr(date, 1, 4) ORDER BY year"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: What is the average star rating per year?\n\nQuery result (CSV):\nyear,avg_stars\r\n2021,2.25\r\n2022,2.21\r\n2023,2.83\r\n2024,3.1\r\n2025,1.94\r\n2026,2.75\r\n": {
+  "reply": {
+   "answer": "The average star rating was 2.25 in 2021, 2.21 in 2022, 2.83 in 2023, 3.1 in 2024, 1.94 in 2025, and 2.75 in 2026."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: What is the average atmosphere score reviewers gave on Google?\nSQL: SELECT ROUND(AVG(atmosphere_stars), 2) AS avg_atmosphere_stars FROM reviews\n\nQuestion: Show the negative Cleanliness opinions with the stars of their review.\nSQL: SELECT o.opinion, r.stars FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id JOIN reviews r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND o.sentiment = 'negative'\n\nQuestion: What is the average star rating of reviews with a negative Order accuracy opinion?": {
+  "reply": {
+   "sql": "SELECT ROUND(AVG(stars), 2) AS avg_stars FROM reviews WHERE review_id IN (SELECT o.review_id FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Order accuracy' AND o.sentiment = 'negative')"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: What is the average star rating of reviews with a negative Order accuracy opinion?\n\nQuery result (CSV):\navg_stars\r\n1.31\r\n": {
+  "reply": {
+   "answer": "The average star rating of reviews with a negative Order accuracy opinion is 1.31 stars."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: Show the negative Cleanliness opinions with the stars of their review.\nSQL: SELECT o.opinion, r.stars FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id JOIN reviews r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND o.sentiment = 'negative'\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: How many 1-star reviews mention Cleanliness?": {
+  "reply": {
+   "sql": "SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id JOIN reviews r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND r.stars = 1"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: How many 1-star reviews mention Cleanliness?\n\nQuery result (CSV):\nreviews\r\n12\r\n": {
+  "reply": {
+   "answer": "12 reviews mention Cleanliness."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many neutral opinions does each topic have?\nSQL: SELECT t.topic, COUNT(*) AS opinions FROM opinion_topics t JOIN opinions o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'neutral' GROUP BY t.topic ORDER BY opinions DESC\n\nQuestion: Show the negative Cleanliness opinions with the stars of their review.\nSQL: SELECT o.opinion, r.stars FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id JOIN reviews r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND o.sentiment = 'negative'\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: How many opinions are filed under both Food and Food safety?": {
+  "reply": {
+   "sql": "SELECT COUNT(*) AS opinions FROM (SELECT opinion_id FROM opinion_topics WHERE topic IN ('Food', 'Food safety') GROUP BY opinion_id HAVING COUNT(DISTINCT topic) = 2)"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: How many opinions are filed under both Food and Food safety?\n\nQuery result (CSV):\nopinions\r\n12\r\n": {
+  "reply": {
+   "answer": "There are 12 opinions filed under both Food and Food safety."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: What is the average atmosphere score reviewers gave on Google?\nSQL: SELECT ROUND(AVG(atmosphere_stars), 2) AS avg_atmosphere_stars FROM reviews\n\nQuestion: How much money does this KFC make?": {
+  "reply": {
+   "sql": null,
+   "reason": "The database only holds Google Maps reviews, their star ratings, opinions, and topics. It has no data about sales, revenue, orders placed, or any other financial information, so it cannot answer how much money the KFC makes."
+  },
+  "problems": []
+ },
+ "sql\n\nExamples of checked questions and their SQL:\n\nQuestion: How many reviews are there?\nSQL: SELECT COUNT(*) AS reviews FROM reviews\n\nQuestion: What is the average atmosphere score reviewers gave on Google?\nSQL: SELECT ROUND(AVG(atmosphere_stars), 2) AS avg_atmosphere_stars FROM reviews\n\nQuestion: How many reviews mention Place?\nSQL: SELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions o JOIN opinion_topics t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Place'\n\nQuestion: How many reviewers gave the food 5 stars on Google?": {
+  "reply": {
+   "sql": "SELECT COUNT(*) AS reviewers FROM reviews WHERE food_stars = 5"
+  },
+  "problems": []
+ },
+ "sql answer\n\nQuestion: How many reviewers gave the food 5 stars on Google?\n\nQuery result (CSV):\nreviewers\r\n34\r\n": {
+  "reply": {
+   "answer": "34 reviewers gave the food 5 stars on Google."
+  },
+  "problems": []
+ },
+ "cost of the paid runs (USD)": 0.0042,
+ "prompt text: sql answer v2": "You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the\nresult. Write one or two short sentences. Do not leave out any important keyword of the question. Return JSON only: {\"answer\": \"...\"}",
+ "sql answer v2\n\nQuestion: How many opinions are about Food?\n\nQuery result (CSV):\nopinions\r\n249\r\n": {
+  "reply": {
+   "answer": "249 opinions are about Food."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: Which topic has the most negative opinions?\n\nQuery result (CSV):\ntopic,negative_opinions\r\nService,146\r\n": {
+  "reply": {
+   "answer": "Service has the most negative opinions, with 146 negative opinions."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: What share of Service opinions are negative?\n\nQuery result (CSV):\nshare_negative,negative_reviews,service_reviews\r\n74.0,94,127\r\n": {
+  "reply": {
+   "answer": "74.0% of Service opinions are negative (94 negative reviews out of 127 service reviews)."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: Which topic do people praise most?\n\nQuery result (CSV):\ntopic,praise\r\nFood,84\r\n": {
+  "reply": {
+   "answer": "People praise Food the most, with 84 praises."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: How many reviews have at least one negative Food opinion?\n\nQuery result (CSV):\nreviews\r\n73\r\n": {
+  "reply": {
+   "answer": "73 reviews have at least one negative Food opinion."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: What are the 3 most common problems, counted by the number of reviews?\n\nQuery result (CSV):\ntopic,reviews\r\nService,94\r\nFood,73\r\nOverall,72\r\n": {
+  "reply": {
+   "answer": "The 3 most common problems by number of reviews are Service (94 reviews), Food (73 reviews), and Overall (72 reviews)."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: What percentage of reviews had a bad food experience?\n\nQuery result (CSV):\nshare_bad_food,bad_food_reviews\r\n32.4,73\r\n": {
+  "reply": {
+   "answer": "32.4% of reviews had a bad food experience, corresponding to 73 bad food reviews."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: What is the average star rating per year?\n\nQuery result (CSV):\nyear,avg_stars\r\n2021,2.25\r\n2022,2.21\r\n2023,2.83\r\n2024,3.1\r\n2025,1.94\r\n2026,2.75\r\n": {
+  "reply": {
+   "answer": "The average star rating per year is: 2021: 2.25, 2022: 2.21, 2023: 2.83, 2024: 3.1, 2025: 1.94, and 2026: 2.75 stars."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: What is the average star rating of reviews with a negative Order accuracy opinion?\n\nQuery result (CSV):\navg_stars\r\n1.31\r\n": {
+  "reply": {
+   "answer": "The average star rating of reviews with a negative Order accuracy opinion is 1.31."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: How many 1-star reviews mention Cleanliness?\n\nQuery result (CSV):\nreviews\r\n12\r\n": {
+  "reply": {
+   "answer": "12 reviews"
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: How many opinions are filed under both Food and Food safety?\n\nQuery result (CSV):\nopinions\r\n12\r\n": {
+  "reply": {
+   "answer": "12 opinions are filed under both Food and Food safety."
+  },
+  "problems": []
+ },
+ "sql answer v2\n\nQuestion: How many reviewers gave the food 5 stars on Google?\n\nQuery result (CSV):\nreviewers\r\n34\r\n": {
+  "reply": {
+   "answer": "34 reviewers gave the food 5 stars on Google."
+  },
+  "problems": []
+ },
+ "cost of the answer v2 run (USD)": 0.0006,
+ "prompt text: sql answer v3": "You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the\nresult. Write one or two short sentences. The message also gives the query that made the result: say what it counted and every\ncondition it sets. Return JSON only: {\"answer\": \"...\"}",
+ "prompt text: sql answer v1 timed": "You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the\nresult. Write one or two short sentences. Return JSON only: {\"answer\": \"...\"}",
+ "sql answer v1 timed\n\nQuestion: How many opinions are about Food?\n\nQuery result (CSV):\nopinions\r\n249\r\n": {
+  "reply": {
+   "answer": "249"
+  },
+  "problems": [],
+  "seconds": 1.99,
+  "use": {
+   "prompt_tokens": 75,
+   "cached_tokens": 0,
+   "completion_tokens": 38,
+   "reasoning_tokens": 30
+  }
+ },
+ "sql answer v3\n\nQuestion: How many opinions are about Food?\n\nQuery:\nSELECT COUNT(*) AS opinions FROM opinion_topics WHERE topic = 'Food' LIMIT 200\n\nQuery result (CSV):\nopinions\r\n249\r\n": {
+  "reply": {
+   "answer": "There are 249 opinions about Food. The query counted rows in opinion_topics where the topic is 'Food'."
+  },
+  "problems": [],
+  "seconds": 1.59,
+  "use": {
+   "prompt_tokens": 117,
+   "cached_tokens": 0,
+   "completion_tokens": 54,
+   "reasoning_tokens": 24
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: Which topic has the most negative opinions?\n\nQuery result (CSV):\ntopic,negative_opinions\r\nService,146\r\n": {
+  "reply": {
+   "answer": "Service has the most negative opinions, with 146 negative opinions."
+  },
+  "problems": [],
+  "seconds": 1.47,
+  "use": {
+   "prompt_tokens": 80,
+   "cached_tokens": 0,
+   "completion_tokens": 52,
+   "reasoning_tokens": 33
+  }
+ },
+ "sql answer v3\n\nQuestion: Which topic has the most negative opinions?\n\nQuery:\nSELECT t.topic, COUNT(*) AS negative_opinions FROM opinion_topics AS t JOIN opinions AS o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'negative' GROUP BY t.topic ORDER BY negative_opinions DESC LIMIT 1\n\nQuery result (CSV):\ntopic,negative_opinions\r\nService,146\r\n": {
+  "reply": {
+   "answer": "Service has the most negative opinions, with 146. The query counted opinions joined to their topics where sentiment = 'negative', grouped by topic, and returned the topic with the highest count."
+  },
+  "problems": [],
+  "seconds": 2.5,
+  "use": {
+   "prompt_tokens": 155,
+   "cached_tokens": 0,
+   "completion_tokens": 117,
+   "reasoning_tokens": 73
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: What share of Service opinions are negative?\n\nQuery result (CSV):\nshare_negative,negative_reviews,service_reviews\r\n74.0,94,127\r\n": {
+  "reply": {
+   "answer": "74.0% of Service opinions are negative (94 out of 127)."
+  },
+  "problems": [],
+  "seconds": 1.68,
+  "use": {
+   "prompt_tokens": 87,
+   "cached_tokens": 0,
+   "completion_tokens": 74,
+   "reasoning_tokens": 52
+  }
+ },
+ "sql answer v3\n\nQuestion: What share of Service opinions are negative?\n\nQuery:\nSELECT ROUND(100.0 * COUNT(DISTINCT CASE WHEN o.sentiment = 'negative' THEN o.review_id END) / COUNT(DISTINCT o.review_id), 1) AS share_negative, COUNT(DISTINCT CASE WHEN o.sentiment = 'negative' THEN o.review_id END) AS negative_reviews, COUNT(DISTINCT o.review_id) AS service_reviews FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Service' LIMIT 200\n\nQuery result (CSV):\nshare_negative,negative_reviews,service_reviews\r\n74.0,94,127\r\n": {
+  "reply": {
+   "answer": "The query counted distinct reviews tagged with topic 'Service' (via join to opinion_topics) and, among them, those with sentiment 'negative'. 94 of 127 Service reviews are negative, a share of 74.0%."
+  },
+  "problems": [],
+  "seconds": 3.2,
+  "use": {
+   "prompt_tokens": 217,
+   "cached_tokens": 0,
+   "completion_tokens": 165,
+   "reasoning_tokens": 111
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: Which topic do people praise most?\n\nQuery result (CSV):\ntopic,praise\r\nFood,84\r\n": {
+  "reply": {
+   "answer": "Food is the most praised topic, with 84 mentions of praise."
+  },
+  "problems": [],
+  "seconds": 1.89,
+  "use": {
+   "prompt_tokens": 78,
+   "cached_tokens": 0,
+   "completion_tokens": 66,
+   "reasoning_tokens": 46
+  }
+ },
+ "sql answer v3\n\nQuestion: Which topic do people praise most?\n\nQuery:\nSELECT t.topic, COUNT(*) AS praise FROM opinion_topics AS t JOIN opinions AS o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'positive' GROUP BY t.topic ORDER BY praise DESC LIMIT 1\n\nQuery result (CSV):\ntopic,praise\r\nFood,84\r\n": {
+  "reply": {
+   "answer": "Food is the topic people praise most, with 84 positive opinions. The query counted positive-sentiment opinions grouped by topic and returned the top one."
+  },
+  "problems": [],
+  "seconds": 2.79,
+  "use": {
+   "prompt_tokens": 149,
+   "cached_tokens": 0,
+   "completion_tokens": 91,
+   "reasoning_tokens": 54
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: How many reviews have at least one negative Food opinion?\n\nQuery result (CSV):\nreviews\r\n73\r\n": {
+  "reply": {
+   "answer": "73 reviews have at least one negative Food opinion."
+  },
+  "problems": [],
+  "seconds": 1.32,
+  "use": {
+   "prompt_tokens": 77,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 16
+  }
+ },
+ "sql answer v3\n\nQuestion: How many reviews have at least one negative Food opinion?\n\nQuery:\nSELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative' LIMIT 200\n\nQuery result (CSV):\nreviews\r\n73\r\n": {
+  "reply": {
+   "answer": "73 reviews have at least one negative Food opinion. The query counted distinct review IDs from the opinions table joined to opinion_topics, restricted to rows where the topic is 'Food' and the sentiment is 'negative'."
+  },
+  "problems": [],
+  "seconds": 1.93,
+  "use": {
+   "prompt_tokens": 150,
+   "cached_tokens": 0,
+   "completion_tokens": 80,
+   "reasoning_tokens": 31
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: What are the 3 most common problems, counted by the number of reviews?\n\nQuery result (CSV):\ntopic,reviews\r\nService,94\r\nFood,73\r\nOverall,72\r\n": {
+  "reply": {
+   "answer": "The 3 most common problems are Service with 94 reviews, Food with 73 reviews, and Overall with 72 reviews."
+  },
+  "problems": [],
+  "seconds": 1.99,
+  "use": {
+   "prompt_tokens": 94,
+   "cached_tokens": 0,
+   "completion_tokens": 100,
+   "reasoning_tokens": 68
+  }
+ },
+ "sql answer v3\n\nQuestion: What are the 3 most common problems, counted by the number of reviews?\n\nQuery:\nSELECT t.topic, COUNT(DISTINCT o.review_id) AS reviews FROM opinion_topics AS t JOIN opinions AS o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'negative' GROUP BY t.topic ORDER BY reviews DESC LIMIT 3\n\nQuery result (CSV):\ntopic,reviews\r\nService,94\r\nFood,73\r\nOverall,72\r\n": {
+  "reply": {
+   "answer": "The query counted distinct reviews per topic for opinions with sentiment 'negative' and found the 3 most common problems are Service (94 reviews), Food (73 reviews), and Overall (72 reviews)."
+  },
+  "problems": [],
+  "seconds": 2.89,
+  "use": {
+   "prompt_tokens": 171,
+   "cached_tokens": 0,
+   "completion_tokens": 155,
+   "reasoning_tokens": 110
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: What percentage of reviews had a bad food experience?\n\nQuery result (CSV):\nshare_bad_food,bad_food_reviews\r\n32.4,73\r\n": {
+  "reply": {
+   "answer": "32.4% of reviews had a bad food experience, which corresponds to 73 bad food reviews."
+  },
+  "problems": [],
+  "seconds": 1.75,
+  "use": {
+   "prompt_tokens": 86,
+   "cached_tokens": 0,
+   "completion_tokens": 78,
+   "reasoning_tokens": 51
+  }
+ },
+ "sql answer v3\n\nQuestion: What percentage of reviews had a bad food experience?\n\nQuery:\nSELECT ROUND(100.0 * (SELECT COUNT(DISTINCT o.review_id) FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative') / (SELECT COUNT(*) FROM reviews), 1) AS share_bad_food, (SELECT COUNT(DISTINCT o.review_id) FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative') AS bad_food_reviews LIMIT 200\n\nQuery result (CSV):\nshare_bad_food,bad_food_reviews\r\n32.4,73\r\n": {
+  "reply": {
+   "answer": "32.4% of reviews had a bad food experience (73 reviews). The query counted distinct reviews with a Food topic and negative sentiment, divided by the total number of reviews, rounded to one decimal."
+  },
+  "problems": [],
+  "seconds": 2.56,
+  "use": {
+   "prompt_tokens": 229,
+   "cached_tokens": 0,
+   "completion_tokens": 96,
+   "reasoning_tokens": 49
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: What is the average star rating per year?\n\nQuery result (CSV):\nyear,avg_stars\r\n2021,2.25\r\n2022,2.21\r\n2023,2.83\r\n2024,3.1\r\n2025,1.94\r\n2026,2.75\r\n": {
+  "reply": {
+   "answer": "The average star rating per year is: 2021: 2.25, 2022: 2.21, 2023: 2.83, 2024: 3.10, 2025: 1.94, and 2026: 2.75."
+  },
+  "problems": [],
+  "seconds": 2.88,
+  "use": {
+   "prompt_tokens": 119,
+   "cached_tokens": 0,
+   "completion_tokens": 167,
+   "reasoning_tokens": 98
+  }
+ },
+ "sql answer v3\n\nQuestion: What is the average star rating per year?\n\nQuery:\nSELECT SUBSTRING(date, 1, 4) AS year, ROUND(AVG(stars), 2) AS avg_stars FROM reviews GROUP BY SUBSTRING(date, 1, 4) ORDER BY year LIMIT 200\n\nQuery result (CSV):\nyear,avg_stars\r\n2021,2.25\r\n2022,2.21\r\n2023,2.83\r\n2024,3.1\r\n2025,1.94\r\n2026,2.75\r\n": {
+  "reply": {
+   "answer": "The average star ratings per year are: 2021: 2.25, 2022: 2.21, 2023: 2.83, 2024: 3.1, 2025: 1.94, and 2026: 2.75. The query averaged the stars column grouped by the year extracted from the date column, with no filter conditions, ordered by year and limited to 200 rows."
+  },
+  "problems": [],
+  "seconds": 5.26,
+  "use": {
+   "prompt_tokens": 191,
+   "cached_tokens": 0,
+   "completion_tokens": 335,
+   "reasoning_tokens": 235
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: What is the average star rating of reviews with a negative Order accuracy opinion?\n\nQuery result (CSV):\navg_stars\r\n1.31\r\n": {
+  "reply": {
+   "answer": "The average star rating of reviews with a negative Order accuracy opinion is 1.31 stars."
+  },
+  "problems": [],
+  "seconds": 1.64,
+  "use": {
+   "prompt_tokens": 85,
+   "cached_tokens": 0,
+   "completion_tokens": 68,
+   "reasoning_tokens": 43
+  }
+ },
+ "sql answer v3\n\nQuestion: What is the average star rating of reviews with a negative Order accuracy opinion?\n\nQuery:\nSELECT ROUND(AVG(stars), 2) AS avg_stars FROM reviews WHERE review_id IN (SELECT o.review_id FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Order accuracy' AND o.sentiment = 'negative') LIMIT 200\n\nQuery result (CSV):\navg_stars\r\n1.31\r\n": {
+  "reply": {
+   "answer": "The query computed the rounded average of stars over reviews whose opinions have topic 'Order accuracy' with sentiment 'negative' (LIMIT 200). Reviews with a negative Order accuracy opinion have an average rating of 1.31 stars."
+  },
+  "problems": [],
+  "seconds": 2.38,
+  "use": {
+   "prompt_tokens": 173,
+   "cached_tokens": 0,
+   "completion_tokens": 104,
+   "reasoning_tokens": 52
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: How many 1-star reviews mention Cleanliness?\n\nQuery result (CSV):\nreviews\r\n12\r\n": {
+  "reply": {
+   "answer": "12 reviews"
+  },
+  "problems": [],
+  "seconds": 1.35,
+  "use": {
+   "prompt_tokens": 76,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 21
+  }
+ },
+ "sql answer v3\n\nQuestion: How many 1-star reviews mention Cleanliness?\n\nQuery:\nSELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id JOIN reviews AS r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND r.stars = 1 LIMIT 200\n\nQuery result (CSV):\nreviews\r\n12\r\n": {
+  "reply": {
+   "answer": "The query counted distinct reviews joined to opinion topics, filtered to topic 'Cleanliness' and reviews with 1 star; the result is 12 reviews."
+  },
+  "problems": [],
+  "seconds": 2.04,
+  "use": {
+   "prompt_tokens": 161,
+   "cached_tokens": 0,
+   "completion_tokens": 71,
+   "reasoning_tokens": 34
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: How many opinions are filed under both Food and Food safety?\n\nQuery result (CSV):\nopinions\r\n12\r\n": {
+  "reply": {
+   "answer": "12 opinions are filed under both Food and Food safety."
+  },
+  "problems": [],
+  "seconds": 1.39,
+  "use": {
+   "prompt_tokens": 79,
+   "cached_tokens": 0,
+   "completion_tokens": 47,
+   "reasoning_tokens": 30
+  }
+ },
+ "sql answer v3\n\nQuestion: How many opinions are filed under both Food and Food safety?\n\nQuery:\nSELECT COUNT(*) AS opinions FROM (SELECT opinion_id FROM opinion_topics WHERE topic IN ('Food', 'Food safety') GROUP BY opinion_id HAVING COUNT(DISTINCT topic) = 2) LIMIT 200\n\nQuery result (CSV):\nopinions\r\n12\r\n": {
+  "reply": {
+   "answer": "The query counted opinions grouped by opinion_id that are tagged with both 'Food' and 'Food safety' (exactly 2 distinct topics). There are 12 such opinions."
+  },
+  "problems": [],
+  "seconds": 2.92,
+  "use": {
+   "prompt_tokens": 146,
+   "cached_tokens": 0,
+   "completion_tokens": 135,
+   "reasoning_tokens": 93
+  }
+ },
+ "sql answer v1 timed\n\nQuestion: How many reviewers gave the food 5 stars on Google?\n\nQuery result (CSV):\nreviewers\r\n34\r\n": {
+  "reply": {
+   "answer": "34 reviewers gave the food 5 stars on Google."
+  },
+  "problems": [],
+  "seconds": 1.52,
+  "use": {
+   "prompt_tokens": 79,
+   "cached_tokens": 0,
+   "completion_tokens": 51,
+   "reasoning_tokens": 34
+  }
+ },
+ "sql answer v3\n\nQuestion: How many reviewers gave the food 5 stars on Google?\n\nQuery:\nSELECT COUNT(*) AS reviewers FROM reviews WHERE food_stars = 5 LIMIT 200\n\nQuery result (CSV):\nreviewers\r\n34\r\n": {
+  "reply": {
+   "answer": "34 reviewers gave the food 5 stars. The query counted all reviews with food_stars = 5 (limited to 200 rows); it did not include a condition restricting results to Google."
+  },
+  "problems": [],
+  "seconds": 3.16,
+  "use": {
+   "prompt_tokens": 121,
+   "cached_tokens": 0,
+   "completion_tokens": 167,
+   "reasoning_tokens": 122
+  }
+ },
+ "cost of the answer v3 run, with v1 timed (USD)": 0.0014,
+ "prompt text: sql answer v4": "You answer a question about restaurant reviews from the result of a database query. Use only the numbers and names in the\nresult. Write one or two short sentences. The message also gives the query that made the result: use it to say exactly what was\ncounted, with every condition it sets, in plain words. Do not describe the query itself. Return JSON only: {\"answer\": \"...\"}",
+ "sql answer v4\n\nQuestion: How many opinions are about Food?\n\nQuery:\nSELECT COUNT(*) AS opinions FROM opinion_topics WHERE topic = 'Food' LIMIT 200\n\nQuery result (CSV):\nopinions\r\n249\r\n": {
+  "reply": {
+   "answer": "There are 249 opinions about Food."
+  },
+  "problems": [],
+  "seconds": 2.26,
+  "use": {
+   "prompt_tokens": 134,
+   "cached_tokens": 0,
+   "completion_tokens": 96,
+   "reasoning_tokens": 81
+  }
+ },
+ "sql answer v4\n\nQuestion: Which topic has the most negative opinions?\n\nQuery:\nSELECT t.topic, COUNT(*) AS negative_opinions FROM opinion_topics AS t JOIN opinions AS o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'negative' GROUP BY t.topic ORDER BY negative_opinions DESC LIMIT 1\n\nQuery result (CSV):\ntopic,negative_opinions\r\nService,146\r\n": {
+  "reply": {
+   "answer": "Service is the topic with the most negative opinions, with 146 negative opinions."
+  },
+  "problems": [],
+  "seconds": 1.84,
+  "use": {
+   "prompt_tokens": 172,
+   "cached_tokens": 0,
+   "completion_tokens": 81,
+   "reasoning_tokens": 59
+  }
+ },
+ "sql answer v4\n\nQuestion: What share of Service opinions are negative?\n\nQuery:\nSELECT ROUND(100.0 * COUNT(DISTINCT CASE WHEN o.sentiment = 'negative' THEN o.review_id END) / COUNT(DISTINCT o.review_id), 1) AS share_negative, COUNT(DISTINCT CASE WHEN o.sentiment = 'negative' THEN o.review_id END) AS negative_reviews, COUNT(DISTINCT o.review_id) AS service_reviews FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Service' LIMIT 200\n\nQuery result (CSV):\nshare_negative,negative_reviews,service_reviews\r\n74.0,94,127\r\n": {
+  "reply": {
+   "answer": "Of 127 distinct reviews with Service opinions, 94 have negative sentiment, which is 74.0% of Service opinions."
+  },
+  "problems": [],
+  "seconds": 2.35,
+  "use": {
+   "prompt_tokens": 234,
+   "cached_tokens": 0,
+   "completion_tokens": 87,
+   "reasoning_tokens": 55
+  }
+ },
+ "sql answer v4\n\nQuestion: Which topic do people praise most?\n\nQuery:\nSELECT t.topic, COUNT(*) AS praise FROM opinion_topics AS t JOIN opinions AS o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'positive' GROUP BY t.topic ORDER BY praise DESC LIMIT 1\n\nQuery result (CSV):\ntopic,praise\r\nFood,84\r\n": {
+  "reply": {
+   "answer": "Food is the most praised topic, with 84 opinions that have a positive sentiment."
+  },
+  "problems": [],
+  "seconds": 2.26,
+  "use": {
+   "prompt_tokens": 166,
+   "cached_tokens": 0,
+   "completion_tokens": 109,
+   "reasoning_tokens": 86
+  }
+ },
+ "sql answer v4\n\nQuestion: How many reviews have at least one negative Food opinion?\n\nQuery:\nSELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative' LIMIT 200\n\nQuery result (CSV):\nreviews\r\n73\r\n": {
+  "reply": {
+   "answer": "73 reviews contain at least one negative Food opinion."
+  },
+  "problems": [],
+  "seconds": 1.81,
+  "use": {
+   "prompt_tokens": 167,
+   "cached_tokens": 0,
+   "completion_tokens": 67,
+   "reasoning_tokens": 51
+  }
+ },
+ "sql answer v4\n\nQuestion: What are the 3 most common problems, counted by the number of reviews?\n\nQuery:\nSELECT t.topic, COUNT(DISTINCT o.review_id) AS reviews FROM opinion_topics AS t JOIN opinions AS o ON o.opinion_id = t.opinion_id WHERE o.sentiment = 'negative' GROUP BY t.topic ORDER BY reviews DESC LIMIT 3\n\nQuery result (CSV):\ntopic,reviews\r\nService,94\r\nFood,73\r\nOverall,72\r\n": {
+  "reply": {
+   "answer": "The 3 most common problems, counted as the number of distinct negative reviews mentioning each topic, are Service (94 reviews), Food (73 reviews), and Overall (72 reviews)."
+  },
+  "problems": [],
+  "seconds": 2.21,
+  "use": {
+   "prompt_tokens": 188,
+   "cached_tokens": 0,
+   "completion_tokens": 90,
+   "reasoning_tokens": 48
+  }
+ },
+ "sql answer v4\n\nQuestion: What percentage of reviews had a bad food experience?\n\nQuery:\nSELECT ROUND(100.0 * (SELECT COUNT(DISTINCT o.review_id) FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative') / (SELECT COUNT(*) FROM reviews), 1) AS share_bad_food, (SELECT COUNT(DISTINCT o.review_id) FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Food' AND o.sentiment = 'negative') AS bad_food_reviews LIMIT 200\n\nQuery result (CSV):\nshare_bad_food,bad_food_reviews\r\n32.4,73\r\n": {
+  "reply": {
+   "answer": "32.4% of all reviews included a negative sentiment about Food, which is 73 reviews."
+  },
+  "problems": [],
+  "seconds": 2.14,
+  "use": {
+   "prompt_tokens": 246,
+   "cached_tokens": 0,
+   "completion_tokens": 92,
+   "reasoning_tokens": 66
+  }
+ },
+ "sql answer v4\n\nQuestion: What is the average star rating per year?\n\nQuery:\nSELECT SUBSTRING(date, 1, 4) AS year, ROUND(AVG(stars), 2) AS avg_stars FROM reviews GROUP BY SUBSTRING(date, 1, 4) ORDER BY year LIMIT 200\n\nQuery result (CSV):\nyear,avg_stars\r\n2021,2.25\r\n2022,2.21\r\n2023,2.83\r\n2024,3.1\r\n2025,1.94\r\n2026,2.75\r\n": {
+  "reply": {
+   "answer": "Averaging the stars of all reviews grouped by the year of the review date gives: 2.25 in 2021, 2.21 in 2022, 2.83 in 2023, 3.10 in 2024, 1.94 in 2025, and 2.75 in 2026."
+  },
+  "problems": [],
+  "seconds": 3.93,
+  "use": {
+   "prompt_tokens": 208,
+   "cached_tokens": 0,
+   "completion_tokens": 283,
+   "reasoning_tokens": 204
+  }
+ },
+ "sql answer v4\n\nQuestion: What is the average star rating of reviews with a negative Order accuracy opinion?\n\nQuery:\nSELECT ROUND(AVG(stars), 2) AS avg_stars FROM reviews WHERE review_id IN (SELECT o.review_id FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id WHERE t.topic = 'Order accuracy' AND o.sentiment = 'negative') LIMIT 200\n\nQuery result (CSV):\navg_stars\r\n1.31\r\n": {
+  "reply": {
+   "answer": "Reviews with a negative Order accuracy opinion have an average star rating of 1.31."
+  },
+  "problems": [],
+  "seconds": 1.82,
+  "use": {
+   "prompt_tokens": 190,
+   "cached_tokens": 0,
+   "completion_tokens": 63,
+   "reasoning_tokens": 39
+  }
+ },
+ "sql answer v4\n\nQuestion: How many 1-star reviews mention Cleanliness?\n\nQuery:\nSELECT COUNT(DISTINCT o.review_id) AS reviews FROM opinions AS o JOIN opinion_topics AS t ON t.opinion_id = o.opinion_id JOIN reviews AS r ON r.review_id = o.review_id WHERE t.topic = 'Cleanliness' AND r.stars = 1 LIMIT 200\n\nQuery result (CSV):\nreviews\r\n12\r\n": {
+  "reply": {
+   "answer": "12 reviews with 1 star mention the topic Cleanliness."
+  },
+  "problems": [],
+  "seconds": 1.47,
+  "use": {
+   "prompt_tokens": 178,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 25
+  }
+ },
+ "sql answer v4\n\nQuestion: How many opinions are filed under both Food and Food safety?\n\nQuery:\nSELECT COUNT(*) AS opinions FROM (SELECT opinion_id FROM opinion_topics WHERE topic IN ('Food', 'Food safety') GROUP BY opinion_id HAVING COUNT(DISTINCT topic) = 2) LIMIT 200\n\nQuery result (CSV):\nopinions\r\n12\r\n": {
+  "reply": {
+   "answer": "12 opinions are filed under both Food and Food safety. This counts opinions that have both of those two topics assigned."
+  },
+  "problems": [],
+  "seconds": 2.45,
+  "use": {
+   "prompt_tokens": 163,
+   "cached_tokens": 0,
+   "completion_tokens": 89,
+   "reasoning_tokens": 60
+  }
+ },
+ "sql answer v4\n\nQuestion: How many reviewers gave the food 5 stars on Google?\n\nQuery:\nSELECT COUNT(*) AS reviewers FROM reviews WHERE food_stars = 5 LIMIT 200\n\nQuery result (CSV):\nreviewers\r\n34\r\n": {
+  "reply": {
+   "answer": "34 reviewers gave the food 5 stars on Google, counting all reviews where the food rating equals 5."
+  },
+  "problems": [],
+  "seconds": 5.98,
+  "use": {
+   "prompt_tokens": 138,
+   "cached_tokens": 0,
+   "completion_tokens": 309,
+   "reasoning_tokens": 281
+  }
+ },
+ "cost of the answer v4 run (USD)": 0.001
+}

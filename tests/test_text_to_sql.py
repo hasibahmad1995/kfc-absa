@@ -5,7 +5,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from kfc_absa.text_to_sql import UnsafeSQL, answer_question, closest_examples, same_result, validate
+from kfc_absa.text_to_sql import (ANSWER_SYSTEM, ANSWER_SYSTEM_V1, ANSWER_SYSTEM_V2, ANSWER_SYSTEM_V3, ANSWER_SYSTEM_V4, UnsafeSQL, answer_message,
+                                  answer_question, closest_examples, same_result, validate)
 
 TABLES = ["reviews", "opinions"]
 
@@ -69,3 +70,42 @@ def test_closest_examples_pick_by_meaning():
     fake = {"q": [1, 0], "a": [0, 1], "b": [1, 0], "c": [0.6, 0.8]}
     embed = lambda texts: np.array([fake[t] for t in texts], dtype=float)
     assert [e["question"] for e in closest_examples("q", examples, embed, k=2)] == ["b", "c"]
+
+
+def test_answer_prompt_v2_adds_only_the_keyword_rule():
+    assert ANSWER_SYSTEM is ANSWER_SYSTEM_V4
+    assert "Do not leave out any important keyword of the question." in ANSWER_SYSTEM_V2
+    assert ANSWER_SYSTEM_V2.replace(" Do not leave out any important keyword of the question.", "") == ANSWER_SYSTEM_V1
+
+
+def test_the_answer_step_uses_the_prompt_it_is_given(con):
+    seen = []
+    replies = iter([{"sql": "SELECT COUNT(*) AS reviews FROM reviews"}, {"answer": "3 reviews."}])
+    ask = lambda s, u: seen.append((s, u)) or next(replies)
+    res = answer_question("How many reviews?", con, "system", [], ask, TABLES, answer_system=ANSWER_SYSTEM_V2, show_query=False)
+    assert seen[1] == (ANSWER_SYSTEM_V2, answer_message("How many reviews?", res.rows))
+    assert seen[1][1].splitlines() == ["Question: How many reviews?", "", "Query result (CSV):", "reviews", "3"]
+
+
+def test_answer_prompt_v3_gets_the_query(con):
+    assert "gives the query that made the result" in ANSWER_SYSTEM_V3
+    seen = []
+    replies = iter([{"sql": "SELECT COUNT(*) AS reviews FROM reviews WHERE stars = 1"}, {"answer": "1 one-star review."}])
+    ask = lambda s, u: seen.append((s, u)) or next(replies)
+    res = answer_question("How many 1-star reviews?", con, "system", [], ask, TABLES, answer_system=ANSWER_SYSTEM_V3, show_query=True)
+    assert seen[1][0] == ANSWER_SYSTEM_V3
+    assert seen[1][1].splitlines()[:5] == ["Question: How many 1-star reviews?", "", "Query:", res.sql, ""]
+    assert "Query:" not in answer_message("q", res.rows)
+
+
+def test_answer_prompt_v4_asks_for_plain_words():
+    assert "Do not describe the query itself." in ANSWER_SYSTEM_V4 and "in plain words" in ANSWER_SYSTEM_V4
+    assert ANSWER_SYSTEM_V4.startswith(ANSWER_SYSTEM_V1.split(" Return JSON")[0])
+
+
+def test_the_default_answer_step_is_v4_with_the_query(con):
+    seen = []
+    replies = iter([{"sql": "SELECT COUNT(*) AS reviews FROM reviews WHERE stars = 1"}, {"answer": "1 one-star review."}])
+    ask = lambda s, u: seen.append((s, u)) or next(replies)
+    res = answer_question("How many 1-star reviews?", con, "system", [], ask, TABLES)
+    assert seen[1] == (ANSWER_SYSTEM_V4, answer_message("How many 1-star reviews?", res.rows, res.sql))

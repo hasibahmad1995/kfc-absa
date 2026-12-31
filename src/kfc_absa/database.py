@@ -1,7 +1,7 @@
 """Build the SQLite database: reviews, opinions, topics and one vector per opinion.
 
 Tables
-- reviews: one row per Google Maps review (stars, date, text, the reviewer's own food/service/atmosphere stars).
+- reviews: one row per Google Maps review (its restaurant, stars, date, text, the reviewer's own food/service/atmosphere stars).
 - opinions: one row per opinion taken from a review, with its quotes and sentiment.
 - topics: the topic names and their descriptions.
 - opinion_topics: which topics each opinion is filed under (an opinion can have more than one).
@@ -18,6 +18,7 @@ import pandas as pd
 SCHEMA = """
 CREATE TABLE reviews (
     review_id         INTEGER PRIMARY KEY,
+    restaurant        TEXT NOT NULL,
     stars             REAL NOT NULL,
     date              TEXT NOT NULL,
     text              TEXT,
@@ -68,7 +69,7 @@ def connect(path):
 def build_database(path, reviews, opinions, topics, vectors, info):
     """Write a new database at `path`. An old file at `path` is replaced.
 
-    reviews:  DataFrame with id, rating, iso_date, text, food, service, atmosphere.
+    reviews:  DataFrame with id, restaurant, rating, iso_date, text, food, service, atmosphere.
     opinions: DataFrame with id, n, opinion, evidence (list of quotes), sentiment, aspects (list of topics).
     topics:   dict topic -> description.
     vectors:  float array, one row per opinion, in the same order as `opinions`.
@@ -77,6 +78,8 @@ def build_database(path, reviews, opinions, topics, vectors, info):
     vectors = np.asarray(vectors, dtype=np.float32)
     if len(vectors) != len(opinions):
         raise ValueError(f"{len(vectors)} vectors for {len(opinions)} opinions")
+    if "restaurant" not in reviews or reviews["restaurant"].isna().any() or (reviews["restaurant"].astype(str).str.strip() == "").any():
+        raise ValueError("every review needs its restaurant (column 'restaurant')")
     if path.exists():
         path.unlink()
 
@@ -85,8 +88,9 @@ def build_database(path, reviews, opinions, topics, vectors, info):
         con.executescript(SCHEMA)
         con.executemany("INSERT INTO topics VALUES (?, ?)", topics.items())
         con.executemany(
-            "INSERT INTO reviews VALUES (?, ?, ?, ?, ?, ?, ?)",
-            [(int(r.id), float(r.rating), r.iso_date, _text(r.text), _num(r.food), _num(r.service), _num(r.atmosphere))
+            "INSERT INTO reviews (review_id, restaurant, stars, date, text, food_stars, service_stars, atmosphere_stars) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+            [(int(r.id), str(r.restaurant).strip(), float(r.rating), r.iso_date, _text(r.text), _num(r.food), _num(r.service), _num(r.atmosphere))
              for r in reviews.itertuples()])
         for opinion_id, (o, vec) in enumerate(zip(opinions.itertuples(), vectors), start=1):
             con.execute("INSERT INTO opinions VALUES (?, ?, ?, ?, ?, ?)",
@@ -97,6 +101,11 @@ def build_database(path, reviews, opinions, topics, vectors, info):
         con.execute("INSERT INTO info VALUES ('vector_size', ?)", (str(vectors.shape[1]),))
         con.executemany("INSERT INTO info VALUES (?, ?)", [(k, str(v)) for k, v in info.items()])
     con.close()
+
+
+def restaurants(con):
+    """The names of the restaurants the reviews are about, in name order."""
+    return [r[0] for r in con.execute("SELECT DISTINCT restaurant FROM reviews ORDER BY restaurant")]
 
 
 def load_vectors(con):

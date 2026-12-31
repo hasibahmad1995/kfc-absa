@@ -1,0 +1,2613 @@
+{
+ "prompt text: judge v1": "You check a question that a company member asks about the customer reviews of their restaurants, before the\nreviews are searched. Decide whether the question is clear or vague. There is no earlier chat.\n\n- clear: the question points to something the reviews record: one of the topics below, a good or bad feeling, the star rating, or a\n  time. Every word that matters can mean only one thing here. A word that points back is fine when only one thing here can be meant.\n  A question is not vague because it is broad: the answer can sum up many reviews.\n- vague: you cannot tell what it asks about, so the user has to be asked first. That is when nothing in it points to what the\n  reviews record; or a word can mean more than one thing here, or has no settled meaning here; or it points to something the user\n  never named.\n\nThe topics the reviews are filed under:\n- Cleanliness: How clean the restaurant is.\n- Delivery & takeout: How delivered food arrives: its state on arrival and the delivery time.\n- Extras: Small things given with the food that are not the food itself.\n- Food: How the food and drinks taste and their quality.\n- Food safety: Whether the food is safe to eat.\n- Location: How easy the restaurant is to reach.\n- Management: How the restaurant is run and staffed.\n- Menu & portions: What the restaurant offers, how its menu shows it, and how much the customer gets.\n- Order accuracy: Whether the customer got what they ordered, complete and correct.\n- Ordering system: How ordering and paying work at the restaurant.\n- Overall: A verdict on the whole restaurant or visit.\n- Place: The space and how it feels to be there.\n- Price & value: What things cost and whether they are worth it.\n- Service: How the staff serve customers: how long customers wait, the staff's manner, packing, and handling of orders and problems.\n- Unsure: The context does not tell what the comment is about.\n\nReply with JSON only: first \"why\" (one short sentence), then \"label\".",
+ "judge v1\n\nWhich complaints about cleanliness come up most often?": {
+  "label": "clear",
+  "why": "The question clearly targets the Cleanliness topic in the reviews.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 24,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow's the vibe": {
+  "label": "clear",
+  "why": "The 'vibe' points to how the restaurant's space feels, which is the Place topic.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 70,
+   "reasoning_tokens": 39
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo reviews mention the cost of cleaning supplies": {
+  "label": "vague",
+  "why": "Customers review their own dining experience, not the restaurant's internal costs, so nothing in the reviews would record what cleaning supplies cost.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 172,
+   "reasoning_tokens": 134
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo they need it": {
+  "label": "vague",
+  "why": "The word 'it' has no earlier referent, so nothing points to what the question is about.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 448,
+   "completion_tokens": 41,
+   "reasoning_tokens": 8
+  },
+  "problems": []
+ },
+ "judge v1\n\nDo reviews mention staff taking part in team meetings?": {
+  "label": "clear",
+  "why": "It asks about staff participation in meetings, which fits the Management topic reviews can record.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 37,
+   "reasoning_tokens": 9
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow do reviews describe the staff's friendliness?": {
+  "label": "clear",
+  "why": "Friendliness of the staff clearly falls under Service.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 22,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat do reviewers say about the background music playlist?": {
+  "label": "clear",
+  "why": "Background music points to the Place topic (how the space feels), so the question asks about something reviews can record.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 128,
+   "reasoning_tokens": 94
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow do reviewers describe the location": {
+  "label": "clear",
+  "why": "The question points to one review topic, Location, and every word has one meaning here.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nShould we be worried about the recent ones?": {
+  "label": "vague",
+  "why": "It doesn't say what to look for in the reviews, and 'recent' names no actual time, so the topic cannot be told.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 52,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "judge v1\n\nkuinka moni työntekijä on suorittanut hygieniapassin": {
+  "label": "vague",
+  "why": "Kysymys koskee työntekijöiden hygieniapasseja, mitä asiakasarvostelut eivät kirjaa, eikä sitä voi varmasti yhdistää mihinkään arvostelujen aiheeseen.",
+  "use": {
+   "prompt_tokens": 469,
+   "cached_tokens": 0,
+   "completion_tokens": 140,
+   "reasoning_tokens": 70
+  },
+  "problems": []
+ },
+ "judge v1\n\nDo reviews mention staff being polite at the counter?": {
+  "label": "clear",
+  "why": "It asks about staff politeness at the counter, which points clearly to the Service topic.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nDo reviews mention staff explaining delays?": {
+  "label": "clear",
+  "why": "It clearly asks whether reviews mention staff explaining delays, which reviews can record.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 37,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow many reviews mention wrong or missing items": {
+  "label": "clear",
+  "why": "Wrong or missing items points to the Order accuracy topic, which the reviews record.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nis the training working": {
+  "label": "vague",
+  "why": "\"Training\" is never named and could refer to staff or something else, so what it asks about cannot be told.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo reviews mention staff cleaning tables promptly": {
+  "label": "clear",
+  "why": "It clearly asks about the Cleanliness topic, how promptly staff clean tables.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nAre reviews about cleanliness better or worse than about speed?": {
+  "label": "vague",
+  "why": "Speed could mean either delivery time or how long customers wait for service, so it's unclear which topic is meant.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 0,
+   "completion_tokens": 72,
+   "reasoning_tokens": 37
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat should we fix first": {
+  "label": "vague",
+  "why": "The question names no topic or aspect, so nothing indicates what to look for in the reviews.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 448,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nis it getting better": {
+  "label": "vague",
+  "why": "It points to nothing in the reviews, so there is no telling what is getting better.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do reviews say about value for money": {
+  "label": "clear",
+  "why": "It points clearly to the Price & value topic recorded in the reviews.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 26,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nare there reviews about staff ignoring customers": {
+  "label": "clear",
+  "why": "It clearly asks about staff behavior toward customers, which reviews record under Service.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhats the main thing these days": {
+  "label": "vague",
+  "why": "It does not point to any topic, feeling, rating, or time in the reviews and 'the main thing' has no settled meaning here.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 448,
+   "completion_tokens": 42,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nonko se hyvä": {
+  "label": "vague",
+  "why": "The word 'se' (it) points to nothing, since no earlier chat exists and the reviews' topics are not named.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 71,
+   "reasoning_tokens": 33
+  },
+  "problems": []
+ },
+ "judge v1\n\nif we only had time to check one thing after last month's complaints, what would it be": {
+  "label": "vague",
+  "why": "It asks what 'one thing' to check without naming any topic, rating, or aspect recorded in the reviews.",
+  "use": {
+   "prompt_tokens": 470,
+   "cached_tokens": 0,
+   "completion_tokens": 51,
+   "reasoning_tokens": 16
+  },
+  "problems": []
+ },
+ "judge v1\n\nmitä siitä puuttuu": {
+  "label": "vague",
+  "why": "It points to nothing in the reviews—no topic or item is named, so it is unclear what 'it' refers to.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 0,
+   "completion_tokens": 54,
+   "reasoning_tokens": 16
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhen customers talk about the staff in reviews, what are they really getting at": {
+  "label": "clear",
+  "why": "The question clearly points to comments about the staff, which the reviews record under Service, and it can be answered by summarizing many reviews.",
+  "use": {
+   "prompt_tokens": 466,
+   "cached_tokens": 0,
+   "completion_tokens": 114,
+   "reasoning_tokens": 75
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow do reviews describe the cashier's attitude": {
+  "label": "clear",
+  "why": "It asks about staff manner, which the reviews record under Service.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 18
+  },
+  "problems": []
+ },
+ "judge v1\n\novatko suomenkieliset arvostelut antaneet keskimäärin vähemmän tähtiä kuin englanninkieliset": {
+  "label": "clear",
+  "why": "Kysymys koskee tähtiarvioita ja vertaa kahta selvästi nimettyä arvosteluryhmää.",
+  "use": {
+   "prompt_tokens": 482,
+   "cached_tokens": 0,
+   "completion_tokens": 53,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat temp do you hold cooked chicken at": {
+  "label": "vague",
+  "why": "It asks a general food-handling fact rather than anything the reviews record, so nothing in it points to a review topic, feeling, rating, or time.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 95,
+   "reasoning_tokens": 51
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhats the most common food quality complaint": {
+  "label": "clear",
+  "why": "It asks about the most frequent complaint on food quality, which reviews record under the Food topic.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 6
+  },
+  "problems": []
+ },
+ "judge v1\n\nare reviews about staff friendliness mostly positive or negative": {
+  "label": "clear",
+  "why": "Staff friendliness clearly points to the Service topic, so the question is answerable from the reviews.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nmitä mieltä asiakkaat ovat": {
+  "label": "vague",
+  "why": "Kysymys ei osoita mitään arvostelujen tallentamaa aihetta tai näkökulmaa, joten ei tiedetä mistä asiakkaat halutaan tietää mielipiteen.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 81,
+   "reasoning_tokens": 17
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat share of positive reviews mention friendly staff?": {
+  "label": "clear",
+  "why": "It clearly asks about reviews with positive sentiment that mention the staff's friendliness, a recorded topic (Service) with a clear feeling.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 39,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow many reviews mention the entrance ramp accessibility?": {
+  "label": "clear",
+  "why": "Entrance ramp accessibility clearly points to the Location topic recorded in reviews.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 10
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat should we fix first?": {
+  "label": "vague",
+  "why": "It does not point to any topic, feeling, rating, or time in the reviews, so what it asks about is unknown.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 0,
+   "completion_tokens": 39,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nAre there more complaints about speed or friendliness in 2024?": {
+  "label": "clear",
+  "why": "It asks about two review-recorded topics (wait times and staff manner) within a stated time, so it is answerable.",
+  "use": {
+   "prompt_tokens": 465,
+   "cached_tokens": 448,
+   "completion_tokens": 48,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat cleaning chemical is used on dining tables?": {
+  "label": "vague",
+  "why": "It asks for a specific cleaning chemical, a detail the reviews do not record, so it cannot be answered from them.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 98,
+   "reasoning_tokens": 62
+  },
+  "problems": []
+ },
+ "judge v1\n\nI’ve been looking at the feedback for a while now and I still can’t tell what’s going on, so can you tell me what the real issue is?": {
+  "label": "vague",
+  "why": "The question doesn't point to any topic, sentiment, rating, or time in the reviews, so what it asks about can't be told.",
+  "use": {
+   "prompt_tokens": 484,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow's the attitude": {
+  "label": "vague",
+  "why": "It does not say whose attitude (staff or otherwise) is being asked about, so nothing points to what the reviews record.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 49,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow often are kitchen surfaces swabbed": {
+  "label": "clear",
+  "why": "The question points clearly to the Cleanliness topic, asking how often kitchen surfaces are swabbed.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 448,
+   "completion_tokens": 107,
+   "reasoning_tokens": 76
+  },
+  "problems": []
+ },
+ "judge v1\n\nis everything up to standard": {
+  "label": "vague",
+  "why": "It gives no topic or aspect to judge, so 'everything' could point to any of the review topics.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow many reviews from 2024 mention the fries": {
+  "label": "clear",
+  "why": "It asks about reviews from a stated time (2024) mentioning a specific food item (fries), both of which reviews record.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 448,
+   "completion_tokens": 52,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "judge v1\n\nare the staff okay": {
+  "label": "clear",
+  "why": "The question clearly asks about the staff, which the reviews record under how staff serve customers and their manner.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 448,
+   "completion_tokens": 55,
+   "reasoning_tokens": 23
+  },
+  "problems": []
+ },
+ "judge v1\n\nis it ok": {
+  "label": "vague",
+  "why": "The word 'it' points to nothing named, so there is no way to tell what the question asks about.",
+  "use": {
+   "prompt_tokens": 454,
+   "cached_tokens": 0,
+   "completion_tokens": 45,
+   "reasoning_tokens": 10
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do people mean by that": {
+  "label": "vague",
+  "why": "The word 'that' points to nothing the user has named, so there is no way to tell what the question asks about.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 0,
+   "completion_tokens": 46,
+   "reasoning_tokens": 8
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo customers mention soggy fries": {
+  "label": "clear",
+  "why": "'Soggy fries' points clearly to the state of delivered/ordered food, recorded in reviews under Food or Delivery & takeout.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 448,
+   "completion_tokens": 39,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat do reviewers say about the chicken being dry or stale?": {
+  "label": "clear",
+  "why": "The question clearly asks about the food's quality, which reviews record under Food.",
+  "use": {
+   "prompt_tokens": 463,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow many 5-star reviews came in 2025 compared with 2024": {
+  "label": "clear",
+  "why": "It clearly asks about the star rating at two named times.",
+  "use": {
+   "prompt_tokens": 467,
+   "cached_tokens": 0,
+   "completion_tokens": 24,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow many staff have a current hygiene certificate": {
+  "label": "clear",
+  "why": "The question clearly asks about staff hygiene certification, which the reviews would record under Food safety.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 102,
+   "reasoning_tokens": 73
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do people say about the service": {
+  "label": "clear",
+  "why": "It clearly asks about the topic Service, which the reviews record.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat do reviews say about the speed of the free Wi-Fi?": {
+  "label": "vague",
+  "why": "Free Wi-Fi speed doesn't map to any listed review topic, so it isn't clear what the reviews would record about it.",
+  "use": {
+   "prompt_tokens": 464,
+   "cached_tokens": 0,
+   "completion_tokens": 117,
+   "reasoning_tokens": 79
+  },
+  "problems": []
+ },
+ "judge v1\n\nkannattaako siihen puuttua": {
+  "label": "vague",
+  "why": "'Siihen' viittaa johonkin, jota käyttäjä ei ole nimennyt, eikä kysymys osoita mitään arvosteluiden sisältöä.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 72,
+   "reasoning_tokens": 18
+  },
+  "problems": []
+ },
+ "judge v1\n\nLooking at everything customers have written since last year, is the place moving in the right direction?": {
+  "label": "clear",
+  "why": "It asks about the overall trend of reviews since a stated time, which maps to the Overall topic.",
+  "use": {
+   "prompt_tokens": 470,
+   "cached_tokens": 0,
+   "completion_tokens": 119,
+   "reasoning_tokens": 88
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do reviewers say about the portion": {
+  "label": "clear",
+  "why": "Portions point to the Menu & portions topic, so the question is clear.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 448,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat do reviews say about staff knowledge of the menu?": {
+  "label": "clear",
+  "why": "Staff knowledge of the menu clearly concerns the Management topic, so the question points to something the reviews record.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\ndid that help": {
+  "label": "vague",
+  "why": "It points back to nothing the reviews record and nothing in this chat was ever named, so there is no way to tell what it asks about.",
+  "use": {
+   "prompt_tokens": 454,
+   "cached_tokens": 448,
+   "completion_tokens": 42,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nonko se kunnossa": {
+  "label": "vague",
+  "why": "The question names no topic, and 'se' points to nothing previously mentioned, so what it asks about is unclear.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 448,
+   "completion_tokens": 51,
+   "reasoning_tokens": 15
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo customers comment on staff uniform cleanliness": {
+  "label": "clear",
+  "why": "It asks about a specific recorded aspect: cleanliness of staff uniforms, which fits the Cleanliness topic.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat share of negative reviews mention wrong orders?": {
+  "label": "clear",
+  "why": "It clearly asks about negative reviews mentioning wrong orders, which matches the Order accuracy topic.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 34,
+   "reasoning_tokens": 6
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhich complaint shows up most in 1-star reviews: wait, wrong order, cold food or rude staff": {
+  "label": "clear",
+  "why": "The question names the star rating and each of the four candidate complaints maps to a review topic (Service, Order accuracy, Food), so what it asks about is clear.",
+  "use": {
+   "prompt_tokens": 472,
+   "cached_tokens": 0,
+   "completion_tokens": 82,
+   "reasoning_tokens": 37
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhats the story with the app": {
+  "label": "vague",
+  "why": "It points to nothing the reviews record; 'the app' was never named and 'the story' is undefined.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nany reviews mention the corporate nutrition info": {
+  "label": "clear",
+  "why": "The question asks about mentions of corporate nutrition info, which reviews could record under menu information.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 73,
+   "reasoning_tokens": 44
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow are they with customers": {
+  "label": "clear",
+  "why": "'They' can only mean the restaurants, and the question asks about how staff treat customers, which the reviews record under Service.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 0,
+   "completion_tokens": 80,
+   "reasoning_tokens": 44
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow many customer illness complaints were logged in 2025?": {
+  "label": "clear",
+  "why": "It asks about illness complaints, which fall under food safety, and names a clear time period.",
+  "use": {
+   "prompt_tokens": 463,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat's the main risk": {
+  "label": "vague",
+  "why": "Nothing in the question points to any topic, feeling, rating, or time in the reviews, so it is unclear what 'risk' refers to.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow many reviews mention rude staff?": {
+  "label": "clear",
+  "why": "The question clearly asks about the Service topic, specifically staff rudeness, which reviews record.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 448,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nAre there any reviews about bad smells in the restaurant?": {
+  "label": "clear",
+  "why": "Bad smells in the restaurant clearly point to the Cleanliness topic in the reviews.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 448,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nis that normal": {
+  "label": "vague",
+  "why": "Nothing in the question points to any topic, feeling, rating, or time, so it is unclear what it asks about.",
+  "use": {
+   "prompt_tokens": 454,
+   "cached_tokens": 0,
+   "completion_tokens": 38,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow often are the toilets cleaned?": {
+  "label": "clear",
+  "why": "It asks about toilet cleanliness, which reviews record under Cleanliness.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 448,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhich cleaning products are used in the kitchen?": {
+  "label": "vague",
+  "why": "The question asks what cleaning products the restaurant uses, but customer reviews record diners' experiences, not the specific cleaning supplies used, so nothing in the reviews can answer it.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 48,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do reviewers say about staff friendliness in 2023": {
+  "label": "clear",
+  "why": "Staff friendliness points to the Service topic, and 2023 is a clear time.",
+  "use": {
+   "prompt_tokens": 463,
+   "cached_tokens": 448,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do customers say about how fast the staff serve them": {
+  "label": "clear",
+  "why": "The question points clearly to how long customers wait for staff, which matches the Service topic.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow bad is it?": {
+  "label": "vague",
+  "why": "Nothing in the question points to what aspect of the reviews it asks about.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat do reviews say about the freshness of the salad?": {
+  "label": "clear",
+  "why": "Freshness of salad clearly concerns the food's quality, which reviews record under the Food topic.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat do customers say about the mobile app ordering experience?": {
+  "label": "clear",
+  "why": "The question clearly asks about the ordering system topic, as mobile app ordering points to how ordering works.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 448,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat are the most common complaints about order accuracy?": {
+  "label": "clear",
+  "why": "The question clearly points to the Order accuracy topic and asks for common negative comments.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo reviews mention missing items in orders": {
+  "label": "clear",
+  "why": "The question points to a specific topic the reviews record: missing items, which falls under order accuracy.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 37,
+   "reasoning_tokens": 6
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do the numbers say": {
+  "label": "vague",
+  "why": "Numbers could mean star ratings, review counts, or prices, so it does not point to anything the reviews record.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 0,
+   "completion_tokens": 49,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "judge v1\n\nDo reviews mention the manager by name?": {
+  "label": "clear",
+  "why": "It clearly asks about mentions of the manager, which reviews can record under Management.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat share of 2025 reviews mention KFC app exclusive offers?": {
+  "label": "vague",
+  "why": "Nothing tells which filed topic 'KFC app exclusive offers' belongs to (it could be price, ordering system, or extras), so the question does not point to a recorded topic.",
+  "use": {
+   "prompt_tokens": 465,
+   "cached_tokens": 0,
+   "completion_tokens": 79,
+   "reasoning_tokens": 30
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo reviews mention staff receiving bonuses for upsales": {
+  "label": "clear",
+  "why": "It asks about a specific thing (staff bonuses for upselling) that reviews could record, with no ambiguous wording.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 65,
+   "reasoning_tokens": 31
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do reviews say about greasy food": {
+  "label": "clear",
+  "why": "It asks about the food's greasiness, which reviews record under Food.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 448,
+   "completion_tokens": 51,
+   "reasoning_tokens": 24
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat are the main cleanliness complaints in the reviews?": {
+  "label": "clear",
+  "why": "It clearly asks about complaints filed under the cleanliness topic.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 448,
+   "completion_tokens": 23,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat is the restaurant's monthly sales of chicken buckets": {
+  "label": "vague",
+  "why": "Monthly sales figures are not something customer reviews record, so the question does not point to anything in them.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 448,
+   "completion_tokens": 38,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhich delivery partner gets the most complaints in the reviews": {
+  "label": "clear",
+  "why": "It clearly asks about delivery partners, which falls under the Delivery & takeout topic recorded in the reviews.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 44,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat share of negative reviews mention staff handling food": {
+  "label": "clear",
+  "why": "It asks about a specific review topic (staff handling food, i.e. food safety/hygiene) within negative reviews, so what it points to is clear.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 58,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow many staff are scheduled on the lunch shift?": {
+  "label": "vague",
+  "why": "Staff scheduling on a shift is internal information that customer reviews do not record, so the question points to nothing the reviews contain.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 84,
+   "reasoning_tokens": 47
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat is the average order preparation time in the kitchen?": {
+  "label": "clear",
+  "why": "It asks about a wait time that reviews can record (how long orders take), so it points to something the reviews contain.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 448,
+   "completion_tokens": 135,
+   "reasoning_tokens": 99
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhich month in 2025 had the lowest average rating?": {
+  "label": "clear",
+  "why": "It asks about star ratings over a specific time period, both of which the reviews record.",
+  "use": {
+   "prompt_tokens": 463,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nare they friendly enough": {
+  "label": "clear",
+  "why": "The question can be answered from reviews' comments on staff manner under Service, and 'they' clearly refers to the restaurant's staff.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 39,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhich three menu items get the most positive mentions?": {
+  "label": "clear",
+  "why": "It clearly asks about the Food topic and positive sentiment toward specific menu items.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow has the star rating changed year by year since 2021": {
+  "label": "clear",
+  "why": "It asks about the star rating over time, both of which the reviews record.",
+  "use": {
+   "prompt_tokens": 464,
+   "cached_tokens": 448,
+   "completion_tokens": 38,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow's it looking overall": {
+  "label": "clear",
+  "why": "The word 'overall' clearly points to the Overall topic of the reviews, so it can be answered from the reviews alone.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 448,
+   "completion_tokens": 107,
+   "reasoning_tokens": 71
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow many customer complaints were made directly to the restaurant rather than Google": {
+  "label": "vague",
+  "why": "It asks about complaints made outside the reviews, which the reviews cannot record.",
+  "use": {
+   "prompt_tokens": 464,
+   "cached_tokens": 0,
+   "completion_tokens": 71,
+   "reasoning_tokens": 44
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do reviews say about waiting times at lunch": {
+  "label": "clear",
+  "why": "The question points to a specific thing reviews record: waiting times during lunch, which falls under the Service topic.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 9
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhich food item gets the most complaints about being cold?": {
+  "label": "clear",
+  "why": "It clearly asks about food items served cold, which the Food topic records.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 448,
+   "completion_tokens": 56,
+   "reasoning_tokens": 30
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo reviewers mention the music volume": {
+  "label": "clear",
+  "why": "Music volume clearly refers to the restaurant's ambiance, which reviews record under Place.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 448,
+   "completion_tokens": 38,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do customers complain about most": {
+  "label": "clear",
+  "why": "It asks which complaint topics appear most in the reviews, which the reviews' topics and sentiments can answer even though it is broad.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 0,
+   "completion_tokens": 51,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhich staff behaviours get the most complaints in the reviews?": {
+  "label": "clear",
+  "why": "The question clearly asks about staff behaviours, which the reviews record under the Service topic, so it can be searched directly.",
+  "use": {
+   "prompt_tokens": 462,
+   "cached_tokens": 448,
+   "completion_tokens": 43,
+   "reasoning_tokens": 8
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat was the result of the last Oiva inspection": {
+  "label": "vague",
+  "why": "Oiva inspection results are official health-inspector findings, which customer reviews do not record, so nothing in the reviews can answer it.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 448,
+   "completion_tokens": 132,
+   "reasoning_tokens": 93
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow many 1-star reviews mention the air conditioning": {
+  "label": "clear",
+  "why": "The star rating and the air conditioning topic (Place) are both things the reviews record, and the wording is unambiguous.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 55,
+   "reasoning_tokens": 19
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhich one is the worst?": {
+  "label": "vague",
+  "why": "It names nothing the reviews record, so it is unclear what aspect of the restaurants is being judged.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat is the biggest issue": {
+  "label": "clear",
+  "why": "It asks about the most common negative feeling across the reviews, which the reviews record, even though it is broad.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 448,
+   "completion_tokens": 124,
+   "reasoning_tokens": 90
+  },
+  "problems": []
+ },
+ "judge v1\n\nDo reviews mention the temperature of the dining room?": {
+  "label": "clear",
+  "why": "The question clearly asks whether reviews mention the dining room temperature, which points to the Place topic.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow many employees work evening shifts": {
+  "label": "vague",
+  "why": "Nothing in it points to what the reviews record: customers don't report employee shift schedules, so the question asks about something reviews never cover.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 448,
+   "completion_tokens": 101,
+   "reasoning_tokens": 61
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhich words appear most often in 5-star reviews about the food?": {
+  "label": "clear",
+  "why": "It clearly asks about the most frequent words in reviews with the Food topic and a 5-star rating.",
+  "use": {
+   "prompt_tokens": 465,
+   "cached_tokens": 448,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow many members does the KFC Itis loyalty programme have": {
+  "label": "vague",
+  "why": "The loyalty programme's membership count is not something customer reviews record, so the question does not point to any review topic.",
+  "use": {
+   "prompt_tokens": 463,
+   "cached_tokens": 448,
+   "completion_tokens": 43,
+   "reasoning_tokens": 7
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do reviewers praise most about the chicken": {
+  "label": "clear",
+  "why": "The question asks about praise for the chicken, which points to the Food topic recorded in the reviews.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 39,
+   "reasoning_tokens": 8
+  },
+  "problems": []
+ },
+ "judge v1\n\ndoes it meet the requirements": {
+  "label": "vague",
+  "why": "The question does not say which requirements, so nothing points to what it asks about in the reviews.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 448,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\ndo reviews mention the staff's break room conditions": {
+  "label": "vague",
+  "why": "Staff break room conditions do not map clearly to any recorded topic, as it could fall under Management or Place and is not something reviews typically record.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 448,
+   "completion_tokens": 102,
+   "reasoning_tokens": 61
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow are the fries": {
+  "label": "clear",
+  "why": "The question asks about the fries' quality, which is something the reviews record under Food.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 7
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow's the chicken": {
+  "label": "clear",
+  "why": "It asks about the taste/quality of a food item, which falls under the Food topic.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 448,
+   "completion_tokens": 153,
+   "reasoning_tokens": 123
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do reviewers say about how friendly the staff are": {
+  "label": "clear",
+  "why": "Staff friendliness points clearly to the Service topic.",
+  "use": {
+   "prompt_tokens": 461,
+   "cached_tokens": 448,
+   "completion_tokens": 22,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow do customers feel about the staff": {
+  "label": "clear",
+  "why": "The question asks about the staff, which clearly points to the Service topic in the reviews.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 448,
+   "completion_tokens": 34,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat share of complaints are about staff": {
+  "label": "clear",
+  "why": "It clearly asks about staff, which points to the Service topic in the reviews.",
+  "use": {
+   "prompt_tokens": 458,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nhow is the service": {
+  "label": "clear",
+  "why": "Service is a listed topic and the question clearly asks about it.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 448,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nIs this place good?": {
+  "label": "clear",
+  "why": "It asks for a verdict on the whole restaurant, which reviews record as the Overall topic.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nis the temperature okay": {
+  "label": "vague",
+  "why": "It is unclear whether 'temperature' refers to the food, the room, or something else, so the topic cannot be identified.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 448,
+   "completion_tokens": 39,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat's the biggest issue": {
+  "label": "vague",
+  "why": "Nothing in the question points to a topic, a feeling, the rating, or a time, so it is unclear what part of the reviews to search.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 448,
+   "completion_tokens": 44,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat's the kitchen like": {
+  "label": "vague",
+  "why": "\"The kitchen\" could mean its cleanliness, the food made there, the staff, or the space, so it is not clear what the reviews should be searched for.",
+  "use": {
+   "prompt_tokens": 456,
+   "cached_tokens": 448,
+   "completion_tokens": 89,
+   "reasoning_tokens": 44
+  },
+  "problems": []
+ },
+ "judge v1\n\nanything wrong with the food lately": {
+  "label": "vague",
+  "why": "\"Lately\" names no settled time span, so it is unclear what period of reviews the question covers.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 448,
+   "completion_tokens": 181,
+   "reasoning_tokens": 148
+  },
+  "problems": []
+ },
+ "judge v1\n\ndoes it look good": {
+  "label": "vague",
+  "why": "It gives no topic, aspect, or referent, so nothing points to what 'good' is about.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 448,
+   "completion_tokens": 38,
+   "reasoning_tokens": 4
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat should we highlight in ads": {
+  "label": "vague",
+  "why": "Nothing in it points to any topic, rating, or feeling the reviews record.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nis the team trained": {
+  "label": "clear",
+  "why": "It asks about staff training, which falls under Management, with no ambiguous wording.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow safe is it for someone with allergies?": {
+  "label": "clear",
+  "why": "It asks about food safety, specifically safety for allergic customers, which reviews record.",
+  "use": {
+   "prompt_tokens": 460,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat are customers saying about the new items": {
+  "label": "clear",
+  "why": "Reviews can mention new menu items, so the question points to the Menu & portions topic and only that.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 0,
+   "completion_tokens": 188,
+   "reasoning_tokens": 156
+  },
+  "problems": []
+ },
+ "judge v1\n\nwhat do families say": {
+  "label": "vague",
+  "why": "It does not point to any topic, feeling, rating, or time the reviews record, so what is being asked about is unclear.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 40,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v1\n\nHow are customers treated during busy times?": {
+  "label": "clear",
+  "why": "The question asks about how staff serve customers, which falls under the Service topic, with 'busy times' clearly indicating a time context.",
+  "use": {
+   "prompt_tokens": 459,
+   "cached_tokens": 448,
+   "completion_tokens": 45,
+   "reasoning_tokens": 7
+  },
+  "problems": []
+ },
+ "judge v1\n\nis it worth it": {
+  "label": "clear",
+  "why": "The question asks about value for money, which the reviews record under Price & value, and 'it' can only mean the restaurant.",
+  "use": {
+   "prompt_tokens": 455,
+   "cached_tokens": 0,
+   "completion_tokens": 95,
+   "reasoning_tokens": 57
+  },
+  "problems": []
+ },
+ "judge v1\n\nWhat should I fix first?": {
+  "label": "vague",
+  "why": "The question names no topic or aspect of the reviews to look at, so what it asks about cannot be told.",
+  "use": {
+   "prompt_tokens": 457,
+   "cached_tokens": 448,
+   "completion_tokens": 36,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "cost of the judge v1 run (USD)": 0.01,
+ "prompt text: judge v2": "You check a question that a company member asks about the customer reviews of their restaurants, before the\nreviews are searched. Decide only whether you can tell what the question asks. There is no earlier chat.\n\nDo not judge whether the reviews hold the answer. Nobody knows that before the search, and the search will say so if they do not.\nA question about something the reviews may never mention is still clear when you can tell what it asks.\n\n- clear: you can tell what it asks about, and every word that matters can mean only one thing here. A word that points back is fine\n  when only one thing here can be meant. A question is not vague because it is broad: the answer can sum up many reviews. A\n  question about what to improve or what to promote asks what the reviews complain about or praise most.\n- vague: you cannot tell what it asks about, so the user has to be asked first. That is when it names nothing to look at; or a word\n  can mean more than one thing here, or has no settled meaning here; or it points to something the user never named.\n\nThe topics the reviews are filed under, to help tell what a question is about (a question does not need to use these names):\n- Cleanliness: How clean the restaurant is.\n- Delivery & takeout: How delivered food arrives: its state on arrival and the delivery time.\n- Extras: Small things given with the food that are not the food itself.\n- Food: How the food and drinks taste and their quality.\n- Food safety: Whether the food is safe to eat.\n- Location: How easy the restaurant is to reach.\n- Management: How the restaurant is run and staffed.\n- Menu & portions: What the restaurant offers, how its menu shows it, and how much the customer gets.\n- Order accuracy: Whether the customer got what they ordered, complete and correct.\n- Ordering system: How ordering and paying work at the restaurant.\n- Overall: A verdict on the whole restaurant or visit.\n- Place: The space and how it feels to be there.\n- Price & value: What things cost and whether they are worth it.\n- Service: How the staff serve customers: how long customers wait, the staff's manner, packing, and handling of orders and problems.\n- Unsure: The context does not tell what the comment is about.\n\nReply with JSON only: first \"why\" (one short sentence), then \"label\".",
+ "judge v2\n\nwhat share of reviews mention parking validation at itis": {
+  "label": "clear",
+  "why": "It asks what fraction of reviews mention parking validation at the named restaurant, which is fully understandable.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 0,
+   "completion_tokens": 65,
+   "reasoning_tokens": 35
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo reviews mention staff smiling": {
+  "label": "clear",
+  "why": "It clearly asks whether reviews mention staff smiling, which relates to staff manner in Service.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo customers complain about rude staff": {
+  "label": "clear",
+  "why": "It asks whether reviews complain about staff rudeness, which maps clearly to Service.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow does it compare": {
+  "label": "vague",
+  "why": "The question never says what 'it' refers to, so there is nothing to compare.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 0,
+   "completion_tokens": 41,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat do customers say about the kiosk ordering experience?": {
+  "label": "clear",
+  "why": "The question clearly asks about reviews of the kiosk ordering experience, which maps to the ordering system topic.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nDo any reviews mention a bad taste from cleaning chemicals?": {
+  "label": "clear",
+  "why": "It clearly asks whether reviews mention food tasting of cleaning chemicals, which fits Food safety and Cleanliness.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat is the average wait time in minutes at the counter": {
+  "label": "clear",
+  "why": "It asks specifically for the average counter wait time, which is unambiguous.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 29,
+   "reasoning_tokens": 3
+  },
+  "problems": []
+ },
+ "judge v2\n\nis it bad": {
+  "label": "vague",
+  "why": "'it' names nothing to look at, so there is no way to tell what the question is asking about.",
+  "use": {
+   "prompt_tokens": 519,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 9
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat do reviews say about the sustainability of the packaging?": {
+  "label": "clear",
+  "why": "It clearly asks what reviews say about the sustainability of packaging, a specific aspect of Extras.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat are the best words to use": {
+  "label": "vague",
+  "why": "It names nothing to look at—'best words' could mean anything and no topic is identified.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat is the queue length at 12:30 on weekdays": {
+  "label": "clear",
+  "why": "It clearly asks how long the wait line is at a specific time (12:30 on weekdays), even if reviews may not say.",
+  "use": {
+   "prompt_tokens": 528,
+   "cached_tokens": 0,
+   "completion_tokens": 83,
+   "reasoning_tokens": 45
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo reviewers say the portions are big": {
+  "label": "clear",
+  "why": "It clearly asks whether reviewers comment that the portions are large.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 0,
+   "completion_tokens": 24,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhich year had the most cleanliness complaints?": {
+  "label": "clear",
+  "why": "It clearly asks which year reviews contain the most complaints about cleanliness.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nDo reviews mention staff being trained in allergy procedures?": {
+  "label": "clear",
+  "why": "It clearly asks whether reviews mention staff allergy training, which falls under management/food safety.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat do reviews say about staff sales training": {
+  "label": "clear",
+  "why": "The question clearly asks what reviews say about how staff are trained in sales, a single identifiable topic.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 58,
+   "reasoning_tokens": 27
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat do 1-star reviews most often criticise?": {
+  "label": "clear",
+  "why": "It asks which issues 1-star reviews complain about most, a clear request even though the answer sums up many reviews.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 38,
+   "reasoning_tokens": 3
+  },
+  "problems": []
+ },
+ "judge v2\n\nAre allergen training records kept for every staff member?": {
+  "label": "clear",
+  "why": "The question asks a specific, single thing — whether allergen training records exist for all staff — so it is clear even if reviews may not cover it.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 65,
+   "reasoning_tokens": 23
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow are they treating people": {
+  "label": "clear",
+  "why": "In a restaurant-review context, 'treating people' can only mean how the staff treat customers, so the question is understandable as asking about staff behavior and manner.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 0,
+   "completion_tokens": 87,
+   "reasoning_tokens": 43
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat do reviews say about the staff's uniform?": {
+  "label": "clear",
+  "why": "The question clearly asks what reviews say about the staff's uniforms, a single well-defined topic.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 0,
+   "completion_tokens": 48,
+   "reasoning_tokens": 18
+  },
+  "problems": []
+ },
+ "judge v2\n\nHow many reviews mention the temperature inside the restaurant?": {
+  "label": "clear",
+  "why": "It clearly asks how many reviews comment on the indoor temperature of the restaurant (a Place matter).",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 0,
+   "completion_tokens": 53,
+   "reasoning_tokens": 22
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo customers talk about the awards KFC Itis has won": {
+  "label": "clear",
+  "why": "It clearly asks whether reviews mention awards won by the KFC Itis location, even if reviews may not cover that.",
+  "use": {
+   "prompt_tokens": 528,
+   "cached_tokens": 0,
+   "completion_tokens": 54,
+   "reasoning_tokens": 19
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat's the problem": {
+  "label": "vague",
+  "why": "It names no subject at all, so there is nothing to tell what 'the problem' refers to.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 10
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat food quality problem comes up most often in the reviews": {
+  "label": "clear",
+  "why": "It clearly asks which Food quality issue is most frequently mentioned in the reviews.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many reviews mention getting sick after eating here": {
+  "label": "clear",
+  "why": "It asks a countable question about reviews mentioning illness after eating, which clearly concerns food safety.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 6
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat about the service": {
+  "label": "clear",
+  "why": "It clearly asks about the staff's serving of customers, matching the Service topic.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 0,
+   "completion_tokens": 39,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhich supplier provides the chicken to KFC Itis?": {
+  "label": "clear",
+  "why": "It clearly asks which supplier supplies the chicken, even though reviews may not mention it.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 512,
+   "completion_tokens": 46,
+   "reasoning_tokens": 18
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat do customers say about the desserts": {
+  "label": "clear",
+  "why": "The question asks what reviews say about desserts, which is a clear topic (food quality).",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 512,
+   "completion_tokens": 35,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "judge v2\n\ncan I trust it": {
+  "label": "vague",
+  "why": "\"It\" has no referent here, so there is no way to tell what is being asked about.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 0,
+   "completion_tokens": 39,
+   "reasoning_tokens": 6
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat should we promote": {
+  "label": "clear",
+  "why": "It asks what the reviews praise most, which is what to promote, so the topic is clear.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 0,
+   "completion_tokens": 52,
+   "reasoning_tokens": 21
+  },
+  "problems": []
+ },
+ "judge v2\n\nmainitaanko arvosteluissa henkilökunnan tervehtivän asiakkaita": {
+  "label": "clear",
+  "why": "Kysymys on selvä: se kysyy, mainitaanko arvosteluissa, että henkilökunta tervehtii asiakkaita, mikä kuuluu palveluun.",
+  "use": {
+   "prompt_tokens": 538,
+   "cached_tokens": 0,
+   "completion_tokens": 67,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v2\n\nare they good": {
+  "label": "vague",
+  "why": "'they' has no referent in this chat, so it is unclear what is being asked about.",
+  "use": {
+   "prompt_tokens": 519,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 10
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat is the staff turnover rate?": {
+  "label": "clear",
+  "why": "It asks a specific figure about staff turnover, which falls under Management, and no word is ambiguous here.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 0,
+   "completion_tokens": 48,
+   "reasoning_tokens": 16
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat do reviews say": {
+  "label": "vague",
+  "why": "It names no topic at all to look into, so there is no way to tell what it asks about.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nany reviews mention insects or pests": {
+  "label": "clear",
+  "why": "It clearly asks whether reviews mention insects or pests, pointing to food safety and cleanliness concerns.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo reviews mention the cleanliness of the kitchen": {
+  "label": "clear",
+  "why": "It asks specifically whether reviews mention kitchen cleanliness, which is clear and matches the Cleanliness topic.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many 1 star reviews since 2024 mention hygiene": {
+  "label": "clear",
+  "why": "It asks for the count of 1-star reviews since 2024 that mention hygiene, which maps clearly to the Cleanliness topic.",
+  "use": {
+   "prompt_tokens": 528,
+   "cached_tokens": 0,
+   "completion_tokens": 57,
+   "reasoning_tokens": 19
+  },
+  "problems": []
+ },
+ "judge v2\n\nMitä asiakkaat ajattelevat siitä?": {
+  "label": "vague",
+  "why": "Kysymys viittaa johonkin ('siitä'), jota kukaan ei ole nimennyt, joten ei tiedetä, mistä asiakkaat ajattelevat.",
+  "use": {
+   "prompt_tokens": 528,
+   "cached_tokens": 0,
+   "completion_tokens": 73,
+   "reasoning_tokens": 19
+  },
+  "problems": []
+ },
+ "judge v2\n\nare customers happy with the quality": {
+  "label": "vague",
+  "why": "\"The quality\" could refer to food quality, service quality, or overall quality, so it names nothing specific to look at.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 512,
+   "completion_tokens": 73,
+   "reasoning_tokens": 36
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many one-star reviews mention missing items": {
+  "label": "clear",
+  "why": "It clearly asks how many one-star reviews report missing items, which maps to order accuracy.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 13
+  },
+  "problems": []
+ },
+ "judge v2\n\nare there any recurring problems": {
+  "label": "clear",
+  "why": "It asks what the reviews most often complain about, which is answerable across all topics.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 0,
+   "completion_tokens": 76,
+   "reasoning_tokens": 47
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many reviews mention the children's play area": {
+  "label": "clear",
+  "why": "It asks a countable question about reviews mentioning the children's play area, which is a specific, unambiguous feature.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 512,
+   "completion_tokens": 38,
+   "reasoning_tokens": 3
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo customers mention the temperature of the dining area": {
+  "label": "clear",
+  "why": "It asks whether reviews comment on the dining area's temperature, which is clear (a Place matter).",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nkuinka monta ruokaturvallisuusilmoitusta kirjattiin viime vuonna": {
+  "label": "clear",
+  "why": "The question clearly asks how many food safety reports were logged last year, so what it seeks is unambiguous even if the reviews may not contain that count.",
+  "use": {
+   "prompt_tokens": 537,
+   "cached_tokens": 0,
+   "completion_tokens": 61,
+   "reasoning_tokens": 19
+  },
+  "problems": []
+ },
+ "judge v2\n\nMillaisia sanoja asiakkaat käyttävät kanasta positiivisissa arvioissa?": {
+  "label": "clear",
+  "why": "Kysymys pyytää selvästi positiivisissa arvioissa käytettyjä sanoja kanasta, mikä on tulkittava ruokaa koskevaksi aiheeksi.",
+  "use": {
+   "prompt_tokens": 538,
+   "cached_tokens": 0,
+   "completion_tokens": 56,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nIs the other location better?": {
+  "label": "vague",
+  "why": "It refers to 'the other location' without naming or comparing to any location, so it's unclear which restaurant is meant.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 0,
+   "completion_tokens": 55,
+   "reasoning_tokens": 18
+  },
+  "problems": []
+ },
+ "judge v2\n\nare there more positive mentions of service in 2025 than in 2023": {
+  "label": "clear",
+  "why": "It clearly asks to compare counts of positive service mentions between 2025 and 2023.",
+  "use": {
+   "prompt_tokens": 532,
+   "cached_tokens": 512,
+   "completion_tokens": 33,
+   "reasoning_tokens": 3
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow clean is it really": {
+  "label": "clear",
+  "why": "The only possible referent is the restaurants, and the question plainly asks about their cleanliness.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 0,
+   "completion_tokens": 114,
+   "reasoning_tokens": 85
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat do reviews say about the chicken supplier?": {
+  "label": "clear",
+  "why": "It asks specifically what reviews say about the chicken supplier, which is unambiguous even if reviews may not mention it.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 78,
+   "reasoning_tokens": 44
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat is the monthly sales during the lunch rush": {
+  "label": "vague",
+  "why": "Sales figures are not about customer reviews, so the question does not point to any review topic.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 512,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat keeps coming back": {
+  "label": "clear",
+  "why": "It asks which comments or themes recur across the reviews as a whole, a broad but understandable ask.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 0,
+   "completion_tokens": 166,
+   "reasoning_tokens": 135
+  },
+  "problems": []
+ },
+ "judge v2\n\nshould we push it more": {
+  "label": "vague",
+  "why": "The question refers to 'it' with no prior mention of what to push, so there is nothing to look at.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 512,
+   "completion_tokens": 46,
+   "reasoning_tokens": 10
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat do negative reviews say about waiting times?": {
+  "label": "clear",
+  "why": "It clearly asks what negative reviews complain about regarding waiting times.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 512,
+   "completion_tokens": 24,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat do people say about the new one": {
+  "label": "vague",
+  "why": "It names nothing to look at — 'the new one' could mean a new location, menu item, or manager.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 37,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo reviews mention the supplier of the chicken": {
+  "label": "clear",
+  "why": "It clearly asks whether any reviews mention who supplies the restaurant's chicken.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 36,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many reviews praise helpful staff": {
+  "label": "clear",
+  "why": "It asks for a count of reviews praising helpful staff, which clearly refers to how staff serve customers.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat is the average spend per customer?": {
+  "label": "clear",
+  "why": "It clearly asks the average amount each customer spends, even if the reviews may not contain that data.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 61,
+   "reasoning_tokens": 30
+  },
+  "problems": []
+ },
+ "judge v2\n\nmikä siellä mättää": {
+  "label": "vague",
+  "why": "The question names no topic at all, so it is impossible to tell what it asks about.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 0,
+   "completion_tokens": 42,
+   "reasoning_tokens": 11
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat do reviews say about cold food": {
+  "label": "clear",
+  "why": "It clearly asks what reviews say about food being cold, a single understandable topic.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 512,
+   "completion_tokens": 87,
+   "reasoning_tokens": 60
+  },
+  "problems": []
+ },
+ "judge v2\n\nHow often do reviews mention dirty tables?": {
+  "label": "clear",
+  "why": "It clearly asks how often reviews mention dirty tables, a specific cleanliness topic.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo customers like the change": {
+  "label": "vague",
+  "why": "It names no specific change, so there is nothing to look at.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 512,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nany reviews mention music volume in the dining area": {
+  "label": "clear",
+  "why": "It clearly asks whether any reviews mention the music volume in the dining area, a specific aspect of the place.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 38,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat do reviews say about the restaurant's loyalty app?": {
+  "label": "clear",
+  "why": "It clearly asks what reviews say about the loyalty app, a specific named thing.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo reviews mention whether staff get regular feedback from managers": {
+  "label": "clear",
+  "why": "It asks specifically whether reviews say staff receive regular feedback from managers, a question about management that is clear despite possibly not being mentioned.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 512,
+   "completion_tokens": 43,
+   "reasoning_tokens": 6
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo reviews discuss how staff are scheduled during rush hour": {
+  "label": "clear",
+  "why": "It clearly asks whether reviews cover staff scheduling during rush hour, which falls under how the restaurant is staffed and run.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 8
+  },
+  "problems": []
+ },
+ "judge v2\n\nMillainen on asiakkaiden mielipide parkkipaikan valaistuksesta?": {
+  "label": "clear",
+  "why": "Kysymys koskee selvästi parkkipaikan valaistusta, mikä liittyy ravintolan paikkaan/tiloihin ja siihen, onko se helppo saavuttaa.",
+  "use": {
+   "prompt_tokens": 537,
+   "cached_tokens": 0,
+   "completion_tokens": 59,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nHow many refunds were issued for wrong orders last month?": {
+  "label": "clear",
+  "why": "It asks a specific countable thing: refunds given for wrong orders in a stated period.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 134,
+   "reasoning_tokens": 105
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow often does that happen": {
+  "label": "vague",
+  "why": "It points to 'that' with nothing named, so there is no telling what it asks about.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 0,
+   "completion_tokens": 40,
+   "reasoning_tokens": 8
+  },
+  "problems": []
+ },
+ "judge v2\n\nany reviews about foreign objects in the food": {
+  "label": "clear",
+  "why": "It asks about foreign objects found in food, a single clear topic the reviews could cover.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 6
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat share of 2024 reviews mention waiting time?": {
+  "label": "clear",
+  "why": "It clearly asks for the proportion of reviews from 2024 that mention waiting time, which maps to the Service topic.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 52,
+   "reasoning_tokens": 17
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow is the mood": {
+  "label": "vague",
+  "why": "\"Mood\" could mean the restaurant's atmosphere, the staff's manner, or customers' general sentiment, so it is not clear what to look at.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 0,
+   "completion_tokens": 72,
+   "reasoning_tokens": 29
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat share of reviews mention price or value for money": {
+  "label": "clear",
+  "why": "It clearly asks for the share of reviews that discuss price or value for money.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 512,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nonko jonossa ruuhkaa lounasaikaan": {
+  "label": "clear",
+  "why": "The question clearly asks whether there are queues or crowding at lunchtime, which reviews about waiting times could address.",
+  "use": {
+   "prompt_tokens": 528,
+   "cached_tokens": 0,
+   "completion_tokens": 61,
+   "reasoning_tokens": 27
+  },
+  "problems": []
+ },
+ "judge v2\n\nmontako arvostelua mainitsee jonon ravintolan ulkopuolella": {
+  "label": "clear",
+  "why": "Kysymys kysyy selvästi mainintoja ravintolan ulkopuolella odotetusta jonosta, joten siitä tiedetään, mitä etsitään.",
+  "use": {
+   "prompt_tokens": 536,
+   "cached_tokens": 512,
+   "completion_tokens": 52,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nis it consistent": {
+  "label": "vague",
+  "why": "It names nothing to look at: 'it' could refer to food quality, service, delivery times, or anything else, so the topic is unknown.",
+  "use": {
+   "prompt_tokens": 519,
+   "cached_tokens": 0,
+   "completion_tokens": 56,
+   "reasoning_tokens": 13
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many reviews mention slow service": {
+  "label": "clear",
+  "why": "It clearly asks for the count of reviews citing slow service, which maps to the Service topic.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 0,
+   "completion_tokens": 31,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nHow many staff have completed the chain's customer service training?": {
+  "label": "vague",
+  "why": "It asks for an internal staff training count, which reviews never mention.",
+  "use": {
+   "prompt_tokens": 528,
+   "cached_tokens": 0,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat do customers say about the burgers": {
+  "label": "clear",
+  "why": "The question clearly asks what reviews say about the burgers, a specific food item under Food.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat's the main problem": {
+  "label": "clear",
+  "why": "It asks what the reviews complain about most, which is a clear question about main problems.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 512,
+   "completion_tokens": 47,
+   "reasoning_tokens": 18
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow often do you log fryer oil changes": {
+  "label": "vague",
+  "why": "It is a question directed at the assistant about internal logging, not about what the customer reviews say, so there is no review topic being asked about.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 213,
+   "reasoning_tokens": 171
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many customers order through the KFC app each week": {
+  "label": "clear",
+  "why": "It clearly asks for the weekly number of customers who order via the KFC app, even though reviews may not contain that figure.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 144,
+   "reasoning_tokens": 107
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat is the average spend per customer at KFC Itis?": {
+  "label": "clear",
+  "why": "It clearly asks for the average amount each customer spends at the KFC Itis location, a single well-defined figure.",
+  "use": {
+   "prompt_tokens": 529,
+   "cached_tokens": 0,
+   "completion_tokens": 101,
+   "reasoning_tokens": 66
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow often is the walk in cooler defrosted": {
+  "label": "clear",
+  "why": "It clearly asks how frequently the walk-in cooler gets defrosted, a specific food-safety/storage topic.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 512,
+   "completion_tokens": 47,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "judge v2\n\nshould we change anything": {
+  "label": "vague",
+  "why": "It names nothing to look at—no aspect of the restaurants or reviews—so what to change is unknown.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 512,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat is the average length of staff onboarding": {
+  "label": "clear",
+  "why": "It asks specifically for the average duration of staff onboarding, which is understandable on its own.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 106,
+   "reasoning_tokens": 76
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many reviews from 2026 mention slow service": {
+  "label": "clear",
+  "why": "It clearly asks for the count of 2026 reviews that mention slow service, with no ambiguous terms.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 512,
+   "completion_tokens": 47,
+   "reasoning_tokens": 15
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat words do customers use about friendly service": {
+  "label": "clear",
+  "why": "It clearly asks which words in reviews describe friendly service.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 23,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nHow many reviews mention undercooked chicken?": {
+  "label": "clear",
+  "why": "It clearly asks how many reviews complain about undercooked chicken, a food safety/food quality issue.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 32,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat order-accuracy complaints appear in reviews?": {
+  "label": "clear",
+  "why": "The question clearly asks about order-accuracy complaints in the reviews.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 25,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nDo the numbers look bad?": {
+  "label": "vague",
+  "why": "It never says which numbers to look at (ratings, wait times, prices, etc.), so the topic is unclear.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 7
+  },
+  "problems": []
+ },
+ "judge v2\n\nare they doing it right": {
+  "label": "vague",
+  "why": "The question names nothing specific to look at, so it's impossible to tell what 'it' refers to.",
+  "use": {
+   "prompt_tokens": 521,
+   "cached_tokens": 0,
+   "completion_tokens": 35,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow do customers describe the staff's friendliness": {
+  "label": "clear",
+  "why": "It clearly asks how reviews describe staff friendliness, which is a Service aspect.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nWhat do reviews say about training for delivery couriers?": {
+  "label": "clear",
+  "why": "It asks specifically what reviews say about how delivery couriers are trained, which is understandable even if reviews may never mention it.",
+  "use": {
+   "prompt_tokens": 527,
+   "cached_tokens": 0,
+   "completion_tokens": 51,
+   "reasoning_tokens": 15
+  },
+  "problems": []
+ },
+ "judge v2\n\nAre the newer ones better?": {
+  "label": "vague",
+  "why": "'The newer ones' could mean newer reviews, newer restaurants, or newer dishes, and no earlier chat names anything to compare.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 0,
+   "completion_tokens": 53,
+   "reasoning_tokens": 16
+  },
+  "problems": []
+ },
+ "judge v2\n\nDo reviews mention clean or dirty restrooms?": {
+  "label": "clear",
+  "why": "The question clearly asks whether reviews mention the cleanliness of the restrooms.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 0,
+   "completion_tokens": 30,
+   "reasoning_tokens": 5
+  },
+  "problems": []
+ },
+ "judge v2\n\nwho supplies the chicken": {
+  "label": "clear",
+  "why": "It clearly asks which supplier provides the restaurant's chicken.",
+  "use": {
+   "prompt_tokens": 520,
+   "cached_tokens": 512,
+   "completion_tokens": 41,
+   "reasoning_tokens": 19
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many reviews mention staff shift schedules": {
+  "label": "clear",
+  "why": "It clearly asks for a count of reviews discussing staff shift schedules, a specific management topic.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 0,
+   "completion_tokens": 43,
+   "reasoning_tokens": 14
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhich complaints keep coming back across the reviews": {
+  "label": "clear",
+  "why": "It clearly asks which complaints appear most often across the reviews.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 24,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nwhat do customers praise most in 5-star reviews": {
+  "label": "clear",
+  "why": "It clearly asks which topics are praised most in 5-star reviews.",
+  "use": {
+   "prompt_tokens": 526,
+   "cached_tokens": 512,
+   "completion_tokens": 26,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo any reviews mention hair in the food": {
+  "label": "clear",
+  "why": "It clearly asks whether reviews mention hair found in food, a food safety issue.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 0,
+   "completion_tokens": 28,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\ndoes the restaurant track complaints per employee": {
+  "label": "clear",
+  "why": "It asks whether the restaurant monitors or logs complaints attributed to individual employees, which is understandable as asked.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 0,
+   "completion_tokens": 54,
+   "reasoning_tokens": 23
+  },
+  "problems": []
+ },
+ "judge v2\n\ndo customers mention the sauces in a positive way": {
+  "label": "clear",
+  "why": "It asks whether reviews praise the sauces, which is a clear aspect of the food.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 512,
+   "completion_tokens": 29,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nis it good": {
+  "label": "clear",
+  "why": "The only possible referent here is the restaurant, so 'is it good' asks for an overall verdict on it.",
+  "use": {
+   "prompt_tokens": 519,
+   "cached_tokens": 512,
+   "completion_tokens": 120,
+   "reasoning_tokens": 85
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow many reviews mention the drive-thru": {
+  "label": "clear",
+  "why": "It asks a count of reviews about the drive-thru, which is a specific, unambiguous topic.",
+  "use": {
+   "prompt_tokens": 524,
+   "cached_tokens": 512,
+   "completion_tokens": 35,
+   "reasoning_tokens": 3
+  },
+  "problems": []
+ },
+ "judge v2\n\nhow is it": {
+  "label": "vague",
+  "why": "It names no topic or aspect of the restaurants to look at, so it is unclear what is being asked.",
+  "use": {
+   "prompt_tokens": 519,
+   "cached_tokens": 512,
+   "completion_tokens": 38,
+   "reasoning_tokens": 4
+  },
+  "problems": []
+ },
+ "judge v2\n\nHow many employees have completed food safety training?": {
+  "label": "clear",
+  "why": "It clearly asks for a count of employees who finished food safety training, even though reviews may not cover it.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 512,
+   "completion_tokens": 45,
+   "reasoning_tokens": 12
+  },
+  "problems": []
+ },
+ "judge v2\n\nIs it worth the price?": {
+  "label": "clear",
+  "why": "The question asks about whether the restaurants offer good value for their price, which is a single clear topic.",
+  "use": {
+   "prompt_tokens": 522,
+   "cached_tokens": 0,
+   "completion_tokens": 33,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "judge v2\n\nmax hold time for fries before throwing them out": {
+  "label": "clear",
+  "why": "It clearly asks the maximum time fries can be held before being discarded.",
+  "use": {
+   "prompt_tokens": 525,
+   "cached_tokens": 512,
+   "completion_tokens": 55,
+   "reasoning_tokens": 30
+  },
+  "problems": []
+ },
+ "judge v2\n\nDo reviewers complain about dirty tables?": {
+  "label": "clear",
+  "why": "It asks whether reviews mention dirty tables, which clearly points to Cleanliness.",
+  "use": {
+   "prompt_tokens": 523,
+   "cached_tokens": 512,
+   "completion_tokens": 27,
+   "reasoning_tokens": 1
+  },
+  "problems": []
+ },
+ "cost of the judge v2 run (USD)": 0.0096
+}

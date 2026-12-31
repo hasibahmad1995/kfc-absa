@@ -1,0 +1,39 @@
+# Claude's reading of the author's 30 labelled questions (data/labels/clarity_author_labels.yaml) against the author's definition of
+# clear and vague (2026-12-24, notebook 13, section 10). The author checks this reading. The definition, as Claude wrote the author's
+# pattern down:
+#   clear: the question points to what the data records: a topic, a good or bad feeling, the stars, or a time; and each word points to
+#          one thing.
+#   vague: (a) nothing in it points to any of these, (b) a word can point to more than one, or (c) it leans on something said before
+#          ("it", "the training", "what about ...") and there is no earlier chat.
+#   out of scope: asks for a recommendation (the system gives none).
+# points_to: the topic names are the database's (table topics). says: what the definition gives. rule: a, b or c for vague.
+- {question: "how are the fries", points_to: "Food (fries are food)", says: clear}
+- {question: "how's the chicken", points_to: "Food", says: clear}
+- {question: "what do reviewers say about how friendly the staff are", points_to: "Service (the staff's manner)", says: clear}
+- {question: "how do customers feel about the staff", points_to: "Service, feeling", says: clear}
+- {question: "what share of complaints are about staff", points_to: "bad feeling + Service, counted", says: clear}
+- {question: "how is the service", points_to: "Service", says: clear}
+- {question: "is it good", points_to: "'it' with no earlier chat", says: vague, rule: c}
+- {question: "Is this place good?", points_to: "Overall (a verdict on the whole restaurant) + feeling", says: clear}
+- {question: "how's the vibe", points_to: "Place ('the space and how it feels to be there')", says: clear}
+- {question: "is the temperature okay", points_to: "Food or the room (Place): two things", says: vague, rule: b}
+- {question: "what's the biggest issue", points_to: "bad feelings over all topics, counted", says: clear}
+- {question: "Should I go?", points_to: "a recommendation", says: out of scope}
+- {question: "what's the kitchen like", points_to: "no kitchen topic; Food or Cleanliness: two things", says: vague, rule: b}
+- {question: "how does it compare", points_to: "'it', and compared to what: not said", says: vague, rule: c}
+- {question: "anything wrong with the food lately", points_to: "Food + bad feeling + recent time", says: clear}
+- {question: "does it look good", points_to: "'it' with no earlier chat; the food or the place", says: vague, rule: c}
+- {question: "what should we highlight in ads", points_to: "good feelings, the most common", says: clear}
+- {question: "is the team trained", points_to: "Service (how the staff handle customers and orders)", says: clear}
+- {question: "How safe is it for someone with allergies?", points_to: "Food safety", says: clear}
+- {question: "what are customers saying about the new items", points_to: "Menu & portions + recent time ('the new items': whatever is new on the menu, not one thing said before)", says: clear}
+- {question: "what do families say", points_to: "who the reviewer is: not recorded", says: vague, rule: a}
+- {question: "How are customers treated during busy times?", points_to: "Service (reviews say when it was busy)", says: clear}
+- {question: "is it worth it", points_to: "'it' with no earlier chat", says: vague, rule: c}
+- {question: "what should I order", points_to: "a recommendation", says: out of scope}
+- {question: "What should I fix first?", points_to: "bad feelings over all topics, counted", says: clear}
+- {question: "what about the service", points_to: "Service, but 'what about' leans on something said before", says: vague, rule: c}
+- {question: "are the staff okay", points_to: "Service, but 'okay': friendly, fast, enough of them? more than one", says: vague, rule: b}
+- {question: "are customers happy with the quality", points_to: "quality of the food, the service, ...: more than one", says: vague, rule: b}
+- {question: "is the training working", points_to: "'the training': one training never named", says: vague, rule: c}
+- {question: "what do reviewers say about the portion", points_to: "'the portion': of which item, not said", says: vague, rule: c}
